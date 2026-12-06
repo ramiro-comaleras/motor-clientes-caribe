@@ -1,0 +1,24 @@
+# Diseño · Divers Paradise Boutique Hotel
+
+**Dirección visual:** casa de muelle caribeña: rojo de sus techos (#a3232b), azul de la bahía de noche (#0f2a33) y blanco cal; Young Serif en los títulos + Figtree en el texto; editorial, mucho aire.
+
+## Números (captura.py, 6 dic 2026)
+- Móvil 390: scroll horizontal 0 · errores de consola 0 · invisibles tras scroll 0 · 1 imagen marcada como estirada (el hero: 1000 px mostrados a 393×749 a ×2).
+- Escritorio 1440: scroll horizontal 0 · errores 0 · invisibles 0 · 3 imágenes estiradas (hero, atardecer y cierre: 1000 px a todo el ancho).
+- Fotos repetidas: 0. Hero SIN video (decisión de Rama: biblioteca-web vacía): foto del hotel al anochecer con zoom lento de 18 s; con `prefers-reduced-motion` queda quieta.
+
+## Fugas de la radiografía
+1. **Sin reserva directa:** bloque "Consultá tus fechas" arriba de todo (llegada, salida, huéspedes, habitación) que arma un WhatsApp a recepción con todo escrito; botón "Reservá directo con el hotel" en el hero, en el cierre y en la barra fija del móvil; cada habitación tiene "Consultar →" que la preselecciona. Es el paso previo a un motor de reservas real (Cloudbeds o similar) que se le ofrece en la llamada.
+2. **Link de la bio a "Account Suspended":** la demo es la web que reemplaza ese link; mensajes de WhatsApp precargados dicen "Vengo de bocasdiversparadise.com" para que sepan de dónde llegó la consulta.
+3. **Cero medición:** no se pone píxel ni GA4 en una demo (no es su cuenta); se deja para la propuesta: GA4 + píxel de Meta + evento en cada botón de WhatsApp.
+Extra: bilingüe EN/ES (detecta el idioma del navegador y guarda la elección).
+
+## De dónde sale cada dato
+- **Fotos (13):** galería del hotel en HotelsCombined (fotos que el hotel cargó en Expedia Group), servidas desde content.r9cdn.net/himg/… a su tamaño original (1000 px, dos de 2000 px). Se usan por URL absoluta porque publicar.py solo sube index.html y videos. Riesgo: si Kayak/HotelsCombined cambia esas rutas, las fotos dejan de cargar; revisar antes de que Rama mande la demo.
+- **Dirección "Calle 4ta con Avenida Sur, Isla Colón", teléfono +507 6611 2760, entrada 15:00 / salida 10:00, aeropuerto a 0,8 mi (1,3 km):** HotelsCombined, 6 dic 2026.
+- **Habitaciones y medidas** (King Balcony Town View 269 ft² = 25 m², Twin Balcony Caribbean Sea View 269 ft² = 25 m², King Suite Balcony Oceanfront 280 ft² = 26 m², Twin Balcony Limited View sin medida), aire acondicionado y TV: HotelsCombined, 6 dic 2026. Se dejaron los nombres en inglés como los publica el hotel.
+- **24 habitaciones en 3 pisos:** ficha.md (listados de OTAs). **4,7 en Google con 336 reseñas:** ficha.md.
+- **Centro de buceo propio:** ficha.md + reseña en HotelsCombined ("The Diving center belongs to the Hotel"). **Snorkel:** servicios en HotelsCombined. **Pier 19 restaurante y bar:** ficha.md + HotelsCombined.
+- **WhatsApp:** se usa el +507 6611 2760 en wa.me. **No se pudo verificar** que ese número tenga WhatsApp: confirmarlo en la llamada.
+- **Precios:** no se muestran (cambian por fecha y proveedor). No hay reseñas citadas, premios ni años.
+- Textos de ambiente ("Cada tarde termina en el muelle", etc.) describen lo que se ve en sus fotos, no son datos.
