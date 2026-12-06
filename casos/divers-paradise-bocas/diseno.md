@@ -6,6 +6,7 @@
 - Ninguna foto del hotel se muestra más grande que su tamaño real (1000×666) en 390, 1440 ni 2560: galerías con tope de 1560 y 1640 px de ancho. A pantalla completa solo van las tomas de Rama.
 - Transiciones: los videos se funden arriba y abajo con el color de la sección vecina (80 a 160 px). Las fotos no llevan radio en ningún lado.
 - Excepción: el hero sigue con la foto del hotel de 1000 px a pantalla completa (×1,44 en 1440 y ×2,56 en 2560) porque Rama pidió que quede como está. Alternativa lista: la toma bocas-atardecer-muelles-aerea-alta.
+- Español con tú (Panamá), no voseo: "Reserva", "Consulta".
 - En el Instagram hay fotos de platos de Pier 19, pero con texto encima y en URLs que vencen: no se usaron.
 
 ## Versión revista (reabierta por Rama, 6 dic 2026)
