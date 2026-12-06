@@ -36,5 +36,5 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 
 ## Scripts (`scripts/`)
 
-Vienen de la sala de Hermes (`~/Downloads/estudio-web/scripts/`): `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`. Ver `scripts/LEEME.md`.
-Claves (SerpAPI, Hunter, Vercel): como secretos del entorno en la nube, nunca en el repo.
+`estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`: uso e instalación en `scripts/LEEME.md`.
+Claves como variables del entorno en la nube, nunca en el repo: `SERPAPI_KEY`, `HUNTER_API_KEY`, `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si la demo va en un equipo de Vercel).
