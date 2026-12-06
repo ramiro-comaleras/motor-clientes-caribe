@@ -62,7 +62,14 @@ No apruebes nada que no viste en imagen.
 - Contraste suficiente (AA) en todos los textos y botones.
 - Arriba, la franja "Propuesta para <marca> · Rama Lab".
 
-**8. Verdad**
+**8. Estándar de Rama (rechazo automático si falla)**
+- Una foto mostrada más grande que su resolución real (se ve blanda o pixelada en 1440 px).
+- Cortes duros entre secciones: dos imágenes pegadas, escalones entre bloques mitad y mitad de distinto ancho, o una foto que termina en seco sin degradado contra el fondo.
+- Contenedor angosto con fotos chicas al costado donde debería haber una imagen grande.
+- Una sección que no muestra lo que vende (por ejemplo, buceo sin una sola imagen del agua por dentro).
+- Mirá cada frontera entre secciones en el recorrido, en escritorio a 1440 y a 2560 px, y en el móvil.
+
+**9. Verdad**
 - Ningún dato, precio, reseña, premio o cifra que no esté en `ficha.md`, en la radiografía o en la web de la marca. Si aparece algo inventado, es rechazo automático.
 
 ## Cómo respondés

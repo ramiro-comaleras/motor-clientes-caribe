@@ -30,6 +30,16 @@ La página tiene que sentirse como pasar fotos, no como leer un documento. Rama 
 - **Tomas de Rama abajo del hero:** sumá 1 o 2 de `biblioteca-web/` como separadores a pantalla completa, elegidas con la tabla de su `LEEME.md` (por ejemplo, arrecife para buceo y atardecer sobre muelles para el restaurante). Copiá los `.mp4` y `.jpg` que uses a la carpeta del caso y usalos con ruta relativa, así se publican con la demo.
 - Texto corto por sección: un título de 8 palabras como máximo y 2 o 3 líneas. Los datos (habitaciones, horarios) van en listas cortas al lado de la foto, no en bloques de texto.
 - En el móvil, cada imagen va a todo el ancho y con alto generoso (60 a 80 svh).
+
+### Transiciones: nada de cortes duros
+- **Entre secciones, siempre una transición suave:** la foto o el video se funde con el color de fondo de la sección siguiente mediante un degradado (`mask-image: linear-gradient(...)` o una capa con degradado al color del fondo), de 80 a 160 px.
+- **Nunca dos imágenes pegadas** de secciones distintas. Entre una y otra va aire (texto, fondo liso o un degradado).
+- **Bloques mitad y mitad alineados:** si alternás izquierda y derecha, todas las fotos tienen el mismo ancho (55 o 60 %) y el mismo alto mínimo. Así no se forman escalones. El borde interno de la foto, el que da al texto, se funde con el fondo con un degradado.
+- Las fotos dentro de una sección (no las de pantalla completa) llevan un radio sutil (12 a 16 px), o ninguna lo lleva: decidí una vez y aplicalo en toda la página.
+
+### La imagen tiene que mostrar el negocio
+- Cada sección muestra lo que vende esa sección. Un centro de buceo muestra el agua por dentro (arrecife, buzos, peces); un restaurante, platos y mesas; un retiro, la práctica.
+- Si la marca no tiene esa imagen, buscala en orden: 1) su Instagram o su web (sus propias fotos); 2) tomas de Rama de `biblioteca-web/` del mismo tipo (por ejemplo, arrecife o bajo el agua); 3) si no hay, la sección se resuelve con diseño (tipografía grande, color) y se anota en `diseno.md` como "falta foto de X: pedírsela a la marca". Nunca stock que finja ser del negocio.
 - Cada foto una sola vez.
 - Tapá las fugas 1 a 3 de la radiografía (por ejemplo: reserva directa visible, WhatsApp con texto precargado, inglés y español).
 - En el móvil, barra fija abajo: WhatsApp · Reservar.
