@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "url": "https://bocasdiversparadise.com/",
+  "url_final": "https://bocasdiversparadise.com/cgi-sys/suspendedpage.cgi",
+  "estado_http": 200,
+  "nombre": "Divers Paradise",
+  "titulo": "Account Suspended",
+  "idioma_html": null,
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Contact your hosting provider",
+      "href": "https://www.netuy.net/",
+      "destino": "externo:netuy.net",
+      "primera_pantalla": true,
+      "y_px": 178
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Contact your hosting provider"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Divers+Paradise&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasdiversparadise.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

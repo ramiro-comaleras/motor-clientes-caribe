@@ -1,0 +1,29 @@
+{
+  "slug": "divers-paradise-bocas",
+  "creado": "2026-12-06T21:34:43+00:00",
+  "actualizado": "2026-12-06T21:35:08+00:00",
+  "siguiente": "radiologo",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "FICHA en ficha.md",
+  "historial": [
+    {
+      "fecha": "2026-12-06T21:34:43+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-06T21:34:43+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-06T21:35:08+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    }
+  ]
+}
