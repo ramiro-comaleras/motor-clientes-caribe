@@ -1,5 +1,15 @@
 # Diseño · Divers Paradise Boutique Hotel
 
+## Versión revista (reabierta por Rama, 6 dic 2026)
+- Hero igual (foto del hotel al anochecer con zoom lento).
+- Debajo, bloques alternados: mitad y mitad al borde (hotel, habitaciones con la lista al lado, cierre), 3 separadores de video a pantalla completa con tomas de Rama copiadas de biblioteca-web/ (arrecife-manglar-cenital para buceo, horizontal y vertical; bocas-atardecer-aerea-alta horizontal + bocas-atardecer-muelles-aerea-alta vertical para Pier 19; bocas-town-pilotes-aerea-alta horizontal para ubicación) y galerías a todo el ancho (carrusel con scroll-snap en el móvil).
+- Las fotos del hotel (1000 px) ya no van a pantalla completa. La foto del atardecer pasó a la galería de Pier 19.
+- Videos con preload="none": arrancan al entrar en pantalla y frenan al salir; con prefers-reduced-motion queda el poster.
+- Números: scroll horizontal 0, errores 0, invisibles 0 en móvil y escritorio; única imagen estirada: la del hero.
+- Las tomas de Rama son genéricas de Bocas: los textos sobre ellas no dicen que muestren el hotel.
+
+## Versión 1
+
 **Dirección visual:** casa de muelle caribeña: rojo de sus techos (#a3232b), azul de la bahía de noche (#0f2a33) y blanco cal; Young Serif en los títulos + Figtree en el texto; editorial, mucho aire.
 
 ## Números (captura.py, 6 dic 2026)

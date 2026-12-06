@@ -1,11 +1,11 @@
 {
   "slug": "divers-paradise-bocas",
   "creado": "2026-12-06T21:34:43+00:00",
-  "actualizado": "2026-12-06T21:50:37+00:00",
+  "actualizado": "2026-12-06T23:00:30+00:00",
   "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "contacto.md listo; Rama arranca el tiempo 1",
+  "nota": "Versión revista APROBADA en ronda 2 y publicada en la misma URL",
   "historial": [
     {
       "fecha": "2026-12-06T21:34:43+00:00",
@@ -70,6 +70,29 @@
       "de": "comunicador",
       "a": "humano",
       "nota": "contacto.md listo; Rama arranca el tiempo 1",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T22:56:19+00:00",
+      "accion": "reabrir",
+      "de": "humano",
+      "a": "arquitecto",
+      "nota": "Rama reabre: aplicar web visual tipo revista (ver skill arquitecto) con tomas de biblioteca-web; ruta arquitecto → director-de-arte → humano"
+    },
+    {
+      "fecha": "2026-12-06T22:58:52+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 (versión revista): 3 cambios en revision.md",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:00:30+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "humano",
+      "nota": "Versión revista APROBADA en ronda 2 y publicada en la misma URL",
       "rondas": 1
     }
   ]
