@@ -38,12 +38,12 @@ Antes de mandarlo: tocá el link de su bio. Si sigue en "Account Suspended", va 
 DM A (58 palabras):
 "Te cuento algo que vi: con 4,7 y 336 reseñas en Google, el link de su bio lleva a una página de 'Account Suspended', y el que quiere reservar termina en Expedia. Les armé cómo podría verse una web con reserva directa, con tomas mías de dron de Bocas: https://divers-paradise-bocas-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
 
-DM B (si la web ya anda, 45 palabras):
+DM B (si la web ya anda, 44 palabras):
 "Te cuento: con 4,7 y 336 reseñas en Google, casi todo lo que se reserva online les pasa por Expedia. Les armé cómo podría verse una web con reserva directa, con tomas mías de dron: https://divers-paradise-bocas-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
 
 ## Si no contestan nunca
 - Si para el sábado 12 no contestaron la historia ni el comentario: mandá igual el DM A el lunes 14, sin conversación previa.
-- Seguimiento, 4 días después del ofrecimiento sin respuesta (viernes 18 si mandaste el lunes 14), 28 palabras:
+- Seguimiento, 4 días después del ofrecimiento sin respuesta (viernes 18 si mandaste el lunes 14), 24 palabras:
 "Te dejo de nuevo la propuesta por si se perdió: https://divers-paradise-bocas-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
 - Si tampoco contestan: no insistas más por Instagram. Queda a tu criterio pasar por el hotel (están en Calle 4ta con Avenida Sur) o escribir al +507 6611-2760, desde tu teléfono.
 
