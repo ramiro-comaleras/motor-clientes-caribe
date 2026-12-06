@@ -33,11 +33,12 @@ def instagram_en(texto):
 
 
 def buscar_ig_en_web(requests, web):
+    """Devuelve (instagram o None, se_pudo_abrir)."""
     try:
         r = requests.get(web, timeout=10, headers={"User-Agent": "Mozilla/5.0 (compatible; motor-ramalab)"})
-        return instagram_en(r.text[:600000])
+        return instagram_en(r.text[:600000]), True
     except Exception:
-        return None
+        return None, False
 
 
 def main():
@@ -91,9 +92,14 @@ def main():
     if not a.sin_instagram:
         pendientes = [res for res in resultados if not res["instagram"] and res["web"]]
         with ThreadPoolExecutor(max_workers=8) as ex:
-            for res, ig in zip(pendientes, ex.map(lambda r_: buscar_ig_en_web(requests, r_["web"]), pendientes)):
+            for res, (ig, abrio) in zip(pendientes, ex.map(lambda r_: buscar_ig_en_web(requests, r_["web"]), pendientes)):
                 if ig:
                     res["instagram"], res["instagram_fuente"] = ig, "web"
+                elif not abrio:
+                    res["instagram_fuente"] = "no se pudo verificar (la web no abrió desde este entorno)"
+        sin_abrir = sum(1 for res in pendientes if not res["instagram"] and res["instagram_fuente"])
+    else:
+        sin_abrir = 0
 
     salida = {
         "ok": True,
@@ -102,7 +108,9 @@ def main():
         "creditos_usados": 1,
         "total": len(resultados),
         "resultados": resultados,
-        "nota": "Instagram vacío = no aparece en Maps ni en la portada de la web (no quiere decir que no tenga).",
+        "webs_sin_abrir": sin_abrir,
+        "nota": "Instagram vacío = no aparece en Maps ni en la portada de la web (no quiere decir que no tenga). "
+                "Si instagram_fuente dice 'no se pudo verificar', la web no abrió: buscalo a mano.",
     }
     if a.salida:
         os.makedirs(os.path.dirname(os.path.abspath(a.salida)), exist_ok=True)

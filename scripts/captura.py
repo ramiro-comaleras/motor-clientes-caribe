@@ -71,6 +71,8 @@ JS_MEDIR = r"""
     const r = img.getBoundingClientRect();
     if (r.width < 40 || r.height < 40 || !img.naturalWidth) continue;
     if (opacidadEfectiva(img) <= 0) continue;
+    // Los SVG son vectores: no se pixelan ni quedan chicos.
+    if (/\.svg(\?|#|$)/i.test(img.currentSrc || img.src || '')) continue;
     total++;
     const info = {
       src: (img.currentSrc || img.src || '').slice(0, 300),
