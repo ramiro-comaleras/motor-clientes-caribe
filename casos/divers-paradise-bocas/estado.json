@@ -1,11 +1,11 @@
 {
   "slug": "divers-paradise-bocas",
   "creado": "2026-12-06T21:34:43+00:00",
-  "actualizado": "2026-12-06T23:00:30+00:00",
+  "actualizado": "2026-12-06T23:22:12+00:00",
   "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "Versión revista APROBADA en ronda 2 y publicada en la misma URL",
+  "nota": "Tercera vuelta APROBADA en ronda 2 (revisada en 390, 1440 y 2560) y publicada en la misma URL",
   "historial": [
     {
       "fecha": "2026-12-06T21:34:43+00:00",
@@ -93,6 +93,29 @@
       "de": "arquitecto",
       "a": "humano",
       "nota": "Versión revista APROBADA en ronda 2 y publicada en la misma URL",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:16:45+00:00",
+      "accion": "reabrir",
+      "de": "humano",
+      "a": "arquitecto",
+      "nota": "Rama reabre 2: escalones mitad/mitad, fotos blandas, falta imagen bajo el agua; revisar en 1440, 2560 y móvil"
+    },
+    {
+      "fecha": "2026-12-06T23:20:22+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 (tercera vuelta): 1 cambio en revision.md",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:22:12+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "humano",
+      "nota": "Tercera vuelta APROBADA en ronda 2 (revisada en 390, 1440 y 2560) y publicada en la misma URL",
       "rondas": 1
     }
   ]

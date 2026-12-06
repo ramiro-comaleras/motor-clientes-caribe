@@ -59,7 +59,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .hero-foto{position:absolute;inset:0;overflow:hidden}
 .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform-origin:60% 55%;animation:zoom 18s ease-out both}
 @keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,29,.55) 0%,rgba(9,24,29,0) 25%,rgba(9,24,29,.6) 55%,rgba(9,24,29,.88) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,29,.55) 0%,rgba(9,24,29,0) 25%,rgba(9,24,29,.6) 55%,rgba(15,42,51,.9) 88%,var(--mar) 100%)}
 .hero .contenedor{position:relative;z-index:2;padding-bottom:clamp(40px,8vw,96px)}
 .hero h1{font-size:clamp(2.6rem,9.5vw,5.6rem);max-width:12ch;margin-bottom:var(--s3);text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero p{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);max-width:38ch;margin-bottom:var(--s4);color:rgba(255,255,255,.92)}
@@ -91,41 +91,50 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .lista span{color:var(--gris);font-size:.875rem;white-space:nowrap}
 .lista a{color:var(--rojo);font-weight:600;font-size:.875rem;text-decoration:none;white-space:nowrap}
 
-/* pantalla completa con toma de video */
-.pleno{position:relative;min-height:90svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--mar)}
+/* pantalla completa con toma de video: se funde arriba y abajo con el fondo vecino */
+.pleno{--arriba:var(--cal);--abajo:var(--cal);position:relative;min-height:90svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--mar)}
 .pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pleno .v{display:none}
 @media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}.pleno{min-height:80svh}}
-.pleno::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,29,.25) 0%,rgba(9,24,29,0) 35%,rgba(9,24,29,.78) 100%)}
-.pleno .contenedor{position:relative;z-index:2;padding-bottom:clamp(48px,8vw,112px)}
-.pleno h2{font-size:clamp(2.3rem,1.3rem + 4.6vw,5.2rem);max-width:13ch;margin:var(--s2) 0 var(--s2);text-shadow:0 2px 24px rgba(0,0,0,.3)}
-.pleno p{max-width:40ch;font-size:clamp(1.02rem,.98rem + .3vw,1.2rem);color:rgba(255,255,255,.92)}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:clamp(80px,10vw,160px);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1}
+.pleno::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 28%,rgba(9,24,29,.6) 58%,rgba(9,24,29,.6) calc(100% - clamp(90px,10vw,160px)),var(--abajo) 100%)}
+.pleno .contenedor{position:relative;z-index:2;padding-bottom:clamp(130px,14vw,240px)}
+.pleno h2{font-size:clamp(2.3rem,1.3rem + 4.6vw,5.2rem);max-width:13ch;margin:var(--s2) 0 var(--s2);text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.pleno p{max-width:40ch;font-size:clamp(1.02rem,.98rem + .3vw,1.2rem);color:rgba(255,255,255,.92);text-shadow:0 1px 12px rgba(0,0,0,.35)}
 
-/* mitad y mitad al borde */
-.mitad{display:grid;background:var(--cal)}
-.mitad>.foto-borde{position:relative;min-height:60svh;overflow:hidden;background:var(--arena)}
+/* mitad y mitad al borde: todas las fotos del mismo ancho y alto, nunca más grandes que su tamaño real (1000×666) */
+.mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:60svh;max-height:560px;overflow:hidden;background:transparent;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
 .mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mitad>.texto{padding:clamp(48px,7vw,120px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad>.texto{padding:clamp(32px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
 .mitad h2{font-size:clamp(2rem,1.4rem + 2.8vw,3.6rem);margin:var(--s2) 0 var(--s3);max-width:14ch}
 .mitad p{max-width:44ch;color:#33393c}
 .mitad.oscuro{background:var(--mar);color:#fff}.mitad.oscuro p{color:rgba(255,255,255,.85)}
 @media (min-width:900px){
-  .mitad{grid-template-columns:58fr 42fr;min-height:70vh}
-  .mitad.invertida{grid-template-columns:42fr 58fr}
+  .mitad{grid-template-columns:min(56vw,960px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(56vw,960px)}
   .mitad.invertida>.foto-borde{order:2}
-  .mitad>.foto-borde{min-height:70vh}
-  .mitad>.texto{padding-inline:clamp(48px,6vw,112px)}
+  .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);
+    -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:760px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
 }
 
-/* galería a todo el ancho */
-.galeria{display:grid;gap:6px;background:var(--cal)}
-.galeria figure{position:relative;overflow:hidden;background:var(--arena);height:70svh}
+/* galería: fotos grandes en fila, con aire alrededor, sin pasar su tamaño real */
+.galeria{background:var(--cal);padding-block:clamp(48px,6vw,96px)}
+.galeria .fila{display:grid;gap:12px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{position:relative;overflow:hidden;background:var(--arena);height:62svh;max-height:560px}
 .galeria img{width:100%;height:100%;object-fit:cover}
 .galeria.oscura{background:var(--mar)}
-@media (max-width:759px){.galeria:not(.dos){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:6px}.galeria:not(.dos)::-webkit-scrollbar{display:none}.galeria:not(.dos) figure{flex:0 0 86%;scroll-snap-align:start;height:62svh}}
-@media (min-width:760px){.galeria{grid-template-columns:repeat(3,1fr)}.galeria figure{height:auto;aspect-ratio:4/5}}
-.galeria.dos figure{height:64svh}
-@media (min-width:760px){.galeria.dos{grid-template-columns:1fr 1fr}.galeria.dos figure{height:auto;aspect-ratio:3/2}}
+.galeria.oscura figure{background:var(--mar-2)}
+@media (max-width:759px){.galeria:not(.dos) .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-inline:var(--margen);scroll-padding-inline:var(--margen)}.galeria:not(.dos) .fila::-webkit-scrollbar{display:none}.galeria:not(.dos) figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria figure{height:auto;max-height:none;aspect-ratio:1/1}}
+@media (min-width:760px){.galeria.dos .fila{grid-template-columns:1fr 1fr;max-width:1640px}.galeria.dos figure{aspect-ratio:3/2}}
 
 /* datos */
 .datos{background:var(--arena);padding-block:clamp(64px,9vw,120px)}
@@ -259,11 +268,13 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   </section>
 
   <section class="galeria dos" aria-label="Rooms">
+    <div class="fila">
     <figure><img src="https://content.r9cdn.net/himg/53/18/b0/expedia_group-3370359-ca8171-309994.jpg" alt="King room with wooden headboard and colourful artwork" width="2000" height="1333" loading="lazy"></figure>
     <figure><img src="https://content.r9cdn.net/himg/94/0d/ab/expedia_group-3370359-a967d5-302096.jpg" alt="Bathroom with white subway tiles and round mirror" width="1000" height="666" loading="lazy" style="object-position:40% 50%"></figure>
+    </div>
   </section>
 
-  <section class="pleno con-v" id="buceo" aria-labelledby="t-buceo">
+  <section class="pleno con-v" id="buceo" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-buceo">
     <video class="h" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
     <video class="v" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
     <div class="contenedor">
@@ -275,12 +286,14 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   </section>
 
   <section class="galeria oscura" aria-label="Dive center">
+    <div class="fila">
     <figure><img src="https://content.r9cdn.net/himg/77/34/5a/expedia_group-3370359-158841142-271866.jpg" alt="Dive boat at the dock with a sign pointing to Coral Heart" width="1000" height="666" loading="lazy" style="object-position:62% 50%"></figure>
     <figure><img src="https://content.r9cdn.net/himg/66/4f/69/expedia_group-3370359-59790816-487626.jpg" alt="Paddleboard seen from above on turquoise water" width="1000" height="666" loading="lazy" style="object-position:30% 50%"></figure>
     <figure><img src="https://content.r9cdn.net/himg/13/3f/39/expedia_group-3370359-209580364-553857.jpg" alt="Dive masks hanging in the dive shop" width="1000" height="666" loading="lazy"></figure>
+    </div>
   </section>
 
-  <section class="pleno con-v" id="pier19" aria-labelledby="t-pier">
+  <section class="pleno con-v" id="pier19" style="--arriba:var(--mar);--abajo:var(--cal)" aria-labelledby="t-pier">
     <video class="h" muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
     <video class="v" muted loop playsinline preload="none" poster="bocas-atardecer-muelles-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-muelles-aerea-alta-vertical.mp4" type="video/mp4"></video>
     <div class="contenedor">
@@ -291,12 +304,14 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   </section>
 
   <section class="galeria" aria-label="Pier 19">
+    <div class="fila">
     <figure><img src="https://content.r9cdn.net/himg/06/55/3b/expedia_group-3370359-2bab13-629696.jpg" alt="Pier 19 restaurant at dusk, tables facing the bay" width="1000" height="666" loading="lazy"></figure>
     <figure><img src="https://content.r9cdn.net/himg/30/b1/2c/expedia_group-3370359-258773449-205398.jpg" alt="Deck with loungers and string lights at Pier 19" width="1000" height="666" loading="lazy"></figure>
     <figure><img src="https://content.r9cdn.net/himg/b8/13/a1/expedia_group-3370359-213051828-628112.jpg" alt="Sunset over the bay with the hotel on the waterline" width="1000" height="666" loading="lazy" style="object-position:80% 50%"></figure>
+    </div>
   </section>
 
-  <section class="pleno" id="ubicacion" aria-labelledby="t-ubic">
+  <section class="pleno" id="ubicacion" style="--arriba:var(--cal);--abajo:var(--arena)" aria-labelledby="t-ubic">
     <video class="h" muted loop playsinline preload="none" poster="bocas-town-pilotes-aerea-alta-horizontal.jpg" aria-hidden="true" style="object-position:70% 50%"><source src="bocas-town-pilotes-aerea-alta-horizontal.mp4" type="video/mp4"></video>
     <div class="contenedor">
       <p class="etiqueta clara revela"><span data-lang="en">Location</span><span data-lang="es">Ubicación</span></p>
