@@ -10,14 +10,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://content.r9cdn.net">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --rojo:#a3232b; --rojo-osc:#7d1820; --mar:#0f2a33; --mar-2:#16404b; --cal:#f7f3ec; --arena:#ede5d6; --crema:#f4ecdf; --tinta:#1b1f22; --gris:#5b6366;
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
   --ancho:1280px; --margen:clamp(20px,5vw,64px);
-  --display:"Bodoni Moda",Didot,Georgia,serif; --texto:"Manrope",system-ui,sans-serif;
-  --trans:clamp(80px,8vw,112px);
+  --display:"DM Serif Display",Georgia,serif; --texto:"Manrope",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
   /* degradado escalonado, solo abajo, con el azul de la marca; tope 0,72 */
   --velo:linear-gradient(0deg,rgba(15,42,51,.72) 0%,rgba(15,42,51,.52) 12%,rgba(15,42,51,.32) 24%,rgba(15,42,51,.16) 36%,rgba(15,42,51,.05) 46%,rgba(15,42,51,0) 54%);
 }
@@ -26,11 +26,11 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:.02em;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:.005em;text-wrap:balance}
 p{text-wrap:pretty}
 .contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
 .etiqueta{font:600 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--rojo)}
-.sobre-imagen .etiqueta{color:var(--crema);opacity:.9}
+.sobre-imagen .etiqueta{color:#fff;font-weight:700;text-shadow:0 1px 10px rgba(0,0,0,.4)}
 html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
 
 /* franja propuesta */
@@ -40,7 +40,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
 .cabecera.solida{top:0;background:rgba(15,42,51,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;max-width:none}
-.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1.05rem,1rem + .4vw,1.3rem);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1.05rem,1rem + .4vw,1.3rem);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.25)}
 .acciones{display:flex;align-items:center;gap:10px}
 @media (max-width:420px){.marca{font-size:1rem;letter-spacing:.08em}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
 .idioma{display:flex;border:1px solid rgba(244,236,223,.6);border-radius:99px;overflow:hidden}
@@ -68,12 +68,17 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(15,42,51,0));z-index:1;pointer-events:none}
 .pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(32px,4vw,56px)}
 .bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:88px}}
 @media (max-width:899px){.bloque{max-width:none}}
-.bloque h1{font-size:clamp(2rem,4vw,3.5rem);margin:12px 0 14px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
-.bloque h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 12px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
-.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);line-height:1.5;color:rgba(244,236,223,.92);text-shadow:0 1px 12px rgba(0,0,0,.25);max-width:40ch}
+.bloque h1{font-size:clamp(2rem,4vw,3.5rem);margin:12px 0 14px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 12px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
 .bloque .boton{margin-top:20px}
 .hero{min-height:calc(100svh - 28px)}
+.hero>img{object-position:58% 50%;transform-origin:60% 55%;animation:zoom 20s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media (max-width:759px){.hero>img{object-position:62% 50%}}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}}
 .pleno.b{text-align:center}
 .pleno.b .bloque{margin-inline:auto}
 
@@ -93,7 +98,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 /* C: mitad y mitad, foto al borde con el borde interior fundido; nunca más grande que 1000×666 */
 .mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
 .mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
 .mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
 .mitad h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 14px}
@@ -103,17 +108,17 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
   .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,960px)}
   .mitad.invertida>.foto-borde{order:2}
   .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
-    -webkit-mask-image:linear-gradient(90deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
   .mitad.invertida>.foto-borde{
-    -webkit-mask-image:linear-gradient(270deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);
-    mask-image:linear-gradient(270deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
   .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:640px;width:100%}
   .mitad.invertida>.texto{justify-self:end}
 }
 .lista{list-style:none;margin-top:var(--s3);border-top:1px solid #d9d0bf}
 .lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:13px 0;border-bottom:1px solid #d9d0bf}
-.lista b{font-family:var(--display);font-weight:400;font-size:clamp(1.05rem,1rem + .35vw,1.25rem);line-height:1.25;letter-spacing:.01em;text-wrap:balance}
+.lista b{font-family:var(--display);font-weight:400;font-size:clamp(1.1rem,1rem + .4vw,1.3rem);line-height:1.25;text-wrap:balance}
 .lista small{display:block;color:var(--gris);font-size:.8125rem;margin-top:2px}
 .mitad .fantasma{margin-top:var(--s4);align-self:flex-start}
 .mitad.oscuro{background:var(--mar);color:var(--crema)}.mitad.oscuro p{color:rgba(244,236,223,.85)}.mitad.oscuro .etiqueta{color:#f0a9ad}
@@ -182,9 +187,8 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 
 <main id="inicio">
   <!-- A · hero: toma de Rama al atardecer sobre Bocas, texto abajo a la izquierda -->
-  <section class="pleno con-v hero sobre-imagen" style="--abajo:var(--mar)">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+  <section class="pleno hero sobre-imagen" style="--abajo:var(--mar)">
+    <img src="https://content.r9cdn.net/himg/3a/d2/33/expedia_group-3370359-17830043-665740.jpg" alt="Divers Paradise Boutique Hotel and its dock lit up at dusk, with a boat moored alongside" width="1000" height="666" fetchpriority="high">
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
@@ -257,7 +261,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
       <p class="revela d2"><span data-lang="en">All with air conditioning and TV. Check-in 3:00&nbsp;PM, check-out 10:00&nbsp;AM.</span><span data-lang="es">Todas con aire acondicionado y TV. Entrada 15:00, salida&nbsp;10:00.</span></p>
       <ul class="lista revela d3">
         <li><div><b>King Suite Balcony Oceanfront</b><small><span data-lang="en">king · 26 m² · sea view</span><span data-lang="es">king · 26 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="King Suite Balcony Oceanfront"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>Twin Balcony Caribbean Sea View</b><small><span data-lang="en">2 twin · 25 m² · sea view</span><span data-lang="es">2 twin · 25 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Caribbean Sea View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>Twin Balcony Caribbean Sea&nbsp;View</b><small><span data-lang="en">2 twin · 25 m² · sea view</span><span data-lang="es">2 twin · 25 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Caribbean Sea View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
         <li><div><b>King Balcony Town View</b><small><span data-lang="en">king · 25 m² · town view</span><span data-lang="es">king · 25 m² · vista al pueblo</span></small></div><a class="enlace" href="#reservar" data-hab="King Balcony Town View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
         <li><div><b>Twin Balcony Limited View</b><small><span data-lang="en">2 twin · balcony</span><span data-lang="es">2 twin · balcón</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Limited View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
       </ul>

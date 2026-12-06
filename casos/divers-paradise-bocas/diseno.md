@@ -1,5 +1,12 @@
 # Diseño · Divers Paradise Boutique Hotel
 
+## Quinta vuelta: pedido de Rama (6 dic 2026, 18:49 en Panamá)
+- Hero: vuelve la foto del hotel al anochecer con el barco del centro de buceo, con zoom lento en loop (20 s, ida y vuelta). Rama la prefiere a la toma aérea, aunque es de 1000 px y se estira en pantallas grandes.
+- **Tipografía: DM Serif Display + Manrope** (también es de la fila "náutico, buceo, muelle" del estándar). Se cambió Bodoni Moda porque sus trazos finos no se leían sobre las imágenes. DM Serif Display tiene el mismo aire clásico del logo, pero con trazos firmes.
+- Legibilidad sobre imagen: super-etiquetas en blanco 700, bajadas en blanco 500 y sombra de texto un poco más marcada.
+- Difuminados más chicos: transiciones de 48 a 72 px, y los bordes fundidos de las fotos mitad y mitad pasan del 30 % al 14 % del ancho (6 % arriba y abajo).
+- Se quitaron de la carpeta las tomas bocas-atardecer-aerea-alta, que ya no se usan.
+
 ## Cuarta vuelta, con estandar-rama.md (6 dic 2026, 23:33 UTC)
 **Dirección visual:** cuaderno de bitácora de un hotel de buceo: azul de la bahía de noche (#0f2a33) como color oscuro de la marca, rojo de sus techos (#a3232b) solo en los botones principales, crema y arena de fondo. Texto chico en un rincón; la imagen manda.
 

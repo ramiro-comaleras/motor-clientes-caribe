@@ -1,11 +1,11 @@
 {
   "slug": "divers-paradise-bocas",
   "creado": "2026-12-06T21:34:43+00:00",
-  "actualizado": "2026-12-06T23:45:53+00:00",
+  "actualizado": "2026-12-06T23:52:52+00:00",
   "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "Cuarta vuelta con estandar-rama.md APROBADA en ronda 2 (393, 1440, 2560) y publicada en la misma URL",
+  "nota": "Quinta vuelta (hero del hotel, DM Serif Display, difuminados más chicos) publicada",
   "historial": [
     {
       "fecha": "2026-12-06T21:34:43+00:00",
@@ -139,6 +139,29 @@
       "de": "arquitecto",
       "a": "humano",
       "nota": "Cuarta vuelta con estandar-rama.md APROBADA en ronda 2 (393, 1440, 2560) y publicada en la misma URL",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:49:38+00:00",
+      "accion": "reabrir",
+      "de": "humano",
+      "a": "arquitecto",
+      "nota": "Rama: volver al hero de la foto del hotel con el barco, letras más legibles, menos difuminado"
+    },
+    {
+      "fecha": "2026-12-06T23:52:20+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda con los pedidos de Rama (hero, letra, difuminados)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:52:52+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "humano",
+      "nota": "Quinta vuelta (hero del hotel, DM Serif Display, difuminados más chicos) publicada",
       "rondas": 1
     }
   ]

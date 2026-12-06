@@ -17,3 +17,9 @@ Lo mejor: la imagen manda. El texto ahora es chico, elegante y en el tercio infe
 
 Comprobado en 393, 1440 y 2560: los 3 cambios de la ronda 1 están aplicados (encabezado entero en el móvil, Bocas Town se funde en azul y Pier 19 va sobre azul, "Bocas del Toro" sin cortar) · scroll horizontal 0 · errores 0 · contenido invisible 0 (las fotos del carrusel ya no dependen del revelado) · fotos estiradas 0 · títulos de 2 a 6 palabras y 56 px como máximo · bloques de texto al 39 % del ancho como máximo · degradado con tope de 0,72 · dos familias tipográficas · ningún dato nuevo.
 A tener en cuenta: en 2560 las secciones con fotos del hotel se ven más chicas que la pantalla, porque las fotos son de 1000 px y no se estiran. Se arregla con fotos más grandes del hotel o con tomas de dron del edificio.
+
+## Quinta vuelta (pedido de Rama, 6 dic 23:49 UTC) · APROBADA
+
+Rama pidió volver al hero con la foto del hotel y el barco, que las letras se lean mejor y que los difuminados sean más chicos.
+Comprobado en 393, 1440 y 2560: el hero es la foto del hotel al anochecer con zoom lento en loop (apagado con reduced-motion) · títulos en DM Serif Display (más firme que Bodoni, se lee bien sobre imagen); super-etiquetas en blanco 700 y bajadas en blanco 500, con sombra sutil · transiciones de 48 a 72 px (antes 80 a 112) y bordes fundidos de las fotos mitad y mitad al 14 % (antes 30 %) · en el móvil, el texto sobre imagen sube para que la barra fija no tape el botón · scroll horizontal 0, errores 0, invisibles 0.
+Excepción, por pedido de Rama: la foto del hero es de 1000 px y se estira (×1,56 en 1440 y ×2,76 en 2560). Es la única foto estirada.
