@@ -13,7 +13,7 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 | Elegir la marca y quién decide | `buscador` | `ficha.md`, `antes-movil.png`, `antes-escritorio.png` |
 | Fugas, Instagram y camino a la reserva | `radiologo` | `radiografia/radiografia.md` y capturas |
 | La demo web (hero de video) | `arquitecto` | `index.html`, `diseno.md`, `despues-*.png`, `url.txt` |
-| Revisión visual | `director-de-arte` (skill de la cuenta) | `revision.md` |
+| Revisión visual | `director-de-arte` (skill del repo) | `revision.md` |
 | Plan de contacto por Instagram | `comunicador` | `contacto.md` |
 | Estado, informes y seguimientos | `coordinador` | `informe.md`, `bitacora.md` |
 

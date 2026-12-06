@@ -30,7 +30,7 @@ Así son todas las demos:
 ## Revisión
 1. Capturas: `captura.py ... despues-movil.png movil` y `despues-escritorio.png`, más el `recorrido`. Tiene que dar `scroll_horizontal_px` 0, sin errores de consola y sin contenido invisible.
 2. Guardá en `diseno.md` los números, la dirección visual en una línea, qué hiciste con cada fuga y de dónde sale cada dato delicado (precios, nombres y fotos).
-3. Pasale el turno al **director-de-arte** (skill de la cuenta). Aplicá sus cambios de `revision.md`. Como mucho 2 rondas.
+3. Pasale el turno al **director-de-arte** (skill del repo). Aplicá sus cambios de `revision.md`. Como mucho 2 rondas.
 
 ## Cuando dice APROBADA
 `python3 scripts/publicar.py casos/<slug>` (sube solo `index.html` y los videos del hero). Comprobá que la salida trae `"publica": true` y que la URL quedó en `url.txt`. Después:
