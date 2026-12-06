@@ -1,0 +1,40 @@
+# Motor de clientes Caribe · Rama Lab
+
+Este repo es el motor que consigue clientes para Rama Lab en el Caribe. Antes era la sala "Motor de clientes" de Hermes; ahora corre como un proyecto de Claude Code: un coordinador y un hilo por cada paso.
+
+Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva directa, agentes de IA en WhatsApp, y eventos y retiros wellness. Hablale en español rioplatense con voseo, directo, como un socio.
+
+## La cadena
+
+buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → Rama
+
+| Paso | Skill | Qué deja en `casos/<slug>/` |
+|---|---|---|
+| Elegir la marca y quién decide | `buscador` | `ficha.md`, `antes-movil.png`, `antes-escritorio.png` |
+| Fugas, Instagram y camino a la reserva | `radiologo` | `radiografia/radiografia.md` y capturas |
+| La demo web (hero de video) | `arquitecto` | `index.html`, `diseno.md`, `despues-*.png`, `url.txt` |
+| Revisión visual | `director-de-arte` (skill de la cuenta) | `revision.md` |
+| Plan de contacto por Instagram | `comunicador` | `contacto.md` |
+| Estado, informes y seguimientos | `coordinador` | `informe.md`, `bitacora.md` |
+
+## Mercado
+
+- **Dónde:** el Caribe. Primero Bocas del Toro y el resto de Panamá; después Costa Rica, Colombia (San Andrés, Cartagena, Santa Marta), República Dominicana, México (Riviera Maya) y las islas.
+- **Quiénes, en este orden:** hoteles y resorts boutique, operadores de turismo (tours, buceo, surf), inmobiliarias de propiedades turísticas, retiros y negocios wellness, marcas boutique y restaurantes con experiencia.
+- **Descartá:** cadenas, franquicias y grandes grupos; negocios sin Instagram activo; los que ya tienen caso abierto (existe `casos/<slug>/estado.json`); los que ya son clientes de Rama.
+
+## Reglas de todos los hilos
+
+1. **La carpeta del caso es la fuente de verdad.** El estado vive en `estado.json` y solo se cambia con `scripts/estado.py` (tomar, pasar, ver, lista, reabrir). `"siguiente": "humano"` = caso cerrado: nadie lo toca salvo el coordinador.
+2. **No inventes nada:** datos, precios, reseñas, cifras ni nombres. Lo que no aparece es "no aparece"; lo que no pudiste ver es "no se pudo verificar".
+3. **Nadie envía nada.** Ni DM, ni WhatsApp, ni correo, ni me gusta, ni follows. Los agentes preparan; Rama da cada toque desde su cuenta. Instagram castiga lo automatizado.
+4. **No hagas clic en anuncios**, no inicies sesión en cuentas de terceros y no completes reservas ni formularios.
+5. **Cada demo es una propuesta, no la web oficial:** franja fina arriba que diga "Propuesta para <marca> · Rama Lab".
+6. **Material de Rama:** solo las tomas de `biblioteca-web/` o del Context del proyecto. Nunca uses tomas de la carpeta "mita gami".
+7. **Al pasar el turno:** primera línea del mensaje final `Caso <slug> listo para <siguiente>: casos/<slug>`, y debajo 5 líneas como mucho. El detalle queda en el archivo.
+8. Correos y reportes: ramacomaleras@hotmail.com.
+
+## Scripts (`scripts/`)
+
+Vienen de la sala de Hermes (`~/Downloads/estudio-web/scripts/`): `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`. Ver `scripts/LEEME.md`.
+Claves (SerpAPI, Hunter, Vercel): como secretos del entorno en la nube, nunca en el repo.
