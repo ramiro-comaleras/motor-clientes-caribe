@@ -19,8 +19,18 @@ Así son todas las demos:
 - **Encima, solo tres cosas:** un título de 8 palabras como máximo, un subtítulo de 20 palabras como máximo y UN botón (reservar o escribir por WhatsApp). Degradado suave para que se lean. Nada más.
 - `prefers-reduced-motion`: se ve el `poster`, sin video.
 
-## El resto de la página
-- Las fotos mandan: grandes y nítidas, al menos una sección a todo el ancho. Cada foto una sola vez.
+## El resto de la página: una web visual, como una revista
+La página tiene que sentirse como pasar fotos, no como leer un documento. Rama lo pidió así.
+- **Cada sección arranca con una imagen grande**, no con un título. Nada de contenedor angosto con fotos chiquitas al costado.
+- **Tres tipos de bloque, alternados:**
+  1. **Pantalla completa** (100 % del ancho, 80 a 100 vh): una toma de video de `biblioteca-web/` (loop silencioso con `poster`) o una foto de 1600 px o más, con el título y una línea encima, sobre un degradado. Mínimo dos por página.
+  2. **Mitad y mitad al borde**: la foto ocupa 55 a 60 % del ancho hasta el borde de la pantalla (sin margen de ese lado), alto mínimo 70 vh, y el texto al otro lado con mucho aire.
+  3. **Galería a todo el ancho**: 2 o 3 fotos grandes en fila (en el móvil, una debajo de otra a todo el ancho o un carrusel con `scroll-snap`). Nunca cuadrículas de miniaturas.
+- **Resolución:** una foto de menos de 1400 px no va a pantalla completa: va en un bloque mitad y mitad o en la galería. Para pantalla completa usá las tomas de Rama de `biblioteca-web/` (1920 px) o fotos grandes de la marca.
+- **Tomas de Rama abajo del hero:** sumá 1 o 2 de `biblioteca-web/` como separadores a pantalla completa, elegidas con la tabla de su `LEEME.md` (por ejemplo, arrecife para buceo y atardecer sobre muelles para el restaurante). Copiá los `.mp4` y `.jpg` que uses a la carpeta del caso y usalos con ruta relativa, así se publican con la demo.
+- Texto corto por sección: un título de 8 palabras como máximo y 2 o 3 líneas. Los datos (habitaciones, horarios) van en listas cortas al lado de la foto, no en bloques de texto.
+- En el móvil, cada imagen va a todo el ancho y con alto generoso (60 a 80 svh).
+- Cada foto una sola vez.
 - Tapá las fugas 1 a 3 de la radiografía (por ejemplo: reserva directa visible, WhatsApp con texto precargado, inglés y español).
 - En el móvil, barra fija abajo: WhatsApp · Reservar.
 - Bilingüe EN/ES con selector, si el público es internacional.
