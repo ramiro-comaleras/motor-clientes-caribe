@@ -151,7 +151,25 @@ def main():
         salir({"ok": False, "publica": False, "error": "Vercel no devolvió ninguna URL", "deployment": dep_id})
     url = "https://" + url
 
-    # 5) Comprobar que se ve sin login; si Vercel la protege, sacar la protección del proyecto de la demo
+    # 5) Sacar la protección de Vercel a este proyecto de demo. Los proyectos nuevos vienen con
+    #    ssoProtection "all_except_custom_domains", que pide login también en <proyecto>.vercel.app,
+    #    así que no alcanza con mirar si la URL da 401: se saca siempre por API y se confirma.
+    proteccion = None
+    rp = requests.get(f"{API}/v9/projects/{proyecto}", params=params, headers=cab, timeout=60)
+    if rp.ok and (rp.json().get("ssoProtection") or rp.json().get("passwordProtection")):
+        requests.patch(f"{API}/v9/projects/{proyecto}", params=params, headers=cab,
+                       json={"ssoProtection": None, "passwordProtection": None}, timeout=60)
+        rp = requests.get(f"{API}/v9/projects/{proyecto}", params=params, headers=cab, timeout=60)
+        if rp.ok and not (rp.json().get("ssoProtection") or rp.json().get("passwordProtection")):
+            avisos.append("la demo tenía protección de Vercel (pedía login); se la saqué a este proyecto")
+    if rp.ok:
+        proteccion = rp.json().get("ssoProtection") or rp.json().get("passwordProtection")
+    else:
+        avisos.append(f"no pude leer la protección del proyecto: {rp.status_code}")
+    if proteccion:
+        avisos.append(f"la demo sigue protegida en Vercel: {proteccion}")
+
+    # 6) Comprobar que se ve sin login
     def responde():
         try:
             return requests.get(url, timeout=30, allow_redirects=True).status_code
@@ -162,12 +180,11 @@ def main():
         codigo = responde()
         if codigo == 200:
             break
-        if codigo in (401, 403):
-            requests.patch(f"{API}/v9/projects/{proyecto}", params=params, headers=cab,
-                           json={"ssoProtection": None, "passwordProtection": None}, timeout=60)
-            avisos.append("la demo tenía protección de Vercel; se la saqué a este proyecto")
         time.sleep(4)
     publica = codigo == 200
+    if codigo is None:
+        avisos.append(f"no se pudo verificar: desde este entorno no se llega a {url} (red o proxy). "
+                      "Abrila desde otro lado antes de pasar el caso.")
 
     if publica:
         with open(os.path.join(caso, "url.txt"), "w", encoding="utf-8") as f:
