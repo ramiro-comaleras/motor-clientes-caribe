@@ -10,333 +10,308 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://content.r9cdn.net">
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="https://content.r9cdn.net/himg/3a/d2/33/expedia_group-3370359-17830043-665740.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --rojo:#a3232b; --rojo-osc:#7d1820; --mar:#0f2a33; --mar-2:#16404b; --cal:#f7f3ec; --arena:#ede5d6; --tinta:#1b1f22; --gris:#5b6366;
+  --rojo:#a3232b; --rojo-osc:#7d1820; --mar:#0f2a33; --mar-2:#16404b; --cal:#f7f3ec; --arena:#ede5d6; --crema:#f4ecdf; --tinta:#1b1f22; --gris:#5b6366;
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
-  --sec:clamp(80px,12vw,160px);
-  --ancho:1200px; --margen:clamp(20px,5vw,56px);
-  --display:"Young Serif",Georgia,serif; --texto:"Figtree",system-ui,sans-serif;
+  --ancho:1280px; --margen:clamp(20px,5vw,64px);
+  --display:"Bodoni Moda",Didot,Georgia,serif; --texto:"Manrope",system-ui,sans-serif;
+  --trans:clamp(80px,8vw,112px);
+  /* degradado escalonado, solo abajo, con el azul de la marca; tope 0,72 */
+  --velo:linear-gradient(0deg,rgba(15,42,51,.72) 0%,rgba(15,42,51,.52) 12%,rgba(15,42,51,.32) 24%,rgba(15,42,51,.16) 36%,rgba(15,42,51,.05) 46%,rgba(15,42,51,0) 54%);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.96rem + .2vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:.02em;text-wrap:balance}
 p{text-wrap:pretty}
 .contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
-.etiqueta{font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rojo)}
-[data-en],[data-es]{}
+.etiqueta{font:600 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--rojo)}
+.sobre-imagen .etiqueta{color:var(--crema);opacity:.9}
 html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
 
 /* franja propuesta */
-.franja{background:var(--tinta);color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:30}
+.franja{background:var(--tinta);color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
 
-/* cabecera */
-.cabecera{position:absolute;left:0;right:0;top:28px;z-index:20;color:#fff}
-.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding-block:var(--s2)}
-.marca{display:flex;flex-direction:column;line-height:1;text-decoration:none}
-.marca b{font-family:var(--display);font-weight:400;font-size:1.35rem;letter-spacing:-.01em}
-.marca span{font-size:.625rem;letter-spacing:.24em;text-transform:uppercase;opacity:.85;margin-top:5px;white-space:nowrap}
-@media (max-width:420px){.marca span{letter-spacing:.16em}}
-.acciones{display:flex;align-items:center;gap:var(--s2)}
-.idioma{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:99px;overflow:hidden}
-.idioma button{background:none;border:0;color:#fff;font:600 .75rem/1 var(--texto);letter-spacing:.08em;padding:9px 12px;cursor:pointer;min-height:36px}
-.idioma button[aria-pressed="true"]{background:#fff;color:var(--mar)}
-.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--rojo);color:#fff;text-decoration:none;font:600 1rem/1 var(--texto);padding:17px 28px;border-radius:99px;border:0;cursor:pointer;transition:transform .25s ease,background-color .25s ease;min-height:52px}
-.boton:hover{background:var(--rojo-osc);transform:translateY(-2px)}
-.boton.chico{padding:11px 18px;font-size:.875rem;min-height:40px}
-.boton.claro{background:#fff;color:var(--mar)}
-.boton.claro:hover{background:var(--arena)}
-.ocultar-movil{display:none}
-@media (min-width:760px){.ocultar-movil{display:inline-flex}}
+/* encabezado: transparente sobre el hero, translúcido al bajar */
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(15,42,51,.78);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;max-width:none}
+.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1.05rem,1rem + .4vw,1.3rem);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.acciones{display:flex;align-items:center;gap:10px}
+@media (max-width:420px){.marca{font-size:1rem;letter-spacing:.08em}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+.idioma{display:flex;border:1px solid rgba(244,236,223,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--mar)}
 
-/* hero */
-.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--mar)}
-.hero-foto{position:absolute;inset:0;overflow:hidden}
-.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform-origin:60% 55%;animation:zoom 18s ease-out both}
-@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,29,.55) 0%,rgba(9,24,29,0) 25%,rgba(9,24,29,.6) 55%,rgba(15,42,51,.9) 88%,var(--mar) 100%)}
-.hero .contenedor{position:relative;z-index:2;padding-bottom:clamp(40px,8vw,96px)}
-.hero h1{font-size:clamp(2.6rem,9.5vw,5.6rem);max-width:12ch;margin-bottom:var(--s3);text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.hero p{font-size:clamp(1.05rem,1rem + .5vw,1.3rem);max-width:38ch;margin-bottom:var(--s4);color:rgba(255,255,255,.92)}
+/* botones: un sistema, píldora sólida + fantasma */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--rojo);color:#fff;text-decoration:none;font:600 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--rojo);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px}
+.boton:hover{background:var(--rojo-osc);border-color:var(--rojo-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(244,236,223,.85)}
+.fantasma:hover{background:var(--crema);color:var(--mar);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--cal)}
+.enlace{color:var(--rojo);font-weight:600;font-size:.8125rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.enlace:hover{text-decoration:underline}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--mar);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--mar)}
+.pleno video,.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(15,42,51,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(32px,4vw,56px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2rem,4vw,3.5rem);margin:12px 0 14px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.bloque h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 12px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);line-height:1.5;color:rgba(244,236,223,.92);text-shadow:0 1px 12px rgba(0,0,0,.25);max-width:40ch}
+.bloque .boton{margin-top:20px}
+.hero{min-height:calc(100svh - 28px)}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
 
 /* reserva */
-.reserva{background:var(--mar);color:#fff;padding-block:clamp(40px,6vw,64px)}
-.reserva-caja{display:grid;gap:var(--s3)}
-.reserva h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.4rem)}
-.reserva .nota{color:rgba(255,255,255,.78);font-size:.9375rem;max-width:52ch;margin-top:var(--s1)}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+.reserva{background:var(--mar);color:var(--crema);padding-block:clamp(32px,5vw,56px)}
+.reserva-caja{display:grid;gap:var(--s3);max-width:var(--ancho)}
+.reserva h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem)}
+.reserva .nota{color:rgba(244,236,223,.75);font-size:.9375rem;max-width:46ch;margin-top:6px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .campo{display:flex;flex-direction:column;gap:6px}
-.campo.ancho{grid-column:1/-1}
-.campo label{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75)}
-.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:12px;padding:14px;min-height:52px;width:100%;appearance:none;-webkit-appearance:none}
+.campo label{font:600 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,236,223,.72)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
 .campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
 .campos .boton{grid-column:1/-1;width:100%}
-@media (min-width:960px){
-  .reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}
-  .campos{grid-template-columns:repeat(4,1fr) auto}
-  .campo.ancho{grid-column:auto}
-  .campos .boton{grid-column:auto;width:auto;align-self:end;white-space:nowrap}
-}
+@media (min-width:960px){.reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}.campos{grid-template-columns:repeat(4,1fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap}}
 
-/* bloques tipo revista */
-.etiqueta.clara{color:#f6c9cb}
-.lista{list-style:none;margin-top:var(--s4);border-top:1px solid #d9d0bf}
-.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:14px 0;border-bottom:1px solid #d9d0bf}
-.lista b{font-family:var(--display);font-weight:400;font-size:clamp(1.1rem,1rem + .5vw,1.35rem);line-height:1.2;text-wrap:balance}
-.lista span{color:var(--gris);font-size:.875rem;white-space:nowrap}
-.lista a{color:var(--rojo);font-weight:600;font-size:.875rem;text-decoration:none;white-space:nowrap}
-
-/* pantalla completa con toma de video: se funde arriba y abajo con el fondo vecino */
-.pleno{--arriba:var(--cal);--abajo:var(--cal);position:relative;min-height:90svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--mar)}
-.pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pleno .v{display:none}
-@media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}.pleno{min-height:80svh}}
-.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:clamp(80px,10vw,160px);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1}
-.pleno::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 28%,rgba(9,24,29,.6) 58%,rgba(9,24,29,.6) calc(100% - clamp(90px,10vw,160px)),var(--abajo) 100%)}
-.pleno .contenedor{position:relative;z-index:2;padding-bottom:clamp(130px,14vw,240px)}
-.pleno h2{font-size:clamp(2.3rem,1.3rem + 4.6vw,5.2rem);max-width:13ch;margin:var(--s2) 0 var(--s2);text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.pleno p{max-width:40ch;font-size:clamp(1.02rem,.98rem + .3vw,1.2rem);color:rgba(255,255,255,.92);text-shadow:0 1px 12px rgba(0,0,0,.35)}
-
-/* mitad y mitad al borde: todas las fotos del mismo ancho y alto, nunca más grandes que su tamaño real (1000×666) */
+/* C: mitad y mitad, foto al borde con el borde interior fundido; nunca más grande que 1000×666 */
 .mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
-.mitad>.foto-borde{position:relative;height:60svh;max-height:560px;overflow:hidden;background:transparent;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
 .mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mitad>.texto{padding:clamp(32px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
-.mitad h2{font-size:clamp(2rem,1.4rem + 2.8vw,3.6rem);margin:var(--s2) 0 var(--s3);max-width:14ch}
-.mitad p{max-width:44ch;color:#33393c}
-.mitad.oscuro{background:var(--mar);color:#fff}.mitad.oscuro p{color:rgba(255,255,255,.85)}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 14px}
+.mitad p{max-width:42ch;color:#3a4043}
 @media (min-width:900px){
-  .mitad{grid-template-columns:min(56vw,960px) minmax(0,1fr)}
-  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(56vw,960px)}
+  .mitad{grid-template-columns:min(58vw,960px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,960px)}
   .mitad.invertida>.foto-borde{order:2}
   .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
-    -webkit-mask-image:linear-gradient(90deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);
-    -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect}
+    -webkit-mask-image:linear-gradient(90deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
   .mitad.invertida>.foto-borde{
-    -webkit-mask-image:linear-gradient(270deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);
-    mask-image:linear-gradient(270deg,#000 62%,transparent 100%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
-  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:760px;width:100%}
+    -webkit-mask-image:linear-gradient(270deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 70%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:640px;width:100%}
   .mitad.invertida>.texto{justify-self:end}
 }
+.lista{list-style:none;margin-top:var(--s3);border-top:1px solid #d9d0bf}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:13px 0;border-bottom:1px solid #d9d0bf}
+.lista b{font-family:var(--display);font-weight:400;font-size:clamp(1.05rem,1rem + .35vw,1.25rem);line-height:1.25;letter-spacing:.01em;text-wrap:balance}
+.lista small{display:block;color:var(--gris);font-size:.8125rem;margin-top:2px}
+.mitad .fantasma{margin-top:var(--s4);align-self:flex-start}
+.mitad.oscuro{background:var(--mar);color:var(--crema)}.mitad.oscuro p{color:rgba(244,236,223,.85)}.mitad.oscuro .etiqueta{color:#f0a9ad}
 
-/* galería: fotos grandes en fila, con aire alrededor, sin pasar su tamaño real */
-.galeria{background:var(--cal);padding-block:clamp(48px,6vw,96px)}
-.galeria .fila{display:grid;gap:12px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
-.galeria figure{position:relative;overflow:hidden;background:var(--arena);height:62svh;max-height:560px}
+/* D: galería con epígrafe */
+.galeria{background:var(--mar);color:var(--crema);padding-block:clamp(40px,5vw,80px) clamp(56px,6vw,96px)}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:var(--mar-2);height:58svh;max-height:540px}
 .galeria img{width:100%;height:100%;object-fit:cover}
-.galeria.oscura{background:var(--mar)}
-.galeria.oscura figure{background:var(--mar-2)}
-@media (max-width:759px){.galeria:not(.dos) .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-inline:var(--margen);scroll-padding-inline:var(--margen)}.galeria:not(.dos) .fila::-webkit-scrollbar{display:none}.galeria:not(.dos) figure{flex:0 0 84%;scroll-snap-align:start}}
-@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria figure{height:auto;max-height:none;aspect-ratio:1/1}}
-@media (min-width:760px){.galeria.dos .fila{grid-template-columns:1fr 1fr;max-width:1640px}.galeria.dos figure{aspect-ratio:3/2}}
+.galeria figcaption{font:600 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,236,223,.75);margin-top:12px}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:1/1}}
 
-/* datos */
-.datos{background:var(--arena);padding-block:clamp(64px,9vw,120px)}
-.datos-grid{display:grid;gap:var(--s4);grid-template-columns:1fr 1fr}
-.datos-grid div{border-top:2px solid var(--mar);padding-top:var(--s2)}
-.datos-grid span{display:block;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:6px}
-.datos-grid b{font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,1rem + .6vw,1.5rem);line-height:1.25;display:block}
-.datos-grid a{text-decoration:none;border-bottom:1px solid currentColor}
-@media (min-width:900px){.datos-grid{grid-template-columns:repeat(4,1fr)}}
-.botones{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+/* F: datos */
+.datos{background:var(--arena);padding-block:clamp(72px,9vw,128px)}
+.cifras{display:grid;gap:var(--s5) var(--s4);grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--mar);padding-top:var(--s3)}
+.cifras b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(2.75rem,2rem + 3vw,4.25rem);line-height:1;color:var(--mar);letter-spacing:.01em}
+.cifras span{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.detalle{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:var(--s6);font-size:.9375rem;color:#3a4043}
+.detalle a{text-underline-offset:3px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+/* E: respiro */
+.respiro{background:var(--mar);color:var(--crema);text-align:center;padding-block:clamp(96px,13vw,176px)}
+.respiro h2{font-size:clamp(1.75rem,3vw,2.75rem);max-width:18ch;margin:14px auto 14px}
+.respiro p{max-width:44ch;margin:0 auto;color:rgba(244,236,223,.82)}
+.respiro .botones{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:var(--s5)}
+.respiro .etiqueta{color:#f0a9ad}
 
 footer{background:var(--tinta);color:#cfc9be;font-size:.8125rem;padding:var(--s5) 0 calc(var(--s5) + 84px)}
 footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
 @media (min-width:760px){footer{padding-bottom:var(--s5)}}
 
-/* barra móvil */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,243,236,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid #ddd3c1}
-.barra a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:99px;font-weight:600;font-size:.9375rem;text-decoration:none}
-.barra .wa{background:#fff;color:var(--mar);border:1.5px solid var(--mar)}
+/* barra fija en el móvil */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,243,236,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c1}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:600 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--mar);border:1px solid var(--mar)}
 .barra .res{background:var(--rojo);color:#fff}
 @media (min-width:760px){.barra{display:none}}
 
 /* movimiento */
-.revela{opacity:1;transform:none}
-.js .revela{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .revela.visto{opacity:1;transform:none}
 .js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .hero-foto img{animation:none}
-  .js .revela{opacity:1;transform:none;transition:none}
-  .ancha img{transform:none !important}
-  .boton:hover{transform:none}
-}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
 </style>
 </head>
 <body>
 
 <div class="franja">Propuesta para Divers Paradise Boutique Hotel · Rama Lab</div>
 
-<header class="cabecera">
+<header class="cabecera" id="cabecera">
   <div class="contenedor">
-    <a class="marca" href="#inicio" aria-label="Divers Paradise Boutique Hotel">
-      <b>Divers Paradise</b>
-      <span>Boutique Hotel · Bocas del Toro</span>
-    </a>
+    <a class="marca" href="#inicio" aria-label="Divers Paradise Boutique Hotel">Divers Paradise</a>
     <div class="acciones">
       <div class="idioma" role="group" aria-label="Language / Idioma">
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
       </div>
-      <a class="boton chico ocultar-movil" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reservar</span></a>
+      <a class="boton chico" href="#reservar"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
     </div>
   </div>
 </header>
 
 <main id="inicio">
-  <section class="hero">
-    <div class="hero-foto">
-      <img src="https://content.r9cdn.net/himg/3a/d2/33/expedia_group-3370359-17830043-665740.jpg" alt="Divers Paradise Boutique Hotel and its dock lit up at dusk over the water, Isla Colón" width="1000" height="666" fetchpriority="high">
-    </div>
+  <!-- A · hero: toma de Rama al atardecer sobre Bocas, texto abajo a la izquierda -->
+  <section class="pleno con-v hero sobre-imagen" style="--abajo:var(--mar)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
     <div class="contenedor">
-      <h1><span data-lang="en">A dive hotel right on the water</span><span data-lang="es">Un hotel de buceo sobre el agua</span></h1>
-      <p><span data-lang="en">Rooms with balconies, our own dive center and Pier 19 restaurant, on the dock of Isla Colón.</span><span data-lang="es">Habitaciones con balcón, centro de buceo propio y el restaurante Pier 19, sobre el muelle de Isla Colón.</span></p>
-      <a class="boton" href="#reservar"><span data-lang="en">Book direct with the hotel</span><span data-lang="es">Reserva directo con el hotel</span></a>
+      <div class="bloque">
+        <p class="etiqueta"><span data-lang="en">Dive hotel · Bocas&nbsp;del&nbsp;Toro</span><span data-lang="es">Hotel de buceo · Bocas&nbsp;del&nbsp;Toro</span></p>
+        <h1><span data-lang="en">Over the&nbsp;water</span><span data-lang="es">Sobre el&nbsp;agua</span></h1>
+        <p><span data-lang="en">Balcony rooms, our own dive center and Pier&nbsp;19, on the dock of Isla&nbsp;Colón.</span><span data-lang="es">Habitaciones con balcón, centro de buceo propio y Pier&nbsp;19, sobre el muelle de Isla&nbsp;Colón.</span></p>
+        <a class="boton" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></a>
+      </div>
     </div>
   </section>
 
   <section class="reserva" id="reservar" aria-labelledby="t-reserva">
     <div class="contenedor reserva-caja">
       <div>
-        <h2 id="t-reserva"><span data-lang="en">Check your dates</span><span data-lang="es">Consulta tus fechas</span></h2>
-        <p class="nota"><span data-lang="en">Your request goes straight to the hotel's front desk on WhatsApp. No middlemen.</span><span data-lang="es">Tu consulta llega directo a la recepción del hotel por WhatsApp. Sin intermediarios.</span></p>
+        <h2 id="t-reserva"><span data-lang="en">Check your&nbsp;dates</span><span data-lang="es">Consulta tus&nbsp;fechas</span></h2>
+        <p class="nota"><span data-lang="en">Your request goes straight to the front desk on WhatsApp. No&nbsp;middlemen.</span><span data-lang="es">Tu consulta llega directo a la recepción por WhatsApp. Sin&nbsp;intermediarios.</span></p>
       </div>
       <form class="campos" id="form-reserva" novalidate>
-        <div class="campo">
-          <label for="llegada"><span data-lang="en">Check-in</span><span data-lang="es">Llegada</span></label>
-          <input type="date" id="llegada" name="llegada">
-        </div>
-        <div class="campo">
-          <label for="salida"><span data-lang="en">Check-out</span><span data-lang="es">Salida</span></label>
-          <input type="date" id="salida" name="salida">
-        </div>
-        <div class="campo">
-          <label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
-          <select id="huespedes" name="huespedes">
-            <option>1</option><option selected>2</option><option>3</option><option>4</option>
-          </select>
-        </div>
-        <div class="campo">
-          <label for="habitacion"><span data-lang="en">Room</span><span data-lang="es">Habitación</span></label>
-          <select id="habitacion" name="habitacion">
-            <option value="">—</option>
-            <option>King Balcony Town View</option>
-            <option>Twin Balcony Limited View</option>
-            <option>Twin Balcony Caribbean Sea View</option>
-            <option>King Suite Balcony Oceanfront</option>
-          </select>
-        </div>
+        <div class="campo"><label for="llegada"><span data-lang="en">Check-in</span><span data-lang="es">Llegada</span></label><input type="date" id="llegada" name="llegada"></div>
+        <div class="campo"><label for="salida"><span data-lang="en">Check-out</span><span data-lang="es">Salida</span></label><input type="date" id="salida" name="salida"></div>
+        <div class="campo"><label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
+          <select id="huespedes" name="huespedes"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <div class="campo"><label for="habitacion"><span data-lang="en">Room</span><span data-lang="es">Habitación</span></label>
+          <select id="habitacion" name="habitacion"><option value="">—</option><option>King Balcony Town View</option><option>Twin Balcony Limited View</option><option>Twin Balcony Caribbean Sea View</option><option>King Suite Balcony Oceanfront</option></select></div>
         <button class="boton" type="submit"><span data-lang="en">Ask on WhatsApp</span><span data-lang="es">Consultar por WhatsApp</span></button>
       </form>
     </div>
   </section>
 
+  <!-- C · el hotel: aérea del hotel al borde izquierdo -->
   <section class="mitad" aria-labelledby="t-hotel">
-    <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/12/06/e6/expedia_group-3370359-194779707-442895.jpg" alt="Aerial view of the hotel's red roofs over the bay of Isla Colón" width="1000" height="666" loading="lazy"></figure>
+    <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/12/06/e6/expedia_group-3370359-194779707-442895.jpg" alt="Aerial view of the hotel's red roofs over the bay of Isla Colón" width="1000" height="666" loading="lazy" style="object-position:30% 50%"></figure>
     <div class="texto">
-      <p class="etiqueta revela"><span data-lang="en">Isla Colón · Bocas del Toro</span><span data-lang="es">Isla Colón · Bocas del Toro</span></p>
-      <h2 id="t-hotel" class="revela d1"><span data-lang="en">Red roofs over the bay</span><span data-lang="es">Techos rojos sobre la bahía</span></h2>
-      <p class="revela d2"><span data-lang="en">24 rooms on three floors, our own dive center and Pier 19, right in Bocas Town.</span><span data-lang="es">24 habitaciones en tres pisos, centro de buceo propio y Pier 19, en pleno Bocas Town.</span></p>
-      <ul class="lista revela d3">
-        <li><b>4,7</b><span data-lang="en">Google · 336 reviews</span><span data-lang="es">Google · 336 reseñas</span></li>
-        <li><b>1,3 km</b><span data-lang="en">from the airport</span><span data-lang="es">del aeropuerto</span></li>
-      </ul>
+      <p class="etiqueta revela">Isla Colón</p>
+      <h2 id="t-hotel" class="revela d1"><span data-lang="en">Red roofs over the&nbsp;bay</span><span data-lang="es">Techos rojos sobre la&nbsp;bahía</span></h2>
+      <p class="revela d2"><span data-lang="en">A boutique hotel built over the water, right in Bocas&nbsp;Town.</span><span data-lang="es">Un hotel boutique construido sobre el agua, en pleno Bocas&nbsp;Town.</span></p>
     </div>
   </section>
 
+  <!-- A · buceo: toma del arrecife a pantalla completa, texto abajo a la izquierda -->
+  <section class="pleno con-v sobre-imagen" id="buceo" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-buceo">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta"><span data-lang="en">Diving &amp; snorkeling</span><span data-lang="es">Buceo y snorkel</span></p>
+        <h2 id="t-buceo"><span data-lang="en">Our own dive&nbsp;center</span><span data-lang="es">Centro de buceo&nbsp;propio</span></h2>
+        <p><span data-lang="en">Explore the reefs of Bocas with the hotel's dive&nbsp;team.</span><span data-lang="es">Los arrecifes de Bocas, con el equipo de buceo del&nbsp;hotel.</span></p>
+        <a class="boton fantasma" href="#" data-wa="dive"><span data-lang="en">Ask about diving</span><span data-lang="es">Consulta por buceo</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · galería del centro de buceo -->
+  <section class="galeria" aria-label="Dive center">
+    <div class="fila">
+      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/77/34/5a/expedia_group-3370359-158841142-271866.jpg" alt="Dive boat at the dock with a sign pointing to Coral Heart" width="1000" height="666" loading="lazy" style="object-position:62% 50%"></div><figcaption><span data-lang="en">On the dock</span><span data-lang="es">En el muelle</span></figcaption></figure>
+      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/66/4f/69/expedia_group-3370359-59790816-487626.jpg" alt="Paddleboard seen from above on turquoise water" width="1000" height="666" loading="lazy" style="object-position:35% 50%"></div><figcaption><span data-lang="en">On the water</span><span data-lang="es">Sobre el agua</span></figcaption></figure>
+      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/13/3f/39/expedia_group-3370359-209580364-553857.jpg" alt="Dive masks hanging in the dive shop" width="1000" height="666" loading="lazy"></div><figcaption><span data-lang="en">At the dive shop</span><span data-lang="es">En el centro de buceo</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- C · habitaciones: foto al borde derecho y la lista al lado -->
   <section class="mitad invertida" id="habitaciones" aria-labelledby="t-hab">
     <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/09/6d/54/expedia_group-3370359-e47abd-278239.jpg" alt="Twin room with a large window over the sea" width="2000" height="1333" loading="lazy" style="object-position:60% 50%"></figure>
     <div class="texto">
       <p class="etiqueta revela"><span data-lang="en">Rooms</span><span data-lang="es">Habitaciones</span></p>
-      <h2 id="t-hab" class="revela d1"><span data-lang="en">Balconies and sea air</span><span data-lang="es">Balcones y aire de mar</span></h2>
-      <p class="revela d2"><span data-lang="en">All with air conditioning and TV. Check-in 3:00 PM, check-out 10:00 AM.</span><span data-lang="es">Todas con aire acondicionado y TV. Entrada 15:00, salida 10:00.</span></p>
+      <h2 id="t-hab" class="revela d1"><span data-lang="en">Balconies and sea&nbsp;air</span><span data-lang="es">Balcones y aire de&nbsp;mar</span></h2>
+      <p class="revela d2"><span data-lang="en">All with air conditioning and TV. Check-in 3:00&nbsp;PM, check-out 10:00&nbsp;AM.</span><span data-lang="es">Todas con aire acondicionado y TV. Entrada 15:00, salida&nbsp;10:00.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>King Suite Balcony Oceanfront</b><br><span data-lang="en">king · 26 m² · sea view</span><span data-lang="es">king · 26 m² · vista al mar</span></div><a href="#reservar" data-hab="King Suite Balcony Oceanfront"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>Twin Balcony Caribbean Sea View</b><br><span data-lang="en">2 twin · 25 m² · sea view</span><span data-lang="es">2 twin · 25 m² · vista al mar</span></div><a href="#reservar" data-hab="Twin Balcony Caribbean Sea View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>King Balcony Town View</b><br><span data-lang="en">king · 25 m² · town view</span><span data-lang="es">king · 25 m² · vista al pueblo</span></div><a href="#reservar" data-hab="King Balcony Town View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>Twin Balcony Limited View</b><br><span data-lang="en">2 twin · balcony</span><span data-lang="es">2 twin · balcón</span></div><a href="#reservar" data-hab="Twin Balcony Limited View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>King Suite Balcony Oceanfront</b><small><span data-lang="en">king · 26 m² · sea view</span><span data-lang="es">king · 26 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="King Suite Balcony Oceanfront"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>Twin Balcony Caribbean Sea View</b><small><span data-lang="en">2 twin · 25 m² · sea view</span><span data-lang="es">2 twin · 25 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Caribbean Sea View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>King Balcony Town View</b><small><span data-lang="en">king · 25 m² · town view</span><span data-lang="es">king · 25 m² · vista al pueblo</span></small></div><a class="enlace" href="#reservar" data-hab="King Balcony Town View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>Twin Balcony Limited View</b><small><span data-lang="en">2 twin · balcony</span><span data-lang="es">2 twin · balcón</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Limited View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
       </ul>
     </div>
   </section>
 
-  <section class="galeria dos" aria-label="Rooms">
-    <div class="fila">
-    <figure><img src="https://content.r9cdn.net/himg/53/18/b0/expedia_group-3370359-ca8171-309994.jpg" alt="King room with wooden headboard and colourful artwork" width="2000" height="1333" loading="lazy"></figure>
-    <figure><img src="https://content.r9cdn.net/himg/94/0d/ab/expedia_group-3370359-a967d5-302096.jpg" alt="Bathroom with white subway tiles and round mirror" width="1000" height="666" loading="lazy" style="object-position:40% 50%"></figure>
-    </div>
-  </section>
-
-  <section class="pleno con-v" id="buceo" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-buceo">
-    <video class="h" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
+  <!-- B · separador: toma de Rama sobre Bocas Town, título corto abajo al centro -->
+  <section class="pleno b sobre-imagen" id="ubicacion" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-ubic">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-town-pilotes-aerea-alta-horizontal.jpg" aria-hidden="true" style="object-position:70% 50%"><source src="bocas-town-pilotes-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
     <div class="contenedor">
-      <p class="etiqueta clara revela"><span data-lang="en">Dive center</span><span data-lang="es">Centro de buceo</span></p>
-      <h2 id="t-buceo" class="revela d1"><span data-lang="en">Your dive center is downstairs</span><span data-lang="es">El centro de buceo está abajo</span></h2>
-      <p class="revela d2"><span data-lang="en">The hotel runs its own dive center. Diving and snorkeling in Bocas, from your own dock.</span><span data-lang="es">El hotel tiene su propio centro de buceo. Buceo y snorkel en Bocas, desde tu propio muelle.</span></p>
-      <div class="botones revela d3"><a class="boton claro" href="#" data-wa="dive"><span data-lang="en">Ask about diving</span><span data-lang="es">Consulta por buceo</span></a></div>
+      <div class="bloque revela">
+        <h2 id="t-ubic"><span data-lang="en">In Bocas&nbsp;Town</span><span data-lang="es">En pleno Bocas&nbsp;Town</span></h2>
+      </div>
     </div>
   </section>
 
-  <section class="galeria oscura" aria-label="Dive center">
-    <div class="fila">
-    <figure><img src="https://content.r9cdn.net/himg/77/34/5a/expedia_group-3370359-158841142-271866.jpg" alt="Dive boat at the dock with a sign pointing to Coral Heart" width="1000" height="666" loading="lazy" style="object-position:62% 50%"></figure>
-    <figure><img src="https://content.r9cdn.net/himg/66/4f/69/expedia_group-3370359-59790816-487626.jpg" alt="Paddleboard seen from above on turquoise water" width="1000" height="666" loading="lazy" style="object-position:30% 50%"></figure>
-    <figure><img src="https://content.r9cdn.net/himg/13/3f/39/expedia_group-3370359-209580364-553857.jpg" alt="Dive masks hanging in the dive shop" width="1000" height="666" loading="lazy"></figure>
-    </div>
-  </section>
-
-  <section class="pleno con-v" id="pier19" style="--arriba:var(--mar);--abajo:var(--cal)" aria-labelledby="t-pier">
-    <video class="h" muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" muted loop playsinline preload="none" poster="bocas-atardecer-muelles-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-muelles-aerea-alta-vertical.mp4" type="video/mp4"></video>
-    <div class="contenedor">
-      <p class="etiqueta clara revela">Pier 19</p>
-      <h2 id="t-pier" class="revela d1"><span data-lang="en">Dinner on the dock at sunset</span><span data-lang="es">La cena, en el muelle al atardecer</span></h2>
-      <p class="revela d2"><span data-lang="en">The hotel's restaurant and bar, over the water, with loungers by the sea.</span><span data-lang="es">El restaurante y bar del hotel, sobre el agua, con reposeras junto al mar.</span></p>
-    </div>
-  </section>
-
-  <section class="galeria" aria-label="Pier 19">
-    <div class="fila">
-    <figure><img src="https://content.r9cdn.net/himg/06/55/3b/expedia_group-3370359-2bab13-629696.jpg" alt="Pier 19 restaurant at dusk, tables facing the bay" width="1000" height="666" loading="lazy"></figure>
-    <figure><img src="https://content.r9cdn.net/himg/30/b1/2c/expedia_group-3370359-258773449-205398.jpg" alt="Deck with loungers and string lights at Pier 19" width="1000" height="666" loading="lazy"></figure>
-    <figure><img src="https://content.r9cdn.net/himg/b8/13/a1/expedia_group-3370359-213051828-628112.jpg" alt="Sunset over the bay with the hotel on the waterline" width="1000" height="666" loading="lazy" style="object-position:80% 50%"></figure>
-    </div>
-  </section>
-
-  <section class="pleno" id="ubicacion" style="--arriba:var(--cal);--abajo:var(--arena)" aria-labelledby="t-ubic">
-    <video class="h" muted loop playsinline preload="none" poster="bocas-town-pilotes-aerea-alta-horizontal.jpg" aria-hidden="true" style="object-position:70% 50%"><source src="bocas-town-pilotes-aerea-alta-horizontal.mp4" type="video/mp4"></video>
-    <div class="contenedor">
-      <p class="etiqueta clara revela"><span data-lang="en">Location</span><span data-lang="es">Ubicación</span></p>
-      <h2 id="t-ubic" class="revela d1"><span data-lang="en">Right in Bocas Town, on the water</span><span data-lang="es">En pleno Bocas Town, sobre el agua</span></h2>
-      <p class="revela d2"><span data-lang="en">Calle 4ta and Avenida Sur, Isla Colón. 1.3 km from the airport.</span><span data-lang="es">Calle 4ta con Avenida Sur, Isla Colón. A 1,3 km del aeropuerto.</span></p>
-    </div>
-  </section>
-
-  <section class="datos" aria-label="Info">
-    <div class="contenedor datos-grid">
-      <div class="revela"><span data-lang="en">Address</span><span data-lang="es">Dirección</span><b>Calle 4ta con Avenida Sur, Isla Colón</b></div>
-      <div class="revela d1"><span data-lang="en">Front desk</span><span data-lang="es">Recepción</span><b><a href="tel:+50766112760">+507 6611 2760</a></b></div>
-      <div class="revela d2"><span data-lang="en">Check-in · out</span><span data-lang="es">Entrada · Salida</span><b>15:00 · 10:00</b></div>
-      <div class="revela d3"><span data-lang="en">Getting here</span><span data-lang="es">Cómo llegar</span><b><a href="https://www.google.com/maps/search/?api=1&amp;query=Divers+Paradise+Boutique+Hotel+Bocas+del+Toro" target="_blank" rel="noopener">Google Maps</a></b></div>
-    </div>
-  </section>
-
-  <section class="mitad oscuro" aria-labelledby="t-cierre">
-    <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/31/bd/cd/expedia_group-3370359-212085292-321784.jpg" alt="The hotel seen from the water on a clear day" width="1000" height="666" loading="lazy"></figure>
+  <!-- C · Pier 19: el restaurante al borde izquierdo -->
+  <section class="mitad oscuro" id="pier19" aria-labelledby="t-pier">
+    <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/06/55/3b/expedia_group-3370359-2bab13-629696.jpg" alt="Pier 19 restaurant at dusk, tables facing the bay and a boat at the dock" width="1000" height="666" loading="lazy"></figure>
     <div class="texto">
-      <h2 id="t-cierre" class="revela"><span data-lang="en">Your room over the water awaits</span><span data-lang="es">Tu habitación sobre el agua te espera</span></h2>
-      <p class="revela d1"><span data-lang="en">Book directly with the hotel and talk to the people who will welcome you.</span><span data-lang="es">Reserva directo con el hotel y habla con quienes te van a recibir.</span></p>
-      <div class="botones revela d2">
-        <a class="boton" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reservar directo</span></a>
-        <a class="boton claro" href="#" data-wa="general">WhatsApp</a>
+      <p class="etiqueta revela">Pier 19 · Restaurant &amp; Bar</p>
+      <h2 id="t-pier" class="revela d1"><span data-lang="en">Dinner over the&nbsp;water</span><span data-lang="es">La cena, sobre el&nbsp;agua</span></h2>
+      <p class="revela d2"><span data-lang="en">The hotel's restaurant and bar, on the dock, with loungers by the&nbsp;sea.</span><span data-lang="es">El restaurante y bar del hotel, en el muelle, con reposeras junto al&nbsp;mar.</span></p>
+      <a class="boton fantasma revela d3" href="#" data-wa="general"><span data-lang="en">Ask about a table</span><span data-lang="es">Consulta por una mesa</span></a>
+    </div>
+  </section>
+
+  <!-- F · datos -->
+  <section class="datos" aria-label="Info">
+    <div class="contenedor">
+      <div class="cifras">
+        <div class="revela"><b>24</b><span data-lang="en">rooms on three floors</span><span data-lang="es">habitaciones en tres pisos</span></div>
+        <div class="revela d1"><b>4,7</b><span data-lang="en">on Google · 336 reviews</span><span data-lang="es">en Google · 336 reseñas</span></div>
+        <div class="revela d2"><b>1,3 km</b><span data-lang="en">from Bocas airport</span><span data-lang="es">del aeropuerto de Bocas</span></div>
+      </div>
+      <div class="detalle revela">
+        <span>Calle 4ta con Avenida Sur, Isla Colón</span>
+        <a href="tel:+50766112760">+507 6611 2760</a>
+        <span><span data-lang="en">Check-in 15:00 · check-out 10:00</span><span data-lang="es">Entrada 15:00 · salida 10:00</span></span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Divers+Paradise+Boutique+Hotel+Bocas+del+Toro" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- E · respiro y cierre -->
+  <section class="respiro" aria-labelledby="t-cierre">
+    <div class="contenedor">
+      <p class="etiqueta revela"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></p>
+      <h2 id="t-cierre" class="revela d1"><span data-lang="en">Your room over the&nbsp;water</span><span data-lang="es">Tu habitación sobre el&nbsp;agua</span></h2>
+      <p class="revela d2"><span data-lang="en">Talk directly to the people who will welcome&nbsp;you.</span><span data-lang="es">Habla directo con quienes te van a&nbsp;recibir.</span></p>
+      <div class="botones revela d3">
+        <a class="boton" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></a>
+        <a class="boton fantasma" href="#" data-wa="general">WhatsApp</a>
       </div>
     </div>
   </section>
@@ -351,7 +326,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 
 <nav class="barra" aria-label="Quick actions">
   <a class="wa" href="#" data-wa="general">WhatsApp</a>
-  <a class="res" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reservar</span></a>
+  <a class="res" href="#reservar"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
 </nav>
 
 <script>
@@ -391,6 +366,10 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     abrir(t);
   });
 
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
   var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els=document.querySelectorAll('.revela');
   if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
@@ -398,15 +377,9 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
     els.forEach(function(el){io.observe(el)});
   }
-  var vids=[].slice.call(document.querySelectorAll('.pleno video'));
   if(!rm&&'IntersectionObserver' in window){
     var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.15});
-    vids.forEach(function(v){vo.observe(v)});
-  }
-  if(!rm){
-    var px=document.querySelectorAll('[data-parallax]'), tick=false;
-    function mover(){px.forEach(function(img){var r=img.parentNode.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/(vh+r.height);img.style.transform='translate3d(0,'+(p*-12).toFixed(2)+'%,0)'});tick=false}
-    window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(mover)}},{passive:true}); mover();
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
   }
 })();
 </script>

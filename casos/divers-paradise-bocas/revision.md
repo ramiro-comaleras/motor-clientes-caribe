@@ -1,18 +1,19 @@
-# Revisión del director de arte · Divers Paradise (tercera vuelta, reabierta por Rama el 6 dic)
+# Revisión del director de arte · Divers Paradise (cuarta vuelta, con estandar-rama.md)
+
+Leí `.claude/skills/arquitecto/estandar-rama.md` antes de mirar. Recorrido en 393 (×2), 1440 y 2560 px, frontera por frontera.
 
 ## Ronda 1 · NO APROBADA
 
-Recorrido mirado en móvil (390), escritorio 1440 y 2560, frontera por frontera.
-Medido: scroll horizontal 0 en los tres · errores de consola 0 · invisibles 0 · fotos repetidas 0. Fotos mostradas por encima de su tamaño real: ninguna, salvo la del hero (ver nota).
-Lo que pidió Rama, comprobado: las dos fotos mitad y mitad tienen el mismo ancho (`min(56vw, 960px)`) y el mismo alto (`min(70vh, 640px)`), así que no hay escalón; el borde que da al texto se funde con degradado, y arriba y abajo también. Las galerías tienen tope de ancho para que ninguna foto de 1000 px pase su tamaño real. Los videos se funden con el color de la sección vecina, arriba y abajo. Buceo abre con la toma del arrecife.
+Medido (script propio con Playwright, porque captura.py no hace 393 ni 2560): scroll horizontal 0 en los tres · errores de consola 0 · fotos estiradas 0 en los tres (el hero ahora es tu toma de 1920 px) · títulos: h1 56 px en escritorio, h2 43 a 44 px, 32 y 28 px en el móvil (ninguno pasa de 64) · bloques de texto sobre imagen: 39 % del ancho en 1440 y 22 % en 2560, empiezan al 64 a 66 % del alto en 1440 y al 78 % en 2560 (tercio inferior) · degradado escalonado 0,72 → 0,52 → 0,32 → 0,16 → 0,05 → 0, solo en el 54 % inferior · composiciones A, C, A, D, C, B, C, F, E: ninguna repetida seguida y seis distintas.
 
-Cambio:
-1. En 2560 px, el texto de "Balcones y aire de mar" queda pegado al borde izquierdo de la pantalla, a 1000 px de su foto. Limitá `.mitad > .texto` a 760 px y pegalo del lado de la foto (`justify-self: end` en el bloque invertido).
-
-Nota sobre el hero: la foto del hotel al anochecer es de 1000 px y a pantalla completa se estira (×1,44 en 1440 y ×2,56 en 2560). Por el estándar de Rama sería rechazo, pero Rama pidió dos veces que el hero quede como está, así que se deja y se le avisa. Alternativa lista: hero con su toma bocas-atardecer-muelles-aerea-alta.
+Cambios:
+1. En el móvil (393) el encabezado no entra: el botón "RESERVAR" queda cortado a la derecha. Bajá el espaciado del nombre a .08em y el tamaño a 1rem por debajo de 420 px, y achicá el botón.
+2. En "En pleno Bocas Town" (B), el título cae justo en la transición que se aclara hacia el crema de la sección siguiente: texto crema sobre fondo claro, no se lee (en el móvil es peor). Hacé que la toma se funda en azul y poné Pier 19 sobre fondo azul.
+3. En el móvil, la super-etiqueta del hero corta "BOCAS / DEL TORO". Uní "Bocas del Toro" con espacios duros.
 
 ## Ronda 2 · APROBADA
 
-Lo mejor: la página fluye sin cortes. Las fotos del hotel se ven nítidas porque nunca pasan su tamaño real, los bloques mitad y mitad quedan alineados y fundidos, y cada video entra y sale con un degradado al color de la sección vecina. Buceo abre con la toma del arrecife.
+Lo mejor: la imagen manda. El texto ahora es chico, elegante y en el tercio inferior, el degradado solo acompaña abajo, y la página alterna seis composiciones distintas (A, C, A, D, C, B, C, F, E). Bodoni Moda le da el aire náutico de un nombre pintado en un casco.
 
-Comprobado en 390, 1440 y 2560: el cambio de la ronda 1 está aplicado (en 2560 el texto queda junto a su foto) · scroll horizontal 0 · errores 0 · invisibles 0 · fotos repetidas 0 · ninguna foto estirada salvo el hero (excepción pedida por Rama, avisada) · ningún dato nuevo · franja de propuesta, barra fija y EN/ES en su lugar.
+Comprobado en 393, 1440 y 2560: los 3 cambios de la ronda 1 están aplicados (encabezado entero en el móvil, Bocas Town se funde en azul y Pier 19 va sobre azul, "Bocas del Toro" sin cortar) · scroll horizontal 0 · errores 0 · contenido invisible 0 (las fotos del carrusel ya no dependen del revelado) · fotos estiradas 0 · títulos de 2 a 6 palabras y 56 px como máximo · bloques de texto al 39 % del ancho como máximo · degradado con tope de 0,72 · dos familias tipográficas · ningún dato nuevo.
+A tener en cuenta: en 2560 las secciones con fotos del hotel se ven más chicas que la pantalla, porque las fotos son de 1000 px y no se estiran. Se arregla con fotos más grandes del hotel o con tomas de dron del edificio.

@@ -1,11 +1,11 @@
 {
   "slug": "divers-paradise-bocas",
   "creado": "2026-12-06T21:34:43+00:00",
-  "actualizado": "2026-12-06T23:22:12+00:00",
+  "actualizado": "2026-12-06T23:45:53+00:00",
   "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "Tercera vuelta APROBADA en ronda 2 (revisada en 390, 1440 y 2560) y publicada en la misma URL",
+  "nota": "Cuarta vuelta con estandar-rama.md APROBADA en ronda 2 (393, 1440, 2560) y publicada en la misma URL",
   "historial": [
     {
       "fecha": "2026-12-06T21:34:43+00:00",
@@ -116,6 +116,29 @@
       "de": "arquitecto",
       "a": "humano",
       "nota": "Tercera vuelta APROBADA en ronda 2 (revisada en 390, 1440 y 2560) y publicada en la misma URL",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:33:21+00:00",
+      "accion": "reabrir",
+      "de": "humano",
+      "a": "arquitecto",
+      "nota": "Rama reabre 3: aplicar estandar-rama.md (texto tercio inferior, degradado escalonado, tipografía de marca, composiciones A-F, buceo bajo el agua); revisar en 393, 1440, 2560"
+    },
+    {
+      "fecha": "2026-12-06T23:41:50+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 (estándar de Rama): 3 cambios en revision.md",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-06T23:45:53+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "humano",
+      "nota": "Cuarta vuelta con estandar-rama.md APROBADA en ronda 2 (393, 1440, 2560) y publicada en la misma URL",
       "rondas": 1
     }
   ]

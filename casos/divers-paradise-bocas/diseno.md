@@ -1,5 +1,29 @@
 # Diseño · Divers Paradise Boutique Hotel
 
+## Cuarta vuelta, con estandar-rama.md (6 dic 2026, 23:33 UTC)
+**Dirección visual:** cuaderno de bitácora de un hotel de buceo: azul de la bahía de noche (#0f2a33) como color oscuro de la marca, rojo de sus techos (#a3232b) solo en los botones principales, crema y arena de fondo. Texto chico en un rincón; la imagen manda.
+
+**Par tipográfico: Bodoni Moda (títulos, 400) + Manrope (texto).** Es la fila "náutico, buceo, muelle" del estándar. Por qué Bodoni Moda: el logo del hotel (visto en su Instagram) es un serif clásico en mayúsculas, y el Bodoni de alto contraste recuerda a los nombres pintados en los cascos y a las cartas náuticas. Con espaciado leve (0,02 em) y en mayúsculas con 0,14 em para el nombre del encabezado, se ve de un hotel boutique y no de una cadena. Manrope es limpia, de buena lectura en el celular, y sus mayúsculas espaciadas funcionan para las super-etiquetas y los botones. Se descartó DM Serif Display porque es más pesada y no combina con lo delgado del logo.
+
+**Composición por sección (ninguna repetida seguida, seis distintas):**
+1. Hero · A: toma de Rama bocas-atardecer-aerea-alta (horizontal, y su vertical en el móvil). Texto abajo a la izquierda: "Sobre el agua".
+2. Reserva: franja de formulario (fuga 1).
+3. El hotel · C: aérea del hotel al borde izquierdo, borde fundido.
+4. Buceo · A: toma de Rama arrecife-manglar-cenital. **Falta foto bajo el agua: pedírsela al hotel** (no hay en su web, en HotelsCombined ni en sus 22 últimos posteos de Instagram).
+5. Centro de buceo · D: galería de 3 fotos con epígrafe (carrusel en el móvil).
+6. Habitaciones · C invertida: foto al borde derecho con la lista al lado.
+7. Bocas Town · B: toma de Rama bocas-town-pilotes-aerea-alta con título corto abajo al centro.
+8. Pier 19 · C sobre azul: foto del restaurante al borde izquierdo.
+9. Datos · F: 24 habitaciones · 4,7 en Google (336 reseñas) · 1,3 km del aeropuerto (fuentes abajo).
+10. Cierre · E: respiro en azul con "Tu habitación sobre el agua" y los dos botones.
+
+**Números (393, 1440 y 2560, script propio con Playwright):** scroll horizontal 0, errores 0, fotos estiradas 0. Título del hero 56 px en escritorio y 32 px en el móvil; títulos de sección 43 a 44 px. Bloques de texto al 39 % del ancho en 1440 y al 22 % en 2560; empiezan al 64 a 66 % del alto en 1440 y al 78 % en 2560. Degradado 0,72 → 0,52 → 0,32 → 0,16 → 0,05 → 0 en el 54 % inferior; transiciones de 80 a 112 px.
+
+**Hero:** ahora es una toma de Rama (1920 px), así la imagen ya no se estira. La foto del hotel al anochecer se dejó de usar.
+- Se quitaron de la carpeta las tomas que ya no se usan (bocas-atardecer-muelles-aerea-alta).
+
+## Tercera vuelta (reabierta por Rama, 6 dic 2026, 23:16 UTC)
+
 ## Tercera vuelta (reabierta por Rama, 6 dic 2026, 23:16 UTC)
 - **Falta foto bajo el agua: pedírsela al hotel.** Revisé su web (caída), la galería de HotelsCombined (26 fotos) y los 22 últimos posteos de @diversparadiseboutiquehotel vistos por el embed público: ninguna foto bajo el agua. La sección de buceo abre con la toma de Rama arrecife-manglar-cenital, como pidió.
 - Mitad y mitad: todas las fotos con el mismo ancho `min(56vw, 960px)` y alto `min(70vh, 640px)`, pegadas al borde, con degradado en el lado del texto y arriba y abajo. Sin escalones.
