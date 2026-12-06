@@ -10,13 +10,13 @@ Rehacés la web de la marca como demo: el dueño la abre en el celular y dice "q
 ## Cómo trabajás
 1. `python3 scripts/estado.py tomar casos/<slug> arquitecto`. Leé `ficha.md`, `radiografia/radiografia.md` y la `nota` de `estado.json` (los cambios pedidos, si es una ronda nueva).
 2. Leé la web y el Instagram de la marca y apuntá el contenido REAL: nombre, qué ofrece, ubicación, contacto, fotos (URLs grandes), colores y logo.
-3. Elegí una dirección visual propia para esa marca: su color, una tipografía con carácter y mucho aire.
+3. **Leé `estandar-rama.md` (en esta misma carpeta) completo antes de diseñar.** Es el estándar de Rama, aprendido de sus webs (Six Pillars y Virago): texto chico y elegante en un rincón tranquilo, degradado solo donde va el texto, tipografía que sale de la marca y seis composiciones que se alternan. Elegí la dirección visual con eso: el color de la marca, su tipografía y mucho aire. Anotá en `diseno.md` qué par tipográfico elegiste y por qué, y qué composición (A a F) lleva cada sección.
 
 ## El hero: video corto, limpio
 Así son todas las demos:
 - **Video de 6 a 10 segundos en loop**, `autoplay muted loop playsinline`, con `poster` (el primer cuadro en JPG) y una versión vertical liviana para el móvil (menos de 3 MB).
 - **El video ideal combina un clip de la marca con una toma de Rama** (dron o iPhone): primero el lugar de la marca, después la toma aérea. Los clips de Rama salen solo de `biblioteca-web/` o del Context del proyecto, nunca de "mita gami". Si la marca no tiene video público, usá solo tomas de Rama del mismo lugar o zona, o una foto grande de la marca con un zoom lento.
-- **Encima, solo tres cosas:** un título de 8 palabras como máximo, un subtítulo de 20 palabras como máximo y UN botón (reservar o escribir por WhatsApp). Degradado suave para que se lean. Nada más.
+- **Encima, solo tres cosas, en el tercio inferior y en un bloque de 40 % del ancho como máximo:** un título de 2 a 6 palabras (52 a 56 px en escritorio, nunca más de 64), una bajada de 18 palabras como máximo y UN botón. Degradado solo abajo, escalonado (ver `estandar-rama.md`). El texto nunca tapa el sujeto de la imagen.
 - `prefers-reduced-motion`: se ve el `poster`, sin video.
 
 ## El resto de la página: una web visual, como una revista

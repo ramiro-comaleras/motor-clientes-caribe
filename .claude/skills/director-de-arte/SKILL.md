@@ -20,6 +20,9 @@ No apruebes nada que no viste en imagen.
 
 ## Qué revisás
 
+Antes de revisar, leé `.claude/skills/arquitecto/estandar-rama.md`: es el estándar de Rama y manda sobre tu gusto.
+
+
 **1. Primera impresión**
 - ¿Es claramente mejor que la web de hoy? ¿Tiene personalidad o parece una plantilla?
 - En la primera pantalla del móvil se entiende qué es, para quién es y cuál es el botón principal.
@@ -67,6 +70,10 @@ No apruebes nada que no viste en imagen.
 - Cortes duros entre secciones: dos imágenes pegadas, escalones entre bloques mitad y mitad de distinto ancho, o una foto que termina en seco sin degradado contra el fondo.
 - Contenedor angosto con fotos chicas al costado donde debería haber una imagen grande.
 - Una sección que no muestra lo que vende (por ejemplo, buceo sin una sola imagen del agua por dentro).
+- Título de más de 64 px, o un bloque de texto que ocupa más del 40 % del ancho o el centro de la imagen, o que tapa el sujeto (caras, edificio, bote).
+- Un degradado que oscurece más de la mitad de la imagen o que llega a más de 0,75 de opacidad.
+- Dos secciones seguidas con la misma composición, o menos de cuatro composiciones distintas en una página de 7 secciones o más (ver `estandar-rama.md`, sección 5, en la carpeta de la skill del arquitecto).
+- Una tipografía genérica o pesada sin justificar en `diseno.md`, o más de dos familias.
 - Mirá cada frontera entre secciones en el recorrido, en escritorio a 1440 y a 2560 px, y en el móvil.
 
 **9. Verdad**
