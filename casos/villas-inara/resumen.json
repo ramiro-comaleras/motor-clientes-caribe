@@ -1,0 +1,291 @@
+{
+ "marca": "Villas Inara Puerto Viejo",
+ "tipo": "Villas vacacionales: 3 villas de 2 habitaciones con cocina, A/C y piscina compartida",
+ "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "inara_pv",
+ "demo": "https://villas-inara-ramalab.vercel.app",
+ "en_una_frase": "Paga anuncios en Meta desde marzo y su web no tiene el píxel: no puede medir cuántas reservas le traen. Le armamos una web tipo revista con sus fotos, su tarifa y la reserva directa a la vista, lista para medir los anuncios.",
+ "ofrecer_primero": "La web con reserva directa y medición (ya pagan anuncios). De segundo, video con dron para los anuncios de 2027.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "propuesta-movil.png"
+ },
+ "buscador": {
+  "titulo": "Paga anuncios sin poder medirlos",
+  "por_que": [
+   "~4 anuncios activos en Meta (desde el 18 mar y el 3 abr 2026) y la web sin píxel de Meta.",
+   "Web mínima: 2.051 px en el celu, un banner, un párrafo y 3 fotos.",
+   "IG grande para su tamaño: 14.306 seguidores, posteos cada 1 a 3 semanas."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@inara_pv · 14.306 seguidores · último posteo 4 dic 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web lo enlaza."
+   ],
+   [
+    "Web",
+    "villasinarapuertoviejo.com (HotelLink, ES y EN)"
+   ],
+   [
+    "Google",
+    "4,8 · 42 reseñas"
+   ],
+   [
+    "Booking",
+    "9,4 · 6 comentarios"
+   ],
+   [
+    "Reserva hoy",
+    "Motor propio (HotelLink) + WhatsApp 8516-9690 + Booking"
+   ],
+   [
+    "Contacto",
+    "WhatsApp/teléfono +506 8516 9690 · correo: no aparece"
+   ],
+   [
+    "Quién decide",
+    "No aparece (ni web, ni IG, ni Hunter)."
+   ],
+   [
+    "Precios publicados",
+    "Villa 1 y 2 ₡40.000/noche (2 adultos) · Villa 3 ₡80.000/noche (4 adultos), impuestos incluidos (su motor, para el 13 dic)"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu"
+   ],
+   [
+    "radiografia/meta-anuncios.png",
+    "Sus anuncios activos en la Biblioteca de Meta (7 dic)"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "La plata de los anuncios no se mide",
+  "fugas": [
+   [
+    "Anuncios sin píxel",
+    "Paga anuncios en Meta desde marzo y la web no tiene el píxel: no se puede medir ni volver a impactar a quien llega y no reserva. Los que van a WhatsApp dependen de que alguien conteste a mano."
+   ],
+   [
+    "La web no vende el lugar",
+    "2.051 px en el celu, 3 fotos chicas con «VILLA 1/2/3»; tiene foto de dron y fotos de noche buenas que no usa."
+   ],
+   [
+    "Booking (a verificar)",
+    "Está en Booking (9,4): cada reserva por ahí paga comisión. No se pudo comparar el precio con el directo."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta ver precio",
+    "1 (el «RESERVAR AHORA» de la portada abre su motor)"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 sí · GTM no"
+   ],
+   [
+    "Anuncios",
+    "~4 activos, contados el 7 dic ~19:20 UTC"
+   ],
+   [
+    "WhatsApp en la web",
+    "No (solo el teléfono abajo de todo)"
+   ],
+   [
+    "Idiomas",
+    "Web ES/EN · IG ES · anuncios ES"
+   ]
+  ],
+  "frase": "Vi que tienen anuncios en Meta desde marzo y que la web no tiene el píxel: hoy no pueden saber cuántas reservas les trae esa plata. Les armé una propuesta de web que sí lo mide, con sus propias fotos.",
+  "capturas": [
+   [
+    "radiografia/reservas-movil.png",
+    "Su motor de reservas en el celu"
+   ],
+   [
+    "radiografia/booking.png",
+    "Su ficha en Booking (9,4)"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus villas como revista, con la reserva a la vista",
+  "como_tapa_las_fugas": [
+   "Lugar para el píxel de Meta y su GA4: cada consulta por WhatsApp y cada ida al motor disparan un evento.",
+   "Recorrido tipo revista con su foto de dron, la piscina, la noche y tus tomas; barra fija WhatsApp · Reservar en el celu.",
+   "«Reserva directa · mejor precio aquí» con su tarifa, enlace a su propio motor y WhatsApp con villa y fechas escritas."
+  ],
+  "capturas": [
+   [
+    "propuesta-movil.png",
+    "Hero: su dron con tu toma aérea"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Las villas"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Galería"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Tu toma de la costa"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Reserva directa con tarifa y WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Sus notas"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió más contraste en el hero del celu, la frase del respiro fiel a su web y sacar «Huéspedes que vuelven» (no verificado)."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada ni repetida."
+ },
+ "contacto": {
+  "idioma": "Su IG, sus anuncios y su web están en español: escribí de tú (Costa Rica), nunca voseo, aunque sus anuncios usen voseo.",
+  "antes": "Antes del tiempo 4 abrí villasinarapuertoviejo.com/es/ desde el celu y fijate que siga igual (portada corta con 3 fotos) y que sus anuncios sigan activos en la Biblioteca de anuncios de Meta (buscar «Villas INARA Puerto Viejo»). Si cambió algo, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 22 a sáb 26 de diciembre",
+    "pasos": [
+     "Mar 22: seguí @inara_pv y me gusta al reel de las villas (26 nov): https://www.instagram.com/p/DgLzhmxMCqj/",
+     "Mié 23: me gusta a «La Villa 1» (6 oct): https://www.instagram.com/p/DeKaYIxlu_W/ Mirá sus historias.",
+     "Sáb 26 (24 y 25 no): me gusta a «Navidad en la playa» (4 dic): https://www.instagram.com/p/DgiJ1ehsp7k/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Sáb 26 a mar 29",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben la piscina o las villas",
+      "¡Qué linda se ve la piscina de noche! ¿Las tres villas dan al mismo patio?"
+     ],
+     [
+      "Si suben huéspedes o familias",
+      "Se nota que la están pasando bien. ¿Les llegan más familias o grupos de amigos?"
+     ],
+     [
+      "Si suben la playa o el pueblo",
+      "Puerto Viejo en esta época no tiene comparación. ¿Qué playa les recomiendas a los huéspedes?"
+     ],
+     [
+      "Si suben un anuncio de disponibilidad",
+      "¡Buen momento para escaparse! ¿Fin de año ya lo tienen lleno?"
+     ],
+     [
+      "Si no suben historias hasta el mar 29: comentario en «Navidad en la playa»",
+      "Navidad en la playa, el mejor plan 🌴"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias! Estoy en Bocas del Toro, acá al lado, y hago video con dron para hoteles de la zona. Las villas desde arriba, con la piscina y la selva, se ven buenísimas."
+     ],
+     [
+      "Para hablar de reservas",
+      "Vi que tienen anuncios en Instagram. ¿Les funciona más eso, Booking o que la gente les escriba directo al WhatsApp?"
+     ],
+     [
+      "Para la llamada",
+      "¿La Villa 3 la toman más grupos grandes o familias?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o mié 30 si no contestaron)",
+    "pasos": [
+     "Antes, hacé el chequeo de arriba."
+    ],
+    "mensajes": [
+     [
+      "DM (54 palabras)",
+      "¡Hola! Algo que vi: tienen anuncios en Instagram desde marzo, pero su web no tiene el píxel de Meta, así que no pueden saber cuántas reservas les trae esa plata. Les armé cómo podría verse una web que sí lo mide, con sus fotos: https://villas-inara-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada o videollamada, como te quede mejor."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesites: la web con reserva directa y el píxel, video con dron para los anuncios de 2027, o las dos cosas. En 15 minutos lo vemos y te mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien»",
+    "¡Qué bueno! Quédate con la propuesta como idea. Y si algún día quieres video con dron de las villas, estoy acá al lado."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 2 o lun 4 de enero; el 1 no)",
+    "Te lo dejo de nuevo por si se perdió: https://villas-inara-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Feliz año!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio escribir al WhatsApp +506 8516 9690 desde tu teléfono."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Mirá desde tu celu el link de la bio y las destacadas de @inara_pv.",
+  "Si querés, compará el precio de Booking con el directo (₡40.000) desde tu celu."
+ ],
+ "no_decir": [
+  "Quién es el dueño (no aparece).",
+  "El precio en Booking (no se pudo comparar).",
+  "Si están en Airbnb (no se pudo verificar).",
+  "«IA», «funnel» o «píxel» antes del DM del tiempo 4."
+ ],
+ "preguntas_llamada": [
+  "¿Cuánto de lo que reservan entra por los anuncios, cuánto por WhatsApp y cuánto por Booking?",
+  "¿Quién responde los WhatsApp que traen los anuncios, y a qué hora?",
+  "¿Qué quieren para 2027: más reservas directas, llenar la Villa 3 con grupos, o la temporada baja?"
+ ]
+}
