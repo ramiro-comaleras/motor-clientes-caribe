@@ -1,3 +1,4 @@
 # Instalar: pip install -r scripts/requirements.txt && python3 -m playwright install chromium
 playwright>=1.45
 requests>=2.31
+Pillow

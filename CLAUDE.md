@@ -6,7 +6,7 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 
 ## La cadena
 
-buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → Rama
+buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → resumen → Rama
 
 | Paso | Skill | Qué deja en `casos/<slug>/` |
 |---|---|---|
@@ -15,6 +15,7 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 | La demo web (hero de video) | `arquitecto` | `index.html`, `diseno.md`, `despues-*.png`, `url.txt` |
 | Revisión visual | `director-de-arte` (skill del repo) | `revision.md` |
 | Plan de contacto por Instagram | `comunicador` | `contacto.md` |
+| Página resumen para el celu (artifact) | `resumen` | `resumen.json`, `resumen.html`, `resumen-url.txt` |
 | Estado, informes y seguimientos | `coordinador` | `informe.md`, `bitacora.md` |
 
 ## Mercado
@@ -36,5 +37,5 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 
 ## Scripts (`scripts/`)
 
-`estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`: uso e instalación en `scripts/LEEME.md`.
+`estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`: uso e instalación en `scripts/LEEME.md`.
 Claves como variables del entorno en la nube, nunca en el repo: `SERPAPI_KEY`, `HUNTER_API_KEY`, `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si la demo va en un equipo de Vercel).

@@ -1,0 +1,159 @@
+{
+  "marca": "Divers Paradise Boutique Hotel",
+  "tipo": "Hotel boutique con centro de buceo y restaurante (Pier 19)",
+  "lugar": "Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "diversparadiseboutiquehotel",
+  "demo": "https://divers-paradise-bocas-ramalab.vercel.app",
+  "en_una_frase": "Tienen 4,7 en Google con 336 reseñas y un Instagram que se mueve todas las semanas, pero el link de la bio cae en «Account Suspended». Les armamos la web con reserva directa que les falta.",
+  "ofrecer_primero": "Web con reserva directa. De segundo, video con dron.",
+  "portada": {"antes": "antes-movil.png", "despues": "despues-movil-recorrido-01.png"},
+
+  "buscador": {
+    "titulo": "Un hotel que hoy no tiene web",
+    "por_que": [
+      "El link de su bio y de Google Maps lleva a una página de hosting suspendido: todo el tráfico de Instagram y de Maps termina en un error.",
+      "El que quiere reservar se va a las OTAs del grupo Expedia.",
+      "Sin medición en la web: no carga nada."
+    ],
+    "datos": [
+      ["Instagram", "4.164 seguidores · 937 posteos · último propio el 30 nov"],
+      ["Google", "4,7 · 336 reseñas"],
+      ["Habitaciones", "24 en 3 pisos (según OTAs)"],
+      ["Reserva hoy", "Solo OTAs: Expedia, Hotels.com, Orbitz, Travelocity"],
+      ["Contacto", "+507 6611-2760 (no se pudo verificar si es WhatsApp)"],
+      ["Quién decide", "No aparece"]
+    ],
+    "descartadas": [
+      ["Casa Acuario Boutique Hotel", "Web andando con «Book Now» propio, WhatsApp y GA4"],
+      ["Tropical Suites Hotel", "Ya tiene motor propio (Mews/Cloudbeds), GTM y 15 mil seguidores"],
+      ["Oasis Bluff Beach", "Web andando con «Book direct» propio"],
+      ["Bird Island Bungalows", "Web andando con píxel de Meta, GA4 y GTM"]
+    ],
+    "capturas": [
+      ["antes-movil.png", "Su web hoy en el celu"],
+      ["radiografia/instagram-perfil-movil.png", "Su Instagram, visto sin sesión"]
+    ]
+  },
+
+  "radiologo": {
+    "titulo": "Todo el tráfico termina en un error o en Expedia",
+    "fugas": [
+      ["No hay reserva directa", "El 100 % de lo que se reserva online pasa por OTAs del grupo Expedia (comisión típica de 15 % o más)."],
+      ["La bio lleva a «Account Suspended»", "Cada persona que llega desde un posteo (4.164 seguidores) o desde Maps (336 reseñas) choca con un error."],
+      ["Cero medición y cero anuncios", "Sin píxel ni GA4 no saben cuánta gente se pierde ni pueden hacer remarketing. 0 anuncios activos en Meta."]
+    ],
+    "datos": [
+      ["Toques hasta reservar", "1 (link de la bio) y termina en error"],
+      ["Expedia", "9,6/10 con 194 reseñas"],
+      ["Precio en metabuscadores", "Desde US$134–144 la noche"],
+      ["Booking", "No se pudo verificar"],
+      ["Píxel · GA4 · GTM", "No · No · No"],
+      ["Prioridad", "A: depende de OTAs y pierde reservas hoy"]
+    ],
+    "frase": "Tienen 4,7 en Google con 336 reseñas y un Instagram que se mueve todas las semanas, pero el que toca el link de la bio cae en «Account Suspended». Esa gente hoy reserva por Expedia o no reserva.",
+    "capturas": [
+      ["antes-escritorio.png", "La web en la compu: hosting suspendido"],
+      ["radiografia/biblioteca-anuncios-meta.png", "Biblioteca de anuncios de Meta: ninguno activo"],
+      ["instagram-ultimos-posteos.png", "Sus últimos posteos"]
+    ]
+  },
+
+  "demo_web": {
+    "titulo": "Una web tipo revista con reserva por WhatsApp",
+    "como_tapa_las_fugas": [
+      "Reserva directa: «Consulta tus fechas» arma un WhatsApp a recepción con llegada, salida, huéspedes y habitación.",
+      "Reemplaza el link de la bio: es la web que hoy no tienen.",
+      "Medición: GA4 y píxel quedan para la propuesta (no se ponen en una demo)."
+    ],
+    "capturas": [
+      ["despues-movil-recorrido-01.png", "Hero: el hotel al anochecer con el barco"],
+      ["despues-movil-recorrido-02.png", "Consulta tus fechas"],
+      ["despues-movil-recorrido-04.png", "Buceo, con tu toma de dron del arrecife"],
+      ["despues-movil-recorrido-06.png", "Habitaciones"],
+      ["despues-movil-recorrido-07.png", "Bocas Town, con tu toma de dron"],
+      ["despues-movil-recorrido-09.png", "Los datos"],
+      ["despues-escritorio-recorrido-01.png", "En la compu"]
+    ],
+    "vueltas": [
+      ["Versión 1", "El director de arte pidió 5 cambios; aprobada en la ronda 2."],
+      ["Versión revista", "La reabriste: bloques tipo revista con tus tomas de dron. 3 cambios; aprobada en la ronda 2."],
+      ["Tercera vuelta", "La reabriste: sin escalones, fotos a su tamaño real. 1 cambio; aprobada en la ronda 2."],
+      ["Cuarta vuelta", "La reabriste: estándar de Rama (texto en el tercio inferior, composiciones A–F). 3 cambios; aprobada en la ronda 2."],
+      ["Quinta vuelta", "Volvió el hero del hotel con el barco, DM Serif Display y difuminados más chicos. Aprobada: es la versión final."]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0. Única foto estirada: el hero (1000 px), por tu pedido."
+  },
+
+  "contacto": {
+    "idioma": "Los mensajes van en tú (Panamá), nunca en voseo.",
+    "antes": "Mirá su web antes del tiempo 4: hoy bocasdiversparadise.com sigue en «suspendedpage.cgi» (comprobado el 6 dic).",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Lun 7 a mié 9 de diciembre",
+        "pasos": [
+          "Lun 7: seguí @diversparadiseboutiquehotel y dale me gusta al posteo del barco del dive center.",
+          "Mar 8: me gusta al posteo de Pier 19 (eventos). Mirá sus historias.",
+          "Mié 9: me gusta al reel del atardecer. Mirá sus historias.",
+          "Nada más: sin comentar ni escribir todavía."
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Mié 9 a sáb 12",
+        "pasos": ["Elegí la opción según lo que suban. Una sola respuesta."],
+        "mensajes": [
+          ["Si suben buceo o el barco", "¡Qué agua! ¿Cómo está la visibilidad estos días? Ando con ganas de bajar con ustedes."],
+          ["Si suben atardecer, muelle o Pier 19", "Ese atardecer desde el muelle no falla. ¿La música en Pier 19 es todas las semanas?"],
+          ["Si suben algo del Día de la Madre (8 dic)", "Lindo plan para las mamás. ¿Incluye salida en el barco?"],
+          ["Si no suben historias hasta el sábado: comentario en el posteo de Pier 19", "Qué buen plan los eventos en Pier 19. ¿Qué día suele haber música?"]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contestan · 2 o 3 mensajes, sin vender",
+        "pasos": ["Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."],
+        "mensajes": [
+          ["Quién sos", "¡Gracias! Yo vivo acá en Bocas, hago video con dron de hoteles y tours de la zona. Siempre paso por su muelle y pienso que desde arriba se vería tremendo."],
+          ["Pedir la foto bajo el agua", "¿Tienen fotos bajo el agua de las salidas de buceo? Me encantaría verlas, en el perfil casi no aparecen."],
+          ["Temporada", "¿Cómo viene la temporada? Por acá se ve mucha gente para diciembre."]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente",
+        "pasos": ["Tocá el link de su bio: si sigue en «Account Suspended», va el DM A; si ya lo arreglaron, el DM B."],
+        "mensajes": [
+          ["DM A · la web sigue caída", "Te cuento algo que vi: con 4,7 y 336 reseñas en Google, el link de su bio lleva a una página de 'Account Suspended', y el que quiere reservar termina en Expedia. Les armé cómo podría verse una web con reserva directa, con tomas mías de dron de Bocas: https://divers-paradise-bocas-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"],
+          ["DM B · si la web ya anda", "Te cuento: con 4,7 y 336 reseñas en Google, casi todo lo que se reserva online les pasa por Expedia. Les armé cómo podría verse una web con reserva directa, con tomas mías de dron: https://divers-paradise-bocas-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"],
+          ["Seguimiento a los 4 días sin respuesta", "Te dejo de nuevo la propuesta por si se perdió: https://divers-paradise-bocas-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"]
+        ]
+      }
+    ],
+    "si_contestan": [
+      ["«Sí, veámoslo»", "¡Genial! ¿Te queda bien mañana o el jueves, a la hora que quieras? Son 15 minutos, por llamada o paso por el hotel."],
+      ["«¿Cuánto sale?»", "Depende de lo que necesiten (solo web, web con reservas, o también video). En 15 minutos lo vemos y te mando la propuesta con números."],
+      ["«Ya lo estamos arreglando»", "¡Buenísimo! Quédate la propuesta como idea. Y si en algún momento quieren tomas de dron del hotel y del buceo, acá estoy."],
+      ["«¿Quién eres?»", "Soy Rama, vivo en Bocas y tengo Rama Lab: hago video con dron, webs y reservas directas para hoteles y tours de la zona."]
+    ],
+    "si_no_contestan": "Si para el sábado 12 no contestaron, mandá igual el DM A el lunes 14. Si tampoco contestan el seguimiento, no insistas más por Instagram: queda a tu criterio pasar por el hotel (Calle 4ta con Avenida Sur) o llamar al +507 6611-2760."
+  },
+
+  "pendientes": [
+    "WhatsApp: guardá +507 6611-2760 en tu teléfono y fijate si aparece en WhatsApp. La demo manda las consultas a ese número; si no tiene, avisá antes del tiempo 4.",
+    "Foto bajo el agua: la demo no tiene ninguna del hotel. Pedísela en el tiempo 3 o en la llamada.",
+    "Las fotos del hotel en la demo cargan desde HotelsCombined: si un día no aparecen, avisá y se suben al repo."
+  ],
+  "no_decir": [
+    "Quién es el dueño o gerente",
+    "Si el +507 6611-2760 tiene WhatsApp",
+    "La ficha de Booking",
+    "Cuánto les cobra Expedia (15 % es la comisión típica, no la de ellos)"
+  ],
+  "preguntas_llamada": [
+    "¿Sabían que el link de su Instagram y de Google Maps lleva a «cuenta suspendida»? ¿Desde cuándo?",
+    "¿Qué parte de las reservas les entra por Expedia y cuánto les cobra por cada una?",
+    "¿Quién maneja hoy el Instagram y las consultas por WhatsApp?"
+  ]
+}

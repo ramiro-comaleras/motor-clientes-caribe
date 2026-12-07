@@ -22,7 +22,8 @@ Si un caso lleva más de 2 horas sin cambios en un paso que no es `humano`, mir�
 Cuando el comunicador termina:
 1. `estado.py ver` tiene que decir `"siguiente": "humano"`.
 2. Escribí `casos/<slug>/informe.md`: la marca, la demo (URL), las 3 fugas, qué ofrecer primero, el plan de contacto resumido y lo que no se pudo comprobar.
-3. A Rama, 5 líneas como mucho: marca y lugar · URL · fuga del ofrecimiento · qué ofrecer · "contacto.md listo: arrancá el tiempo 1".
+3. Abrí un hilo con la skill `resumen`: arma y publica la página del caso para el celu (link en `casos/<slug>/resumen-url.txt`).
+4. A Rama, 5 líneas como mucho: marca y lugar · URL de la demo · link de la página resumen · fuga del ofrecimiento · "arrancá el tiempo 1".
 
 ## Reabrir
 Solo cuando Rama lo pide.
