@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bocas Real Estate Group · Property for sale in Bocas del Toro, Panama</title>
+<meta name="description" content="Homes, titled land, over-the-water properties and private islands in Bocas del Toro, Panama. Licensed, family-run agency on Isla Colón.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f2e35">
+<!-- Medición: acá va el píxel de Meta (hoy no tienen) junto al GA4 que ya usan. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --selva:#0f2e35; --selva-2:#1a434c; --turquesa:#24606a; --teja:#9a6430; --teja-osc:#7a4c22;
+  --cal:#f7f4ee; --arena:#ebe4d6; --crema:#f4efe6; --tinta:#1a2224; --gris:#5a6366;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --ancho:1280px; --margen:clamp(20px,5vw,64px);
+  --display:"Cormorant Garamond",Georgia,serif; --texto:"Montserrat",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  /* degradado escalonado, solo abajo, con el verde de la marca; tope 0,72 */
+  --velo:linear-gradient(0deg,rgba(15,46,53,.72) 0%,rgba(15,46,53,.52) 12%,rgba(15,46,53,.32) 24%,rgba(15,46,53,.16) 36%,rgba(15,46,53,.05) 46%,rgba(15,46,53,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+/* franja propuesta */
+.franja{background:var(--tinta);color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+/* encabezado: transparente sobre el hero, translúcido al bajar */
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(15,46,53,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{text-decoration:none;font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,1rem + .4vw,1.35rem);letter-spacing:.12em;text-transform:uppercase;line-height:1;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(244,237,224,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--selva)}
+@media (max-width:420px){.marca{font-size:.95rem;letter-spacing:.08em}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+/* botones: un sistema, píldora sólida + fantasma */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--teja);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--teja);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px}
+.boton:hover{background:var(--teja-osc);border-color:var(--teja-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(244,237,224,.85)}
+.fantasma:hover{background:var(--crema);color:var(--selva);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--cal)}
+.enlace{color:var(--teja);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.enlace:hover{text-decoration:underline}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--selva);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--selva)}
+.pleno video,.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(15,46,53,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(32px,4vw,56px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:88px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);font-weight:500;margin:10px 0 2px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .lema{font-family:var(--lema);font-weight:700;font-size:clamp(1.75rem,2.4vw,2.25rem);line-height:1.1;letter-spacing:.04em;max-width:none}
+.bloque .boton{margin-top:20px}
+/* el hero: la foto de su web, en loop lento como un video (zoom y paneo suaves) */
+.hero{min-height:calc(100svh - 28px)}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+
+/* reserva */
+.reserva{background:var(--selva);color:var(--crema);padding-block:clamp(32px,5vw,56px)}
+.reserva-caja{display:grid;gap:var(--s3);max-width:var(--ancho)}
+.reserva h2{font-size:clamp(1.75rem,1.4rem + 1.2vw,2.4rem)}
+.reserva .nota{color:rgba(244,237,224,.78);font-size:.9375rem;max-width:46ch;margin-top:6px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:600 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.75)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+.campos .boton{grid-column:1/-1;width:100%}
+@media (min-width:960px){.reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}.campos{grid-template-columns:repeat(4,1fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap}}
+
+/* C: mitad y mitad, foto al borde con el borde interior fundido */
+.mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--selva)}
+.mitad p{max-width:42ch;color:#3b443f}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,960px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,960px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:640px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+.lista{list-style:none;margin-top:var(--s3);border-top:1px solid #d8cfbd}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:13px 0;border-bottom:1px solid #d8cfbd}
+.lista b{font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--selva)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:var(--s4);align-self:flex-start}
+
+/* D: galería con epígrafe */
+.galeria{background:var(--selva);color:var(--crema);padding-block:clamp(48px,6vw,88px) clamp(56px,6vw,96px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto var(--s4);padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px}
+.galeria .cabeza p{color:rgba(244,237,224,.82);max-width:48ch;margin-top:6px}
+.galeria .cabeza .etiqueta{color:#e8a785}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:var(--selva-2);height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:600 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.78);margin-top:12px}
+.galeria.clara{background:var(--cal);color:var(--tinta)}
+.galeria.clara .cabeza h2{color:var(--selva)}.galeria.clara .cabeza p{color:#3b443f}.galeria.clara .cabeza .etiqueta{color:var(--teja)}
+.galeria.clara .marco{background:var(--arena)}.galeria.clara figcaption{color:var(--gris)}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos */
+.datos{background:var(--arena);padding-block:clamp(72px,9vw,128px)}
+.cifras{display:grid;gap:var(--s5) var(--s4);grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--selva);padding-top:var(--s3)}
+.cifras b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--selva)}
+.cifras span{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.detalle{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:var(--s6);font-size:.9375rem;color:#3b443f}
+.detalle a{text-underline-offset:3px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+/* E: respiro */
+.respiro{background:var(--turquesa);color:#fff;text-align:center;padding-block:clamp(96px,13vw,176px)}
+.respiro h2{font-size:clamp(1.9rem,3.2vw,3rem);max-width:18ch;margin:12px auto 14px}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(255,255,255,.9)}
+.respiro .etiqueta{color:#fff}
+
+footer{background:var(--tinta);color:#cfc9be;font-size:.8125rem;padding:var(--s5) 0 calc(var(--s5) + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
+@media (min-width:760px){footer{padding-bottom:var(--s5)}}
+
+/* barra fija en el móvil */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,242,233,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c1}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--selva);border:1px solid var(--selva)}
+.barra .res{background:var(--teja);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+/* movimiento */
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+.js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+/* ficha de propiedad */
+.precio{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,1.5rem + 1.2vw,2.5rem);line-height:1;color:var(--teja);margin:4px 0 14px}
+.pleno .precio,.galeria .precio{color:#e6c79e}
+.galeria .cabeza .boton{margin-top:var(--s3)}
+.estado{display:inline-block;font:700 .625rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:var(--arena);color:var(--selva);margin-left:8px;vertical-align:middle}
+.campos.busqueda{grid-template-columns:1fr 1fr}
+@media (min-width:960px){.campos.busqueda{grid-template-columns:repeat(3,1fr) auto}}
+</style>
+</head>
+<body>
+
+<div class="franja">Propuesta para Bocas Real Estate Group · Rama Lab</div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Bocas Real Estate Group">Bocas Real Estate</a>
+    <div class="acciones">
+      <a class="boton chico" href="#" data-wa="general">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: toma aérea de Rama sobre Bocas al atardecer, texto abajo a la izquierda -->
+  <section class="pleno hero con-v sobre-imagen">
+    <video class="h" autoplay muted loop playsinline poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" autoplay muted loop playsinline poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <p class="etiqueta">Family-run · Isla&nbsp;Colón</p>
+        <h1>Property in Bocas del&nbsp;Toro</h1>
+        <p>Homes, titled land, over-the-water properties and private islands across the&nbsp;archipelago.</p>
+        <a class="boton" href="#" data-wa="general">Message us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- búsqueda: lo que busca el comprador llega armado al WhatsApp -->
+  <section class="reserva" id="buscar" aria-labelledby="t-buscar">
+    <div class="contenedor reserva-caja">
+      <div>
+        <h2 id="t-buscar">Tell us what you're looking&nbsp;for</h2>
+        <p class="nota">We'll send you listings that match, including ones that aren't online&nbsp;yet.</p>
+      </div>
+      <form class="campos busqueda" id="form-busqueda" novalidate>
+        <div class="campo"><label for="tipo">Type</label>
+          <select id="tipo"><option value="">Any</option><option>House</option><option>Land / lot</option><option>Commercial / income</option><option>Over-the-sea</option><option>Private island</option></select></div>
+        <div class="campo"><label for="isla">Island</label>
+          <select id="isla"><option value="">Any</option><option>Isla Colón</option><option>Isla Carenero</option><option>Isla Bastimentos</option><option>Isla Solarte</option><option>Popa, Cristóbal &amp; outer islands</option></select></div>
+        <div class="campo"><label for="presupuesto">Budget</label>
+          <select id="presupuesto"><option value="">Open</option><option>Under $250,000</option><option>$250,000 – $500,000</option><option>$500,000 – $1,000,000</option><option>Over $1,000,000</option></select></div>
+        <button class="boton" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- C · propiedad estrella: hotel frente a la playa en Carenero -->
+  <section class="mitad" id="carenero" aria-labelledby="t-carenero">
+    <figure class="foto-borde"><img src="carenero-playa-muelle.jpg" alt="The property's beachfront on Isla Carenero, with a wooden dock running into clear water and palms along the sand" width="2048" height="1536" loading="lazy" style="object-position:35% 55%"></figure>
+    <div class="texto">
+      <p class="etiqueta revela">Isla Carenero · titled</p>
+      <h2 id="t-carenero" class="revela d1">70 metres of&nbsp;beachfront</h2>
+      <p class="precio revela d1">$4,000,000</p>
+      <p class="revela d2">A hectare of land beside Hotel Doña Mara, with concrete structures, a restaurant ready to operate and open-air ranchos. A two-minute boat ride from Bocas&nbsp;Town.</p>
+      <ul class="lista revela d3">
+        <li><div><b>11,111 m² · 9 bedrooms · 10 baths</b><small>Hotel, resort or hospitality project</small></div></li>
+      </ul>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="carenero">Ask about this property</a>
+    </div>
+  </section>
+
+  <!-- B · separador: toma de Rama, el argumento del video con dron -->
+  <section class="pleno b con-v sobre-imagen" style="--arriba:var(--cal);--abajo:var(--selva)" aria-labelledby="t-aire">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta">Video walk-throughs &amp; drone footage</p>
+        <h2 id="t-aire">See it before you&nbsp;fly</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · galería: casa en Paunch -->
+  <section class="galeria" id="paunch" aria-labelledby="t-paunch">
+    <div class="cabeza">
+      <p class="etiqueta revela">Paunch Beach · Isla Colón · titled</p>
+      <h2 id="t-paunch" class="revela d1">Ocean-view home by the&nbsp;surf</h2>
+      <p class="precio revela d1">$750,000</p>
+      <p class="revela d2">Architect-designed, finished and fully furnished: 2 bedrooms, 2.5 baths, 230 m² built on a 741 m² lot, steps from the Paunch&nbsp;break.</p>
+      <a class="boton fantasma revela d3" href="#" data-wa="paunch">Ask about this home</a>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="paunch-casa-piscina.jpg" alt="The house with its glass walls and wooden deck around the pool" width="2048" height="1536" loading="lazy" style="object-position:50% 50%"></div><figcaption>Pool &amp; deck</figcaption></figure>
+      <figure><div class="marco"><img src="paunch-terraza.jpg" alt="Covered terrace with a long dining table and an outdoor kitchen" width="2048" height="1536" loading="lazy" style="object-position:40% 50%"></div><figcaption>Covered terrace</figcaption></figure>
+      <figure><div class="marco"><img src="paunch-casa-noche.jpg" alt="The house lit up at dusk among the palms" width="1600" height="1200" loading="lazy" style="object-position:45% 50%"></div><figcaption>At dusk</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- C invertida · isla privada en Solarte -->
+  <section class="mitad invertida" id="solarte" aria-labelledby="t-solarte">
+    <figure class="foto-borde"><img src="solarte-isla-casa.jpg" alt="The two-storey house on the private island, among the trees" width="1536" height="2048" loading="lazy" style="object-position:50% 62%"></figure>
+    <div class="texto">
+      <p class="etiqueta revela">Isla Solarte · ROP, titling underway</p>
+      <h2 id="t-solarte" class="revela d1">Your own Caribbean&nbsp;island</h2>
+      <p class="precio revela d1">$269,000</p>
+      <p class="revela d2">1,706 m² near the Discovery Bay marina, with a two-bedroom house that needs some care and room to&nbsp;grow.</p>
+      <ul class="lista revela d3">
+        <li><div><b>2 bedrooms · 2 baths</b><small>Storage bodega below, plus a second unfinished structure</small></div></li>
+      </ul>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="solarte">Ask to see it by boat</a>
+    </div>
+  </section>
+
+  <!-- E · respiro: titulado o ROP -->
+  <section class="respiro" aria-labelledby="t-rop">
+    <div class="contenedor">
+      <p class="etiqueta revela">Before you buy</p>
+      <h2 id="t-rop" class="revela d1">Titled or rights of&nbsp;possession?</h2>
+      <p class="revela d2">Many properties in Bocas are ROP. We'll explain what applies to each one and connect you with local attorneys, surveyors and&nbsp;builders.</p>
+    </div>
+  </section>
+
+  <!-- C · bungalows en Big Creek -->
+  <section class="mitad" id="big-creek" aria-labelledby="t-creek">
+    <figure class="foto-borde"><img src="big-creek-piscina.jpg" alt="The pool and lawn with two of the new wooden bungalows behind" width="1536" height="2048" loading="lazy" style="object-position:50% 60%"></figure>
+    <div class="texto">
+      <p class="etiqueta revela">Big Creek · Isla Colón · titled</p>
+      <h2 id="t-creek" class="revela d1">Five bungalows, already&nbsp;running</h2>
+      <p class="precio revela d1">$695,000</p>
+      <p class="revela d2">Five brand-new bungalows and a pool on 1,106 m², ten minutes from Bocas Town and steps from the&nbsp;beach.</p>
+      <ul class="lista revela d3">
+        <li><div><b>Turnkey income property</b><small>Operating as a hospitality business</small></div></li>
+      </ul>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="creek">Ask for income figures</a>
+    </div>
+  </section>
+
+  <!-- F · datos -->
+  <section class="datos" aria-label="Listings">
+    <div class="contenedor">
+      <div class="cifras">
+        <div class="revela"><b>22</b><span>lots &amp; land listed</span></div>
+        <div class="revela d1"><b>11</b><span>houses listed</span></div>
+        <div class="revela d2"><b>7</b><span>commercial properties</span></div>
+      </div>
+      <div class="detalle revela">
+        <span>Licence PJ-1424-2022 · Isla Colón, Bocas del Toro</span>
+        <a href="#" data-wa="general">Maria · WhatsApp +507 6949-6463</a>
+        <a href="tel:+50763795715">Juan · +507 6379-5715</a>
+        <a href="https://www.bocasrealestategroup.com/properties/" target="_blank" rel="noopener">All properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- A · cierre: toma de Rama del bote al atardecer -->
+  <section class="pleno con-v sobre-imagen" style="--arriba:var(--arena);--abajo:var(--tinta)" aria-labelledby="t-cierre">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta">Maria &amp; Juan</p>
+        <h2 id="t-cierre">Start with a&nbsp;message</h2>
+        <p>Tell us the island, the budget and the kind of place. We'll answer on&nbsp;WhatsApp.</p>
+        <a class="boton" href="#" data-wa="general">Message us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <span>Bocas Real Estate Group · Isla Colón, Bocas del Toro, Panamá</span>
+    <span>Propuesta de diseño por Rama Lab · no es la web oficial</span>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Quick actions">
+  <a class="wa" href="#buscar">Search</a>
+  <a class="res" href="#" data-wa="general">WhatsApp</a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50769496463', PAGINA='bocasrealestategroup.com';
+  // medición: GA4 ya está en su web; falta el píxel de Meta. Cada toque dispara un evento con la propiedad.
+  function medir(nombre){try{if(window.fbq)fbq('track','Contact',{propiedad:nombre});if(window.gtag)gtag('event','whatsapp',{propiedad:nombre})}catch(e){}}
+  function abrir(txt,nombre){medir(nombre);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var hola='Hi Maria & Juan! I found you on '+PAGINA;
+  var textos={
+    general:hola+' and I\'m looking for property in Bocas del Toro.',
+    carenero:hola+'. I\'m interested in the Beachfront Hotel Property on Isla Carenero ($4,000,000). Could you send me more details and drone footage?',
+    paunch:hola+'. I\'m interested in the Ocean-View Home at Paunch Beach ($750,000). Could we do a video walk-through?',
+    solarte:hola+'. I\'m interested in the Private Island on Isla Solarte ($269,000). Could I see it by boat or on video?',
+    creek:hola+'. I\'m interested in the Five Bungalows & Pool in Big Creek ($695,000). Could you send me the income figures?'
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[a.dataset.wa],a.dataset.wa)});
+  });
+  document.getElementById('form-busqueda').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value};
+    var t=hola+' and I\'m looking for property in Bocas del Toro.\nType: '+(v('tipo')||'any')+'\nIsland: '+(v('isla')||'any')+'\nBudget: '+(v('presupuesto')||'open');
+    abrir(t,'busqueda');
+  });
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+  if(rm){document.querySelectorAll('.hero video').forEach(function(v){v.pause()})}
+})();
+</script>
+</body>
+</html>
