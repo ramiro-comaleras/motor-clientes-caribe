@@ -1,0 +1,308 @@
+{
+  "marca": "AYANUKA",
+  "tipo": "Espacio wellness y de eventos: yoga yin y yang, sound healing, ecstatic dance, kirtan de luna llena; también macramé",
+  "lugar": "Calle 5a, Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "ayanuka.panama",
+  "demo": "https://ayanuka-ramalab.vercel.app",
+  "en_una_frase": "Tiene casi 30 mil seguidores y 11 sesiones por semana, pero cada lugar se reserva y se cobra a mano por WhatsApp, y la agenda y los precios están en imágenes. Le armamos la agenda en texto con cada sesión a un toque.",
+  "ofrecer_primero": "Agente de WhatsApp que pregunta sesión, fecha y personas, confirma el cupo y manda el link de pago. De segundo, web con pago por sesión; después, video de las sesiones.",
+  "portada": {
+    "antes": "antes-movil.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "30 mil seguidores y todo se reserva a mano",
+    "por_que": [
+      "Cada reserva termina en un chat manual que alguien contesta, confirma y cobra a mano.",
+      "Las fotos de la web son chicas para una marca tan visual.",
+      "Sin píxel de Meta no puede volver a mostrarle una sesión a su audiencia."
+    ],
+    "datos": [
+      [
+        "Instagram",
+        "29.740 seguidores · posteos el 6 dic, 24 nov y 11 nov 2026"
+      ],
+      [
+        "Web",
+        "ayanuka.com (GoDaddy): 10.652 px de alto, 10 de 11 fotos chicas, GA4 sí, píxel no"
+      ],
+      [
+        "Google",
+        "5,0 · 11 reseñas"
+      ],
+      [
+        "Reserva hoy",
+        "WhatsApp manual, sin texto precargado"
+      ],
+      [
+        "Contacto",
+        "WhatsApp +507 6933-4601 · info@ayanuka.com"
+      ],
+      [
+        "Quién decide",
+        "Yalisa (apellido no aparece)"
+      ]
+    ],
+    "descartadas": [
+      [
+        "Bluff Beach Retreat",
+        "Ya tiene motor de reservas en la primera pantalla"
+      ],
+      [
+        "Roam Yoga & Wellness",
+        "Ya tiene botón de reserva y WhatsApp arriba"
+      ],
+      [
+        "Solarte EcoLodge",
+        "Web con fallas pero IG flojo (278 seguidores); alternativa si AYANUKA no responde"
+      ],
+      [
+        "La Selva at Nomad Tree Lodge",
+        "Último posteo el 22 ago 2026"
+      ],
+      [
+        "Yoga, Sound & Soul",
+        "IG de 290 seguidores, casi no publica"
+      ]
+    ],
+    "capturas": [
+      [
+        "antes-movil.png",
+        "Su web hoy en el celu"
+      ],
+      [
+        "instagram-ultimos-posteos.png",
+        "Su Instagram: 29,7 mil seguidores"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "Cada lugar se confirma y se cobra a mano",
+    "fugas": [
+      [
+        "Cada reserva es un chat manual",
+        "Casi 30 mil seguidores y 11 sesiones por semana; si Yalisa está guiando una clase, nadie contesta."
+      ],
+      [
+        "Vende las mismas clases en Expedia (a verificar)",
+        "Expedia, Wotif y Travelocity cobran comisión, pero ahí se reserva y se paga en el momento."
+      ],
+      [
+        "Agenda y precios en imágenes, sin píxel",
+        "Google no los lee, en el celu hay que hacer zoom y no puede hacer retargeting."
+      ]
+    ],
+    "datos": [
+      [
+        "Temporada",
+        "23 nov a 1 mar, 11 sesiones por semana de martes a domingo"
+      ],
+      [
+        "Precios",
+        "Clases US$20 · ecstatic dance y kirtan US$25 · Lumina US$35 · pase semanal US$70 · mensual US$160"
+      ],
+      [
+        "Residentes",
+        "20 % de descuento"
+      ],
+      [
+        "GA4 · píxel · GTM",
+        "Sí · No · No"
+      ],
+      [
+        "Anuncios de Meta",
+        "0 activos"
+      ],
+      [
+        "Prioridad",
+        "A: pierde reservas hoy"
+      ]
+    ],
+    "frase": "Tenés casi 30 mil seguidores y 11 sesiones por semana, pero cada lugar lo confirmás y lo cobrás vos a mano por WhatsApp. Eso lo puede hacer un agente mientras vos das la clase.",
+    "capturas": [
+      [
+        "radiografia/bookings-movil.png",
+        "/bookings: «mandá un WhatsApp con la experiencia, la fecha y las personas»"
+      ],
+      [
+        "radiografia/schedule-1-movil.png",
+        "La agenda, en imagen"
+      ],
+      [
+        "radiografia/pricing-movil.png",
+        "Los precios, en imagen"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "La agenda en texto y cada sesión a un toque",
+    "como_tapa_las_fugas": [
+      "Cada botón Book abre WhatsApp con la sesión, la próxima fecha real, la hora y las personas: es la muestra del agente.",
+      "La reserva directa queda a un toque desde la agenda, sin pasar por Expedia.",
+      "Agenda y precios en texto, legibles en el celu y para Google; lugar para el píxel de Meta."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero: su estudio"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "Weekly flow: la agenda en texto con Book"
+      ],
+      [
+        "despues-movil-recorrido-04.png",
+        "Sound healing"
+      ],
+      [
+        "despues-movil-recorrido-06.png",
+        "Come back to yourself, con tu toma de dron"
+      ],
+      [
+        "despues-movil-recorrido-08.png",
+        "Ecstatic dance"
+      ],
+      [
+        "despues-movil-recorrido-09.png",
+        "Precios en texto"
+      ],
+      [
+        "despues-movil-recorrido-12.png",
+        "Cierre: Save your spot"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "El director de arte mejoró la lectura del separador en el celu y el título de la agenda. Aprobada en la ronda 1."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+  },
+  "contacto": {
+    "idioma": "Los mensajes van en inglés (Instagram, web y sesiones en inglés). Si Yalisa contesta en español, seguí en tú.",
+    "antes": "Antes del tiempo 4 entrá a ayanuka.com/bookings y fijate que siga pidiendo los datos a mano por WhatsApp.",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Jue 10 a sáb 12 de diciembre",
+        "pasos": [
+          "Jue 10: seguí @ayanuka.panama y dale me gusta al reel de la flauta en la selva.",
+          "Vie 11: me gusta al reel de los cuencos de cristal. Mirá sus historias.",
+          "Sáb 12: me gusta al reel de yoga en el estudio. Mirá sus historias.",
+          "Opcional: andá a una sesión (Sunset Sound Healing vie 17:00, US$20 o US$16 residentes). La reservás vos por WhatsApp."
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Sáb 12 a mar 15",
+        "pasos": [
+          "Una sola respuesta, según lo que suban."
+        ],
+        "mensajes": [
+          [
+            "Si suben sound healing o cuencos",
+            "Those bowls sound incredible even through the phone. Is Sunset Sound Healing OK for first-timers?"
+          ],
+          [
+            "Si suben yoga",
+            "Beautiful studio. Is the Yin class good for beginners?"
+          ],
+          [
+            "Si suben ecstatic dance o luna llena",
+            "That looks like a special night. Is the next one open to anyone?"
+          ],
+          [
+            "Si fuiste a una sesión",
+            "Thank you for today's session, I left feeling brand new. Beautiful space."
+          ],
+          [
+            "Sin historias: comentario en el reel de la flauta",
+            "Native flute in the jungle, what a combination."
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contesta",
+        "pasos": [
+          "2 o 3 mensajes, sin vender. No digas «IA» ni «agente».",
+          "Cuando la charla fluye, pasá al ofrecimiento en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Quién sos",
+            "Thanks! I live here in Bocas and shoot drone and video for hotels, tours and wellness spaces. Your sessions would look amazing on video."
+          ],
+          [
+            "Las reservas",
+            "How do you handle all the bookings? Is it just you on WhatsApp?"
+          ],
+          [
+            "Pedir fotos de ecstatic dance",
+            "Do you have photos or video of the ecstatic dance? I couldn't find any."
+          ],
+          [
+            "Si contesta en español",
+            "¡Gracias! Vivo acá en Bocas y hago video y dron para hoteles, tours y espacios wellness. Tus sesiones se verían increíbles en video."
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el jue 17 si nunca contestó)",
+        "pasos": [
+          "Mirá /bookings antes de mandarlo."
+        ],
+        "mensajes": [
+          [
+            "DM en inglés",
+            "Quick thing I noticed: with almost 30K followers and 11 sessions a week, every spot gets booked and paid by hand on WhatsApp, and the schedule only lives in images. I put together how it could look, where each session books in one tap: https://ayanuka-ramalab.vercel.app Want to go over it on a 15-minute call?"
+          ],
+          [
+            "DM en español",
+            "Te cuento algo que vi: con casi 30 mil seguidores y 11 sesiones por semana, cada lugar se reserva y se cobra a mano por WhatsApp, y la agenda solo está en imágenes. Te armé cómo podría verse, con cada sesión a un toque: https://ayanuka-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+          ],
+          [
+            "Seguimiento a los 4 días sin respuesta",
+            "Sharing it again in case it got lost: https://ayanuka-ramalab.vercel.app If it's not the right time, just let me know and I won't insist. Greetings from Bocas!"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Yes, let's talk»",
+        "Great! Does tomorrow or Thursday work, any time outside your sessions? 15 minutes, on a call or I can come by the studio."
+      ],
+      [
+        "«How much is it?»",
+        "It depends on what you need (the bookings on WhatsApp, the website, or video too). In 15 minutes we can go over it and I'll send you a proposal with numbers."
+      ],
+      [
+        "«I already have someone»",
+        "That's great! Keep the proposal as an idea. And if you ever want video of the sessions or the ecstatic dance, I'm around."
+      ],
+      [
+        "«Who are you?»",
+        "I'm Rama, I live in Bocas and run Rama Lab: drone and video, websites and WhatsApp bookings for hotels, tours and wellness spaces in the area."
+      ]
+    ],
+    "si_no_contestan": "Si para el martes 15 no contestó, mandá igual el DM en inglés el jueves 17 y el seguimiento el lunes 21. Si tampoco, no insistas más por Instagram: queda a tu criterio ir a una sesión y presentarte, o escribir al +507 6933-4601 desde tu teléfono."
+  },
+  "pendientes": [
+    "Fotos de ecstatic dance y de Lumina: la demo no tiene. Pedíselas o ofrecé filmarlas."
+  ],
+  "no_decir": [
+    "El apellido de Yalisa",
+    "Si atiende ella sola el WhatsApp",
+    "Cuánto vende por Expedia y cuánto le cobran",
+    "«IA» o «agente» en el primer contacto"
+  ],
+  "preguntas_llamada": [
+    "¿Cuántos mensajes de WhatsApp por día te llegan pidiendo lugar, y cuántos se te quedan sin contestar mientras das clase?",
+    "¿Cuántas reservas te llegan por Expedia y cuánto te queda después de la comisión?",
+    "¿Quién te ayuda hoy con el Instagram y los videos?"
+  ]
+}
