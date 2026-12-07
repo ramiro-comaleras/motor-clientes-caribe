@@ -6,7 +6,7 @@ Pedido de Rama: paquete conjunto de renovación de web + contenido para 2027. Ra
 
 | # | Marca | Lugar | Web | Instagram (7 dic) | Fuga medida | Tiempo 1 | Estado |
 |---|---|---|---|---|---|---|---|
-| 1 | Villas Inara Puerto Viejo | Puerto Viejo | villasinarapuertoviejo.com/es/ | @inara_pv (lo enlaza la web) · 14.306 seg. · último 4 dic | Anuncios activos en Meta (anunciante "Villas INARA Puerto Viejo") y la web sin píxel de Meta; web mínima (2.051 px). | | pendiente |
+| 1 | Villas Inara Puerto Viejo | Puerto Viejo | villasinarapuertoviejo.com/es/ | @inara_pv (lo enlaza la web) · 14.306 seg. · último 4 dic | Anuncios activos en Meta (anunciante "Villas INARA Puerto Viejo") y la web sin píxel de Meta; web mínima (2.051 px). | | en curso (villas-inara) |
 | 2 | Olinca Boutique Hotel | Puerto Viejo | hotelolinca.com | @olincaboutiquehotel (Maps) · 2.107 seg. · último 1 dic | Primera pantalla en negro en el celu (hero no carga), 11 fotos pixeladas, 17.000 px, sin medición. | | pendiente |
 | 3 | Hotel 3 Bamboo Ecolodge | Cahuita | 3bamboo.com | @3_bamboo* · 2.030 seg. · último 25 sep | 157 px de scroll horizontal en el celu, logo roto, reserva en wubook. | | pendiente |
 | 4 | Black Bamboo | Puerto Viejo | blackbamboobb.com | @blackbamboo.cr* · 1.473 seg. · último 28 nov | La web enlaza un IG que ya no existe (@blackbamboo_bedandbreakfast); portada = formulario sin foto; sin medición. | | pendiente |
