@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bocas Surf Sessions · Clases de surf con locales en Bocas del Toro</title>
+<meta name="description" content="Escuela de surf de instructores locales en Bocas del Toro, con base en Klika Hostel. Clases, salidas en bote a las olas y alquiler de tablas. 5,0 en Google con 91 reseñas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e3a3c">
+<!-- Medición: acá van el píxel de Meta y GA4 (hoy la marca no tiene web ni medición). Cada pedido por WhatsApp dispara un evento con el servicio. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..600,0..100,0..1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mar:#0e3a3c; --mar-2:#155052; --noche:#082224; --glow:#9fd9c9;
+  --sol:#9a6614; --sol-osc:#7d520f; --amarillo:#e2b04a; --crema:#f6f0e3; --arena:#ece2cc; --tinta:#152022; --gris:#5a6462;
+  --margen:clamp(20px,5vw,64px); --ancho:1280px;
+  --display:"Fraunces",Georgia,serif; --texto:"Figtree",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  --velo:linear-gradient(0deg,rgba(14,58,60,.74) 0%,rgba(14,58,60,.54) 12%,rgba(14,58,60,.33) 24%,rgba(14,58,60,.16) 36%,rgba(14,58,60,.05) 46%,rgba(14,58,60,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--crema);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;font-variation-settings:"SOFT" 60,"WONK" 0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--sol-osc)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+.franja{background:var(--noche);color:#e6ecec;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(14,58,60,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{text-decoration:none;font-family:var(--display);font-weight:600;text-transform:none;letter-spacing:.08em;font-size:clamp(1.15rem,1rem + .5vw,1.5rem);letter-spacing:.02em;line-height:1;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(247,241,230,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--mar)}
+@media (max-width:420px){.marca{font-size:1.02rem}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 28px;min-height:50px;border-radius:99px;border:1px solid var(--sol);cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.boton:hover{background:var(--sol-osc);border-color:var(--sol-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(247,241,230,.85)}
+.fantasma:hover{background:var(--crema);color:var(--mar);border-color:var(--crema)}
+.fantasma.tinta{color:var(--mar);border-color:var(--mar)}
+.fantasma.tinta:hover{background:var(--mar);color:var(--crema)}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--mar);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--mar)}
+.pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno .h{display:none}.pleno .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(14,58,60,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(40px,5vw,72px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:92px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);margin:10px 0 8px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .boton{margin-top:22px}
+.hero{min-height:calc(100svh - 28px)}
+.hero::before{height:140px}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+.pleno.derecha .contenedor{display:flex;justify-content:flex-end}
+@media (max-width:899px){.pleno.derecha .contenedor{display:block}}
+
+/* C: mitad y mitad */
+.mitad{display:grid;background:var(--crema);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--mar)}
+.mitad p{max-width:42ch;color:#34413f}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,1080px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,1080px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(72vh,700px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:660px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+@media (min-width:1900px){
+  .mitad{max-width:1860px;margin-inline:auto}
+  .mitad>.foto-borde,.mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+}
+.lista{list-style:none;margin-top:24px;border-top:1px solid #d8c9a8}
+.lista li{padding:13px 0;border-bottom:1px solid #d8c9a8}
+.lista b{display:block;font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--mar)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:32px;align-self:flex-start}
+
+/* formulario de reserva */
+.form{display:grid;gap:14px;margin-top:24px;max-width:460px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:700 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:1px solid #d8c9a8;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .boton{width:100%;margin-top:4px}
+.form .nota{font-size:.875rem;color:var(--gris)}
+
+/* E: respiro, bioluminiscencia */
+.respiro{background:radial-gradient(ellipse 70% 60% at 50% 100%,#1d5b55 0%,var(--mar) 72%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
+.respiro{position:relative}
+.respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--mar),rgba(14,58,60,0))}
+.respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(14,58,60,0))}
+.respiro .etiqueta{color:var(--amarillo)}
+.respiro h2{font-size:clamp(2.1rem,3.6vw,3.25rem);max-width:16ch;margin:14px auto 16px}
+.respiro h2 em{font-style:normal;color:var(--amarillo)}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(247,241,230,.86)}
+.respiro .cita{font-family:var(--texto);font-weight:500;font-size:clamp(1.25rem,1.1rem + .5vw,1.5rem);color:#fff;margin-top:36px}
+.respiro .firma{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,241,230,.6);margin-top:8px}
+.respiro .fantasma{margin-top:32px}
+
+/* D: galería */
+.galeria{background:var(--arena);padding-block:clamp(56px,7vw,96px) clamp(56px,7vw,104px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto 32px;padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px;color:var(--mar)}
+.galeria .cabeza p{color:#34413f;max-width:48ch;margin-top:6px}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:#e0d0ad;height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:700 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos + reseñas */
+.datos{background:var(--crema);padding-block:clamp(72px,9vw,128px)}
+.datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin:8px 0 40px}
+.cifras{display:grid;gap:40px 32px;grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--mar);padding-top:24px}
+.cifras b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--mar)}
+.cifras span{display:block;font:700 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.resenas{display:grid;gap:28px;margin-top:64px}
+.resenas blockquote{border-left:2px solid var(--amarillo);padding-left:20px}
+.resenas p{font-family:var(--texto);font-weight:500;font-size:clamp(1.15rem,1.05rem + .35vw,1.35rem);line-height:1.35;color:var(--tinta)}
+.resenas cite{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-style:normal;margin-top:10px}
+.fuente{font-size:.875rem;color:var(--gris);margin-top:32px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}.resenas{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+footer{background:var(--noche);color:#c9d2d3;font-size:.875rem;padding:48px 0 calc(48px + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}
+footer a{text-underline-offset:3px}
+@media (min-width:760px){footer{padding-bottom:48px}}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,230,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #e0d3b6}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--mar);border:1px solid var(--mar)}
+.barra .res{background:var(--sol);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+.marca img{height:38px;width:38px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:10px}
+.precio{font-variant-numeric:tabular-nums;color:var(--mar);font-weight:600}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lista li>span{flex:1}
+.lista .precio{flex:0 0 auto;text-align:right}
+.estimado{background:#fff;border:1px solid #d8c9a8;border-radius:10px;padding:14px;font-size:.95rem;color:var(--tinta)}
+.estimado b{color:var(--mar)}
+
+.marca img{height:40px;width:40px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:10px;background:#fff}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lista li>span{flex:1}
+.cifras.dos-c{grid-template-columns:1fr}
+@media (min-width:760px){.cifras.dos-c{grid-template-columns:repeat(2,1fr);max-width:820px}}
+.respiro h2{font-style:italic;font-weight:500}
+.respiro h2 em{font-style:italic}
+.respiro.tras-arena::before{background:linear-gradient(180deg,var(--arena),rgba(236,226,204,0))}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para Bocas Surf Sessions · Rama Lab</span><span data-lang="en">Proposal for Bocas Surf Sessions · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio"><img src="fotos/logo.jpg" alt="" width="40" height="40">Surf Sessions</a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero. Móvil: su reel del 5 oct (dos tomas de surf) fundido a la toma de Rama red-frog-bahia-aerea-alta. Escritorio: toma de Rama red-frog-costa-palmeras-seguimiento (su video es vertical de 720 px y no da para pantalla ancha). -->
+  <section class="pleno hero sobre-imagen" style="--arriba:rgba(14,58,60,.45);--abajo:var(--crema)">
+    <video class="h" data-auto muted loop playsinline preload="metadata" poster="hero-horizontal.jpg" aria-hidden="true"><source src="hero-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="metadata" poster="hero-vertical.jpg" aria-hidden="true"><source src="hero-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta">Local surf guide · Bocas del Toro</span>
+        <h1 data-lang="es">Surfea con los locales de&nbsp;Bocas</h1>
+        <h1 data-lang="en">Surf with the Bocas&nbsp;locals</h1>
+        <p data-lang="es">Clases con instructores de aquí, salidas en bote a las olas y tablas para alquilar. 5,0 en&nbsp;Google.</p>
+        <p data-lang="en">Lessons with island-born instructors, boat trips to the waves and board rentals. Rated 5.0 on&nbsp;Google.</p>
+        <a class="boton" href="#reserva"><span data-lang="es">Reserva tu clase</span><span data-lang="en">Book your lesson</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · clases -->
+  <section class="mitad" id="clases">
+    <figure class="foto-borde"><img src="fotos/clase-ola.jpg" alt="Alumna de pie sobre la tabla en una ola de Bocas" width="1080" height="1080" loading="lazy" style="object-position:55% 55%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Clases de surf</span><span class="etiqueta" data-lang="en">Surf lessons</span>
+      <h2 data-lang="es">Tu primera ola, con&nbsp;locales</h2>
+      <h2 data-lang="en">Your first wave, with&nbsp;locals</h2>
+      <p data-lang="es">Te explican antes de entrar, te acompañan en el agua y te llevan en bote a la ola que toca ese&nbsp;día.</p>
+      <p data-lang="en">They explain before you paddle out, stay with you in the water and take you by boat to the wave of the&nbsp;day.</p>
+      <ul class="lista">
+        <li><span><b data-lang="es">Clases</b><b data-lang="en">Lessons</b><small data-lang="es">Desde tu primera vez</small><small data-lang="en">From your very first time</small></span></li>
+        <li><span><b data-lang="es">Salidas en bote</b><b data-lang="en">Boat sessions</b><small data-lang="es">Al pico que rompe ese día</small><small data-lang="en">To the spot that's working that day</small></span></li>
+        <li><span><b data-lang="es">Alquiler de tablas</b><b data-lang="en">Board rentals</b><small data-lang="es">De todo tipo</small><small data-lang="en">All kinds of boards</small></span></li>
+      </ul>
+      <a class="boton fantasma tinta" href="#reserva" data-servicio="clase"><span data-lang="es">Elegir fecha</span><span data-lang="en">Pick a date</span></a>
+    </div>
+  </section>
+
+  <!-- B · separador con video de Rama: playa con botes -->
+  <section class="pleno b sobre-imagen" style="--arriba:var(--crema);--abajo:var(--arena)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta" data-lang="es">Bote · tabla · olas</span><span class="etiqueta" data-lang="en">Boat · board · waves</span>
+        <h2 data-lang="es">Salimos donde&nbsp;rompe</h2>
+        <h2 data-lang="en">We go where it&nbsp;breaks</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · galería: sus fotos de olas (IG) -->
+  <section class="galeria" id="olas">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Las olas de Bocas</span><span class="etiqueta" data-lang="en">Bocas waves</span>
+      <h2 data-lang="es">Así surfea el&nbsp;crew</h2>
+      <h2 data-lang="en">How the crew&nbsp;surfs</h2>
+      <p data-lang="es">Arrecife, selva y agua verde. Las mismas olas a las que te llevamos cuando estás&nbsp;listo.</p>
+      <p data-lang="en">Reef, jungle and green water. The same waves we take you to when you're&nbsp;ready.</p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="fotos/tubo.jpg" alt="Surfista dentro del tubo de una ola verde frente a la playa" width="1080" height="1080" loading="lazy" style="object-position:40% 50%"></div><figcaption data-lang="es">Tubo</figcaption><figcaption data-lang="en">Barrel</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/giro.jpg" alt="Surfista con tabla amarilla en el aire sobre una ola, selva atrás" width="1080" height="1080" loading="lazy" style="object-position:30% 50%"></div><figcaption data-lang="es">En el aire</figcaption><figcaption data-lang="en">Air</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/rompiente.jpg" alt="Surfista girando en la espuma de una ola de arrecife" width="1080" height="1080" loading="lazy" style="object-position:35% 50%"></div><figcaption data-lang="es">Arrecife</figcaption><figcaption data-lang="en">Reef break</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- C invertida · la base en Klika -->
+  <section class="mitad invertida" id="base" style="background:var(--arena);box-shadow:0 0 0 100vmax var(--arena);clip-path:inset(0 -100vmax)">
+    <figure class="foto-borde"><img src="fotos/base-klika.jpg" alt="Entrada de la base de surf con tablas apoyadas en la pared" width="1080" height="1080" loading="lazy" style="object-position:50% 50%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Dónde estamos</span><span class="etiqueta" data-lang="en">Where we are</span>
+      <h2 data-lang="es">La base, frente al&nbsp;agua</h2>
+      <h2 data-lang="en">Our base, on the&nbsp;water</h2>
+      <p data-lang="es">Nos encuentras en Klika Hostel, en el pueblo de Bocas. De ahí sale el bote a las&nbsp;olas.</p>
+      <p data-lang="en">Find us at Klika Hostel, in Bocas Town. That's where the boat leaves for the&nbsp;waves.</p>
+      <ul class="lista">
+        <li><span><b data-lang="es">Klika Hostel, Calle 1</b><b data-lang="en">Klika Hostel, Calle 1</b><small>Isla Colón, Bocas del Toro</small></span></li>
+        <li><span><b data-lang="es">Tablas para alquilar</b><b data-lang="en">Boards for rent</b><small data-lang="es">Pregunta qué hay disponible</small><small data-lang="en">Ask what's available</small></span></li>
+      </ul>
+      <a class="boton fantasma tinta" href="https://www.google.com/maps/place/?q=place_id:ChIJj1yzG64dpo8RI6eKvB11JAk" target="_blank" rel="noopener"><span data-lang="es">Cómo llegar</span><span data-lang="en">Directions</span></a>
+    </div>
+  </section>
+
+  <!-- E · respiro: su propia frase (posteo del 5 oct) -->
+  <section class="respiro tras-arena">
+    <div class="contenedor revela">
+      <span class="etiqueta" data-lang="es">Escuela de surf local</span><span class="etiqueta" data-lang="en">Local surf school</span>
+      <h2 data-lang="es">Nacidos en Bocas. <em>Criados por el&nbsp;mar.</em></h2>
+      <h2 data-lang="en">Born in Bocas. <em>Raised by the&nbsp;ocean.</em></h2>
+      <p class="cita" data-lang="es">“Los instructores son locales muy capacitados y con muy buena&nbsp;disposición.”</p>
+      <p class="cita" data-lang="en">“The instructors are highly skilled locals with a great&nbsp;attitude.”</p>
+      <p class="firma" data-lang="es">Gonzalo Martinez · Google</p>
+      <p class="firma" data-lang="en">Gonzalo Martinez · Google (translated from Spanish)</p>
+    </div>
+  </section>
+
+  <!-- C · reserva directa -->
+  <section class="mitad" id="reserva">
+    <figure class="foto-borde"><img src="fotos/local-agua.jpg" alt="Surfista local sonriendo sentado en su tabla en el agua" width="1080" height="1080" loading="lazy" style="object-position:45% 45%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Reserva directa</span><span class="etiqueta" data-lang="en">Book direct</span>
+      <h2 data-lang="es">Elige y&nbsp;reserva</h2>
+      <h2 data-lang="en">Pick and&nbsp;book</h2>
+      <p data-lang="es">Qué quieres hacer, cuándo y cuántos son. Nos llega por WhatsApp con todo listo y te respondemos con horario y&nbsp;precio.</p>
+      <p data-lang="en">What you want to do, when and how many. It reaches us on WhatsApp ready to go and we reply with time and&nbsp;price.</p>
+      <form class="form" id="form-reserva">
+        <div class="campo">
+          <label for="servicio"><span data-lang="es">Qué quieres hacer</span><span data-lang="en">What you'd like</span></label>
+          <select id="servicio">
+            <option value="clase" data-es="Clase de surf" data-en="Surf lesson">Clase de surf</option>
+            <option value="bote" data-es="Salida en bote a las olas" data-en="Boat trip to the waves">Salida en bote a las olas</option>
+            <option value="tabla" data-es="Alquiler de tabla" data-en="Board rental">Alquiler de tabla</option>
+          </select>
+        </div>
+        <div class="dos">
+          <div class="campo">
+            <label for="fecha"><span data-lang="es">Fecha</span><span data-lang="en">Date</span></label>
+            <input type="date" id="fecha">
+          </div>
+          <div class="campo">
+            <label for="personas"><span data-lang="es">Personas</span><span data-lang="en">Guests</span></label>
+            <select id="personas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="nivel"><span data-lang="es">Nivel</span><span data-lang="en">Level</span></label>
+          <select id="nivel">
+            <option value="0" data-es="Primera vez" data-en="First time">Primera vez</option>
+            <option value="1" data-es="Ya surfeé algunas veces" data-en="I've surfed a few times">Ya surfeé algunas veces</option>
+            <option value="2" data-es="Surfeo seguido" data-en="I surf regularly">Surfeo seguido</option>
+          </select>
+        </div>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+        <p class="nota" data-lang="es">Te confirmamos horario, precio y punto de encuentro por WhatsApp.</p>
+        <p class="nota" data-lang="en">We confirm time, price and meeting point on WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- F · datos y reseñas (Google, 7 dic 2026) -->
+  <section class="datos">
+    <div class="contenedor">
+      <span class="etiqueta" data-lang="es">Lo que dicen</span><span class="etiqueta" data-lang="en">What surfers say</span>
+      <h2 data-lang="es">91 reseñas, nota&nbsp;5,0</h2>
+      <h2 data-lang="en">91 reviews, rated&nbsp;5.0</h2>
+      <div class="cifras dos-c revela">
+        <div><b>5,0</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+        <div><b>91</b><span data-lang="es">Reseñas</span><span data-lang="en">Reviews</span></div>
+      </div>
+      <div class="resenas revela">
+        <blockquote><p>“Fue mi primera clase de surf y estuvo excepcional! Josua y Juan muy amables y&nbsp;pacientes.”</p><cite>Adriana Medina · Google</cite></blockquote>
+        <blockquote><p>“Paciencia, cariño y muchas ganas de&nbsp;enseñar.”</p><cite>Judit Florit · Google</cite></blockquote>
+        <blockquote><p>“Gente maravillosa, alquilan tablas de todo tipo y a buen&nbsp;precio.”</p><cite>Victor Román · Google</cite></blockquote>
+      </div>
+      <p class="fuente" data-lang="es">Reseñas de Google, textuales. Lo que más se repite: bote, olas, explicación, instructor y&nbsp;paciencia.</p>
+      <p class="fuente" data-lang="en">Google reviews, quoted in the original Spanish. Most mentioned: boat, waves, explanation, instructor and&nbsp;patience.</p>
+    </div>
+  </section>
+
+  <!-- A · cierre con video de Rama: bote al atardecer frente al pueblo -->
+  <section class="pleno sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <h2 data-lang="es">Tu primera ola te&nbsp;espera</h2>
+        <h2 data-lang="en">Your first wave is&nbsp;waiting</h2>
+        <p data-lang="es">Escríbenos y te decimos dónde rompe esta&nbsp;semana.</p>
+        <p data-lang="en">Message us and we'll tell you where it's breaking this&nbsp;week.</p>
+        <a class="boton" href="#" data-wa="general"><span data-lang="es">Escribir por WhatsApp</span><span data-lang="en">Message on WhatsApp</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div><b style="font-family:var(--display);font-weight:600;font-size:1.25rem;color:#fff">Bocas Surf Sessions</b><br>Klika Hostel, Calle 1 · Isla Colón<br>Bocas del Toro, Panamá</div>
+    <div>WhatsApp <a href="#" data-wa="general">+507 6810-4853</a><br>Instagram <a href="https://www.instagram.com/bocassurfsessions/" target="_blank" rel="noopener">@bocassurfsessions</a></div>
+    <div data-lang="es">Propuesta de Rama Lab · fotos y video de su Instagram<br>y tomas aéreas de Rama Lab</div>
+    <div data-lang="en">Proposal by Rama Lab · photos and video from their Instagram<br>and aerial footage by Rama Lab</div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Acciones">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+</nav>
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50768104853';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{servicio:t});if(window.gtag)gtag('event','reserva_whatsapp',{servicio:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var general={es:'¡Hola! Vi su página y quiero saber dónde rompe esta semana y qué clases tienen.',en:'Hi! I saw your page and I\'d like to know where it\'s breaking this week and which lessons you have.'};
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();abrir(general[lang()],'general')})});
+
+  var sel=document.getElementById('servicio'), per=document.getElementById('personas'), niv=document.getElementById('nivel'), fecha=document.getElementById('fecha');
+  function poner(l){
+    d.lang=l;
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.querySelectorAll('#servicio option,#nivel option').forEach(function(o){o.textContent=o.dataset[l]});
+    try{localStorage.setItem('bss-idioma',l)}catch(e){}
+  }
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var guardado=null;try{guardado=localStorage.getItem('bss-idioma')}catch(e){}
+  if(guardado){poner(guardado)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}else{poner('es')}
+
+  var hoy=new Date(Date.now()-5*36e5).toISOString().slice(0,10); fecha.min=hoy;
+  document.querySelectorAll('[data-servicio]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.dataset.servicio})});
+  document.getElementById('form-reserva').addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=sel.options[sel.selectedIndex].textContent, n=per.value, f=fecha.value, nv=niv.options[niv.selectedIndex].textContent.toLowerCase(), l=lang();
+    var fl=f?f.split('-').reverse().join('/'):'';
+    var txt=l==='en'
+      ? 'Hi! I\'d like to book: '+t+(fl?', on '+fl:'')+', for '+n+(n==='1'?' person':' people')+'. Level: '+nv+'. What time and price would it be? (from your website)'
+      : '¡Hola! Quiero reservar: '+t+(fl?', el '+fl:'')+', para '+n+(n==='1'?' persona':' personas')+'. Nivel: '+nv+'. ¿Qué horario y precio sería? (desde su página)';
+    abrir(txt,sel.value);
+  });
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>

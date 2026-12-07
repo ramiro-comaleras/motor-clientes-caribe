@@ -1,11 +1,11 @@
 {
   "slug": "bocas-surf-sessions",
   "creado": "2026-12-07T10:36:03+00:00",
-  "actualizado": "2026-12-07T10:38:13+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "actualizado": "2026-12-07T10:45:19+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (vie 18 dic)",
   "historial": [
     {
       "fecha": "2026-12-07T10:36:03+00:00",
@@ -42,6 +42,35 @@
       "fecha": "2026-12-07T10:38:13+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T10:42:53+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: 2 cambios (ver revision.md)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T10:44:39+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T10:44:39+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T10:45:19+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (vie 18 dic)",
+      "rondas": 1
     }
   ]
 }
