@@ -1,0 +1,29 @@
+{
+  "slug": "ayanuka",
+  "creado": "2026-12-07T04:09:46+00:00",
+  "actualizado": "2026-12-07T04:11:01+00:00",
+  "siguiente": "radiologo",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "FICHA en ficha.md",
+  "historial": [
+    {
+      "fecha": "2026-12-07T04:09:46+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T04:09:46+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T04:11:01+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    }
+  ]
+}
