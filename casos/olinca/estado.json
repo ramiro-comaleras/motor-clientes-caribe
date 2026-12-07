@@ -1,11 +1,11 @@
 {
   "slug": "olinca",
   "creado": "2026-12-07T20:00:34+00:00",
-  "actualizado": "2026-12-07T20:07:06+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T20:13:16+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "rondas": 2,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T20:00:34+00:00",
@@ -37,6 +37,30 @@
       "a": "arquitecto",
       "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
       "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T20:11:32+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1: piscina de la reserva estirada a 2560; logo chico en el celu",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T20:12:29+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 2: APROBADA",
+      "rondas": 2
+    },
+    {
+      "fecha": "2026-12-07T20:13:16+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 2
     }
   ]
 }
