@@ -49,6 +49,7 @@ Notas para Rama
 ## Al terminar
 `python3 scripts/estado.py pasar casos/<slug> comunicador humano --nota "contacto.md listo; Rama arranca el tiempo 1"`.
 Primera línea de tu mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo la marca, la URL de la demo y la fuga que usa el ofrecimiento.
+Después va la skill `resumen`: la página para el celu con todo el caso y los mensajes con botón Copiar.
 
 ## Lo que no hacés
 Nunca enviás, seguís, das me gusta ni comentás. No inventás nombres ni contactos. No tocás la demo.

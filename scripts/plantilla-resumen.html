@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caso __TITULO__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un socio que te pone al día en dos minutos, desde el celu.
+   IDEA: la bitácora de una inmersión: cada agente es una entrada del cuaderno, con lo que vio y lo que dejó.
+   PICTURE: el antes y la propuesta, dos celulares lado a lado sobre el azul de la bahía.
+   COLOUR and TYPE: azul profundo de bahía, blanco, un coral solo para los botones Copiar; DM Serif Display + Manrope.
+   LAYOUT: una columna de 680 px, bandas a todo el ancho, fila de secciones arriba, capturas en carrusel nativo. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08181e);--soft:light-dark(#eef4f5,#0f252d);--ink:light-dark(#0c2129,#e7f0f2);--mute:light-dark(#4d6670,#9db4bb);
+--line:light-dark(#d5e2e5,#1f3b45);--sea:#0c2f3a;--sea2:#12495a;--coral:#e8573d;--coralk:#ffffff;--ok:light-dark(#0d7a5f,#4fd1a5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,9vw,52px)}h2{font-size:clamp(28px,7vw,38px)}h3{font-size:21px}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:40px 0}.band.soft{background:var(--soft)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* portada */
+.top{background:var(--sea);color:#f2f7f8;padding:26px 0 34px}
+.kicker{font-size:13px;color:#a9c7cf;margin:0 0 14px}
+.top p.sub{color:#cfe1e5;margin:10px 0 0}
+.chip{display:inline-block;margin-top:14px;padding:5px 12px;border-radius:99px;background:#1d5a6b;color:#e6f3f5;font-size:13px;font-weight:700}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 0}
+.phone{margin:0}.phone .scr{border-radius:22px;overflow:hidden;border:5px solid #061a20;background:#061a20;aspect-ratio:390/700;box-shadow:0 18px 40px -18px #000c}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone figcaption{font-size:13px;font-weight:700;margin-top:8px;color:#cfe1e5}
+.phone.after figcaption{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--coral);color:var(--coralk)}.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,18px);max-width:680px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:14px;font-weight:700;padding:8px 13px;border-radius:99px;background:var(--soft);color:var(--ink)}
+/* bloques */
+.who{font-size:13px;font-weight:700;color:var(--mute);margin:0 0 8px}
+.lead{font-size:18px;margin:14px 0 0}
+.offer{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--soft);font-weight:500}
+.band.soft .offer{background:var(--bg)}
+ul.l{margin:16px 0 0;padding-left:20px}ul.l li{margin:6px 0}
+dl.d{margin:18px 0 0;border-top:1px solid var(--line)}
+dl.d div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+dl.d dt{color:var(--mute);font-size:14px}dl.d dd{margin:0;font-weight:500}
+@media(max-width:420px){dl.d div{grid-template-columns:1fr;gap:2px}}
+h3.s{margin:28px 0 4px}
+.desc{display:grid;gap:8px;margin-top:10px}
+.desc div{padding:12px 14px;border-radius:12px;background:var(--soft)}.band.soft .desc div{background:var(--bg)}
+.desc b{display:block}.desc span{color:var(--mute);font-size:15px}
+.fugas{display:grid;gap:12px;margin-top:18px;counter-reset:f}
+.fuga{padding:16px;border-radius:14px;background:var(--bg);border-left:4px solid var(--coral)}
+.fuga b{display:block;font-size:17px}.fuga p{margin:4px 0 0;color:var(--mute)}
+/* carrusel */
+.car{position:relative;margin-top:20px}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.track figure{flex:0 0 min(62%,260px);scroll-snap-align:start;margin:0}
+.track figure.wide{flex-basis:min(88%,520px)}
+.track button{all:unset;cursor:zoom-in;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.track img{display:block;width:100%;height:auto}
+.track figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.arrows{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+/* vueltas y recorrido */
+ol.tl{list-style:none;margin:16px 0 0;padding:0;border-left:2px solid var(--line)}
+ol.tl li{position:relative;padding:0 0 16px 18px}
+ol.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sea2)}
+ol.tl li:last-child::before{background:var(--coral)}
+ol.tl b{display:block}ol.tl span{color:var(--mute);font-size:15px}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+/* tiempos y mensajes */
+.tiempo{margin-top:22px;padding:18px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.tiempo .n{font-size:13px;font-weight:700;color:var(--coral)}
+.tiempo h3{margin-top:2px}.tiempo .when{color:var(--mute);font-size:14px;margin:4px 0 0}
+.tiempo ul{margin:12px 0 0;padding-left:20px}.tiempo li{margin:5px 0}
+.msg{margin-top:12px;padding:14px;border-radius:14px;background:var(--soft)}
+.msg .lab{font-size:13px;font-weight:700;color:var(--mute)}
+.msg p{margin:6px 0 10px;font-size:16px;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 18px;border-radius:99px;border:0;background:var(--coral);color:var(--coralk);font:700 15px Manrope,sans-serif;cursor:pointer}
+.copy.done{background:var(--ok)}
+.copy:focus-visible,.btn:focus-visible,nav a:focus-visible,.arrows button:focus-visible{outline:3px solid #7fd3e6;outline-offset:2px}
+blockquote{margin:18px 0 0;padding:16px;border-radius:14px;background:var(--bg);font-size:17px}
+blockquote p{margin:0 0 10px}
+/* pendientes */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--coral)}
+.check input:checked+span{text-decoration:line-through;color:var(--mute)}
+footer{padding:30px 0 44px;color:var(--mute);font-size:13px}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:#000d}
+dialog img{max-width:96vw;max-height:86vh;display:block;border-radius:10px}
+dialog button{margin:10px auto 0;display:block}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap" id="portada"><p class="kicker">Rama Lab · Motor de clientes Caribe</p></div></header>
+<nav><div class="scroll" id="nav"></div></nav>
+<main id="main"></main>
+<footer><div class="wrap" id="pie"></div></footer>
+<dialog id="lb"><img id="lbimg" alt=""><button class="btn main" id="lbx" type="button">Cerrar</button></dialog>
+<script type="application/json" id="datos">__DATOS__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('datos').textContent);
+const I=D._img||{};
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=(p,alt)=>I[p]?`<img src="${I[p]}" alt="${e(alt)}" loading="lazy">`:'';
+const wide=p=>(D._w||{})[p]>1.1;
+const msgs=[];
+const msg=(lab,txt)=>{msgs.push(txt);return `<div class="msg"><div class="lab">${e(lab)}</div><p>${e(txt)}</p><button class="copy" type="button" data-i="${msgs.length-1}">Copiar</button></div>`};
+const car=(list,id)=>!list||!list.length?'':`<div class="car"><div class="track" id="${id}">${list.map(([p,c])=>`<figure class="${wide(p)?'wide':''}"><button type="button" data-z="${e(p)}" aria-label="Ampliar: ${e(c)}">${img(p,c)}</button><figcaption>${e(c)}</figcaption></figure>`).join('')}</div><div class="arrows"><button type="button" data-t="${id}" data-d="-1" aria-label="Anterior">‹</button><button type="button" data-t="${id}" data-d="1" aria-label="Siguiente">›</button></div></div>`;
+const dl=r=>!r||!r.length?'':`<dl class="d">${r.map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>`;
+const ul=r=>!r||!r.length?'':`<ul class="l">${r.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`;
+const B=D.buscador||{},R=D.radiologo||{},W=D.demo_web||{},C=D.contacto||{};
+
+/* portada */
+const P=D.portada||{};
+document.getElementById('portada').insertAdjacentHTML('beforeend',
+`<h1>${e(D.marca)}</h1><p class="sub">${e(D.tipo)} · ${e(D.lugar)}</p>
+<span class="chip">${e(D._estado)}</span>
+<div class="phones"><figure class="phone"><div class="scr">${img(P.antes,'Antes')}</div><figcaption>Hoy</figcaption></figure>
+<figure class="phone after"><div class="scr">${img(P.despues,'Propuesta')}</div><figcaption>La propuesta</figcaption></figure></div>
+<div class="cta">${D.demo?`<a class="btn main" href="${e(D.demo)}" target="_blank" rel="noopener">Abrir la demo</a>`:''}<a class="btn ghost" href="#contacto">Plan de contacto</a></div>`);
+
+/* nav */
+const secs=[['caso','El caso'],['buscador','Buscador'],['radiologo','Radiólogo'],['demo','Demo'],['contacto','Contacto'],['pendientes','Pendientes'],['recorrido','Recorrido']];
+document.getElementById('nav').innerHTML=secs.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');
+
+let h='';
+h+=`<section class="band" id="caso"><div class="wrap"><p class="who">El caso en una frase</p><p class="lead">${e(D.en_una_frase)}</p>${D.ofrecer_primero?`<div class="offer"><b>Qué ofrecer primero:</b> ${e(D.ofrecer_primero)}</div>`:''}</div></section>`;
+
+h+=`<section class="band soft" id="buscador"><div class="wrap"><p class="who">Buscador · por qué esta marca</p><h2>${e(B.titulo)}</h2>${ul(B.por_que)}${dl(B.datos)}
+${B.descartadas&&B.descartadas.length?`<h3 class="s">Las que descartó</h3><div class="desc">${B.descartadas.map(([n,m])=>`<div><b>${e(n)}</b><span>${e(m)}</span></div>`).join('')}</div>`:''}
+${car(B.capturas,'cb')}</div></section>`;
+
+h+=`<section class="band" id="radiologo"><div class="wrap"><p class="who">Radiólogo · el diagnóstico</p><h2>${e(R.titulo)}</h2>
+<div class="fugas">${(R.fugas||[]).map(([t,d],i)=>`<div class="fuga" style="background:var(--soft)"><b>Fuga ${i+1}: ${e(t)}</b><p>${e(d)}</p></div>`).join('')}</div>
+${dl(R.datos)}${R.frase?`<h3 class="s">La frase para la llamada</h3>${msg('Para decir en la llamada',R.frase)}`:''}${car(R.capturas,'cr')}</div></section>`;
+
+h+=`<section class="band soft" id="demo"><div class="wrap"><p class="who">Arquitecto y director de arte · la demo</p><h2>${e(W.titulo)}</h2>
+${D.demo?`<p><a href="${e(D.demo)}" target="_blank" rel="noopener">${e(D.demo.replace(/^https?:\/\//,''))}</a></p>`:''}
+${W.como_tapa_las_fugas?`<h3 class="s">Cómo tapa las fugas</h3>${ul(W.como_tapa_las_fugas)}`:''}
+${car(W.capturas,'cd')}
+${W.vueltas&&W.vueltas.length?`<h3 class="s">Las vueltas</h3><ol class="tl">${W.vueltas.map(([t,d])=>`<li><b>${e(t)}</b><span>${e(d)}</span></li>`).join('')}</ol>`:''}
+${W.medido?`<p class="note">${e(W.medido)}</p>`:''}</div></section>`;
+
+h+=`<section class="band" id="contacto"><div class="wrap"><p class="who">Comunicador · plan de contacto</p><h2>Cuatro tiempos, todo a mano</h2>
+<p>${e(C.idioma)}</p>${C.antes?`<div class="offer">${e(C.antes)}</div>`:''}
+${(C.tiempos||[]).map((t,i)=>`<div class="tiempo" style="background:var(--soft);border:0"><div class="n">Tiempo ${i+1}</div><h3>${e(t.titulo)}</h3><p class="when">${e(t.cuando)}</p>${t.pasos&&t.pasos.length?`<ul>${t.pasos.map(p=>`<li>${e(p)}</li>`).join('')}</ul>`:''}${(t.mensajes||[]).map(([l,x])=>msg(l,x)).join('')}</div>`).join('')}
+${C.si_contestan&&C.si_contestan.length?`<h3 class="s">Si contestan el ofrecimiento</h3>${C.si_contestan.map(([l,x])=>msg(l,x)).join('')}`:''}
+${C.si_no_contestan?`<h3 class="s">Si no contestan</h3><p>${e(C.si_no_contestan)}</p>`:''}</div></section>`;
+
+h+=`<section class="band soft" id="pendientes"><div class="wrap"><p class="who">Lo que falta</p><h2>Pendientes</h2>
+<div>${(D.pendientes||[]).map((p,i)=>`<label class="check"><input type="checkbox" data-k="${i}"><span>${e(p)}</span></label>`).join('')}</div>
+${D.no_decir&&D.no_decir.length?`<h3 class="s">No se pudo comprobar: no lo digas</h3>${ul(D.no_decir)}`:''}
+${D.preguntas_llamada&&D.preguntas_llamada.length?`<h3 class="s">Tres preguntas para la llamada</h3>${ul(D.preguntas_llamada)}`:''}</div></section>`;
+
+h+=`<section class="band" id="recorrido"><div class="wrap"><p class="who">Cómo se movió el caso</p><h2>Recorrido</h2><ol class="tl">${(D._historial||[]).map(([t,d])=>`<li><b>${e(t)}</b><span>${e(d)}</span></li>`).join('')}</ol></div></section>`;
+document.getElementById('main').innerHTML=h;
+document.getElementById('pie').innerHTML=`Armado con <code>scripts/resumen.py</code> a partir de <code>casos/${e(D._slug)}</code> · ${e(D._generado)}. Nada se envió: cada toque lo das vos.`;
+
+/* copiar */
+const copy=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(_){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}};
+document.addEventListener('click',async ev=>{
+ const b=ev.target.closest('.copy');
+ if(b){const ok=await copy(msgs[+b.dataset.i]);b.textContent=ok?'Copiado ✓':'Mantené apretado el texto para copiar';b.classList.toggle('done',ok);setTimeout(()=>{b.textContent='Copiar';b.classList.remove('done')},2200);return}
+ const a=ev.target.closest('.arrows button');
+ if(a){const t=document.getElementById(a.dataset.t);t.scrollBy({left:(+a.dataset.d)*t.clientWidth*0.8,behavior:'smooth'});return}
+ const z=ev.target.closest('[data-z]');
+ if(z&&I[z.dataset.z]){const d=document.getElementById('lb');document.getElementById('lbimg').src=I[z.dataset.z];try{d.showModal()}catch(_){}return}
+ if(ev.target.id==='lbx'||ev.target.id==='lb')document.getElementById('lb').close();
+});
+document.querySelectorAll('.track').forEach(t=>t.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();t.scrollBy({left:(ev.key==='ArrowRight'?1:-1)*t.clientWidth*0.8,behavior:'smooth'})}}));
+document.querySelectorAll('.track').forEach(t=>t.tabIndex=0);
+/* pendientes tildados, solo en este navegador */
+const K='resumen-'+D._slug;let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(_){}
+document.querySelectorAll('.check input').forEach(c=>{c.checked=!!st[c.dataset.k];c.addEventListener('change',()=>{st[c.dataset.k]=c.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(_){}})});
+}
+</script>
+</body>
+</html>
