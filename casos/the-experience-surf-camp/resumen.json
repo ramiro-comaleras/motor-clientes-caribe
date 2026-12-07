@@ -1,0 +1,345 @@
+{
+ "marca": "The Experience Surf Camp",
+ "tipo": "Surf camp: semanas de surf con alojamiento, clases diarias en bote, cenas en comunidad y traslados",
+ "lugar": "Isla Carenero, Bocas del Toro, Panamá",
+ "instagram": "theexperiencesurfcamp",
+ "demo": "https://the-experience-surf-camp-ramalab.vercel.app",
+ "en_una_frase": "Vende semanas de surf desde US$600 hasta US$2.390 con 4,9 en Google, pero en el celu su web no tiene botón para reservar hasta los 4.513 px, no tiene ni un link de WhatsApp y reservar es un formulario de 7 preguntas con 24 h de espera. Le armamos la página con la reserva a la vista: domingo, pack, habitación y WhatsApp con todo escrito.",
+ "ofrecer_primero": "La página con reserva directa (domingo, pack, habitación y depósito en el mismo paso). De segundo, video con dron de Carenero y sus olas. Después, el agente de WhatsApp.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "Surf camp de 4,9 sin botón para reservar en el celu",
+  "por_que": [
+   "En el móvil la primera pantalla no tiene botón de reserva: el primer «Book Now» aparece a 4.513 px.",
+   "La web no tiene ni un link de WhatsApp; el número figura como texto.",
+   "El traductor de la web (Weglot) está dado de baja: queda solo en inglés. Tienen píxel y GA4, pero 0 anuncios."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "329 seguidores · 109 publicaciones · último posteo 4 dic 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web lo enlaza."
+   ],
+   [
+    "Web",
+    "theexperiencesurfcamp.com (Squarespace, solo en inglés)"
+   ],
+   [
+    "Google",
+    "4,9 · 16 reseñas (7 dic 2026)"
+   ],
+   [
+    "Reserva hoy",
+    "Formulario de «booking request» (7 preguntas) y respuesta en 24 h; depósito del 50 % por fuera"
+   ],
+   [
+    "Contacto",
+    "WhatsApp +507 6899-3824 (solo texto en la web) · contact@theexperiencesurfcamp.com"
+   ],
+   [
+    "Quién decide",
+    "No aparece el dueño del camp. La escuela socia (Escuela del Mar): Luis Bertone, fundador; Jose Hooker «Josecito», instructor principal."
+   ],
+   [
+    "Precios publicados",
+    "Quick 5 días desde US$600 · Full 7 días desde US$890 · Extended 10 días desde US$1.300 (habitación compartida)"
+   ]
+  ],
+  "descartadas": [
+   [
+    "SurfnSail",
+    "La web anda: el «BOOK NOW» abre un menú con WhatsApp y correo (la fuga de la cola no se confirmó); lo demás es fino."
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: sin botón para reservar"
+   ],
+   [
+    "radiografia/instagram-ultimos-posteos.jpg",
+    "Sus 6 últimos posteos (16 nov al 4 dic)"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Para reservar hay que buscar el botón",
+  "fugas": [
+   [
+    "Sin botón arriba y un formulario largo",
+    "En el celu el primer «Book Now» aparece a 4.513 px; el que llega se encuentra con 7 preguntas y «te contestamos en 24 horas», para un paquete de US$890 a US$2.390."
+   ],
+   [
+    "Sin WhatsApp",
+    "La web no tiene ni un link de WhatsApp: hay que copiar el número a mano o escribir un mail."
+   ],
+   [
+    "Traductor roto y medición sin usar",
+    "Weglot da «project has been deleted»: la web queda solo en inglés. Tienen píxel de Meta y GA4, pero 0 anuncios."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta pedir reserva",
+    "2 (menú → BOOK NOW) y después 7 preguntas + reCAPTCHA"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta sí · GA4 sí · GTM sí"
+   ],
+   [
+    "Anuncios",
+    "0 en la Biblioteca de Meta (7 dic 2026 11:55 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Web EN (traductor roto) · Instagram EN"
+   ],
+   [
+    "OTAs",
+    "No se pudo verificar"
+   ]
+  ],
+  "frase": "Vi que la gente que llega desde el celu no tiene un botón para reservar hasta bajar 4.500 píxeles, y cuando llega le toca un formulario y esperar 24 horas. Para un paquete de casi mil dólares, eso es dejarle la puerta abierta a otro camp.",
+  "capturas": [
+   [
+    "radiografia/formulario-movil.png",
+    "El formulario de reserva hoy en el celu"
+   ],
+   [
+    "radiografia/biblioteca-anuncios.png",
+    "0 anuncios en Meta"
+   ],
+   [
+    "radiografia/google-resenas.png",
+    "Su ficha de Google: 4,9 · 16"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus reels, sus packs y la reserva a la vista",
+  "como_tapa_las_fugas": [
+   "Botón «Reserva tu semana» en el hero, «Reservar» arriba y barra fija WhatsApp · Reservar en el celu.",
+   "Formulario de 4 campos (pack, domingo de llegada, personas, habitación) que muestra el precio publicado y abre WhatsApp con todo escrito.",
+   "Bilingüe ES/EN propio, sin el traductor roto, y evento de medición por pack para su píxel y GA4."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: sus reels con tu toma de Red Frog"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Los packs"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Las clases"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Alojamiento"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Reserva directa con precio y WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Sus reseñas"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Cierre con tu toma de la orilla"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió cambiar la foto del hero de escritorio (el texto tapaba a la alumna) y la del alojamiento (solo se veían palmeras)."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada ni repetida."
+ },
+ "contacto": {
+  "idioma": "Su IG, su web y sus respuestas en Google están en inglés: arrancá en inglés. Si te contestan en español, seguí de tú (Panamá). Cada mensaje está en los dos idiomas.",
+  "antes": "Antes del tiempo 4 abrí theexperiencesurfcamp.com desde el celu y fijate que la primera pantalla siga sin botón para reservar (solo el logo y el menú) y que no haya link de WhatsApp. Si ya lo cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 21 a mié 23 de diciembre",
+    "pasos": [
+     "Lun 21: seguí @theexperiencesurfcamp y me gusta al reel de los coaches (30 nov): https://www.instagram.com/p/DgYKRSlBQWo/",
+     "Mar 22: me gusta al reel de testimonios (4 dic): https://www.instagram.com/p/DgiDyzfh9aN/ Mirá sus historias.",
+     "Mié 23: me gusta al carrusel «Just show up» (21 nov): https://www.instagram.com/p/DgBNHDlmDTV/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 23 a sáb 26",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben una ola o una sesión (inglés)",
+      "Sick wave! Where was it breaking like that?"
+     ],
+     [
+      "Si suben una ola o una sesión (español)",
+      "¡Qué ola! ¿Dónde estaba rompiendo así?"
+     ],
+     [
+      "Si suben alumnos o el grupo (inglés)",
+      "Love the vibe. How many sessions does it take most people to stand up?"
+     ],
+     [
+      "Si suben alumnos o el grupo (español)",
+      "Qué buena onda se ve. ¿Cuántas sesiones le lleva a la mayoría pararse?"
+     ],
+     [
+      "Si suben el bote yendo al pico (inglés)",
+      "Taking people out by boat to the peak is such a good call. Where did you go today?"
+     ],
+     [
+      "Si suben el bote yendo al pico (español)",
+      "Lo de ir en bote al pico es un golazo. ¿A dónde salieron hoy?"
+     ],
+     [
+      "Si suben la cena o el atardecer (inglés)",
+      "That's the best part of a surf trip. Is the dinner on Carenero?"
+     ],
+     [
+      "Si suben la cena o el atardecer (español)",
+      "Eso es lo mejor de un viaje de surf. ¿La cena es en Carenero?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 26: comentario en el reel de los coaches",
+      "Local coaches who know every break, that's the way 🤙"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte (inglés)",
+      "Thanks! I live here in Bocas and shoot drone video for hotels and tours around the islands. Carenero's waves from above would look amazing."
+     ],
+     [
+      "Para presentarte (español)",
+      "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona. Las olas de Carenero desde arriba se verían brutales."
+     ],
+     [
+      "Para hablar de reservas (inglés)",
+      "Saw your post saying spots are filling up for 26/27. How do most people book with you today: website, Instagram or WhatsApp?"
+     ],
+     [
+      "Para hablar de reservas (español)",
+      "Vi que dicen que se están llenando los lugares de la temporada 26/27. ¿Cómo les reserva la gente hoy: web, Instagram o WhatsApp?"
+     ],
+     [
+      "Para la llamada",
+      "Do people usually come for the full week or the shorter pack?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o lun 28 si no contestaron)",
+    "pasos": [
+     "Antes, hacé el chequeo de arriba."
+    ],
+    "mensajes": [
+     [
+      "DM en inglés (57 palabras)",
+      "Hey! Something I noticed: on a phone, your site has no booking button until way down the page, and then it's a 7-question form plus a 24-hour wait. For a week that costs from $890, that's a lot of friction. I put together how it could look: https://the-experience-surf-camp-ramalab.vercel.app Up for a 15-minute call?"
+     ],
+     [
+      "DM en español (55 palabras)",
+      "¡Hola! Algo que vi: en el celu, su web no tiene botón para reservar hasta muy abajo, y después es un formulario de 7 preguntas y esperar 24 horas. Para una semana que cuesta desde $890, es mucho freno. Les armé cómo podría verse: https://the-experience-surf-camp-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos» · inglés",
+    "Great! Tomorrow or Thursday, whenever you're not in the water? 15 minutes by call, or I can come by Carenero."
+   ],
+   [
+    "«Sí, hablemos» · español",
+    "¡Buenísimo! ¿Mañana o el jueves, cuando no estés en el agua? 15 minutos por llamada, o paso por Carenero."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat) · inglés",
+    "Depends on what you need (the site with booking and deposit, WhatsApp that answers on its own, or drone video too). In 15 minutes we figure it out and I send you a proposal with numbers."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat) · español",
+    "Depende de lo que necesites (la página con reserva y depósito, que el WhatsApp conteste solo, o video también). En 15 minutos lo vemos y te mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» · inglés",
+    "Nice! Keep the proposal as an idea. And if you ever want drone footage of the camp or the waves, I'm around."
+   ],
+   [
+    "«Ya tenemos a alguien» · español",
+    "¡Qué bueno! Quédate con la propuesta como idea. Y si algún día quieres video con dron del camp o de las olas, estoy acá."
+   ],
+   [
+    "«¿Quién eres?» · inglés",
+    "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and WhatsApp bookings for hotels and tours around here."
+   ],
+   [
+    "«¿Quién eres?» · español",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y tours de la zona."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 2 de enero si mandaste el lun 28) · inglés",
+    "Leaving this here again in case it got lost: https://the-experience-surf-camp-ramalab.vercel.app If it's not the right time, just tell me and I won't insist. Good waves!"
+   ],
+   [
+    "Seguimiento · español",
+    "Te lo dejo de nuevo por si se perdió: https://the-experience-surf-camp-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Buenas olas!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio pasar por la Escuela del Mar en Carenero o escribir al +507 6899-3824 desde tu teléfono."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Mirá desde tu celu el link de la bio y las destacadas.",
+  "Probá que el +507 6899-3824 abra WhatsApp (su página de reserva lo da como WhatsApp).",
+  "Falta toma aérea de Carenero y sus olas: ofrecé filmarla con dron."
+ ],
+ "no_decir": [
+  "Quién es el dueño del camp (no aparece).",
+  "Si el precio de la habitación privada es por persona o por habitación.",
+  "Si están en Booking, Airbnb o Viator (no se pudo verificar).",
+  "«IA» o «agente» en el primer contacto."
+ ],
+ "preguntas_llamada": [
+  "¿Cuántos «booking requests» les entran por semana y cuántos terminan pagando el depósito?",
+  "¿Cuántas consultas les llegan por WhatsApp o por DM sin pasar por la web?",
+  "¿Qué semanas de la temporada 26/27 tienen todavía lugar?"
+ ]
+}
