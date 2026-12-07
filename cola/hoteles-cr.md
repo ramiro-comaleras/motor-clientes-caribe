@@ -6,7 +6,7 @@ Pedido de Rama: paquete conjunto de renovación de web + contenido para 2027. Ra
 
 | # | Marca | Lugar | Web | Instagram (7 dic) | Fuga medida | Tiempo 1 | Estado |
 |---|---|---|---|---|---|---|---|
-| 1 | Villas Inara Puerto Viejo | Puerto Viejo | villasinarapuertoviejo.com/es/ | @inara_pv (lo enlaza la web) · 14.306 seg. · último 4 dic | Anuncios activos en Meta (anunciante "Villas INARA Puerto Viejo") y la web sin píxel de Meta; web mínima (2.051 px). | | en curso (villas-inara) |
+| 1 | Villas Inara Puerto Viejo | Puerto Viejo | villasinarapuertoviejo.com/es/ | @inara_pv (lo enlaza la web) · 14.306 seg. · último 4 dic | Anuncios activos en Meta (anunciante "Villas INARA Puerto Viejo") y la web sin píxel de Meta; web mínima (2.051 px). | mar 22 dic | listo (villas-inara) |
 | 2 | Olinca Boutique Hotel | Puerto Viejo | hotelolinca.com | @olincaboutiquehotel (Maps) · 2.107 seg. · último 1 dic | Primera pantalla en negro en el celu (hero no carga), 11 fotos pixeladas, 17.000 px, sin medición. | | pendiente |
 | 3 | Hotel 3 Bamboo Ecolodge | Cahuita | 3bamboo.com | @3_bamboo* · 2.030 seg. · último 25 sep | 157 px de scroll horizontal en el celu, logo roto, reserva en wubook. | | pendiente |
 | 4 | Black Bamboo | Puerto Viejo | blackbamboobb.com | @blackbamboo.cr* · 1.473 seg. · último 28 nov | La web enlaza un IG que ya no existe (@blackbamboo_bedandbreakfast); portada = formulario sin foto; sin medición. | | pendiente |
@@ -32,3 +32,4 @@ Pedido de Rama: paquete conjunto de renovación de web + contenido para 2027. Ra
 
 - 2026-12-07 19:05 UTC · cola armada con los 8 que eligió Rama (hilo "Conseguir 10 hoteles del Caribe tico").
 - 2026-12-07 19:00 UTC · tarea programada creada: trig_01ArePUF7X1BT2U4mJkQXa1b (a los :59 de cada hora); primera corrida disparada a mano.
+- 2026-12-07 19:20 UTC · villas-inara listo: demo https://villas-inara-ramalab.vercel.app · página https://claude.ai/artifact/TzVBkwQaSUEz4bFP4sK3DA · Tiempo 1 mar 22 dic. Fuga: anuncios en Meta sin píxel. 0 créditos SerpAPI, 1 de Hunter.
