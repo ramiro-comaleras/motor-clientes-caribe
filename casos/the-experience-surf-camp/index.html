@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Experience Surf Camp · Semanas de surf en Isla Carenero, Bocas del Toro</title>
+<meta name="description" content="Surf camp en Isla Carenero, Bocas del Toro: alojamiento, clases diarias en bote, cenas y traslados. Packs de 5 a 10 días desde US$600. Reserva directa.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<!-- Medición: su web ya tiene píxel de Meta (1073347385403881) y GA4 (G-888KP2PTMR); acá se cargan igual. Cada pedido por WhatsApp dispara Contact / reserva_whatsapp con el pack. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mar:#164f62; --mar-2:#1d6478; --noche:#111111; --glow:#3e9db3;
+  --sol:#fbb03b; --sol-osc:#e99a1f; --amarillo:#fbb03b; --crema:#f6f2ea; --arena:#ebe4d6; --tinta:#13191b; --gris:#56625f;
+  --margen:clamp(20px,5vw,64px); --ancho:1280px;
+  --display:"DM Serif Display",Georgia,serif; --texto:"Poppins",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  --velo:linear-gradient(0deg,rgba(17,17,17,.74) 0%,rgba(17,17,17,.54) 12%,rgba(17,17,17,.33) 24%,rgba(17,17,17,.16) 36%,rgba(17,17,17,.05) 46%,rgba(17,17,17,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--crema);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--sol-osc)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+.franja{background:var(--noche);color:#e6ecec;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(17,17,17,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{text-decoration:none;font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,1rem + .5vw,1.45rem);letter-spacing:.01em;line-height:1;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(247,241,230,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--mar)}
+@media (max-width:420px){.marca{font-size:1.02rem}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:var(--noche);text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 28px;min-height:50px;border-radius:99px;border:1px solid var(--sol);cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.boton:hover{background:var(--sol-osc);border-color:var(--sol-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(247,241,230,.85)}
+.fantasma:hover{background:var(--crema);color:var(--mar);border-color:var(--crema)}
+.fantasma.tinta{color:var(--mar);border-color:var(--mar)}
+.fantasma.tinta:hover{background:var(--mar);color:var(--crema)}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--mar);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--mar)}
+.pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno .h{display:none}.pleno .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(17,17,17,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(40px,5vw,72px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:92px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);margin:10px 0 8px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .boton{margin-top:22px}
+.hero{min-height:calc(100svh - 28px)}
+.hero::before{height:140px}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+.pleno.derecha .contenedor{display:flex;justify-content:flex-end}
+@media (max-width:899px){.pleno.derecha .contenedor{display:block}}
+
+/* C: mitad y mitad */
+.mitad{display:grid;background:var(--crema);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--mar)}
+.mitad p{max-width:42ch;color:#33444a}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,1080px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,1080px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(72vh,700px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:660px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+@media (min-width:1900px){
+  .mitad{max-width:1860px;margin-inline:auto}
+  .mitad>.foto-borde,.mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+}
+.lista{list-style:none;margin-top:24px;border-top:1px solid #d9ccb6}
+.lista li{padding:13px 0;border-bottom:1px solid #d9ccb6}
+.lista b{display:block;font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--mar)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:32px;align-self:flex-start}
+
+/* formulario de reserva */
+.form{display:grid;gap:14px;margin-top:24px;max-width:460px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:700 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:1px solid #d9ccb6;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .boton{width:100%;margin-top:4px}
+.form .nota{font-size:.875rem;color:var(--gris)}
+
+/* E: respiro, bioluminiscencia */
+.respiro{background:radial-gradient(ellipse 70% 55% at 50% 108%,#5a3a12 0%,#1b1712 45%,var(--noche) 78%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
+.respiro{position:relative}
+.respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--noche),rgba(17,17,17,0))}
+.respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(17,17,17,0))}
+.respiro .etiqueta{color:var(--amarillo)}
+.respiro h2{font-size:clamp(2.1rem,3.6vw,3.25rem);max-width:16ch;margin:14px auto 16px}
+.respiro h2 em{font-style:normal;color:var(--amarillo)}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(247,241,230,.86)}
+.respiro .cita{font-family:var(--texto);font-weight:500;font-size:clamp(1.25rem,1.1rem + .5vw,1.5rem);color:#fff;margin-top:36px}
+.respiro .firma{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,241,230,.6);margin-top:8px}
+.respiro .fantasma{margin-top:32px}
+
+/* D: galería */
+.galeria{background:var(--arena);padding-block:clamp(56px,7vw,96px) clamp(56px,7vw,104px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto 32px;padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px;color:var(--mar)}
+.galeria .cabeza p{color:#33444a;max-width:48ch;margin-top:6px}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:#e2d3b9;height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:700 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos + reseñas */
+.datos{background:var(--crema);padding-block:clamp(72px,9vw,128px)}
+.datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin:8px 0 40px}
+.cifras{display:grid;gap:40px 32px;grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--mar);padding-top:24px}
+.cifras b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--mar)}
+.cifras span{display:block;font:700 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.resenas{display:grid;gap:28px;margin-top:64px}
+.resenas blockquote{border-left:2px solid var(--amarillo);padding-left:20px}
+.resenas p{font-family:var(--texto);font-weight:500;font-size:clamp(1.15rem,1.05rem + .35vw,1.35rem);line-height:1.35;color:var(--tinta)}
+.resenas cite{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-style:normal;margin-top:10px}
+.fuente{font-size:.875rem;color:var(--gris);margin-top:32px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}.resenas{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+footer{background:var(--noche);color:#c9d2d3;font-size:.875rem;padding:48px 0 calc(48px + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}
+footer a{text-underline-offset:3px}
+@media (min-width:760px){footer{padding-bottom:48px}}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,230,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #e2d6c1}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--mar);border:1px solid var(--mar)}
+.barra .res{background:var(--sol);color:var(--noche)}
+@media (min-width:760px){.barra{display:none}}
+
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+.marca img{height:38px;width:38px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:10px}
+.precio{font-variant-numeric:tabular-nums;color:var(--mar);font-weight:600}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lista li>span{flex:1}
+.lista .precio{flex:0 0 auto;text-align:right}
+.estimado{background:#fff;border:1px solid #d9ccb6;border-radius:10px;padding:14px;font-size:.95rem;color:var(--tinta)}
+.estimado b{color:var(--mar)}
+
+.horario{list-style:none;display:grid;gap:0;max-width:520px;margin:36px auto 0;text-align:left;border-top:1px solid rgba(246,242,234,.25)}
+.horario li{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid rgba(246,242,234,.25);color:rgba(246,242,234,.9)}
+.horario b{flex:0 0 78px;font-weight:600;color:var(--amarillo);font-variant-numeric:tabular-nums}
+.campo input[type=date]{min-height:50px}
+.aviso{font-size:.8125rem;color:#a2462a;min-height:1em}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para The Experience Surf Camp · Rama Lab</span><span data-lang="en">Proposal for The Experience Surf Camp · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio"><img src="fotos/logo.jpg" alt="" width="38" height="38">The Experience</a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: móvil = sus reels (bote al pico, surf, ola desde arriba) + toma de Rama; escritorio = su foto de una alumna en la ola con zoom lento + toma de Rama -->
+  <section class="pleno hero sobre-imagen" style="--arriba:rgba(17,17,17,.45);--abajo:var(--crema)">
+    <video class="h" data-auto muted loop playsinline preload="metadata" poster="hero-horizontal.jpg" aria-hidden="true"><source src="hero-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="metadata" poster="hero-vertical.jpg" aria-hidden="true"><source src="hero-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta">Surf camp · Isla Carenero, Bocas del Toro</span>
+        <h1 data-lang="es">Una semana de surf en&nbsp;Carenero</h1>
+        <h1 data-lang="en">A surf week on Carenero&nbsp;Island</h1>
+        <p data-lang="es">Alojamiento, clases diarias en bote, cenas en comunidad y traslados. Empieza cada&nbsp;domingo.</p>
+        <p data-lang="en">Stay, daily boat surf sessions, community dinners and transfers. Every week starts on&nbsp;Sunday.</p>
+        <a class="boton" href="#reserva"><span data-lang="es">Reserva tu semana</span><span data-lang="en">Book your week</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · los packs -->
+  <section class="mitad" id="packs">
+    <figure class="foto-borde"><img src="fotos/camp-grupo-bote.jpg" alt="Grupo del surf camp sonriendo en el bote" width="1920" height="1440" loading="lazy" style="object-position:50% 45%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Los packs</span><span class="etiqueta" data-lang="en">Surf packs</span>
+      <h2 data-lang="es">Todo organizado, tú&nbsp;surfeas</h2>
+      <h2 data-lang="en">All organized, you just&nbsp;surf</h2>
+      <p data-lang="es">Habitación con baño privado, desayuno, sesiones de surf con equipo y bote, cenas y traslados.</p>
+      <p data-lang="en">Room with private bathroom, breakfast, surf sessions with gear and boat, dinners and transfers.</p>
+      <ul class="lista">
+        <li><span><b>Quick Surf Trip</b><small data-lang="es">5 días · 4 noches · 3 sesiones</small><small data-lang="en">5 days · 4 nights · 3 sessions</small></span><span class="precio" data-lang="es">desde US$600</span><span class="precio" data-lang="en">from US$600</span></li>
+        <li><span><b>Full Surf Camp</b><small data-lang="es">7 días · 6 noches · 5 sesiones</small><small data-lang="en">7 days · 6 nights · 5 sessions</small></span><span class="precio" data-lang="es">desde US$890</span><span class="precio" data-lang="en">from US$890</span></li>
+        <li><span><b>Extended Surf Camp</b><small data-lang="es">10 días · 9 noches · 8 sesiones</small><small data-lang="en">10 days · 9 nights · 8 sessions</small></span><span class="precio" data-lang="es">desde US$1.300</span><span class="precio" data-lang="en">from US$1,300</span></li>
+      </ul>
+      <a class="boton fantasma tinta" href="#reserva" data-pack="full"><span data-lang="es">Elegir domingo</span><span data-lang="en">Pick a Sunday</span></a>
+    </div>
+  </section>
+
+  <!-- D · galería: las clases (fotos de su web) -->
+  <section class="galeria" id="clases">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Escuela del Mar · socia local</span><span class="etiqueta" data-lang="en">Escuela del Mar · local partner</span>
+      <h2 data-lang="es">Clases para todos los&nbsp;niveles</h2>
+      <h2 data-lang="en">Lessons for every&nbsp;level</h2>
+      <p data-lang="es">Explicación en tierra, 30 minutos de preparación y salida en bote a las mejores olas del&nbsp;día.</p>
+      <p data-lang="en">A clear briefing on land, 30 minutes of prep and a boat ride to the best waves of the&nbsp;day.</p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="fotos/tabla-saludo.jpg" alt="Alumna sentada en su tabla saludando desde el agua" width="2400" height="1800" loading="eager" style="object-position:40% 40%"></div><figcaption data-lang="es">En el agua</figcaption><figcaption data-lang="en">In the water</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/grupo-tablas.jpg" alt="Grupo de alumnos sentados en sus tablas" width="1600" height="900" loading="lazy" style="object-position:50% 50%"></div><figcaption data-lang="es">En grupo</figcaption><figcaption data-lang="en">With the crew</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/pareja.jpg" alt="Pareja sentada en sus tablas en el agua" width="1280" height="1286" loading="lazy" style="object-position:50% 50%"></div><figcaption data-lang="es">En pareja</figcaption><figcaption data-lang="en">As a couple</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- B · separador con video de Rama: playa con botes -->
+  <section class="pleno b sobre-imagen" style="--arriba:var(--arena);--abajo:var(--crema)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta" data-lang="es">Surf · comida · isla</span><span class="etiqueta" data-lang="en">Surf · food · island</span>
+        <h2 data-lang="es">Llegas, surfeas y&nbsp;disfrutas</h2>
+        <h2 data-lang="en">Just arrive, surf and&nbsp;enjoy</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- C invertida · alojamiento -->
+  <section class="mitad invertida" id="alojamiento">
+    <figure class="foto-borde"><img src="fotos/casa-mar.jpg" alt="Muelle con hamacas frente a una casa entre palmeras" width="1548" height="1020" loading="lazy" style="object-position:65% 50%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Alojamiento</span><span class="etiqueta" data-lang="en">Where you stay</span>
+      <h2 data-lang="es">Casas frente al&nbsp;Caribe</h2>
+      <h2 data-lang="en">Surf houses on the&nbsp;Caribbean</h2>
+      <p data-lang="es">Con sus alojamientos socios en la isla. Eliges la casa y el tipo de habitación al reservar.</p>
+      <p data-lang="en">With their partner stays on the island. Choose the house and room type when you book.</p>
+      <ul class="lista">
+        <li><span><b>Caribbean Oceanfront</b><small data-lang="es">Frente al mar</small><small data-lang="en">On the water</small></span></li>
+        <li><span><b>Island Villas</b><small data-lang="es">Villas en la isla</small><small data-lang="en">Island villas</small></span></li>
+        <li><span><b data-lang="es">Habitación privada o compartida</b><b data-lang="en">Private or shared room</b><small data-lang="es">De 1 a 4 personas por habitación</small><small data-lang="en">1 to 4 guests per room</small></span></li>
+      </ul>
+      <a class="boton fantasma tinta" href="#reserva"><span data-lang="es">Ver disponibilidad</span><span data-lang="en">Check availability</span></a>
+    </div>
+  </section>
+
+  <!-- E · respiro: un día en el camp -->
+  <section class="respiro">
+    <div class="contenedor revela">
+      <span class="etiqueta" data-lang="es">Un día en el camp</span><span class="etiqueta" data-lang="en">A day at camp</span>
+      <h2 data-lang="es">Surf, comida y <em>buena&nbsp;onda</em></h2>
+      <h2 data-lang="en">Surf, food and <em>good&nbsp;vibes</em></h2>
+      <ul class="horario">
+        <li><b>8:00</b><span data-lang="es">Desayuno</span><span data-lang="en">Breakfast</span></li>
+        <li><b>9:00</b><span data-lang="es">Sesión de surf de la mañana</span><span data-lang="en">Morning surf session</span></li>
+        <li><b>12:00</b><span data-lang="es">Tiempo libre</span><span data-lang="en">Free time</span></li>
+        <li><b>15:00</b><span data-lang="es">Surf libre o sesión alternativa</span><span data-lang="en">Free surf or alternative session</span></li>
+        <li><b>19:30</b><span data-lang="es">Cena en comunidad</span><span data-lang="en">Community dinner</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- C · reserva directa -->
+  <section class="mitad" id="reserva">
+    <figure class="foto-borde"><img src="fotos/atardecer.jpg" alt="Surfista con su tabla al atardecer en Bocas del Toro" width="1600" height="2400" loading="lazy" style="object-position:50% 55%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Reserva directa</span><span class="etiqueta" data-lang="en">Book direct</span>
+      <h2 data-lang="es">Elige tu&nbsp;domingo</h2>
+      <h2 data-lang="en">Pick your&nbsp;Sunday</h2>
+      <p data-lang="es">Pack, habitación y personas. Ves el precio publicado y nos escribes por WhatsApp con todo listo.</p>
+      <p data-lang="en">Pack, room and guests. See the published price and message us on WhatsApp with everything ready.</p>
+      <form class="form" id="form-reserva">
+        <div class="campo">
+          <label for="pack">Pack</label>
+          <select id="pack">
+            <option value="quick" data-es="Quick Surf Trip · 5 días" data-en="Quick Surf Trip · 5 days" data-c="600" data-p="1050">Quick Surf Trip · 5 días</option>
+            <option value="full" data-es="Full Surf Camp · 7 días" data-en="Full Surf Camp · 7 days" data-c="890" data-p="1600" selected>Full Surf Camp · 7 días</option>
+            <option value="extended" data-es="Extended Surf Camp · 10 días" data-en="Extended Surf Camp · 10 days" data-c="1300" data-p="2390">Extended Surf Camp · 10 días</option>
+          </select>
+        </div>
+        <div class="dos">
+          <div class="campo">
+            <label for="fecha"><span data-lang="es">Domingo de llegada</span><span data-lang="en">Arrival Sunday</span></label>
+            <input type="date" id="fecha" step="7">
+          </div>
+          <div class="campo">
+            <label for="personas"><span data-lang="es">Personas</span><span data-lang="en">Guests</span></label>
+            <select id="personas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="hab"><span data-lang="es">Habitación</span><span data-lang="en">Room</span></label>
+          <select id="hab">
+            <option value="c" data-es="Compartida" data-en="Shared">Compartida</option>
+            <option value="p" data-es="Privada" data-en="Private">Privada</option>
+          </select>
+        </div>
+        <p class="aviso" id="aviso" aria-live="polite"></p>
+        <p class="estimado" id="estimado"></p>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+        <p class="nota" data-lang="es">Con más de 60 días de anticipación se confirma con un depósito del 50 %. Te mandamos el link al responder.</p>
+        <p class="nota" data-lang="en">60+ days ahead, a 50% deposit confirms your spot. We send the payment link when we reply.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- F · datos y reseñas (Google, 7 dic 2026) -->
+  <section class="datos">
+    <div class="contenedor">
+      <span class="etiqueta" data-lang="es">Lo que dicen</span><span class="etiqueta" data-lang="en">What surfers say</span>
+      <h2 data-lang="es">4,9 en Google, contado por&nbsp;ellos</h2>
+      <h2 data-lang="en">4.9 on Google, in their own&nbsp;words</h2>
+      <div class="cifras revela">
+        <div><b>4,9</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+        <div><b>16</b><span data-lang="es">Opiniones</span><span data-lang="en">Reviews</span></div>
+        <div><b>3</b><span data-lang="es">Packs, de 5 a 10 días</span><span data-lang="en">Packs, 5 to 10 days</span></div>
+      </div>
+      <div class="resenas revela" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <blockquote><p>“It’s so sick that they take you out on a boat right to where the waves are. We definitely recommend surfing&nbsp;here!”</p><cite>Jillian Sclar · Google</cite></blockquote>
+        <blockquote><p>“Incroyable expérience pour notre première leçon de surf. José connait les vagues sur le bout des&nbsp;doigts.”</p><cite>Mathilde Haus · Google</cite></blockquote>
+      </div>
+      <p class="fuente" data-lang="es">Reseñas de Google, textuales en su idioma original. Lo que más se repite: instructores, comunicación y bote.</p>
+      <p class="fuente" data-lang="en">Google reviews, quoted in their original language. Most mentioned: instructors, communication and the boat.</p>
+    </div>
+  </section>
+
+  <!-- A · cierre con video de Rama: orilla de Red Frog desde arriba -->
+  <section class="pleno sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-horizontal.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-vertical.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <h2 data-lang="es">Temporada 26/27,&nbsp;abierta</h2>
+        <h2 data-lang="en">Season 26/27 is&nbsp;open</h2>
+        <p data-lang="es">¿Dudas antes de reservar? Escríbenos y te respondemos por WhatsApp.</p>
+        <p data-lang="en">Questions before you book? Message us and we'll answer on WhatsApp.</p>
+        <a class="boton" href="#" data-wa="general"><span data-lang="es">Escribir por WhatsApp</span><span data-lang="en">Chat on WhatsApp</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div><b style="font-family:var(--display);font-weight:400;font-size:1.35rem;color:#fff">The Experience Surf Camp</b><br>Isla Carenero, Bocas del Toro, Panamá</div>
+    <div>WhatsApp <a href="#" data-wa="general">+507 6899-3824</a><br><a href="mailto:contact@theexperiencesurfcamp.com">contact@theexperiencesurfcamp.com</a><br>Instagram <a href="https://www.instagram.com/theexperiencesurfcamp/" target="_blank" rel="noopener">@theexperiencesurfcamp</a></div>
+    <div data-lang="es">Propuesta de Rama Lab · fotos y reels de la marca<br>y tomas aéreas de Rama Lab</div>
+    <div data-lang="en">Proposal by Rama Lab · photos and reels by the brand<br>and aerial footage by Rama Lab</div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Acciones">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+</nav>
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50768993824';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{pack:t});if(window.gtag)gtag('event','reserva_whatsapp',{pack:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var general={es:'¡Hola! Vi su página y tengo una pregunta sobre el surf camp.',en:'Hi! I saw your website and have a question about the surf camp.'};
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();abrir(general[lang()],'general')})});
+
+  var pack=document.getElementById('pack'), hab=document.getElementById('hab'), per=document.getElementById('personas'), est=document.getElementById('estimado'), fecha=document.getElementById('fecha'), aviso=document.getElementById('aviso');
+  function fmt(n,l){return l==='en'?n.toLocaleString('en-US'):n.toLocaleString('de-DE')}
+  function estimar(){
+    var o=pack.options[pack.selectedIndex], l=lang(), p=+(hab.value==='p'?o.dataset.p:o.dataset.c);
+    var hb=hab.options[hab.selectedIndex].dataset[l].toLowerCase();
+    est.innerHTML=l==='en'?'Published price: <b>from US$'+fmt(p,l)+'</b> ('+hb+' room)':'Precio publicado: <b>desde US$'+fmt(p,l)+'</b> (habitación '+hb+')';
+  }
+  function poner(l){
+    d.lang=l;
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.querySelectorAll('#pack option,#hab option').forEach(function(o){o.textContent=o.dataset[l]});
+    estimar(); revisar();
+    try{localStorage.setItem('tesc-idioma',l)}catch(e){}
+  }
+  function domingo(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]).getDay()===0}
+  function revisar(){
+    if(fecha.value&&!domingo(fecha.value)){aviso.textContent=lang()==='en'?'Camps start on Sundays: pick a Sunday.':'Los camps empiezan los domingos: elige un domingo.';return false}
+    aviso.textContent='';return true
+  }
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  pack.addEventListener('change',estimar); hab.addEventListener('change',estimar); fecha.addEventListener('change',revisar);
+  var hoy=new Date(Date.now()-5*36e5); hoy.setDate(hoy.getDate()+((7-hoy.getDay())%7||7));
+  var y=hoy.getFullYear(),m=('0'+(hoy.getMonth()+1)).slice(-2),dd=('0'+hoy.getDate()).slice(-2); fecha.min=y+'-'+m+'-'+dd;
+  var guardado=null;try{guardado=localStorage.getItem('tesc-idioma')}catch(e){}
+  if(guardado){poner(guardado)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}else{poner('es')}
+  document.querySelectorAll('[data-pack]').forEach(function(a){a.addEventListener('click',function(){pack.value=a.dataset.pack;estimar()})});
+  document.getElementById('form-reserva').addEventListener('submit',function(e){
+    e.preventDefault(); if(!revisar())return;
+    var l=lang(), t=pack.options[pack.selectedIndex].textContent, h=hab.options[hab.selectedIndex].dataset[l].toLowerCase(), n=per.value, f=fecha.value;
+    var fl=f?f.split('-').reverse().join('/'):'';
+    var txt=l==='en'
+      ? 'Hi! I\'d like to book the '+t+(fl?', arriving Sunday '+fl:'')+', for '+n+(n==='1'?' person':' people')+', '+h+' room. Is there space? (from your website)'
+      : '¡Hola! Quiero reservar el '+t+(fl?', llegando el domingo '+fl:'')+', para '+n+(n==='1'?' persona':' personas')+', habitación '+h+'. ¿Hay lugar? (desde su página)';
+    abrir(txt,pack.value);
+  });
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>
