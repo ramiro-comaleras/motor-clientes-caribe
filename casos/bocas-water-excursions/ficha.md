@@ -1,0 +1,15 @@
+FICHA — Bocas Water Excursions
+Tipo: turoperador (tours en bote y water taxi) · Lugar: Calle 1ra, Bocas Town, Isla Colón, Bocas del Toro · País: Panamá
+Web: no tiene (Google Maps muestra "Añadir sitio web")
+Instagram: @bocas_water_excursions ("Bocas Water excursions") · seguidores: 6.545 · publicaciones: 340 · último posteo: 12 oct 2026 (56 días; antes 8, 7, 7, 5 y 4 oct) · link en bio: no se pudo verificar (el embed público no muestra la bio) · historia pública activa el 7 dic: no
+Confirmación de que el IG es de ellos: sí, por nombre, lugar y logo. La foto de perfil del IG es el mismo logo (lancha verde "Jaty" con sol y palmera, "BOCAS WATER EXCURSIONS · Water Taxi & Tours") que la cuenta del negocio subió a su ficha de Google Maps (foto de ago 2025, firmada "Bocas water excursions"). Los posteos hablan de Cayos Zapatilla, snorkel y delfines, lo mismo que las reseñas. El teléfono de Google (+507 6796-1233) NO aparece en los 6 posteos que se ven sin sesión.
+Reserva hoy: teléfono / WhatsApp / mensaje de Instagram (no hay web, motor ni formulario). Los posteos dicen "📲 Book your adventure today" sin link ni número.
+Quién decide: no aparece con certeza. Las reseñas de Google nombran al "Capitán Lorenzo" ("Lorenzo y su hijo", 3 meses; "el Capitán Lorenzo", 3 años) y a la guía "Yaneika". Se puede abrir con Lorenzo, pero no se pudo verificar que sea el dueño.
+Contacto público: teléfono +507 6796-1233 (Google Maps) · correo: no aparece
+Google: 4,8 · 126 reseñas (7 dic 2026). Temas de las reseñas: estrellas de mar (21), snorkel (20), Zapatilla (19), delfines (15), isla (15), almorzar (11), precio (7), cerveza (6), compañía (6), perezosos (5). Horario: abre 8:00 (se vio el lunes de madrugada, "Cerrado · Apertura: 8:00"). Google la marca "Amigable con la comunidad LGBTQ+".
+Qué vende: tour a Cayo Zapatilla con delfines, Cayo Coral, snorkel, estrellas de mar y perezosos (reseñas e IG) y water taxi (lo dice el logo). Una reseña dice "Reservé la noche anterior y fue muy eficiente la atención". Precios: no aparecen en ningún lado.
+Por qué la frena: 126 reseñas de 4,8 y 6.545 seguidores, pero quien la encuentra no tiene dónde ver los tours, el precio ni reservar: en Google solo hay un teléfono, y en Instagram los posteos dicen "Book your adventure" sin link ni número visible. El IG está en inglés y no publica desde el 12 oct.
+Oportunidad para Rama Lab: web con reserva directa por WhatsApp (tours + pedido de fecha con texto precargado, en inglés y español) · agente de IA en WhatsApp · video con dron (el IG ya usa tomas aéreas de Zapatilla: lo valoran).
+Descartadas: ninguna en esta corrida (es la n.º 4 de cola/top10.md).
+Hunter: no se usó (no tiene dominio).
+Fuentes: Google Maps (place_id ChIJXV_VE8odpo8R4FmNOijUri8, vista pública sin sesión, 7 dic 2026 08:35 UTC), instagram.com/bocas_water_excursions/embed/ (7 dic 2026 08:34 UTC), busquedas/2026-12-07-tours-bocas/cazar-boat-tours.json. Fotos del negocio en fotos/ig (IG, 1080 px) y fotos/maps (ficha de Google: no se sabe cuáles subió el dueño y cuáles los clientes, salvo el logo).
