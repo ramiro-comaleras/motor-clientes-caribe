@@ -1,11 +1,11 @@
 {
   "slug": "hotel-tierra-verde",
   "creado": "2026-12-07T02:44:24+00:00",
-  "actualizado": "2026-12-07T02:45:29+00:00",
-  "siguiente": "radiologo",
+  "actualizado": "2026-12-07T02:49:50+00:00",
+  "siguiente": "arquitecto",
   "en_curso": null,
   "rondas": 0,
-  "nota": "FICHA en ficha.md (con preferencias de diseño de Rama)",
+  "nota": "RADIOGRAFÍA en radiografia/radiografia.md; decide Jason (dueño); preferencias de Rama en ficha.md",
   "historial": [
     {
       "fecha": "2026-12-07T02:44:24+00:00",
@@ -23,6 +23,19 @@
       "de": "buscador",
       "a": "radiologo",
       "nota": "FICHA en ficha.md (con preferencias de diseño de Rama)",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T02:46:05+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-07T02:49:50+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md; decide Jason (dueño); preferencias de Rama en ficha.md",
       "rondas": 0
     }
   ]
