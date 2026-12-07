@@ -1,11 +1,11 @@
 {
   "slug": "black-bamboo",
   "creado": "2026-12-07T22:01:38+00:00",
-  "actualizado": "2026-12-07T22:10:19+00:00",
-  "siguiente": "comunicador",
-  "en_curso": "comunicador",
+  "actualizado": "2026-12-07T22:11:58+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
   "rondas": 2,
-  "nota": "demo publicada: https://black-bamboo-ramalab.vercel.app",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (mar 29 dic)",
   "historial": [
     {
       "fecha": "2026-12-07T22:01:38+00:00",
@@ -71,6 +71,14 @@
       "fecha": "2026-12-07T22:10:19+00:00",
       "accion": "tomar",
       "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T22:11:58+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (mar 29 dic)",
+      "rondas": 2
     }
   ]
 }

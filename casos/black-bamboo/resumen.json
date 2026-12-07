@@ -1,0 +1,276 @@
+{
+ "marca": "Black Bamboo",
+ "tipo": "Hotel boutique de 4 habitaciones con terraza privada y piscina de agua salada",
+ "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "blackbamboo.cr",
+ "demo": "https://black-bamboo-ramalab.vercel.app",
+ "en_una_frase": "En el celu su web abre con un formulario de fechas sin una foto, y el Instagram que enlaza ya no existe (el real hace reels y la web no lo nombra). Le armamos una web tipo revista con sus fotos profesionales, video arriba, WhatsApp y su Octorate a la vista.",
+ "ofrecer_primero": "La web nueva (la primera pantalla sin fotos es lo que más reservas les cuesta). De segundo, video con dron y reels para 2027.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "propuesta-movil.png"
+ },
+ "buscador": {
+  "titulo": "Fotos lindas, primera pantalla sin fotos",
+  "por_que": [
+   "En el celu, arriba de todo hay un formulario de fechas en blanco y negro; la barra ES/EN tapa el título.",
+   "La web enlaza @blackbamboo_bedandbreakfast, que ya no existe; el IG real no aparece.",
+   "Cero medición: sin píxel de Meta, sin GA4, sin GTM."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@blackbamboo.cr · 1.473 seguidores · 224 posteos · último 28 nov 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web no lo enlaza, pero las fotos coinciden (misma piscina, reposeras azules y habitaciones) y el reel del 4 nov describe las 4 habitaciones."
+   ],
+   [
+    "Web",
+    "blackbamboobb.com (WordPress + Divi, ES/EN)"
+   ],
+   [
+    "Google",
+    "4,7 · 102 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Widget de Octorate arriba de todo + burbuja de WhatsApp; depósito de una noche"
+   ],
+   [
+    "Contacto",
+    "WhatsApp +506 8417 5543 · +506 6339 3775 · blackbamboo_bb@outlook.es"
+   ],
+   [
+    "Quién decide",
+    "Tonet y Christian (los nombres del contacto de su web; rol no aparece). Hunter: nada."
+   ],
+   [
+    "Precio publicado",
+    "₡35.000 por noche (su reel del 4 nov 2026)"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: formulario sin foto"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Buen hotel, vidriera al revés",
+  "fugas": [
+   [
+    "Primera pantalla sin el lugar",
+    "Formulario de fechas antes de cualquier foto; la portada mide 13.510 px y la mitad son normas de la casa."
+   ],
+   [
+    "Instagram y web no se hablan",
+    "La web manda a una cuenta que no existe y el IG real, con reels de este mes, no aparece en la web."
+   ],
+   [
+    "Cero medición",
+    "Sin píxel, sin GA4 y sin GTM: no saben de dónde llega cada reserva ni pueden volver a mostrarle el hotel a quien vio un reel."
+   ]
+  ],
+  "datos": [
+   [
+    "Reserva",
+    "Octorate incrustado; toques hasta ver precio: no se pudo verificar (no se completan formularios)"
+   ],
+   [
+    "OTAs",
+    "Booking, Airbnb, Expedia y TripAdvisor: no se pudo verificar"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 no · GTM no"
+   ],
+   [
+    "Anuncios",
+    "0 activos en Costa Rica (7 dic, 22:05 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Web ES/EN · IG en español"
+   ]
+  ],
+  "frase": "Vi el reel de los ₡35.000 la noche y fui a la web: arriba de todo hay un formulario sin una foto, y el link de Instagram lleva a una cuenta que ya no existe. Les armé una propuesta con sus fotos y un video arriba.",
+  "capturas": [
+   [
+    "radiografia/meta-anuncios.png",
+    "Biblioteca de anuncios: 0 activos"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Cuatro habitaciones y una piscina, con video arriba",
+  "como_tapa_las_fugas": [
+   "Video de su terraza sobre la piscina arriba y «Reservar directo» que lleva a las fechas; las normas pasan a 3 líneas.",
+   "El pie apunta a @blackbamboo.cr, el Instagram real.",
+   "Eventos de WhatsApp y Octorate listos para medir en cuanto pongan píxel y GA4. El video es lo que vendés vos."
+  ],
+  "capturas": [
+   [
+    "propuesta-movil.png",
+    "Hero: su terraza con tu toma aérea"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Las habitaciones"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Piscina entre bambúes"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Reserva directa con WhatsApp y Octorate"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Lo que hay que saber"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió fundir a oscuro el corte entre el respiro y la foto del jardín (quedaba una banda clara)."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+ },
+ "contacto": {
+  "idioma": "Su web está en español e inglés y en IG escriben en español: escribí de tú (Costa Rica), nunca voseo.",
+  "antes": "Antes del tiempo 4 abrí blackbamboobb.com desde tu celu y fijate que siga el formulario sin foto arriba y que el ícono de Instagram lleve a la cuenta vieja. Si ya lo arreglaron, avisá y se reescribe el DM con la fuga 3 (sin medición).",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 29 de diciembre a lun 4 de enero",
+    "pasos": [
+     "Mar 29: seguí @blackbamboo.cr y me gusta al posteo «Golden Hour»: https://www.instagram.com/p/DgTWkKEET_N/",
+     "Mié 30 (31 y 1 no): me gusta al reel del Día de la Cultura Afrocostarricense: https://www.instagram.com/p/Dctsdo-xbWR/ Mirá sus historias.",
+     "Lun 4 de enero: me gusta a un posteo nuevo si subieron algo; si no, a «El lugar perfecto para descansar»: https://www.instagram.com/p/DcUP19NGgq5/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mar 5 a jue 7 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben la piscina o las habitaciones",
+      "Qué buena esa piscina entre los bambúes. ¿Es de agua salada?"
+     ],
+     [
+      "Si suben Puerto Viejo o la playa",
+      "Puerto Viejo en enero no tiene comparación. ¿Qué playa les recomiendan a los huéspedes?"
+     ],
+     [
+      "Si suben un reel",
+      "¡Muy bueno el reel! ¿Los hacen ustedes?"
+     ],
+     [
+      "Si suben huéspedes",
+      "Se nota que la están pasando bien. ¿Les llegan más parejas o amigos en esta época?"
+     ],
+     [
+      "Si no hay historias hasta el jue 7: comentario en «Golden Hour»",
+      "¡Qué luz! 😍"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias! Estoy en Bocas del Toro, acá cerca, y hago video con dron para hoteles del Caribe. La piscina con el edificio de palma, desde arriba, debe verse increíble."
+     ],
+     [
+      "Para la llamada",
+      "Vi el reel de los ₡35.000. ¿Les funciona Instagram para conseguir reservas?"
+     ],
+     [
+      "Para conocerlos",
+      "¿Las 4 habitaciones las toman más parejas o grupos de amigos?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o vie 8 de enero si no contestaron)",
+    "pasos": [
+     "Antes, hacé el chequeo de arriba."
+    ],
+    "mensajes": [
+     [
+      "DM (55 palabras)",
+      "¡Hola! Vi el reel de los ₡35.000 y fui a su web: arriba de todo hay un formulario sin una foto, y el Instagram del pie lleva a una cuenta que ya no existe. Les armé cómo podría verse, con sus fotos y un video arriba: https://black-bamboo-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada o videollamada, como les quede mejor."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten: la web nueva con WhatsApp y su Octorate, video con dron y reels para 2027, o las dos cosas. En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Los reels los hacemos nosotros»",
+    "¡Y se nota que les sale! La idea es que cada reel lleve a una web que reserve. Lo vemos en la llamada."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (mar 12 de enero)",
+    "Te lo dejo de nuevo por si se perdió: https://black-bamboo-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Feliz año!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio escribir al WhatsApp +506 8417 5543 desde tu teléfono, o al correo blackbamboo_bb@outlook.es."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Mirá desde tu celu el link de la bio y las destacadas de @blackbamboo.cr.",
+  "Probar con el hotel el enlace a su Octorate de la demo (no se completan formularios).",
+  "Tiempo 1 arranca el mar 29 de diciembre."
+ ],
+ "no_decir": [
+  "El link de la bio y las destacadas (no se pudo verificar).",
+  "Si están en Booking, Airbnb o TripAdvisor y a qué precio.",
+  "Cuánto cuesta en el Octorate y cuánto reservan por la web.",
+  "En el primer contacto: «IA», «funnel» ni «píxel»."
+ ],
+ "preguntas_llamada": [
+  "¿Cuántas reservas les entran por la web y cuántas por WhatsApp o por plataformas?",
+  "¿Sabían que la web todavía enlaza la cuenta vieja de Instagram?",
+  "¿Qué meses de 2027 les cuesta llenar las 4 habitaciones?"
+ ]
+}
