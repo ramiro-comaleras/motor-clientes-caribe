@@ -26,8 +26,9 @@ Pedido de Rama: paquete conjunto de renovación de web + contenido para 2027. Ra
 
 ## Tarea programada
 
-"Motor: hoteles CR, uno por hora" · id `PENDIENTE` · primera corrida ya (7 dic), después una por hora. Se apaga con update_trigger enabled=false cuando la cola termina.
+"Motor: hoteles CR, uno por hora" · id `trig_01ArePUF7X1BT2U4mJkQXa1b` · primera corrida ya (7 dic, disparada a mano), después a los :59 de cada hora (UTC). Se apaga con update_trigger enabled=false cuando la cola termina.
 
 ## Bitácora de la cola
 
 - 2026-12-07 19:05 UTC · cola armada con los 8 que eligió Rama (hilo "Conseguir 10 hoteles del Caribe tico").
+- 2026-12-07 19:00 UTC · tarea programada creada: trig_01ArePUF7X1BT2U4mJkQXa1b (a los :59 de cada hora); primera corrida disparada a mano.
