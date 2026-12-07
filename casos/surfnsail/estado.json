@@ -1,0 +1,29 @@
+{
+  "slug": "surfnsail",
+  "creado": "2026-12-07T11:35:06+00:00",
+  "actualizado": "2026-12-07T11:37:42+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "Salteada: la web anda (BOOK NOW abre menú WhatsApp/correo); fuga floja. No es caso del motor.",
+  "historial": [
+    {
+      "fecha": "2026-12-07T11:35:06+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T11:35:06+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T11:37:42+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "humano",
+      "nota": "Salteada: la web anda (BOOK NOW abre menú WhatsApp/correo); fuga floja. No es caso del motor.",
+      "rondas": 0
+    }
+  ]
+}
