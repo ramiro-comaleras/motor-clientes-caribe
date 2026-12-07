@@ -1,0 +1,4354 @@
+{
+ "h0": {
+  "nombre": "Hotel Banana Azul",
+  "web": "https://www.bananaazul.com/",
+  "nota": 4.5,
+  "resenas": 1629,
+  "instagram": "https://www.instagram.com/hotelbananaazul",
+  "cap": {
+   "ok": true,
+   "url": "https://www.bananaazul.com/",
+   "url_final": "https://www.bananaazul.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 9513,
+   "errores_consola": [
+    "pageerror: missing ) after argument list",
+    "pageerror: missing ) after argument list"
+   ],
+   "recursos_fallidos": [
+    "https://www.bananaazul.com/"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 4,
+    "pixeladas": [],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/cr/h0-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.bananaazul.com/",
+   "url_final": "https://www.bananaazul.com/",
+   "estado_http": 200,
+   "nombre": "Hotel Banana Azul",
+   "titulo": "Home · Hotel Banana Azul Puerto Viejo, Costa Rica",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "958745454188850"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+     "G-E9DMFYDSL2",
+     "G-GFJD67CFSY"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+     "GTM-5DD672T"
+    ],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://www.waze.com/en/live-map/directions?utm_campaign=waze_website&utm_medium=website_menu&utm_source=waze_website&to=ll.9.65848282%2C-82.77328134"
+   ],
+   "botones_principales": [
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.simplebooking.it/ibe2/hotel/5770?lang=EN&cur=USD",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 17
+    },
+    {
+     "texto": "TOURS & ACTIVITIES",
+     "href": "https://www.bananaazul.com/activities",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 338
+    },
+    {
+     "texto": "CONTACT",
+     "href": "https://www.bananaazul.com/contact",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 388
+    },
+    {
+     "texto": "SEE TOURS",
+     "href": "https://www.bananaazul.com/activities",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2858
+    },
+    {
+     "texto": "Costa Rica",
+     "href": "tel:+011-506-2750-2035",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8393
+    },
+    {
+     "texto": "+011-506-2750-2035",
+     "href": "tel:+011-506-2750-2035",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8393
+    },
+    {
+     "texto": "USA or Canada",
+     "href": "tel:+13058468220",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8419
+    },
+    {
+     "texto": "+1 (305) 846-8220",
+     "href": "tel:+13058468220",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8419
+    },
+    {
+     "texto": "Whatsapp",
+     "href": "tel:+13058468220",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8444
+    },
+    {
+     "texto": "+ 506 8701-5693",
+     "href": "tel:+13058468220",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8444
+    },
+    {
+     "texto": "facebook",
+     "href": "https://facebook.com/BananaAzul",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 8890
+    },
+    {
+     "texto": "A green sticker that says safe travels by world travel & tourism council",
+     "href": "https://drive.google.com/file/d/1Qt1AjSVkBwpmb8H5_b3ENsB3a27hcFvw/view",
+     "destino": "externo:drive.google.com",
+     "primera_pantalla": false,
+     "y_px": 9139
+    },
+    {
+     "texto": "Powered by Cloudbeds",
+     "href": "https://www.cloudbeds.com/",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 9297
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK NOW",
+     "TOURS & ACTIVITIES",
+     "CONTACT"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://facebook.com/BananaAzul",
+    "instagram": "https://instagram.com/hotelbananaazul"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+Banana+Azul&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bananaazul.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h1": {
+  "nombre": "Cabinas Cahuita",
+  "web": null,
+  "nota": 4.5,
+  "resenas": 272,
+  "instagram": null
+ },
+ "h2": {
+  "nombre": "Hotel 3 Bamboo Ecolodge",
+  "web": "https://www.3bamboo.com/",
+  "nota": 4.6,
+  "resenas": 151,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.3bamboo.com/",
+   "url_final": "https://www.3bamboo.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 157,
+   "alto_pagina_px": 8370,
+   "errores_consola": [
+    "Mixed Content: The page at 'https://www.3bamboo.com/' was loaded over HTTPS, but requested an insecure image 'http://www.3bamboo.com/wp-content/uploads/2023/01/cropped-Imagen1.png'. This request has been blocked; the content must be served over HTTPS."
+   ],
+   "recursos_fallidos": [
+    "http://www.3bamboo.com/wp-content/uploads/2023/01/cropped-Imagen1.png"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 1,
+    "pixeladas": [
+     {
+      "src": "https://www.3bamboo.com/wp-content/uploads/2023/01/3-bamboo-lodge-hotel-cahuita-costa-rica-1.jpg",
+      "natural": "390x693",
+      "mostrada": "469x834"
+     }
+    ],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/cr/h2-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.3bamboo.com/",
+   "url_final": "https://www.3bamboo.com/",
+   "estado_http": 200,
+   "nombre": "Hotel 3 Bamboo Ecolodge",
+   "titulo": "3 Bamboo Ecolodge | Eco Hotel in Cahuita, Costa Rica",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "437338641248555"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+     "G-C7BBF7Z058"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+     "UA-38947643-1"
+    ]
+   },
+   "links_con_utm": [
+    "https://wpml.org/faq/how-to-remove-the-this-site-is-registered-on-wpml-org-as-a-development-site-notice/?utm_source=plugin&utm_medium=gui&utm_campaign=wpml-core&utm_term=footer-notice"
+   ],
+   "botones_principales": [
+    {
+     "texto": "Book directly with us",
+     "href": "https://wubook.net/neb/bk?f=today&n=1&ep=7de0e14b",
+     "destino": "externo:wubook.net",
+     "primera_pantalla": true,
+     "y_px": 646
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Book directly with us"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {},
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+3+Bamboo+Ecolodge&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=3bamboo.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h3": {
+  "nombre": "Hotel La Casa de las Flores Cahuita",
+  "web": "http://www.lacasadelasfloreshotel.com/",
+  "nota": 4.7,
+  "resenas": 169,
+  "instagram": "https://www.instagram.com/casadelasflores_cahuita",
+  "cap": {
+   "ok": true,
+   "url": "http://www.lacasadelasfloreshotel.com/",
+   "url_final": "https://lacasadelasfloreshotel.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 7519,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%o font-size:0;color:transparent {}",
+    "%c%o font-size:0;color:transparent {}"
+   ],
+   "recursos_fallidos": [
+    "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a665ac7a39dbd969/CuPRITFP9JA-lKF0qoKefyUbExgzvRxuSN1inEbTBpEPtq811UU7YTMsyv3O9X-Al-qUjx4EvC-6SnJotJUPOj8Q7fxyT5hQ9CJvVZR8R-C"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "li.elementor-repeater-item-2e6c651",
+     "texto": "SPACIOUS AND COZY ROOMS WITH FULL COMFORT\n\nRooms from $110 per night for 2 peopl",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 0
+    },
+    {
+     "elemento": "h2.slider-title",
+     "texto": "SPACIOUS AND COZY ROOMS WITH FULL COMFORT",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 223
+    },
+    {
+     "elemento": "p",
+     "texto": "Rooms from $110 per night for 2 people",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 335
+    },
+    {
+     "elemento": "a.btn-1.btn",
+     "texto": "VIEW ROOMS",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 419
+    },
+    {
+     "elemento": "li.elementor-repeater-item-c13c297",
+     "texto": "CAHUITA NATIONAL PARK\n\nImmerse yourself in the natural beauty of Costa Rica.\n\nBO",
+     "opacidad": 0.01,
+     "visibility": "visible",
+     "y_px": 0
+    },
+    {
+     "elemento": "h2.slider-title",
+     "texto": "CAHUITA NATIONAL PARK",
+     "opacidad": 0.01,
+     "visibility": "visible",
+     "y_px": 239
+    },
+    {
+     "elemento": "p",
+     "texto": "Immerse yourself in the natural beauty of Costa Rica.",
+     "opacidad": 0.01,
+     "visibility": "visible",
+     "y_px": 319
+    },
+    {
+     "elemento": "a.btn-1.btn",
+     "texto": "BOOK NOW",
+     "opacidad": 0.01,
+     "visibility": "visible",
+     "y_px": 403
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 17,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/2-Piscina-20230223-074632-Hotel-en-Cahuita-La-Casa-de-las-Flores-9710b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20250122-120156-Hotel-La-Casa-de-las-Flores-Cahuita-Piscina-8433-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/Hotel-La-Casa-de-las-Flores-Cahuita-22004-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-074914-Hotel-en-Cahuita-La-Casa-de-las-Flores-9719b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/Hotel-La-Casa-de-las-Flores-Cahuita-0593-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/Hotel-Cahuita-Piscina-9224b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/3-Piscina-20230223-081650-Hotel-en-Cahuita-La-Casa-de-las-Flores-9778b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-074939-Hotel-en-Cahuita-La-Casa-de-las-Flores-9721b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20250213-085408-Hotel-Cahuita-Piscina-9222-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/Hotel-La-Casa-de-las-Flores-Cahuita-0532b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/Hotel-La-Casa-de-las-Flores-Cahuita-0542b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-075929-Hotel-en-Cahuita-La-Casa-de-las-Flores-9743b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-082140-Hotel-en-Cahuita-La-Casa-de-las-Flores-9788b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-082837-Hotel-en-Cahuita-La-Casa-de-las-Flores-9803b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20230223-075209-Hotel-en-Cahuita-La-Casa-de-las-Flores-9730b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/2-Piscina-20230223-074632-Hotel-en-Cahuita-La-Casa-de-las-Flores-9710b-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     },
+     {
+      "src": "https://lacasadelasfloreshotel.com/wp-content/uploads/2025/07/20250122-120156-Hotel-La-Casa-de-las-Flores-Cahuita-Piscina-8433-605x465.webp",
+      "natural": "605x465",
+      "mostrada": "390x300"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h3-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.lacasadelasfloreshotel.com/",
+   "url_final": "https://lacasadelasfloreshotel.com/",
+   "estado_http": 200,
+   "nombre": "Hotel La Casa de las Flores Cahuita",
+   "titulo": "La Casa de las Flores Hotel – La Casa de las Flores Hotel | Boutique Hotel in Cahuita, Costa Rica near National Park with Pool & Tropical Garden",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOK NOW",
+     "href": "https://lacasadelasfloreshotel.com/book/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 403
+    },
+    {
+     "texto": "Rooms & Rates",
+     "href": "https://lacasadelasfloreshotel.com/accommodation/room/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 5805
+    },
+    {
+     "texto": "(+506) 8780-2636",
+     "href": "https://wa.me/50687802636",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 7252
+    },
+    {
+     "texto": "(+506) 8857-8239",
+     "href": "https://wa.me/50688578239",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 7276
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/lacasadelasfloreshotel",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 7327
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK NOW"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50687802636",
+      "numero": "50687802636",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "+506 8780-2636"
+     },
+     {
+      "href": "https://wa.me/50688578239",
+      "numero": "50688578239",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "(+506) 8857-8239"
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/lacasadelasfloreshotel",
+    "instagram": "https://www.instagram.com/casadelasflores_cahuita"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+La+Casa+de+las+Flores+Cahuita&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=lacasadelasfloreshotel.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h4": {
+  "nombre": "Cahuita Inn",
+  "web": null,
+  "nota": 4.8,
+  "resenas": 192,
+  "instagram": null
+ },
+ "h5": {
+  "nombre": "Atlantida Lodge | Cahuita",
+  "web": "http://atlantidalodge.com/",
+  "nota": 4.3,
+  "resenas": 695,
+  "instagram": "https://www.instagram.com/atlantidalodge",
+  "cap": {
+   "ok": true,
+   "url": "http://atlantidalodge.com/",
+   "url_final": "https://web.atlantidalodge.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 10207,
+   "errores_consola": [
+    "pageerror: $(...).flatpickr is not a function"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "a",
+     "texto": "ENGLISH",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9443
+    },
+    {
+     "elemento": "a",
+     "texto": "ESPAÑOL",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9481
+    },
+    {
+     "elemento": "a",
+     "texto": "FRANÇAIS",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9519
+    },
+    {
+     "elemento": "img.atl-menu-logo",
+     "texto": "Atlantida Lodge Cahuita",
+     "opacidad": 0,
+     "visibility": "hidden",
+     "y_px": 9363
+    },
+    {
+     "elemento": "img",
+     "texto": "Atlantida Lodge Cahuita Footer",
+     "opacidad": 0.08,
+     "visibility": "visible",
+     "y_px": 8558
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 13,
+    "pixeladas": [
+     {
+      "src": "https://web.atlantidalodge.com/images/slideatlantida5.webp",
+      "natural": "1920x1280",
+      "mostrada": "390x1649"
+     }
+    ],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/cr/h5-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://atlantidalodge.com/",
+   "url_final": "https://web.atlantidalodge.com/",
+   "estado_http": 200,
+   "nombre": "Atlantida Lodge | Cahuita",
+   "titulo": "Atlantida Lodge Cahuita | Caribbean Hotel in Cahuita, Costa Rica",
+   "idioma_html": null,
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "RESERVE YOUR STAY",
+     "href": "https://web.atlantidalodge.com/reservations",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 494
+    },
+    {
+     "texto": "RESERVE Your escape",
+     "href": "https://web.atlantidalodge.com/reservations",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 762
+    },
+    {
+     "texto": "RESERVE",
+     "href": "https://web.atlantidalodge.com/reservations",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 4455
+    },
+    {
+     "texto": "CONTACT US",
+     "href": "https://web.atlantidalodge.com/#contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 8367
+    },
+    {
+     "texto": "CONTACT VIA WHATSAPP",
+     "href": "https://web.atlantidalodge.com/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 9555
+    },
+    {
+     "texto": "CONTACT",
+     "href": "https://web.atlantidalodge.com/#contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 10001
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "RESERVE YOUR STAY",
+     "RESERVE Your escape"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/atlantidalodge",
+    "facebook": "https://www.facebook.com/atlantidalodge",
+    "tiktok": "https://www.tiktok.com/@atlantidalodge"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Atlantida+Lodge+%7C+Cahuita&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=web.atlantidalodge.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h6": {
+  "nombre": "Hotel Aguas Claras",
+  "web": "https://www.hotelaguasclaras.com/",
+  "nota": 4.8,
+  "resenas": 339,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.hotelaguasclaras.com/",
+   "url_final": "https://hotelaguasclaras.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 9656,
+   "errores_consola": [
+    "PipelineStatus::DEMUXER_ERROR_COULD_NOT_PARSE",
+    "pageerror: Uncaught [object MediaError]",
+    "PipelineStatus::DEMUXER_ERROR_COULD_NOT_PARSE",
+    "pageerror: Uncaught [object MediaError]"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img",
+     "texto": "https://hotelaguasclaras.com/wp-content/plugins/cookie-law-info/lite/frontend/im",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 10107
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 12,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://embed-ssl.wistia.com/deliveries/e0faeb86ffa91701ca2151e25a9ae35185623d02.jpg?image_crop_resized=960x540",
+      "natural": "389x219",
+      "mostrada": "370x208"
+     },
+     {
+      "src": "https://hotelaguasclaras.com/wp-content/uploads/2026/03/HAC-sloth-1024x683.jpg",
+      "natural": "390x260",
+      "mostrada": "370x247"
+     },
+     {
+      "src": "https://hotelaguasclaras.com/wp-content/uploads/2023/04/HAC-MAP-1024x682.jpg",
+      "natural": "390x259",
+      "mostrada": "370x246"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h6-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.hotelaguasclaras.com/",
+   "url_final": "https://hotelaguasclaras.com/",
+   "estado_http": 200,
+   "nombre": "Hotel Aguas Claras",
+   "titulo": "Hotel Aguas Claras | Ocean-side Boutique Hotel, Puerto Viejo, Costa Rica",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "2876559369343685",
+     "495283477862543"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+     "G-5H89PZ5YBP"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+     "GTM-NCGH3RV"
+    ],
+    "universal_analytics_ids": [
+     "UA-133949938-1"
+    ]
+   },
+   "links_con_utm": [
+    "https://wistia.com/?utm_type=player&utm_campaign=wistia-branding&utm_medium=referral&utm_source=wistia&about=1018580"
+   ],
+   "botones_principales": [
+    {
+     "texto": "",
+     "href": "tel:+011%20(506)%202106-7341",
+     "destino": "telefono",
+     "primera_pantalla": true,
+     "y_px": 6
+    },
+    {
+     "texto": "RESERVE NOW",
+     "href": "https://hotelaguasclaras.com///book-now/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 8
+    },
+    {
+     "texto": "Sign Up",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 8529
+    },
+    {
+     "texto": "Facebook-f",
+     "href": "https://www.facebook.com/hotelaguasclarascostarica",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 8651
+    },
+    {
+     "texto": "Reserve",
+     "href": "https://hotelaguasclaras.com///book-now/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 9015
+    },
+    {
+     "texto": "+1 844-354-0906 (US & Canada)",
+     "href": "tel:+1-844-354-0906",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 9361
+    },
+    {
+     "texto": "+506 2106-7340 (Costa Rica direct)",
+     "href": "tel:+506%202106-7340",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 9385
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "",
+     "RESERVE NOW"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/hotelaguasclarascostarica",
+    "instagram": "https://www.instagram.com/hotelaguasclaras/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+Aguas+Claras&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=hotelaguasclaras.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h7": {
+  "nombre": "Ocean View Lodge -Cahuita-",
+  "web": null,
+  "nota": 4.6,
+  "resenas": 230,
+  "instagram": null
+ },
+ "h8": {
+  "nombre": "Hotel Los Cielos del Caribe",
+  "web": "https://www.facebook.com/HotelLosCielosdelCaribe",
+  "nota": 4.8,
+  "resenas": 56,
+  "instagram": null
+ },
+ "h9": {
+  "nombre": "Cabinas Iguana Cahuita",
+  "web": "http://cabinas-iguana.com/",
+  "nota": 4.6,
+  "resenas": 222,
+  "instagram": null,
+  "cap": {
+   "ok": false,
+   "url": "http://cabinas-iguana.com/",
+   "error": "no cargó: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://cabinas-iguana.com/"
+  },
+  "pix": {
+   "ok": false,
+   "url": "http://cabinas-iguana.com/",
+   "error": "no cargó: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://cabinas-iguana.com/"
+  }
+ },
+ "h10": {
+  "nombre": "Hotel El Encanto",
+  "web": "http://elencantocahuita.com/",
+  "nota": 4.7,
+  "resenas": 323,
+  "instagram": "https://www.instagram.com/elencantocahuita",
+  "cap": {
+   "ok": true,
+   "url": "http://elencantocahuita.com/",
+   "url_final": "https://elencantocahuita.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 306,
+   "alto_pagina_px": 7459,
+   "errores_consola": [
+    "pageerror: this.$element.sticky is not a function",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()"
+   ],
+   "recursos_fallidos": [
+    "https://elencantocahuita.com/wp-content/uploads/2021/03/HOTELL-EL-ENCANTO-v1-1.mp4",
+    "https://elencantocahuita.com/wp-content/uploads/2021/03/HOTELL-EL-ENCANTO-v1-1.mp4",
+    "https://elencantocahuita.com/wp-content/uploads/2021/03/HOTELL-EL-ENCANTO-v1-1.mp4",
+    "https://elencantocahuita.com/wp-content/uploads/2021/03/HOTELL-EL-ENCANTO-v1-1.mp4"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 3,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://elencantocahuita.com/wp-content/uploads/2021/06/LOGO-1-e1629201716644.png",
+      "natural": "300x120",
+      "mostrada": "214x85"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h10-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://elencantocahuita.com/",
+   "url_final": "https://elencantocahuita.com/",
+   "estado_http": 200,
+   "nombre": "Hotel El Encanto",
+   "titulo": "",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Reservas",
+     "href": "https://elencantocahuita.com/reservas",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 325
+    },
+    {
+     "texto": "Contacto",
+     "href": "https://elencantocahuita.com/contacto",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 585
+    },
+    {
+     "texto": "RESERVAR AHORA",
+     "href": "https://elencantocahuita.com/habitacion-estandard",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 2451
+    },
+    {
+     "texto": "RESERVAR AHORA",
+     "href": "https://elencantocahuita.com/estudio",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 2961
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/Hotel-El-Encanto-Cahuita-122943074430020/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 6764
+    },
+    {
+     "texto": "+506 2755 0113",
+     "href": "tel:+50627550113",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 6881
+    },
+    {
+     "texto": "+506 8511 9902",
+     "href": "tel:+50685119902",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 6908
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Reservas",
+     "Contacto",
+     "RESERVAR AHORA",
+     "RESERVAR AHORA"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/elencantocahuita/?hl=es",
+    "facebook": "https://www.facebook.com/Hotel-El-Encanto-Cahuita-122943074430020/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+El+Encanto&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=elencantocahuita.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h11": {
+  "nombre": "Lanna Ban Hotel",
+  "web": "http://www.lannaban.com/",
+  "nota": 4.4,
+  "resenas": 368,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "http://www.lannaban.com/",
+   "url_final": "https://lannaban.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 9950,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Video.mp4",
+    "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Video.mp4"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 16,
+    "pixeladas": [
+     {
+      "src": "https://lannaban.com/wp-content/uploads/2025/06/Courtyard-Double-Room.jpg",
+      "natural": "390x292",
+      "mostrada": "330x500"
+     },
+     {
+      "src": "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Galllery-3.webp",
+      "natural": "230x510",
+      "mostrada": "310x500"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Hotel-Accommodations-1152x1536.webp",
+      "natural": "390x520",
+      "mostrada": "300x400"
+     },
+     {
+      "src": "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Pool.webp",
+      "natural": "390x292",
+      "mostrada": "310x320"
+     },
+     {
+      "src": "https://lannaban.com/wp-content/uploads/2025/07/Lanna-Ban-Gallery.webp",
+      "natural": "390x292",
+      "mostrada": "310x320"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h11-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.lannaban.com/",
+   "url_final": "https://lannaban.com/",
+   "estado_http": 200,
+   "nombre": "Lanna Ban Hotel",
+   "titulo": "Lanna Ban Hotel",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "CONTACT",
+     "href": "https://lannaban.com/contact/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 299
+    },
+    {
+     "texto": "CONTACT US",
+     "href": "https://lannaban.com/contact/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 8881
+    },
+    {
+     "texto": "+506 2750 3053",
+     "href": "tel:+506%202750%203053",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 9579
+    },
+    {
+     "texto": "+506 2750 2124",
+     "href": "tel:+506%202750%202124",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 9610
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/LannaBanHotelCR",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 9746
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "CONTACT"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/LannaBanHotelCR"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Lanna+Ban+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=lannaban.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h12": {
+  "nombre": "Yucca Beachfront Hotel",
+  "web": "http://www.cabinas-yucca.com/",
+  "nota": 4.4,
+  "resenas": 187,
+  "instagram": "https://www.instagram.com/cabinasyuccahotel",
+  "cap": {
+   "ok": true,
+   "url": "http://www.cabinas-yucca.com/",
+   "url_final": "https://cabinas-yucca.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 4455,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 401 ()",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%o font-size:0;color:transparent {}",
+    "%c%o font-size:0;color:transparent {}",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()"
+   ],
+   "recursos_fallidos": [
+    "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a665ad397af33991/CpktjEp8eCm0oA-yhTdY46basIJFSAGw5L2SdY61O9qVNLXw_UyS9XWfhhSlJVKD02Y6_F2u6hJIGZ38iYC3oqOF_jpu49QhotKIfWIBrn8"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 13,
+    "pixeladas": [
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2019/05/beachfront-hotel-puerto-viejo-cabinas-yucca-costa-rica-small.jpg",
+      "natural": "390x219",
+      "mostrada": "390x253"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/toucan-tukan-trees-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/beach-cabinas-yucca-puerto-viejo-boat-salsa-brava-beach.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/puerto-viejo-cabinas-yucca-beachtown.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/bird-banana-palm-tree-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/sloth-faultier-cabinas-yucca-puerto-viejo-animals-Sloth-Santuary-VS-Jaguar-Rescue-Center.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/beach-cahuita-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/birds-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/kaktus-cactus-flower-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/toucan-tukan-trees-cabinas-yucca-puerto-viejo.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2018/04/beach-cabinas-yucca-puerto-viejo-boat-salsa-brava-beach.jpg",
+      "natural": "600x451",
+      "mostrada": "340x256"
+     },
+     {
+      "src": "https://cabinas-yucca.com/wp-content/uploads/2019/05/bed-chairs-Double-Comfort-Beachfront-A_C-TV-Terrace.jpg",
+      "natural": "390x292",
+      "mostrada": "390x315"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h12-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.cabinas-yucca.com/",
+   "url_final": "https://cabinas-yucca.com/",
+   "estado_http": 200,
+   "nombre": "Yucca Beachfront Hotel",
+   "titulo": "- Yucca beachfront hotel - cabinas in Puerto Viejo Costa Rica beachfront hotel",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOKING",
+     "href": "https://www.beds24.com/booking.php?propid=49987&referer=BookingLink&lang=en",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 101
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.beds24.com/booking.php?propid=49987&lang=en",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 683
+    },
+    {
+     "texto": "SEE ALL ROOMS",
+     "href": "https://www.beds24.com/booking.php?propid=49987&lang=en",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 2236
+    },
+    {
+     "texto": "Facebook-f",
+     "href": "https://www.facebook.com/cabinasyucca.puertoviejo",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 3961
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOKING",
+     "BOOK NOW"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/cabinasyucca.puertoviejo",
+    "instagram": "https://www.instagram.com/cabinasyuccahotel/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Yucca+Beachfront+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=cabinas-yucca.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h13": {
+  "nombre": "awā Beachfront Hotel",
+  "web": "http://awabeach.com/",
+  "nota": 4.9,
+  "resenas": 298,
+  "instagram": "https://www.instagram.com/awabeachhotel",
+  "cap": {
+   "ok": true,
+   "url": "http://awabeach.com/",
+   "url_final": "https://awabeach.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 15073,
+   "errores_consola": [
+    "Access to font at 'https://dev.bitsaturnocr.com/awabeach/wp-content/uploads/2025/08/GOTHICB.otf' from origin 'https://awabeach.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "Failed to load resource: net::ERR_FAILED",
+    "Access to font at 'https://dev.bitsaturnocr.com/awabeach/wp-content/uploads/2025/08/GOTHIC.otf' from origin 'https://awabeach.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: the server responded with a status of 400 ()",
+    "Failed to load resource: the server responded with a status of 400 ()"
+   ],
+   "recursos_fallidos": [
+    "https://dev.bitsaturnocr.com/awabeach/wp-content/uploads/2025/08/GOTHICB.otf",
+    "https://dev.bitsaturnocr.com/awabeach/wp-content/uploads/2025/08/GOTHIC.otf"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 18,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://awabeach.com/wp-content/uploads/2026/05/top-rated-awa-819x1024.png",
+      "natural": "390x487",
+      "mostrada": "337x422"
+     },
+     {
+      "src": "https://awabeach.com/wp-content/uploads/2026/11/3-day-punta-uva-itinerary.webp",
+      "natural": "390x260",
+      "mostrada": "342x228"
+     },
+     {
+      "src": "https://awabeach.com/wp-content/uploads/2026/11/restaurants-near-punta-uva.webp",
+      "natural": "390x260",
+      "mostrada": "342x228"
+     },
+     {
+      "src": "https://awabeach.com/wp-content/uploads/2026/11/punta-uva-hotel-amenities-1.webp",
+      "natural": "390x260",
+      "mostrada": "342x228"
+     },
+     {
+      "src": "https://awabeach.com/wp-content/uploads/2026/11/Punta-Uva-Beach.webp",
+      "natural": "390x258",
+      "mostrada": "342x226"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h13-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://awabeach.com/",
+   "url_final": "https://awabeach.com/",
+   "estado_http": 200,
+   "nombre": "awā Beachfront Hotel",
+   "titulo": "Home - awā Beachfront Hotel",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-4SV8NLG3Y0"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://wpml.org/faq/how-to-remove-the-this-site-is-registered-on-wpml-org-as-a-development-site-notice/?utm_source=plugin&utm_medium=gui&utm_campaign=wpml-core&utm_term=footer-notice"
+   ],
+   "botones_principales": [
+    {
+     "texto": "Book now Best Rate Guaranteed",
+     "href": "https://www.simplebooking.it/ibe2/hotel/7588?lang=EN&cur=USD&_gl=1*17ibqjz*_gcl_au*MTQ4MTk2NTc3NS4xNzQ4ODkzNjUz*_ga*NzAzNTEwMzMzLjE3NDAwODUwNjM.*_ga_4SV8NLG3Y0*czE3NTY0MTI1MjEkbzcxJGcwJHQxNzU2NDEyNTIxJGo2MCRsMCRoMA..",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 6
+    },
+    {
+     "texto": "Check Availability",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 666
+    },
+    {
+     "texto": "Check Availability",
+     "href": "https://www.simplebooking.it/ibe2/hotel/7588?lang=EN&cur=USD&_gl=1*1lfavey*_ga*MTA2MDk4OTMzMy4xNzc5NzI2Nzc4*_ga_4SV8NLG3Y0*czE3Nzk3MjY3NzgkbzEkZzEkdDE3Nzk3MjY5NTAkajYwJGwwJGgw",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 1585
+    },
+    {
+     "texto": "Contact Us",
+     "href": "https://awabeach.com/contact-us/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 13866
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/awabeachhotel/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 14576
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Book now Best Rate Guaranteed",
+     "Check Availability"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/awabeachhotel/",
+    "instagram": "https://www.instagram.com/awabeachhotel/?hl=es"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=aw%C4%81+Beachfront+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=awabeach.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h14": {
+  "nombre": "Cahuita Lodge",
+  "web": null,
+  "nota": 4.7,
+  "resenas": 56,
+  "instagram": null
+ },
+ "h15": {
+  "nombre": "Wildlife Lodge Cahuita",
+  "web": "https://www.wildlifelodge-cahuita.com/",
+  "nota": 4.8,
+  "resenas": 55,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.wildlifelodge-cahuita.com/",
+   "url_final": "https://wildlifelodge-cahuita.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 11543,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 25,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/05/20250211_151700-3-1024x768.jpg",
+      "natural": "390x292",
+      "mostrada": "350x263"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Overview-1-1024x768.png",
+      "natural": "390x292",
+      "mostrada": "350x263"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/09/Iguana-room-1024x768.png",
+      "natural": "390x292",
+      "mostrada": "350x263"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Overview-1-1024x768.png",
+      "natural": "390x292",
+      "mostrada": "310x233"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/congo-inside-1-1024x683.png",
+      "natural": "390x260",
+      "mostrada": "350x233"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/08/wildlife-lodge-cahuita-air-conditioned-bedroom-1024x768.webp",
+      "natural": "390x292",
+      "mostrada": "350x263"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/kitchen-congo-1-1024x683.png",
+      "natural": "390x260",
+      "mostrada": "350x233"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/08/wildlife-lodge-cahuita-perezoso-equipped-kitchen-3-1024x768.webp",
+      "natural": "390x292",
+      "mostrada": "350x263"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Combo-tour-3-in-1-cahuita-1-1024x819.png",
+      "natural": "390x311",
+      "mostrada": "350x280"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Chocolate-Workshop-3-1-1-1024x819.png",
+      "natural": "390x311",
+      "mostrada": "350x280"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Jungle-Nightwalk-Cahuita-Wildlife-Lodge-1024x767.png",
+      "natural": "390x292",
+      "mostrada": "350x262"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Medicinal-Plants-Tour-2-1-1024x819.png",
+      "natural": "390x311",
+      "mostrada": "350x280"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Combo-tour-3-in-1-cahuita-1-1024x819.png",
+      "natural": "390x311",
+      "mostrada": "350x280"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/Chocolate-Workshop-3-1-1-1024x819.png",
+      "natural": "390x311",
+      "mostrada": "350x280"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/09/cacao-chocolate-experience-cahuita-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "330x220"
+     },
+     {
+      "src": "https://wildlifelodge-cahuita.com/wp-content/uploads/2026/04/congo-terrace-1-1024x683.png",
+      "natural": "390x260",
+      "mostrada": "350x233"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h15-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.wildlifelodge-cahuita.com/",
+   "url_final": "https://wildlifelodge-cahuita.com/",
+   "estado_http": 200,
+   "nombre": "Wildlife Lodge Cahuita",
+   "titulo": "Eco Lodge in Cahuita Costa Rica | Wildlife Lodge",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-C6EM275M75"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://join.chat/en/powered/?utm_medium=widget&utm_source=wildlifelodge-cahuita.com"
+   ],
+   "botones_principales": [
+    {
+     "texto": "Check availability",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 786
+    },
+    {
+     "texto": "Tours",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 4377
+    },
+    {
+     "texto": "Book Now",
+     "href": "https://wildlifelodge-cahuita.com/reservations/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 9949
+    },
+    {
+     "texto": "Reservations",
+     "href": "https://wildlifelodge-cahuita.com/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 10341
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://wildlifelodge-cahuita.com/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 10466
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Check availability"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {},
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Wildlife+Lodge+Cahuita&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=wildlifelodge-cahuita.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h16": {
+  "nombre": "Olinca Boutique Hotel",
+  "web": "https://hotelolinca.com/",
+  "nota": 4.6,
+  "resenas": 197,
+  "instagram": "https://www.instagram.com/olincaboutiquehotel",
+  "cap": {
+   "ok": true,
+   "url": "https://hotelolinca.com/",
+   "url_final": "https://hotelolinca.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 16999,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 22,
+    "pixeladas": [
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/03/s2-1024x932.png",
+      "natural": "390x354",
+      "mostrada": "1328x1194"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Olinca-Boutique-Hotel-Vista-Aerea-1024x576.webp",
+      "natural": "390x219",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Suites-Bedroom-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Habitacion-Triple-Olinca-Boutique-Hotel-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Habitacion-Cuadruple-Estandar-Olinca-Boutique-Hotel-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Habitacion-Cuadruple-Superior-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Villas-Living-Room-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Restaurante-Olinca-Boutique-Hotel-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Olinca-Boutique-Hotel-Desayuno-1024x819.webp",
+      "natural": "390x311",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Mini-Bar-Olinca-Boutique-Hotel-1024x576.webp",
+      "natural": "390x219",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Olinca-Boutique-Hotel-Actvidades-1024x683.webp",
+      "natural": "390x260",
+      "mostrada": "350x450"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Olinca-Boutique-Hotel-Relaxing.webp",
+      "natural": "390x487",
+      "mostrada": "350x350"
+     },
+     {
+      "src": "https://hotelolinca.com/wp-content/uploads/2024/05/Clientes-Olinca-Boutique-Hotel.webp",
+      "natural": "390x487",
+      "mostrada": "350x350"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h16-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://hotelolinca.com/",
+   "url_final": "https://hotelolinca.com/",
+   "estado_http": 200,
+   "nombre": "Olinca Boutique Hotel",
+   "titulo": "Olinca Boutique Hotel",
+   "idioma_html": "es-ES",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Reservar",
+     "href": "https://www.simplebooking.it/ibe2/hotel/9772?lang=ES&cur=USD",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 119
+    },
+    {
+     "texto": "Contacto",
+     "href": "https://hotelolinca.com/contacto/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 331
+    },
+    {
+     "texto": "Comprobar Disponibilidad",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 2154
+    },
+    {
+     "texto": "modificar / cancelar una reserva ya existente",
+     "href": "https://hotelolinca.com/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2255
+    },
+    {
+     "texto": "Reservar Ahora",
+     "href": "https://www.simplebooking.it/ibe2/hotel/9772?lang=ES&cur=USD",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 6382
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/olincaboutiquehotel",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 15145
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Reservar",
+     "Contacto"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/olincaboutiquehotel",
+    "instagram": "https://www.instagram.com/olincaboutiquehotel/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Olinca+Boutique+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=hotelolinca.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h17": {
+  "nombre": "Conga Boutique Hotel",
+  "web": "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+  "nota": 4.9,
+  "resenas": 164,
+  "instagram": "https://www.instagram.com/congahotel",
+  "cap": {
+   "ok": true,
+   "url": "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "url_final": "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 19241,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "picture.photo-pic",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 0
+    },
+    {
+     "elemento": "img.photo",
+     "texto": "/_astro/hero-3.BQfPM4sf_aFU7u.jpg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 0
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 16,
+    "pixeladas": [
+     {
+      "src": "https://www.congahotel.com/_astro/hero-1-portrait.DhHRI0EV_Z1yMUAO.avif",
+      "natural": "390x520",
+      "mostrada": "390x844"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/intro-a.BwELUnod_1AFIdW.avif",
+      "natural": "273x182",
+      "mostrada": "270x359"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/intro-b.D9Rx1JFM_Z1MDcCF.avif",
+      "natural": "175x116",
+      "mostrada": "136x136"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-32.GU-6Pbft_16fktq.avif",
+      "natural": "351x234",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-14.B7JWYtKh_Z272Min.avif",
+      "natural": "351x234",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-06.OywSwVVp_6dRKs.avif",
+      "natural": "351x234",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-24.C2EV1opf_ZAdo2W.avif",
+      "natural": "351x234",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/room-grand-oasis-suite-1.ZcAcviPM_1tptba.avif",
+      "natural": "351x467",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-20.C2hqX17G_gbkcQ.avif",
+      "natural": "351x233",
+      "mostrada": "344x258"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-19.DBW4HeQI_Z1CDtod.avif",
+      "natural": "358x448",
+      "mostrada": "346x240"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/exp-families.YeBjXHyj_zXkA4.avif",
+      "natural": "358x239",
+      "mostrada": "346x240"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/exp-nature.DNulohmV_1j3Fgf.avif",
+      "natural": "358x239",
+      "mostrada": "346x240"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/gallery-33.BW3k6yVt_OlI1r.avif",
+      "natural": "358x512",
+      "mostrada": "290x363"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/exp-nature.DNulohmV_1j3Fgf.avif",
+      "natural": "358x239",
+      "mostrada": "346x259"
+     },
+     {
+      "src": "https://www.congahotel.com/_astro/breakfast.C-qeOZwc_23gDBH.avif",
+      "natural": "358x277",
+      "mostrada": "346x277"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h17-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "url_final": "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+   "estado_http": 200,
+   "nombre": "Conga Boutique Hotel",
+   "titulo": "Conga Boutique Hotel | Puerto Viejo, Costa Rica",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-4WBR4CXXSB"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://www.congahotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp#main"
+   ],
+   "botones_principales": [
+    {
+     "texto": "CHECK AVAILABILITY",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 696
+    },
+    {
+     "texto": "CHAT",
+     "href": "https://wa.me/50627500681?text=Hello%20Conga!%20I%20have%20a%20question%20about%20a%20stay.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 862
+    },
+    {
+     "texto": "Direct-booking perks and terms",
+     "href": "https://www.congahotel.com/offers/#terms",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 900
+    },
+    {
+     "texto": "ALL TOURS & TRANSFERS",
+     "href": "https://www.congahotel.com/tours/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 12476
+    },
+    {
+     "texto": "Booking.com",
+     "href": "https://www.booking.com/hotel/cr/conga-boutique.html",
+     "destino": "booking",
+     "primera_pantalla": false,
+     "y_px": 13227
+    },
+    {
+     "texto": "Expedia",
+     "href": "https://www.expedia.com/h111499573.Hotel-Information",
+     "destino": "expedia",
+     "primera_pantalla": false,
+     "y_px": 13363
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 17697
+    },
+    {
+     "texto": "WHATSAPP",
+     "href": "https://wa.me/50627500681?text=Hello%20Conga!%20I%20have%20a%20question%20about%20a%20stay.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 17697
+    },
+    {
+     "texto": "Tours & Shuttles",
+     "href": "https://www.congahotel.com/tours/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 17856
+    },
+    {
+     "texto": "Book Direct",
+     "href": "https://www.congahotel.com/offers/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 18106
+    },
+    {
+     "texto": "Contact",
+     "href": "https://www.congahotel.com/contact/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 18512
+    },
+    {
+     "texto": "+506 2750 0681",
+     "href": "tel:+50627500681",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 18626
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/p/Conga-Boutique-Hotel-100063725462792/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 18803
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "CHECK AVAILABILITY"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50627500681?text=Hello%20Conga!%20I%20have%20a%20question%20about%20a%20stay.",
+      "numero": "50627500681",
+      "con_texto": true,
+      "texto": "Hello Conga! I have a question about a stay.",
+      "texto_boton": "Chat on WhatsApp"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/congahotel/",
+    "facebook": "https://www.facebook.com/p/Conga-Boutique-Hotel-100063725462792/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Conga+Boutique+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=congahotel.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h18": {
+  "nombre": "Namu Garden Hotel & Spa",
+  "web": "http://www.namuhotelpuertoviejo.com/",
+  "nota": 4.5,
+  "resenas": 259,
+  "instagram": "https://www.instagram.com/namugardenhotelspa",
+  "cap": {
+   "ok": true,
+   "url": "http://www.namuhotelpuertoviejo.com/",
+   "url_final": "https://namuhotelpuertoviejo.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 15452,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 20,
+    "pixeladas": [
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/namu-hero-poster-960.webp",
+      "natural": "389x219",
+      "mostrada": "390x844"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/experience-01-960.webp",
+      "natural": "327x200",
+      "mostrada": "301x304"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/namu-logo.webp",
+      "natural": "500x584",
+      "mostrada": "226x264"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/namu-logo.webp",
+      "natural": "500x584",
+      "mostrada": "226x264"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/experience-02-960.webp",
+      "natural": "327x332",
+      "mostrada": "301x304"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/luxury-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/tree-suite-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/bungalow-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/master-superior-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/master-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     },
+     {
+      "src": "https://namuhotelpuertoviejo.com/media/responsive/casa-01-960.webp",
+      "natural": "389x219",
+      "mostrada": "369x208"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h18-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.namuhotelpuertoviejo.com/",
+   "url_final": "https://namuhotelpuertoviejo.com/",
+   "estado_http": 200,
+   "nombre": "Namu Garden Hotel & Spa",
+   "titulo": "Hotel en Puerto Viejo | Namú Garden Hotel & Spa",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "RESERVAR AHORA",
+     "href": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=9167&lang=ES",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 642
+    },
+    {
+     "texto": "Contactar por WhatsApp",
+     "href": "https://wa.me/50687896070",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 775
+    },
+    {
+     "texto": "ELEGIR HABITACIÓN",
+     "href": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=9167&lang=ES",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 3074
+    },
+    {
+     "texto": "RESERVAR",
+     "href": "https://wa.me/50687896070",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 10420
+    },
+    {
+     "texto": "RESERVÁ TU AVENTURA",
+     "href": "https://wa.me/50687896070",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 11927
+    },
+    {
+     "texto": "Reserva tu estadía",
+     "href": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=9167&lang=ES",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 14655
+    },
+    {
+     "texto": "Tel: +506 8789 6070",
+     "href": "tel:+50687896070",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 15149
+    },
+    {
+     "texto": "Reservas: +506 8978 1035",
+     "href": "tel:+50689781035",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 15149
+    },
+    {
+     "texto": "reservations@namuhotelpuertoviejo.com",
+     "href": "mailto:reservations@namuhotelpuertoviejo.com",
+     "destino": "correo",
+     "primera_pantalla": false,
+     "y_px": 15179
+    },
+    {
+     "texto": "Ubicación y contacto",
+     "href": "https://namuhotelpuertoviejo.com/contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 15225
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "RESERVAR AHORA",
+     "Contactar por WhatsApp"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50687896070",
+      "numero": "50687896070",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "RESERVAR"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/numrestaurante/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Namu+Garden+Hotel+%26+Spa&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=namuhotelpuertoviejo.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h19": {
+  "nombre": "Saranda Hotel Boutique",
+  "web": "https://sarandaboutiquehotel.com/index-es.html",
+  "nota": 4.7,
+  "resenas": 150,
+  "instagram": "https://www.instagram.com/sarandaboutiquehotel",
+  "cap": {
+   "ok": true,
+   "url": "https://sarandaboutiquehotel.com/index-es.html",
+   "url_final": "https://sarandaboutiquehotel.com/index-es.html",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 3934,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "pageerror: Cannot read properties of null (reading 'addEventListener')",
+    "Refused to execute script from 'https://sarandaboutiquehotel.com/contactform/contactform.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+   ],
+   "recursos_fallidos": [
+    "https://sarandaboutiquehotel.com/contactform/contactform.js"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 4,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://sarandaboutiquehotel.com/img/SARANDA-BOUTIQUE-HOTEL-600x600.jpg",
+      "natural": "600x600",
+      "mostrada": "300x300"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h19-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://sarandaboutiquehotel.com/index-es.html",
+   "url_final": "https://sarandaboutiquehotel.com/index-es.html",
+   "estado_http": 200,
+   "nombre": "Saranda Hotel Boutique",
+   "titulo": "Saranda Boutique Hotel - Saranda Boutique Hotel",
+   "idioma_html": null,
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "",
+     "href": "https://wa.me/50683479333",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 740
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     ""
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50683479333",
+      "numero": "50683479333",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": ""
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/sarandaboutiquehotel",
+    "instagram": "https://instagram.com/sarandaboutiquehotel?igshid=Yzg5MTU1MDY="
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Saranda+Hotel+Boutique&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=sarandaboutiquehotel.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h20": {
+  "nombre": "La Prometida Hotel",
+  "web": "https://www.laprometidahotel.com/",
+  "nota": 5,
+  "resenas": 176,
+  "instagram": "https://www.instagram.com/laprometidahotel",
+  "cap": {
+   "ok": true,
+   "url": "https://www.laprometidahotel.com/",
+   "url_final": "https://laprometidahotel.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 11707,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "recursos_fallidos": [
+    "https://laprometidahotel.com/wp-content/uploads/2025/07/video.mp4"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 11,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-1.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-2.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-3.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-1.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-2.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-3.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-1.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-2.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-slider-3.webp",
+      "natural": "390x260",
+      "mostrada": "360x240"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/07/home-trust-1024x1024.webp",
+      "natural": "390x390",
+      "mostrada": "390x390"
+     },
+     {
+      "src": "https://laprometidahotel.com/wp-content/uploads/2025/05/logotipo-laprometida.webp",
+      "natural": "390x88",
+      "mostrada": "204x46"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h20-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.laprometidahotel.com/",
+   "url_final": "https://laprometidahotel.com/",
+   "estado_http": 200,
+   "nombre": "La Prometida Hotel",
+   "titulo": "Home | La Prometida Hotel",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-QXK2K7Q36X"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Check-in",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 609
+    },
+    {
+     "texto": "Chat with us on WhatsApp",
+     "href": "https://wa.me/50660941610?text=Hi%21%20I%20would%20like%20some%20information%20about%20La%20Prometida.",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 776
+    },
+    {
+     "texto": "Contact",
+     "href": "https://laprometidahotel.com/contact/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 11364
+    },
+    {
+     "texto": "",
+     "href": "https://wa.me/50660941610",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 11425
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Check-in",
+     "Chat with us on WhatsApp"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50660941610",
+      "numero": "50660941610",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": ""
+     },
+     {
+      "href": "https://wa.me/50660941610?text=Hi%21%20I%20would%20like%20some%20information%20about%20La%20Prometida.",
+      "numero": "50660941610",
+      "con_texto": true,
+      "texto": "Hi! I would like some information about La Prometida.",
+      "texto_boton": "Chat with us on WhatsApp"
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/laprometidahotel/",
+    "instagram": "https://www.instagram.com/laprometidahotel"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=La+Prometida+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=laprometidahotel.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h21": {
+  "nombre": "Black Bamboo",
+  "web": "https://www.blackbamboobb.com/",
+  "nota": 4.7,
+  "resenas": 102,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.blackbamboobb.com/",
+   "url_final": "https://www.blackbamboobb.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 13510,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 18,
+    "pixeladas": [],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/cr/h21-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.blackbamboobb.com/",
+   "url_final": "https://www.blackbamboobb.com/",
+   "estado_http": 200,
+   "nombre": "Black Bamboo",
+   "titulo": "Black Bamboo | Hotel",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Follow on Facebook",
+     "href": "https://www.facebook.com/Black-Bamboo-892726704246164/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 6240
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/Black-Bamboo-892726704246164/",
+    "instagram": "https://www.instagram.com/blackbamboo_bedandbreakfast/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Black+Bamboo&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=blackbamboobb.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h22": {
+  "nombre": "Umami Hotel",
+  "web": "http://www.umamihotel.com/",
+  "nota": 4.6,
+  "resenas": 471,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "http://www.umamihotel.com/",
+   "url_final": "https://www.umamihotel.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 5286,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img.lazy.slidebg",
+     "texto": "img/macawsld.jpg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 4508
+    },
+    {
+     "elemento": "img.lazy.slidebg",
+     "texto": "img/cacaosld.jpg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 4508
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 8,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://www.umamihotel.com/img/menubg_bw.jpg",
+      "natural": "500x500",
+      "mostrada": "300x300"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h22-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.umamihotel.com/",
+   "url_final": "https://www.umamihotel.com/",
+   "estado_http": 200,
+   "nombre": "Umami Hotel",
+   "titulo": "Umami Hotel Garden Spa - Puerto Viejo",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "2217605118434977"
+    ],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "RESERVACIONES",
+     "href": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=5637",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 51
+    },
+    {
+     "texto": "reservations@umamihotel.com",
+     "href": "mailto:reservations@umamihotel.com?Subject=Info%20request",
+     "destino": "correo",
+     "primera_pantalla": true,
+     "y_px": 120
+    },
+    {
+     "texto": "CONTACT US",
+     "href": "https://www.umamihotel.com/#modal1",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 380
+    },
+    {
+     "texto": "",
+     "href": "https://wa.me/50687354617?text=Hello%20UMAMI",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 764
+    },
+    {
+     "texto": "Contacto",
+     "href": "https://www.umamihotel.com/#!",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 5385
+    },
+    {
+     "texto": "Reservas",
+     "href": "https://www.umamihotel.com/#!",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 5406
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "RESERVACIONES",
+     "reservations@umamihotel.com",
+     "CONTACT US",
+     ""
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50687354617?text=Hello%20UMAMI",
+      "numero": "50687354617",
+      "con_texto": true,
+      "texto": "Hello UMAMI",
+      "texto_boton": ""
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/umamihotel"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Umami+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=umamihotel.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h23": {
+  "nombre": "Hotel Escape Caribeño",
+  "web": "http://www.escapecaribeno.com/",
+  "nota": 4.4,
+  "resenas": 326,
+  "instagram": "https://www.instagram.com/hotelescapecaribeno",
+  "cap": {
+   "ok": true,
+   "url": "http://www.escapecaribeno.com/",
+   "url_final": "https://escapecaribeno.com/es/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 7204,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img.absolute.inset-0",
+     "texto": "Lado Mar room interior with exposed brick walls, two beds dressed with towel swa",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 1525
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 20,
+    "pixeladas": [
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=1080/images/photos/room-lado-mar-brick-bungalow.jpg",
+      "natural": "390x259",
+      "mostrada": "390x392"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-parrot-art.jpg",
+      "natural": "78x51",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-towel-swans.jpg",
+      "natural": "78x51",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-lantern-walkway.jpg",
+      "natural": "78x52",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-hammock-lounge.jpg",
+      "natural": "78x52",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-exterior.jpg",
+      "natural": "78x52",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=240/images/photos/room-jardin-garden-path.jpg",
+      "natural": "78x51",
+      "mostrada": "78x78"
+     },
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=1080/images/photos/restaurant-breakfast-table.jpg",
+      "natural": "390x261",
+      "mostrada": "468x458"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://escapecaribeno.com/cdn-cgi/image/format=auto,fit=scale-down,quality=65,width=1080/images/photos/room-jardin-parrot-art.jpg",
+      "natural": "441x292",
+      "mostrada": "348x261"
+     },
+     {
+      "src": "https://escapecaribeno.com/brand/dark-watermark-600.png",
+      "natural": "288x116",
+      "mostrada": "256x96"
+     },
+     {
+      "src": "https://escapecaribeno.com/economy-for-the-common-good.png",
+      "natural": "369x112",
+      "mostrada": "240x73"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h23-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.escapecaribeno.com/",
+   "url_final": "https://escapecaribeno.com/es/",
+   "estado_http": 200,
+   "nombre": "Hotel Escape Caribeño",
+   "titulo": "Escape Caribeño | Hotel y bungalows junto al mar",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-PCS7YQ8FGF"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "VER PRECIOS",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 811
+    },
+    {
+     "texto": "RESERVAR",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 857
+    },
+    {
+     "texto": "ESCRIBIR POR WHATSAPP",
+     "href": "https://wa.me/50685988480?text=Hola.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20su%20hotel.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 6147
+    },
+    {
+     "texto": "ESCRIBIR POR CORREO",
+     "href": "mailto:escapecaribeno@gmail.com?subject=Consulta%20desde%20escapecaribeno.com",
+     "destino": "correo",
+     "primera_pantalla": false,
+     "y_px": 6223
+    },
+    {
+     "texto": "Teléfono: +506 2750-0103",
+     "href": "tel:+50627500103",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 6661
+    },
+    {
+     "texto": "Visítanos en Facebook",
+     "href": "https://www.facebook.com/escape.caribeno.5",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 6803
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "VER PRECIOS"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50685988480?text=Hola.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20su%20hotel.",
+      "numero": "50685988480",
+      "con_texto": true,
+      "texto": "Hola. Me gustaría recibir más información sobre su hotel.",
+      "texto_boton": "ESCRIBIR POR WHATSAPP"
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/escape.caribeno.5",
+    "instagram": "https://www.instagram.com/hotelescapecaribeno/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+Escape+Caribe%C3%B1o&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=escapecaribeno.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h24": {
+  "nombre": "CASA BOHÖ",
+  "web": "http://casabohocostarica.com/",
+  "nota": 4.7,
+  "resenas": 121,
+  "instagram": "https://www.instagram.com/casabohocr",
+  "cap": {
+   "ok": true,
+   "url": "http://casabohocostarica.com/",
+   "url_final": "https://www.casabohocostarica.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 10399,
+   "errores_consola": [
+    "pageerror: Weglot is not defined",
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "pageerror: play() failed because the user didn't interact with the document first. https://goo.gl/xX8pDD"
+   ],
+   "recursos_fallidos": [
+    "https://frog.wix.com/panorama?src=11&evid=114700&sessionId=1b8b5ab0-eb92-4ba5-9c84-fa63a1e37fae&platform=viewer&batchLength=100&batchSize=78490&batchItems=INFO%7Ccom.wixpress.html-client.wix-thunderbo",
+    "https://frog.wix.com/panorama?src=11&evid=114700&sessionId=1b8b5ab0-eb92-4ba5-9c84-fa63a1e37fae&platform=viewer&batchLength=100&batchSize=83762&batchItems=INFO%7Ccom.wixpress.html-client.wix-thunderbo",
+    "https://maps.gstatic.com/maps-api-v3/embed/js/67/3d/intl/es_ALL/init_embed.js",
+    "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=es_ES&callback=onApiLoad",
+    "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m69/AQPEKgJh1iEbjRHSKz5qf3NBW-17LQJN3byOHWKXgFyaAqPl9pR11cvav6zevHxXYyY6XQkf-zh9uL8R0b5WgUIM.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=sconten",
+    "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m69/AQPEKgJh1iEbjRHSKz5qf3NBW-17LQJN3byOHWKXgFyaAqPl9pR11cvav6zevHxXYyY6XQkf-zh9uL8R0b5WgUIM.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=sconten",
+    "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m69/AQPEKgJh1iEbjRHSKz5qf3NBW-17LQJN3byOHWKXgFyaAqPl9pR11cvav6zevHxXYyY6XQkf-zh9uL8R0b5WgUIM.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=sconten",
+    "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m69/AQPEKgJh1iEbjRHSKz5qf3NBW-17LQJN3byOHWKXgFyaAqPl9pR11cvav6zevHxXYyY6XQkf-zh9uL8R0b5WgUIM.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=sconten"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "The Caribbean, in a spectrum the eye can’t see. 👁️\nCaptured in IR somewhere bet",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "https://scontent-sea5-1.cdninstagram.com/o1/v/t16/f2/m69/AQPEKgJh1iEbjRHSKz5qf3N",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "The Caribbean always hits different 🌴",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "The gym with the best vibe and view! 💥",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "The gym with the best vibe and view! 💥",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "Quien se apunta a ir de tour con Fofo?\nKayak en Punta Uva es perfecto para disfr",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Quien se apunta a ir de tour con Fofo?\nKayak en Punta Uva es perfecto para disfr",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "Aquí se trata de historias, lugares… y personas. La comida nos une. La comida no",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Aquí se trata de historias, lugares… y personas. La comida nos une. La comida no",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "Aquí todxs disfrutan del verano Caribeño! 🌴 🧍‍♀️🧍 🐕 \nVolumen up ! \nVideo por",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Aquí todxs disfrutan del verano Caribeño! 🌴 🧍‍♀️🧍 🐕\nVolumen up !\nVideo por n",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "🌴✨ Abundance hits different in Puerto Viejo 🇨🇷💛 #JungleLuxury #PuraVidaLife ",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "#worldoceansday \nThe mission is to protect our playground \n.\n.\nVideo por nuestro",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "#worldoceansday\nThe mission is to protect our playground\n.\n.\nVideo por nuestro a",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Salsa keeps it spicy — we keep it safe, calm, and cozy~ 5 min walking distance f",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "La misma mesa, tantas historias. Sin pose, sin encuadre sin apariencias… solo el",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Hidden jewel in the jungle\nNestled among palm leaves, this tiny hummingbird guar",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "Welcome to our Guesthouse in the lush greens of Puerto Viejo.  #caribbean #puert",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "Welcome to our Guesthouse in the lush greens of Puerto Viejo. #caribbean #puerto",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "She will give you a warm welcome in Casa Bohö 🌴🐱",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    },
+    {
+     "elemento": "img",
+     "texto": "🌊 Exciting news! @caribbeanguard  has officially launched its website! 🌊 stay ",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 9294
+    },
+    {
+     "elemento": "a._details_czgul_8.details",
+     "texto": "🌊 Exciting news! @caribbeanguard has officially launched its website! 🌊 stay u",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9299
+    },
+    {
+     "elemento": "video._video_rplu9_1",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 9294
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 40,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/642211885_1231309782450042_6027705486465120245_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=MzgzOTgwMDU3NzUzMDg5OTYzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzM",
+      "natural": "640x1136",
+      "mostrada": "246x246"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h24-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://casabohocostarica.com/",
+   "url_final": "https://www.casabohocostarica.com/",
+   "estado_http": 200,
+   "nombre": "CASA BOHÖ",
+   "titulo": "Casa Bohö | Habitaciones en Puerto Viejo, Costa Rica",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Escribir por WhatsApp",
+     "href": "https://wa.me/50661944458",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 776
+    },
+    {
+     "texto": "Reservá directo",
+     "href": "https://beds24.com/booking2.php?propid=365072",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": true,
+     "y_px": 805
+    },
+    {
+     "texto": "CONSULTAR FECHAS ↗",
+     "href": "https://beds24.com/booking2.php?propid=365072",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 2667
+    },
+    {
+     "texto": "WhatsApp",
+     "href": "https://api.whatsapp.com/send?phone=50661944458",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 10304
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Escribir por WhatsApp",
+     "Reservá directo"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://api.whatsapp.com/send?phone=50661944458",
+      "numero": "50661944458",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "WHATSAPP"
+     },
+     {
+      "href": "https://wa.me/50661944458",
+      "numero": "50661944458",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "WHATSAPP ↗"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/casabohocr"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=CASA+BOH%C3%96&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=casabohocostarica.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h25": {
+  "nombre": "Bungalows Calalú",
+  "web": "http://www.bungalowscalalu.com/",
+  "nota": 4.4,
+  "resenas": 150,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "http://www.bungalowscalalu.com/",
+   "url_final": "https://bungalowscalalu.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 4107,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 401 ()"
+   ],
+   "recursos_fallidos": [
+    "https://www.youtube.com/embed/Z8Z1L4UHdUM?wmode=transparent&autoplay=0"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 4,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://bungalowscalalu.com/wp-content/uploads/2018/10/Hotel-Puerto-Viejo-Costa-Rica-Bungalows-Calalu-18050116-Fotografos-Gabriel-Anta-y-Ana-Santos.jpg",
+      "natural": "390x259",
+      "mostrada": "330x220"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h25-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.bungalowscalalu.com/",
+   "url_final": "https://bungalowscalalu.com/",
+   "estado_http": 200,
+   "nombre": "Bungalows Calalú",
+   "titulo": "Hotel con Piscina Bungalows Calalú Cabinas en Puerto Viejo (Limón, CR)",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-9SD8SDKKPX"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+     "UA-1457772-41"
+    ]
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "facebook/Bungalows-Calalu",
+     "href": "https://www.facebook.com/pages/Bungalows-Calalu/323426574410470",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 3553
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/pages/Bungalows-Calalu/323426574410470",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 4062
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/pages/Bungalows-Calalu/323426574410470"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bungalows+Calal%C3%BA&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bungalowscalalu.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h26": {
+  "nombre": "Cabinas Monte Sol",
+  "web": "http://www.montesol.net/",
+  "nota": 4.4,
+  "resenas": 149,
+  "instagram": "https://www.instagram.com/montesol_puertoviejo",
+  "cap": {
+   "ok": true,
+   "url": "http://www.montesol.net/",
+   "url_final": "https://montesol.net/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 4890,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 12,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://montesol.net/wp-content/uploads/2026/10/shared-kitchen-montesol-980x653.jpg",
+      "natural": "479x319",
+      "mostrada": "312x208"
+     },
+     {
+      "src": "https://montesol.net/wp-content/uploads/2022/10/logo-web-2.png",
+      "natural": "215x74",
+      "mostrada": "215x74"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h26-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.montesol.net/",
+   "url_final": "https://montesol.net/",
+   "estado_http": 200,
+   "nombre": "Cabinas Monte Sol",
+   "titulo": "Cabinas Monte Sol – Stay in Puerto Viejo, Costa Rica – Rooms and apartments are situated in a calm and natural environment just 200 meters from the sea at the south end of the village of Puerto Viejo.T",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOK NOW",
+     "href": "https://montesol.net/book-now/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 469
+    },
+    {
+     "texto": "Contact Us",
+     "href": "https://montesol.net/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 5700
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK NOW"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/montesolPuertoViejo",
+    "instagram": "https://www.instagram.com/montesol_puertoviejo/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Cabinas+Monte+Sol&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=montesol.net"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h27": {
+  "nombre": "Villas INARA Puerto Viejo",
+  "web": "https://www.villasinarapuertoviejo.com/es/",
+  "nota": 4.8,
+  "resenas": 42,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.villasinarapuertoviejo.com/es/",
+   "url_final": "https://www.villasinarapuertoviejo.com/es/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 2051,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 1,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://s3-cdn.hotellinksolutions.com/hls/data/10261/website/general/mlg/logo-767x100px.jpg",
+      "natural": "767x100",
+      "mostrada": "390x51"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h27-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.villasinarapuertoviejo.com/es/",
+   "url_final": "https://www.villasinarapuertoviejo.com/es/",
+   "estado_http": 200,
+   "nombre": "Villas INARA Puerto Viejo",
+   "titulo": "Villas Inara Puerto Viejo sitio web - Talamanca hoteles",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-5W35CB0GS8"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "RESERVA AHORA",
+     "href": "https://www.villasinarapuertoviejo.com/es/reservas",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 169
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/people/INARA-Puerto-Viejo/61550025356758/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 995
+    },
+    {
+     "texto": "+506 8516 9690",
+     "href": "tel:+50685169690",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 1844
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "RESERVA AHORA"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/people/INARA-Puerto-Viejo/61550025356758/",
+    "instagram": "https://www.instagram.com/inara_pv/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Villas+INARA+Puerto+Viejo&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=villasinarapuertoviejo.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h28": {
+  "nombre": "Hotel Tropical, Puerto Viejo, Caribe Sur",
+  "web": "https://www.rolfblancke.com/",
+  "nota": 4.4,
+  "resenas": 158,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "https://www.rolfblancke.com/",
+   "url_final": "https://www.rolfblancke.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 5301,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "a.accessNavigationLink",
+     "texto": "Skip to Main Content",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": -51
+    },
+    {
+     "elemento": "a.accessNavigationLink",
+     "texto": "Skip to Footer",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": -51
+    },
+    {
+     "elemento": "a.accessNavigationLink",
+     "texto": "Skip to Navigation",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": -51
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 10,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/973110ee-bed5-46bd-ac1c-1441edff7f8c/768-768/6be71708434740b7595a20bdd34be2bbc090439c",
+      "natural": "390x390",
+      "mostrada": "326x326"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/51099bdf-c040-4f5e-811e-d37d4fdbe522/574-574/f46f3fec9bd999ba9330490e7f8d6cb098b9e049",
+      "natural": "390x390",
+      "mostrada": "230x230"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/6a1fa041-ffe3-45b6-850b-4eccee0d21e3/684-684/98a77490de2fe3604c57182e66fe20b462774ef7",
+      "natural": "389x389",
+      "mostrada": "230x230"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/9389f1f9-ec6f-456b-8b02-7f1d76a428d8/355-355/55cab1af914b5d6d9f80f08eb0deb2b15e132caa",
+      "natural": "390x390",
+      "mostrada": "326x326"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/7c5f315a-2ca7-4025-8305-047e6a86525b/684-684/57cd7c68fdf1335bbbca84ca2c580316f10b620a",
+      "natural": "389x389",
+      "mostrada": "326x326"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/8b3b749c-72fd-4f4b-831b-8a66151c577d/684-684/157a426bf399f32e73610e101edb5e7614e7387e",
+      "natural": "389x389",
+      "mostrada": "326x326"
+     },
+     {
+      "src": "https://www.rolfblancke.com/-_-/res/3158f2a8-ac8b-4f38-808c-fc1419c20075/images/files/3158f2a8-ac8b-4f38-808c-fc1419c20075/946efc72-d369-44a5-befd-9e6a798e7c0f/684-684/1aec960075fbf359489265f1276228419248b5ce",
+      "natural": "389x389",
+      "mostrada": "326x326"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h28-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.rolfblancke.com/",
+   "url_final": "https://www.rolfblancke.com/",
+   "estado_http": 200,
+   "nombre": "Hotel Tropical, Puerto Viejo, Caribe Sur",
+   "titulo": "Rolf Blancke Exkursionen Tours",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Rolf Blancke Tours & Hotel Deutsch - English - Español",
+     "href": "https://www.rolfblancke.com/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 398
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 886
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Rolf Blancke Tours & Hotel Deutsch - English - Español"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/",
+    "instagram": "https://www.instagram.com/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+Tropical%2C+Puerto+Viejo%2C+Caribe+Sur&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=rolfblancke.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h29": {
+  "nombre": "Finca Chica",
+  "web": "https://www.fincachica.com/",
+  "nota": 4.8,
+  "resenas": 161,
+  "instagram": "https://www.instagram.com/villasfincachica",
+  "cap": {
+   "ok": true,
+   "url": "https://www.fincachica.com/",
+   "url_final": "https://www.fincachica.com/?adults=2&kids=0",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 22057,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+   ],
+   "recursos_fallidos": [
+    "https://www.fincachica.com/finca/recorrido-naturaleza-web.mp4"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 19,
+    "pixeladas": [
+     {
+      "src": "https://www.fincachica.com/finca/chica-exterior.webp",
+      "natural": "390x292",
+      "mostrada": "390x338"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/villa-hammock.webp",
+      "natural": "390x268",
+      "mostrada": "342x420"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/rio-cloudbeds-terraza.webp",
+      "natural": "390x238",
+      "mostrada": "340x340"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/chica-cloudbeds-exterior.webp",
+      "natural": "390x292",
+      "mostrada": "340x340"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/lagarto-cloudbeds-exterior.webp",
+      "natural": "390x284",
+      "mostrada": "340x340"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://www.fincachica.com/finca/rio-patio.webp",
+      "natural": "390x371",
+      "mostrada": "206x290"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/pizote-cloudbeds-exterior.webp",
+      "natural": "390x328",
+      "mostrada": "340x340"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/rio-cloudbeds-terraza.webp",
+      "natural": "346x211",
+      "mostrada": "346x211"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/editorial-real/flor-roja-jardin-1280.webp",
+      "natural": "284x378",
+      "mostrada": "284x378"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/editorial-real/mar-caribe-1280.webp",
+      "natural": "346x461",
+      "mostrada": "346x260"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/chica-cloudbeds-terraza.webp",
+      "natural": "284x213",
+      "mostrada": "284x213"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/owner-2026-10/perezoso-propiedad-960.webp",
+      "natural": "346x461",
+      "mostrada": "346x461"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/studio-2026-10/flor-amarilla-estudio-960.webp",
+      "natural": "284x378",
+      "mostrada": "284x378"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/editorial/tucan-jardin-1280.webp",
+      "natural": "346x614",
+      "mostrada": "346x615"
+     },
+     {
+      "src": "https://www.fincachica.com/finca/editorial-real/escena-caribe-sur-1280.webp",
+      "natural": "390x520",
+      "mostrada": "390x360"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h29-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.fincachica.com/",
+   "url_final": "https://www.fincachica.com/?adults=2&kids=0",
+   "estado_http": 200,
+   "nombre": "Finca Chica",
+   "titulo": "Villas privadas en Cocles, Puerto Viejo | Finca Chica",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "WhatsApp",
+     "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad%20y%20planes%20para%20mi%20estad%C3%ADa.",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 788
+    },
+    {
+     "texto": "Ver disponibilidad",
+     "href": "https://www.fincachica.com/?adults=2&kids=0#disponibilidad",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 915
+    },
+    {
+     "texto": "Reserva oficial Disponibilidad y precio en Cloudbeds",
+     "href": "https://hotels.cloudbeds.com/es/reservation/xhJPMz?adults=2&kids=0&currency=usd",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 1223
+    },
+    {
+     "texto": "Consultar precio y disponibilidad →",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 2328
+    },
+    {
+     "texto": "¿Prefieres hablar con alguien? WhatsApp →",
+     "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 2458
+    },
+    {
+     "texto": "Ver precio final ↗",
+     "href": "https://hotels.cloudbeds.com/es/reservation/xhJPMz?adults=2&kids=0&currency=usd",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 5563
+    },
+    {
+     "texto": "WhatsApp →",
+     "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad%20y%20planes%20para%20mi%20estad%C3%ADa.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 5627
+    },
+    {
+     "texto": "Consultar fechas para tu grupo →",
+     "href": "https://www.fincachica.com/?adults=2&kids=0#disponibilidad",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 10902
+    },
+    {
+     "texto": "Preguntar por el recorrido ↗",
+     "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad%20y%20planes%20para%20mi%20estad%C3%ADa.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 13415
+    },
+    {
+     "texto": "Mirá de cerca ↗",
+     "href": "https://www.fincachica.com/finca/hd/rio-cloudbeds-terraza.webp",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 14053
+    },
+    {
+     "texto": "Mirá de cerca ↗",
+     "href": "https://www.fincachica.com/finca/hd/chica-cloudbeds-terraza.webp",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 15408
+    },
+    {
+     "texto": "Abrir reserva oficial de Cloudbeds ↗",
+     "href": "https://hotels.cloudbeds.com/es/reservation/xhJPMz?adults=2&kids=0&currency=usd",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 17249
+    },
+    {
+     "texto": "LEER OPINIONES VERIFICADAS",
+     "href": "https://www.booking.com/reviews/cr/hotel/finca-chica.html",
+     "destino": "booking",
+     "primera_pantalla": false,
+     "y_px": 17742
+    },
+    {
+     "texto": "+506 2750‑1919",
+     "href": "tel:+50627501919",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 18672
+    },
+    {
+     "texto": "+506 8349‑3693",
+     "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad%20y%20planes%20para%20mi%20estad%C3%ADa.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 18708
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "WhatsApp"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad%20y%20planes%20para%20mi%20estad%C3%ADa.",
+      "numero": "50683493693",
+      "con_texto": true,
+      "texto": "Hola Finca Chica, quisiera consultar disponibilidad y planes para mi estadía.",
+      "texto_boton": "WhatsApp"
+     },
+     {
+      "href": "https://wa.me/50683493693?text=Hola%20Finca%20Chica%2C%20quisiera%20consultar%20disponibilidad.",
+      "numero": "50683493693",
+      "con_texto": true,
+      "texto": "Hola Finca Chica, quisiera consultar disponibilidad.",
+      "texto_boton": "¿Prefieres hablar con alguien? WhatsApp →"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/villasfincachica/",
+    "facebook": "https://www.facebook.com/FincaChicaHotel"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Finca+Chica&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=fincachica.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "h30": {
+  "nombre": "Villas Pina",
+  "web": "http://www.villaspina.net/",
+  "nota": 4.9,
+  "resenas": 222,
+  "instagram": null,
+  "cap": {
+   "ok": true,
+   "url": "http://www.villaspina.net/",
+   "url_final": "https://www.villaspina.net/es/index.html",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 15,
+   "alto_pagina_px": 1755,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+   ],
+   "recursos_fallidos": [
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlJbPFduIYtoLzwST68uhz_Y-00bfa19cecc3900646c108e4ac706488.woff2",
+    "https://webbox.imgix.net/images/owfirhesreeuggqw/e7f190f1-b6bd-43f0-958d-158d61dafe2e.jpg?auto=format,compress&fit=crop&crop=entropy&w=991&h=400",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGJkF8H8ye47wsfpWywda8og-578d4394a9a36694716553db11ad034e.woff2",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/fontawesome-webfont-e6cf7c6ec7c2d6f670ae9d762604cb0b.woff2?v=4.6.3",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGMzFoXZ-Kj537nB_-9jJhlA-e80eefb2e693f982ade7d2f9c41c59ea.woff2",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGCP2LEk6lMzYsRqr3dHFImA-7fde7742449b0174b0a6664889897c80.woff2",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/lora/v9/_MYF_5lLoOGnzKiQsUc_vevvDin1pK8aKteLpeZ5c0A-19f860bc2b471a7aaa520879dadb3c5c.woff2",
+    "https://unpkg.com/@siteminder/canvas-analytics-js@0.3.6/dist/analytics.umd.js",
+    "https://webbox-assets.siteminder.com/assets/themes/fonts/google/lora/v9/_MYF_5lLoOGnzKiQsUc_vevvDin1pK8aKteLpeZ5c0A-19f860bc2b471a7aaa520879dadb3c5c.woff2"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 7,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://b.tile.openstreetmap.org/15/8849/15500.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://c.tile.openstreetmap.org/15/8849/15501.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://a.tile.openstreetmap.org/15/8848/15500.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://c.tile.openstreetmap.org/15/8850/15500.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://b.tile.openstreetmap.org/15/8848/15501.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://a.tile.openstreetmap.org/15/8850/15501.png",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/cr/h30-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.villaspina.net/",
+   "url_final": "https://www.villaspina.net/es/index.html",
+   "estado_http": 200,
+   "nombre": "Villas Pina",
+   "titulo": "Página de inicio | Villas Piña - Adults only",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": true,
+    "gtm_ids": [
+     "GTM-WD6VSBF"
+    ],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "",
+     "href": "tel:+50627503176",
+     "destino": "telefono",
+     "primera_pantalla": true,
+     "y_px": 7
+    },
+    {
+     "texto": "RESERVAR AHORA",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 7
+    },
+    {
+     "texto": "+50627503176",
+     "href": "tel:+50627503176",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 1074
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/villaspinacr",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 1494
+    },
+    {
+     "texto": "Canvas",
+     "href": "https://www.siteminder.com/canvas",
+     "destino": "motor_de_reservas",
+     "primera_pantalla": false,
+     "y_px": 1694
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "",
+     "RESERVAR AHORA"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/villaspinacr"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Villas+Pina&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=villaspina.net"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ }
+}
