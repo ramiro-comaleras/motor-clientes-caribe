@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "toursbocasdeltoro.com",
+  "organizacion": "Tours Bocas del Toro",
+  "patron_correo": null,
+  "correos_genericos": [
+    "info@toursbocasdeltoro.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "support",
+      "correo": "info@toursbocasdeltoro.com",
+      "tipo_correo": "generic",
+      "confianza": 81,
+      "verificacion": "accept_all",
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://toursbocasdeltoro.com/tag/isla-carenero-como-llegar",
+        "https://toursbocasdeltoro.com/tag/escudo-de-veraguas",
+        "https://toursbocasdeltoro.com/como-es-la-vida-silvestre-en-bocas-del-toro"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}

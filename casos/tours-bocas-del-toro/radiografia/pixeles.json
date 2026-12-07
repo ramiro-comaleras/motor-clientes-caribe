@@ -1,0 +1,159 @@
+{
+  "ok": true,
+  "url": "https://toursbocasdeltoro.com/",
+  "url_final": "https://toursbocasdeltoro.com/",
+  "estado_http": 200,
+  "nombre": "Tours Bocas del Toro",
+  "titulo": "Tours Bocas del Toro Panamá. Vive, ríe y comparte.",
+  "idioma_html": "es-ES",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-MZFZMYE83P"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+      "GTM-M4CVTW3"
+    ],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "TOURS",
+      "href": "https://toursbocasdeltoro.com/tours/",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 535
+    },
+    {
+      "texto": "Tours #2 Cayo Zapatilla",
+      "href": "https://toursbocasdeltoro.com/tours/tours-2/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1267
+    },
+    {
+      "texto": "Tours #3 Playa Estrella",
+      "href": "https://toursbocasdeltoro.com/tours/tours-3/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1664
+    },
+    {
+      "texto": "Tours Ven a Bocas del Toro",
+      "href": "https://toursbocasdeltoro.com/tours/tours-ven-a-bocas-del-toro/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2062
+    },
+    {
+      "texto": "Tours #28 Cayo Zapatilla – Playa Estrella",
+      "href": "https://toursbocasdeltoro.com/tours/tours-28-cayo-zapatilla-tours-playa-estrella/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2403
+    },
+    {
+      "texto": "Tours #27 Rafting II-III",
+      "href": "https://toursbocasdeltoro.com/tours/tours-27-rafting-ii-iii/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2604
+    },
+    {
+      "texto": "Tours #26 Rafting I-II",
+      "href": "https://toursbocasdeltoro.com/tours/tours-26-rafting-i-i/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2780
+    },
+    {
+      "texto": "Tours #25 Discover Scuba Diving",
+      "href": "https://toursbocasdeltoro.com/tours/tours-25-discover-scuba-diving/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2956
+    },
+    {
+      "texto": "Tours #24 Bocas del Toro desde Sixaola",
+      "href": "https://toursbocasdeltoro.com/tours/tours-24-bocas-del-toro-desde-sixaola/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3132
+    },
+    {
+      "texto": "Tours #23 Bocas del Toro desde David",
+      "href": "https://toursbocasdeltoro.com/tours/tours-23-bocas-del-toro-desde-david/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3282
+    },
+    {
+      "texto": "Tours #22 Cascada Kiki",
+      "href": "https://toursbocasdeltoro.com/tours/tour-22-cascada-kiki-bocas-del-toro/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3432
+    },
+    {
+      "texto": "Tours #21 Cascada Klosay",
+      "href": "https://toursbocasdeltoro.com/tours/descubre-la-magia-de-klosay/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3608
+    },
+    {
+      "texto": "Tours #20 Manati",
+      "href": "https://toursbocasdeltoro.com/tours/tour-20-manati/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3816
+    },
+    {
+      "texto": "Tours #19 Isla de los Monos",
+      "href": "https://toursbocasdeltoro.com/tours/tours-19-isla-de-los-monos/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 3992
+    },
+    {
+      "texto": "Tours #18 Ven a Bocas del Toro",
+      "href": "https://toursbocasdeltoro.com/tours/paquete-completo-aereo-a-bocas-del-toro/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 4142
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "TOURS"
+    ]
+  },
+  "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+      {
+        "href": "https://wa.me/50765540072",
+        "numero": "50765540072",
+        "con_texto": false,
+        "texto": null,
+        "texto_boton": "(507) 6554-0072"
+      }
+    ]
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/tours.islacolon/",
+    "instagram": "https://www.instagram.com/tours.islacolon/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Tours+Bocas+del+Toro&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=toursbocasdeltoro.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

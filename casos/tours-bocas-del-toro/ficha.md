@@ -1,0 +1,14 @@
+FICHA — Tours Bocas del Toro
+Tipo: agencia de viajes y turoperador (tours en bote, paquetes con traslado y hospedaje, "Suites") · Lugar: Bocas del Toro, Isla Colón · País: Panamá
+Web: toursbocasdeltoro.com (WordPress con carrito de tours; "Agencia de Viajes Certificada por ATP 842-AV" en el pie)
+Instagram: @tours.islacolon · seguidores: 25.082 · publicaciones: 603 · último posteo: 24 nov 2026 (6 visibles, todos videos, entre el 8 y el 24 nov) · link en bio: no se pudo verificar (el embed público no trae la bio)
+Confirmación de que el IG es de ellos: sí. La web enlaza @tours.islacolon y muestra su feed.
+Reserva hoy: carrito propio en la web (precio "From $45.00 Per Adult", reservas pagadas por la web no reembolsables) + WhatsApp sin texto (wa.me/50765540072) + anuncios de Meta que llevan a WhatsApp ("Separa tu cupo con $5.00 dólares").
+Quién decide: no aparece con nombre. Las reseñas de Google nombran a "la anfitriona" (reseña de hotel), al capitán Jorge y a los guías Manuel y Carlos. Hunter: solo info@ (sin personas).
+Contacto público: WhatsApp +507 6554-0072 (web y Google) · correo info@toursbocasdeltoro.com (web y Hunter)
+Google: 5,0 · 180 reseñas (7 dic 2026). Temas: desayuno (11), transporte (7), cómodas (6), habitaciones (5), estrellas de mar (3), web (3), manatíes (2), delfines (2).
+Qué vende: 28 tours numerados (Cayo Zapatilla, Playa Estrella, rafting, buceo para principiantes, cascadas Kiki y Klosay, manatíes, Isla de los Monos, bioluminiscencia, catamarán, La Gruta, traslados desde Sixaola y David) + paquetes completos aéreo y terrestre + "Suites". Precios publicados: Cayo Zapatilla desde US$45 por adulto (mínimo 2, incluye traslado, chaleco, cooler y agua; no incluye comida ni entrada al parque) y Playa Estrella desde US$35 por adulto (web, 7 dic). Anuncio de Meta: paquete completo a Bocas desde B/199.
+Por qué la frena: (medido el 7 dic) en el móvil la web tiene 8 px de scroll horizontal, mide 17.077 px de alto, muestra 24 imágenes chicas y 1 pixelada (foto de 1024 px estirada a pantalla completa); lo primero que aparece es un cartel de notificaciones en inglés que tapa el logo, y arriba solo hay "SUITES" y "TOURS". Paga anuncios de Meta activos (desde el 14 y 15 nov) y la web no tiene píxel de Meta. El WhatsApp no trae texto precargado.
+Oportunidad para Rama Lab: web con reserva directa ordenada por tour (más vendido arriba, precio y WhatsApp con texto) · video con dron para los anuncios y el hero (hoy el hero es un video de surf que no muestra sus tours).
+Descartadas: ninguna en esta corrida (sale segunda en cola/top10.md).
+Fuentes: toursbocasdeltoro.com (7 dic 2026 06:35 UTC; tras varias páginas Cloudflare pidió verificación y no seguí), instagram.com/tours.islacolon/embed/, Google Maps place_id ChIJCz0AzDwdpo8RVEs1c5d1OXo (vista pública), Biblioteca de anuncios de Meta, Hunter (1 consulta), busquedas/2026-12-07-tours-bocas/.

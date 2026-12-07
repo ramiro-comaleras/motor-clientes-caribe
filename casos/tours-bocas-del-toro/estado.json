@@ -1,0 +1,42 @@
+{
+  "slug": "tours-bocas-del-toro",
+  "creado": "2026-12-07T06:37:47+00:00",
+  "actualizado": "2026-12-07T06:38:07+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "historial": [
+    {
+      "fecha": "2026-12-07T06:37:47+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T06:37:47+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T06:37:47+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T06:37:47+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-07T06:38:07+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    }
+  ]
+}
