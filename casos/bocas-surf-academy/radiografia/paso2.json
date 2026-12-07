@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "url": "https://www.bocassurfacademy.com/book-now",
+  "url_final": "https://www.bocassurfacademy.com/book-now",
+  "estado_http": 200,
+  "dispositivo": "movil",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scroll_horizontal_px": 0,
+  "alto_pagina_px": 2005,
+  "errores_consola": [
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+  ],
+  "recursos_fallidos": [
+    "https://bam.nr-data.net/1/4474f5c124?a=77339425&sa=1&v=1184.ab39b52&t=Unnamed%20Transaction&rst=2007&ck=1&ref=https://www.powr.io/wix-manager&be=959&fe=1683&dc=1069&af=err,xhr,stn,ins&perf=%7B%22timin"
+  ],
+  "invisibles_tras_scroll": [],
+  "imagenes": {
+    "total_medidas": 2,
+    "pixeladas": [],
+    "pequenas": [
+      {
+        "src": "https://static.wixstatic.com/media/4955be_bb85ad6443f44cfe9f82e54096846079~mv2.png/v1/fill/w_426,h_426,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_bb85ad6443f44cfe9f82e54096846079~mv2.png",
+        "natural": "213x213",
+        "mostrada": "213x213"
+      },
+      {
+        "src": "https://static.wixstatic.com/media/4955be_c1673655a9594115b55270c2bb95aba6~mv2.jpeg/v1/fill/w_374,h_942,al_c,q_80,enc_avif,quality_auto/4955be_c1673655a9594115b55270c2bb95aba6~mv2.jpeg",
+        "natural": "374x942",
+        "mostrada": "320x807"
+      }
+    ]
+  },
+  "archivos": [
+    "casos/bocas-surf-academy/radiografia/paso2-book-now-movil.png"
+  ],
+  "recorrido": [],
+  "recorrido_truncado": false
+}

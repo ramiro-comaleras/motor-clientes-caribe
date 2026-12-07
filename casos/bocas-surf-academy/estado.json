@@ -1,0 +1,81 @@
+{
+  "slug": "bocas-surf-academy",
+  "creado": "2026-12-07T09:38:40+00:00",
+  "actualizado": "2026-12-07T09:49:55+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (jue 17 dic)",
+  "historial": [
+    {
+      "fecha": "2026-12-07T09:38:40+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T09:38:40+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T09:41:17+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T09:41:17+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-07T09:42:08+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T09:42:08+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T09:48:16+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: título del cierre roto, encuadre de camps, precios alineados, galería móvil",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T09:48:17+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T09:49:12+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T09:49:12+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T09:49:55+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (jue 17 dic)",
+      "rondas": 1
+    }
+  ]
+}

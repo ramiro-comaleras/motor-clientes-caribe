@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "url": "https://www.bocassurfacademy.com/",
+  "url_final": "https://www.bocassurfacademy.com/",
+  "estado_http": 200,
+  "nombre": "Bocas Surf Academy",
+  "titulo": "Inicio | Bocas Surf Academy",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "BOOK WITH US NOW",
+      "href": "https://www.bocassurfacademy.com/book-now",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 501
+    },
+    {
+      "texto": "+507 6922 3607",
+      "href": "tel:+507 6922 3607",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 4632
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "BOOK WITH US NOW"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/bocassurfacademy_/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Surf+Academy&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocassurfacademy.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
