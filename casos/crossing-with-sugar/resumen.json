@@ -1,0 +1,280 @@
+{
+  "marca": "Crossing With Sugar",
+  "tipo": "Turoperador: tours en bote por las islas (bioluminiscencia, Bastimentos y Cayo Zapatilla, snorkel, perezosos)",
+  "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "crossingwithsugar",
+  "demo": "https://crossing-with-sugar-ramalab.vercel.app",
+  "en_una_frase": "Tiene 4,9 con 175 reseñas en Google y 32 hablan de su bioluminiscencia, pero no tiene web: quien lo encuentra ve un teléfono y nada más. Le armamos la página con sus tours, su cara y la reserva por WhatsApp a un toque.",
+  "ofrecer_primero": "La página con reserva directa por WhatsApp (ya está la demo). De segundo, el agente de WhatsApp que contesta tours, horarios y fechas. Después, video con dron de sus salidas.",
+  "portada": {
+    "antes": "antes-escritorio.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "175 reseñas de 4,9 y ni una página para reservar",
+    "por_que": [
+      "No tiene web: en Google Maps dice «Añadir sitio web» y solo hay un teléfono.",
+      "Todo pasa por WhatsApp manual y el número aparece en 1 de los 6 posteos visibles del IG.",
+      "Otros operadores de Bocas venden la misma bioluminiscencia con reserva online (Pangea Bocas y Hello Travel Panama en Rezdy, Tao Travel en Expedia)."
+    ],
+    "datos": [
+      [
+        "Instagram",
+        "4.528 seguidores · 1.429 publicaciones · último posteo 24 nov 2026"
+      ],
+      [
+        "Es de ellos",
+        "Sí: el posteo del 30 sep trae el mismo WhatsApp que Google Maps"
+      ],
+      [
+        "Web",
+        "No tiene"
+      ],
+      [
+        "Google",
+        "4,9 · 175 reseñas (7 dic 2026)"
+      ],
+      [
+        "Reserva hoy",
+        "WhatsApp / mensaje de Instagram"
+      ],
+      [
+        "Contacto",
+        "WhatsApp +507 6955-9347 · correo no aparece"
+      ],
+      [
+        "Quién decide",
+        "Sugar, guía y cara de la marca (nombre completo no aparece)"
+      ]
+    ],
+    "descartadas": [],
+    "capturas": [
+      [
+        "antes-escritorio.png",
+        "Google Maps hoy: «Añadir sitio web»"
+      ],
+      [
+        "antes-movil.png",
+        "Su Instagram: 4.528 seguidores"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "Todo depende de que le escriban de cero",
+    "fugas": [
+      [
+        "No hay dónde reservar ni ver los tours",
+        "175 reseñas de 4,9 y quien lo encuentra no ve tours, qué incluyen ni precios. Los competidores venden la misma bioluminiscencia online."
+      ],
+      [
+        "El WhatsApp no está a mano",
+        "Sin botón ni link con texto en Google; en el IG el número está en 1 de 6 posteos. Cada consulta arranca de cero."
+      ],
+      [
+        "Las reseñas no se ven fuera de Google (a verificar)",
+        "32 hablan de la bioluminiscencia y repiten «Sugar» como guía, pero no está en ningún lado que se pueda compartir."
+      ]
+    ],
+    "datos": [
+      [
+        "OTAs",
+        "No aparece en TripAdvisor, Viator, GetYourGuide ni Expedia"
+      ],
+      [
+        "Medición",
+        "Sin web: sin píxel ni GA4"
+      ],
+      [
+        "Anuncios de Meta",
+        "0 (7 dic 2026 05:38 UTC)"
+      ],
+      [
+        "Temas de sus reseñas",
+        "bioluminiscencia 32 · isla 27 · snorkel 21 · perezosos 13"
+      ],
+      [
+        "Prioridad",
+        "A: pierde reservas hoy"
+      ]
+    ],
+    "frase": "Tenés 175 reseñas de 4,9 y 32 hablan de tu bioluminiscencia, pero si alguien te busca en Google no encuentra ni una página para reservar con vos. Te armé una.",
+    "capturas": [
+      [
+        "radiografia/google-resenas.png",
+        "Google: 4,9 con 175 reseñas, bioluminiscencia en 32"
+      ],
+      [
+        "radiografia/biblioteca-anuncios.png",
+        "Biblioteca de anuncios de Meta: 0"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "Sus tours, su cara y la reserva a un toque",
+    "como_tapa_las_fugas": [
+      "Formulario con tour, fecha y personas que abre WhatsApp con el mensaje armado: es la reserva directa y la muestra del agente.",
+      "Todos los botones abren WhatsApp con texto precargado; barra fija WhatsApp · Reservar en el celu.",
+      "La bioluminiscencia como protagonista, con sus reseñas de Google y los números 4,9 · 175 · 32. Bilingüe ES/EN."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero: bote cruzando la bahía, con tu toma"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "Sugar, su guía"
+      ],
+      [
+        "despues-movil-recorrido-03.png",
+        "Bioluminiscencia"
+      ],
+      [
+        "despues-movil-recorrido-04.png",
+        "Sus fotos: perezoso, agua, fruta"
+      ],
+      [
+        "despues-movil-recorrido-06.png",
+        "Reserva directa por WhatsApp"
+      ],
+      [
+        "despues-movil-recorrido-07.png",
+        "4,9 · 175 · 32 y sus reseñas"
+      ],
+      [
+        "despues-movil-recorrido-09.png",
+        "Cierre con tu toma de la playa"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "El director de arte cambió dos fotos de 720 px por otras de 1080, suavizó la entrada y la salida de la bioluminiscencia, oscureció apenas arriba del hero para que se lea el nombre y centró los bloques en 2560."
+      ],
+      [
+        "Versión 2",
+        "APROBADA."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+  },
+  "contacto": {
+    "idioma": "Los mensajes van en español, de tú (Panamá). Su IG y sus reseñas están en español.",
+    "antes": "Antes del tiempo 4 buscá «Crossing With Sugar» en Google Maps desde el celu y fijate que siga diciendo «Añadir sitio web».",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Vie 11 a dom 13 de diciembre",
+        "pasos": [
+          "Vie 11: seguí @crossingwithsugar y me gusta al carrusel «One day in Bocas» (14 oct): https://www.instagram.com/p/DefKsJrjzUc/",
+          "Sáb 12: me gusta al video «Relax en Bocas» (15 oct): https://www.instagram.com/p/DehWIOkDjoc/ Mirá sus historias.",
+          "Dom 13: me gusta a la foto de Sugar en el bote (18 nov): https://www.instagram.com/p/Df5SS8LP6TS/ Mirá sus historias."
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Dom 13 a mié 16",
+        "pasos": [
+          "Una sola respuesta, según lo que suba."
+        ],
+        "mensajes": [
+          [
+            "Si sube la bioluminiscencia o una salida de noche",
+            "¡Qué brillo! ¿Esta semana se ve bien o depende de la luna?"
+          ],
+          [
+            "Si sube un perezoso o fauna",
+            "¿Dónde lo encontraron? Yo vivo acá y casi nunca los veo tan cerca."
+          ],
+          [
+            "Si sube un atardecer o la luna",
+            "Esa luz sobre la bahía no se cansa uno de verla. ¿Desde qué lado de la isla fue?"
+          ],
+          [
+            "Si sube un tour con gente en el bote",
+            "Se ve buenísimo. ¿Ese fue el de Zapatilla?"
+          ],
+          [
+            "Sin historias: comentario en el carrusel del 14 oct",
+            "Ese perezoso y la fruta en la hoja de palma, Bocas puro."
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contesta",
+        "pasos": [
+          "2 o 3 mensajes, sin vender. No digas «IA» ni «agente».",
+          "Cuando la charla fluye, pasá al ofrecimiento en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Quién sos",
+            "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona. Tus salidas se verían increíbles desde arriba."
+          ],
+          [
+            "Las reservas",
+            "Leí tus reseñas en Google y todos hablan de la bioluminiscencia. ¿Cómo hacen las reservas, todo por WhatsApp?"
+          ],
+          [
+            "Pedir foto de la bioluminiscencia",
+            "¿Tienes fotos o video de la bioluminiscencia? Es lo más difícil de mostrar."
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el vie 18 si nunca contestó)",
+        "pasos": [
+          "Mirá Google Maps antes de mandarlo."
+        ],
+        "mensajes": [
+          [
+            "DM",
+            "Te cuento algo que vi: tienes 175 reseñas de 4,9 en Google y 32 hablan de tu bioluminiscencia, pero quien te busca no encuentra una página para ver los tours ni reservar contigo. Te armé cómo podría verse: https://crossing-with-sugar-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+          ],
+          [
+            "Seguimiento a los 4 días sin respuesta",
+            "Te lo dejo de nuevo por si se perdió: https://crossing-with-sugar-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Sí, hablemos»",
+        "¡Buenísimo! ¿Te va mañana o el jueves, a la hora que no estés en el agua? 15 minutos, por llamada o paso por donde estés."
+      ],
+      [
+        "«¿Cuánto cuesta?»",
+        "Depende de lo que necesites (la página con las reservas, que el WhatsApp conteste solo, o video también). En 15 minutos lo vemos y te mando una propuesta con números."
+      ],
+      [
+        "«Ya tengo a alguien» / «Me manejo bien así»",
+        "¡Qué bueno! Quédate con la propuesta como idea. Y si algún día quieres video con dron de tus salidas, estoy acá."
+      ],
+      [
+        "«¿Quién eres?»",
+        "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y tours de la zona."
+      ]
+    ],
+    "si_no_contestan": "Si para el miércoles 16 no contestó, mandá igual el DM el viernes 18 y el seguimiento el martes 22. Si tampoco, no insistas más por Instagram: queda a tu criterio pasar por Bocas Town o escribir al +507 6955-9347 desde tu teléfono."
+  },
+  "pendientes": [
+    "Foto o video de la bioluminiscencia: la demo no tiene (la sección se resolvió con diseño). Pedísela o ofrecé filmarla.",
+    "Mirá desde tu celu el link de la bio y las destacadas de @crossingwithsugar (no se pudieron ver)."
+  ],
+  "no_decir": [
+    "El nombre completo de Sugar",
+    "Si el capitán Atencio sigue con él",
+    "Precios o nombres comerciales de los tours",
+    "No comentes sus posteos personales o espirituales (18 y 24 nov)",
+    "«IA» o «agente» en el primer contacto"
+  ],
+  "preguntas_llamada": [
+    "¿Cuántos mensajes de WhatsApp te llegan por día en temporada, y cuántos terminan en tour?",
+    "¿Qué tours haces hoy y a qué precio por persona?",
+    "¿Te pasa que la gente reserva con otro porque el otro tiene link para reservar?"
+  ]
+}

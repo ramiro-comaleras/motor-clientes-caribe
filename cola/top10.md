@@ -14,7 +14,7 @@ Rama pidió sumar las de tours y sacar las que no valen la pena. Quedan **8**, t
 
 | # | Marca | Tipo | Instagram (7 dic) | Por qué está acá | Tiempo 1 | Estado |
 |---|---|---|---|---|---|---|
-| 1 | Crossing With Sugar | tours en bote | @crossingwithsugar* · 4.528 seg. · último 24 nov 2026 | 4,9 con 175 reseñas y **sin web**: todo pasa por IG y teléfono. Web con reserva directa + agente de WhatsApp. | vie 11 dic | en curso (crossing-with-sugar) |
+| 1 | Crossing With Sugar | tours en bote | @crossingwithsugar* · 4.528 seg. · último 24 nov 2026 | 4,9 con 175 reseñas y **sin web**: todo pasa por IG y teléfono. Web con reserva directa + agente de WhatsApp. | vie 11 dic | listo (crossing-with-sugar) · Tiempo 1 vie 11 dic |
 | 2 | Tours Bocas del Toro | tours | @tours.islacolon · 25.082 seg. · último 24 nov 2026 | 5,0 con 180 reseñas y el IG más grande de todo. Web rota en el móvil (scroll horizontal), larguísima (17.077 px), 24 imágenes chicas y 1 pixelada; arriba solo un botón "TOURS". | lun 14 dic | pendiente |
 | 3 | Coral Bay Bungalows (Isla Solarte) | hotel boutique sobre el agua | @coralbaybungalows · 232 seg. · último 3 dic 2026 | 5,0 con 85 reseñas y $599 la noche. En el móvil el botón "Direct Booking" queda invisible; sin WhatsApp ni medición. Ticket alto e ideal para dron. | mar 15 dic | pendiente |
 | 4 | Bocas Water Excursions | tours en bote | @bocas_water_excursions* · 6.545 seg. · último 12 oct 2026 | 4,8 con 126 reseñas y **sin web**; el IG más grande entre las que no tienen web. | mié 16 dic | pendiente |
@@ -43,3 +43,4 @@ Rama pidió sumar las de tours y sacar las que no valen la pena. Quedan **8**, t
 - 2026-12-07 04:48 UTC · cola armada y tarea programada creada (hilo "Armar top 10 y correr casos de noche").
 - 2026-12-07 05:35 UTC · cola rehecha a pedido de Rama: 8 marcas (tours + Coral Bay), sin reservas.
 - 2026-12-07 05:34 UTC · tarea reemplazada para arrancar ya (pedido de Rama): trig_01NNQfPdsRkmKzornDikisJn.
+- 2026-12-07 05:49 UTC · Crossing With Sugar listo: IG confirmado (mismo WhatsApp que Google), demo https://crossing-with-sugar-ramalab.vercel.app, página https://claude.ai/artifact/SJ6eduZ7HkM1VEhfuvGp88, Tiempo 1 vie 11 dic.

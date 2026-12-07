@@ -1,11 +1,11 @@
 {
   "slug": "crossing-with-sugar",
   "creado": "2026-12-07T05:35:53+00:00",
-  "actualizado": "2026-12-07T05:45:15+00:00",
-  "siguiente": "comunicador",
+  "actualizado": "2026-12-07T05:46:14+00:00",
+  "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "APROBADA; URL en url.txt",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (vie 11 dic)",
   "historial": [
     {
       "fecha": "2026-12-07T05:35:53+00:00",
@@ -57,6 +57,19 @@
       "de": "arquitecto",
       "a": "comunicador",
       "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T05:45:30+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T05:46:14+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (vie 11 dic)",
       "rondas": 1
     }
   ]
