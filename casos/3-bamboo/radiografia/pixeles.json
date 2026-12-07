@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "url": "https://www.3bamboo.com/es/",
+  "url_final": "https://www.3bamboo.com/es/",
+  "estado_http": 200,
+  "nombre": "3 Bamboo Ecolodge",
+  "titulo": "3 Bamboo Ecolodge | hotel Cahuita | Costa Rica",
+  "idioma_html": "es-ES",
+  "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+      "437338641248555"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+      "G-C7BBF7Z058"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+      "UA-38947643-1"
+    ]
+  },
+  "links_con_utm": [
+    "https://wpml.org/faq/how-to-remove-the-this-site-is-registered-on-wpml-org-as-a-development-site-notice/?utm_source=plugin&utm_medium=gui&utm_campaign=wpml-core&utm_term=footer-notice"
+  ],
+  "botones_principales": [
+    {
+      "texto": "Reserva directamente con nosotros",
+      "href": "https://wubook.net/neb/bk?f=today&n=1&ep=7de0e14b",
+      "destino": "externo:wubook.net",
+      "primera_pantalla": true,
+      "y_px": 646
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Reserva directamente con nosotros"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=3+Bamboo+Ecolodge&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=3bamboo.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
