@@ -1,11 +1,11 @@
 {
   "slug": "3-bamboo",
   "creado": "2026-12-07T21:01:48+00:00",
-  "actualizado": "2026-12-07T21:09:47+00:00",
-  "siguiente": "comunicador",
+  "actualizado": "2026-12-07T21:10:42+00:00",
+  "siguiente": "humano",
   "en_curso": null,
   "rondas": 1,
-  "nota": "APROBADA; URL en url.txt",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (lun 28 dic)",
   "historial": [
     {
       "fecha": "2026-12-07T21:01:48+00:00",
@@ -57,6 +57,19 @@
       "de": "arquitecto",
       "a": "comunicador",
       "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T21:10:25+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T21:10:42+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (lun 28 dic)",
       "rondas": 1
     }
   ]
