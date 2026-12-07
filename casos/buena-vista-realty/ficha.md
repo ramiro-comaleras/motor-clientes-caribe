@@ -1,0 +1,14 @@
+FICHA — Buena Vista Realty
+Tipo: inmobiliaria (venta de casas, terrenos, hoteles y negocios en marcha) · Lugar: 1st Street, Bocas Town, Isla Colón, Bocas del Toro · País: Panamá
+Web: bestbocasrealestate.com ("Trusted In Bocas Del Toro Since 1998"). Abre bien en el móvil (scroll horizontal 0), pero es larguísima: 10.844 px de alto. Tiene 30 imágenes chicas para el lugar que ocupan.
+Instagram: @bvrealtypanama (enlazado desde la web) · seguidores, último posteo y link en bio: no se pudo verificar (este hilo no tenía navegador). Lo tiene que chequear el radiologo; si no está activo, el caso se cae por la regla del CLAUDE.md.
+Camino al contacto hoy: la primera pantalla del móvil no tiene ningún botón de acción (pixeles.py no encontró ninguno); se ven el logo, el hero y un buscador de propiedades. No hay WhatsApp en ningún lado. El contacto es una página /contact/ y teléfonos sueltos: "Ryan: +1-954-547-1817" (número de EE. UU.) y "JB: +507-6583-0037".
+Quién decide: no aparece con cargo. En la web figuran como contactos "Ryan" y "JB", sin apellido ni cargo. Hunter no tiene personas para el dominio.
+Contacto público: Ryan +1-954-547-1817 · JB +507-6583-0037 · bvrealtypanama@gmail.com (todo de la web) · Google Maps: (954) 547-1817
+Google: 4,8 · 31 reseñas
+Qué vende: propiedades publicadas con precio en su web (vistas el 7 dic 2026). Ejemplos: "Casa Sonadores - Isla Carenero" a $1.400.000, "Luxury Boutique Hotel For Sale" a $2.950.000, "El Pelícano Hotel For Sale" a $490.000, "Luxury Estate In Big Creek" a $975.000. Varias son frente al agua o sobre el agua.
+Por qué la frena: vende propiedades de 500.000 a 3 millones de dólares, pero en el móvil no hay un botón para escribir ni WhatsApp. El comprador extranjero tiene que encontrar un teléfono de EE. UU. abajo de todo. Mide con GA4, pero no tiene píxel de Meta, así que no puede hacer retargeting de los que miran propiedades.
+Oportunidad para Rama Lab: dron (propiedades frente y sobre el agua, terrenos e islas: el video aéreo vende la propiedad) · agente de WhatsApp para atender a los compradores y calificarlos · web más corta con un botón de contacto
+Descartadas: United Country Bocas del Toro (4,9 · 87): es franquicia (red United Country) · RE/MAX Bocas del Toro: es franquicia · Bluff Beach and Forest (4,7 · 43): ya tiene WhatsApp y botones de contacto en la primera pantalla y mide con GTM y GA4 (es la mejor alternativa para dron: vende lotes frente al mar) · Villa Paraiso (4,8 · 48): es alquiler vacacional, no inmobiliaria; tiene el "Book Now" sin link · Island Realty (4,7 · 14) y Paradise Found (4,7 · 10): tienen menos de 20 reseñas · Santuarios del Mar (4,8 · 79): solo tiene Facebook, sin web.
+
+Fuentes: cazar.py ("real estate", Bocas del Toro; 1 crédito, 7 dic 2026), pixeles.py y captura.py (7 dic 2026), texto de la web leído con Playwright, decisor.py (Hunter, 1 consulta: sin personas).

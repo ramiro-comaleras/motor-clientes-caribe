@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "url": "http://www.bestbocasrealestate.com/",
+  "url_final": "https://www.bestbocasrealestate.com/",
+  "estado_http": 200,
+  "nombre": "Buena Vista Realty",
+  "titulo": "Real Estate in Bocas Del Toro, PA | Buena Vista Realty",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-WJ3HF00N2M"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Record Setting Tourism Season For Bocas",
+      "href": "https://www.bestbocasrealestate.com/record-setting-tourism-season-for-bocas/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 7484
+    },
+    {
+      "texto": "Ryan: +1-954-547-1817",
+      "href": "tel:+1-954-547-1817",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 10296
+    },
+    {
+      "texto": "Contact",
+      "href": "https://www.bestbocasrealestate.com/contact/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10637
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://www.facebook.com/buenavistarealty/",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 10785
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/buenavistarealty/",
+    "instagram": "https://www.instagram.com/bvrealtypanama/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Buena+Vista+Realty&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bestbocasrealestate.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
