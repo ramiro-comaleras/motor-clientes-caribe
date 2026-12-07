@@ -1,0 +1,2837 @@
+{
+ "boat0": {
+  "nombre": "Panama Sailing Excursions Catamaran Alquiler de barcos",
+  "web": "http://panamasailing.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://panamasailing.com/",
+   "url_final": "http://panamasailing.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 8732,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "http://www.panamasailing.com/"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 2,
+    "pixeladas": [],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/tr/boat0-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://panamasailing.com/",
+   "url_final": "http://panamasailing.com/",
+   "estado_http": 200,
+   "nombre": "Panama Sailing Excursions Catamaran Alquiler de barcos",
+   "titulo": "Private Catamaran Charters in Panama | Panama Sailing",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Plan Your Experience",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20sailing%20experience.",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 478
+    },
+    {
+     "texto": "Check Day Charter Availability",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20a%20private%20day%20charter.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 2576
+    },
+    {
+     "texto": "Ask About Overnight Trips",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20an%20overnight%20sailing%20experience.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 3048
+    },
+    {
+     "texto": "Plan a Celebration",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20celebration%20on%20board.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 3520
+    },
+    {
+     "texto": "Ask About Destinations",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20help%20choosing%20a%20destination%20for%20a%20private%20sailing%20experience.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 4061
+    },
+    {
+     "texto": "Ask About Be Hang Loose",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20chartering%20BE%20HANG%20LOOSE.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 5638
+    },
+    {
+     "texto": "Ask About Joy",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20chartering%20JOY.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 6257
+    },
+    {
+     "texto": "Contact Us on WhatsApp",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20sailing%20experience.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 7703
+    },
+    {
+     "texto": "Contact",
+     "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20sailing%20experience.",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 8339
+    },
+    {
+     "texto": "+507 6668-6849",
+     "href": "tel:+50766686849",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 8470
+    },
+    {
+     "texto": "WhatsApp",
+     "href": "https://wa.me/50766686849",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 8504
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Plan Your Experience"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20sailing%20experience.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like to plan a private sailing experience.",
+      "texto_boton": "Book Your Experience"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20a%20private%20day%20charter.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like information about a private day charter.",
+      "texto_boton": "Check Day Charter Availability"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20an%20overnight%20sailing%20experience.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like information about an overnight sailing experience.",
+      "texto_boton": "Ask About Overnight Trips"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20to%20plan%20a%20private%20celebration%20on%20board.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like to plan a private celebration on board.",
+      "texto_boton": "Plan a Celebration"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20help%20choosing%20a%20destination%20for%20a%20private%20sailing%20experience.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like help choosing a destination for a private sailing experience.",
+      "texto_boton": "Ask About Destinations"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20chartering%20BE%20HANG%20LOOSE.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like information about chartering BE HANG LOOSE.",
+      "texto_boton": "Ask About Be Hang Loose"
+     },
+     {
+      "href": "https://wa.me/50766686849?text=Hello%20Panama%20Sailing.%20I%20would%20like%20information%20about%20chartering%20JOY.",
+      "numero": "50766686849",
+      "con_texto": true,
+      "texto": "Hello Panama Sailing. I would like information about chartering JOY.",
+      "texto_boton": "Ask About Joy"
+     },
+     {
+      "href": "https://wa.me/50766686849",
+      "numero": "50766686849",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "WhatsApp"
+     }
+    ]
+   },
+   "redes": {},
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Panama+Sailing+Excursions+Catamaran+Alquiler+de+barcos&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=panamasailing.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat1": {
+  "nombre": "Jager Knights Catamaran Tours",
+  "web": "http://bocasdeltorocatamaran.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://bocasdeltorocatamaran.com/",
+   "url_final": "https://www.bocasdeltorocatamaran.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 8152,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 401 ()",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%d font-size:0;color:transparent NaN",
+    "%c%o font-size:0;color:transparent {}",
+    "%c%o font-size:0;color:transparent {}",
+    "Failed to load resource: the server responded with a status of 401 ()"
+   ],
+   "recursos_fallidos": [
+    "https://static.wixstatic.com/media/8afcb0_cf61c7861b904caabead07cfd1211b20~mv2_d_3992_2992_s_4_2.jpg/v1/fill/w_150,h_112,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8afcb0_cf61c7861b904c",
+    "https://static.wixstatic.com/media/8afcb0_7120e88bb022425ca9296851804f75bb~mv2.jpg/v1/fill/w_80,h_55,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/8afcb0_7120e88bb022425ca9296851804f75bb~m",
+    "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a66117b09c320599/Cu1SFs1CnSVpq4BsGltdbZAwjVqVzUWagK-zoKrtB12BvTDnPsSYvHLCRvfPPQw24bjIDetUWL1VcXaJGslbTAJNvJ3-mWZmYOp_8eCYIEf"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "p.EE8CHa",
+     "texto": "Bocas Catamaran",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 6252
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 16,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_cf61c7861b904caabead07cfd1211b20~mv2_d_3992_2992_s_4_2.jpg/v1/fill/w_640,h_1544,al_l,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8afcb0_cf61c7861b904caabead07cfd1211b20~mv2_d_3992_2992_s_4_2.jpg",
+      "natural": "640x1544",
+      "mostrada": "320x772"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_7120e88bb022425ca9296851804f75bb~mv2.jpg/v1/fill/w_499,h_1692,al_c,q_85,enc_avif,quality_auto/8afcb0_7120e88bb022425ca9296851804f75bb~mv2.jpg",
+      "natural": "499x1692",
+      "mostrada": "320x1086"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_ec7194a61f4446cf816a76704b145eec.jpg/v1/crop/x_0,y_83,w_956,h_637/fill/w_560,h_422,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8afcb0_ec7194a61f4446cf816a76704b145eec.jpg",
+      "natural": "280x211",
+      "mostrada": "280x211"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_0f04c30a09c048369ca3daf42cd4b63c~mv2.jpeg/v1/crop/x_169,y_0,w_1111,h_718/fill/w_560,h_362,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8afcb0_0f04c30a09c048369ca3daf42cd4b63c~mv2.jpeg",
+      "natural": "280x181",
+      "mostrada": "280x181"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_786581c61b6e41d8966bc7ff39dfe372~mv2_d_1981_1705_s_2.jpg/v1/fill/w_560,h_484,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8afcb0_786581c61b6e41d8966bc7ff39dfe372~mv2_d_1981_1705_s_2.jpg",
+      "natural": "280x242",
+      "mostrada": "280x242"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_2217417d2490462c9ba476cbd0fae7b6~mv2.jpg/v1/crop/x_294,y_0,w_1296,h_1077/fill/w_544,h_450,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8afcb0_2217417d2490462c9ba476cbd0fae7b6~mv2.jpg",
+      "natural": "272x225",
+      "mostrada": "272x225"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/8afcb0_6e6e1fe9c1434f3aadabcea2188dcc75~mv2.png/v1/fill/w_404,h_510,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Map%20Carenero%20Dock.png",
+      "natural": "202x255",
+      "mostrada": "202x255"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/boat1-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://bocasdeltorocatamaran.com/",
+   "url_final": "https://www.bocasdeltorocatamaran.com/",
+   "estado_http": 200,
+   "nombre": "Jager Knights Catamaran Tours",
+   "titulo": "Bocas Del Toro Sailing, Catamaran & Yacht Charter Tours | Jager Knights",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "1555846611106533"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+     "G-4KJK57T30J"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+     "UA-87692599-1"
+    ]
+   },
+   "links_con_utm": [
+    "http://wix.com/?utm_campaign=vir_created_with"
+   ],
+   "botones_principales": [
+    {
+     "texto": "Facebook Social Icon",
+     "href": "https://www.facebook.com/jagerknights/",
+     "destino": "facebook",
+     "primera_pantalla": true,
+     "y_px": 66
+    },
+    {
+     "texto": "+507-6664-8202",
+     "href": "tel:+507-6664-8202",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 7611
+    },
+    {
+     "texto": "+507-6847-7288",
+     "href": "tel:+507-6847-7288",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 7633
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Facebook Social Icon"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/jagerknights/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Jager+Knights+Catamaran+Tours&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasdeltorocatamaran.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat3": {
+  "nombre": "Tours Bocas del Toro",
+  "web": "https://www.toursbocasdeltoro.com/",
+  "cap": {
+   "ok": true,
+   "url": "https://www.toursbocasdeltoro.com/",
+   "url_final": "https://toursbocasdeltoro.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 8,
+   "alto_pagina_px": 17077,
+   "errores_consola": [
+    "pageerror: i is not defined",
+    "pageerror: google.maps.OverlayView is not a constructor",
+    "pageerror: google.maps.LatLng is not a constructor",
+    "Failed to load resource: the server responded with a status of 401 ()"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 43,
+    "pixeladas": [
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/2019/12/7-1024x576.jpg",
+      "natural": "1024x576",
+      "mostrada": "390x844"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/2019/12/Layer-1-1024x848.png",
+      "natural": "390x322",
+      "mostrada": "270x224"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/2020/11/Isla-Zapatilla-1024x709.png",
+      "natural": "390x270",
+      "mostrada": "360x270"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/2020/10/Playa-Estrella-768x576.jpg",
+      "natural": "359x269",
+      "mostrada": "360x270"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/2021/11/Captura-de-Pantalla-2021-03-15-a-las-3.05.23-p.-m.-2-768x576.png",
+      "natural": "359x269",
+      "mostrada": "360x270"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/924050462_18211800100375138_5581350976381221854_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/910324786_18211524229375138_5062734566849935693_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/902954529_4544129912569259_8653228399816687355_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/896715912_2369796870443194_6780512653752056717_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/897182084_1802290357707291_4728303029269159236_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/895092420_1685572272906056_5732561136405649436_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/893148063_2203240527072582_7389762752596336121_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/809287600_1058074133737991_6483206055871443492_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/768586614_18200051656375138_6444125513910671210_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/746880576_18196953487375138_1921371544765542647_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/731357142_18195539197375138_4526324460212311785_nfull.webp",
+      "natural": "640x1138",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/706527191_1012281521298248_1937974798868221291_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/704586854_1485735699717119_306751352808375968_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/689865021_1516272137127558_6893580321854272366_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/683426368_1312670520845664_6282177588273672019_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/659637716_936849982488818_5187633974181988818_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/658754352_2455553794898212_1006001792126854370_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/660443800_1244818557445037_248940731283064150_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/657856779_2008660010036136_6711553745836116216_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     },
+     {
+      "src": "https://toursbocasdeltoro.com/wp-content/uploads/sb-instagram-feed-images/657771046_1609245056975744_309307826565221740_nfull.webp",
+      "natural": "640x1136",
+      "mostrada": "360x360"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/boat3-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.toursbocasdeltoro.com/",
+   "url_final": "https://toursbocasdeltoro.com/",
+   "estado_http": 200,
+   "nombre": "Tours Bocas del Toro",
+   "titulo": "Tours Bocas del Toro Panamá. Vive, ríe y comparte.",
+   "idioma_html": "es-ES",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-MZFZMYE83P"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+     "GTM-M4CVTW3"
+    ],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "TOURS",
+     "href": "https://toursbocasdeltoro.com/tours/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 535
+    },
+    {
+     "texto": "Tours #2 Cayo Zapatilla",
+     "href": "https://toursbocasdeltoro.com/tours/tours-2/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 1267
+    },
+    {
+     "texto": "Tours #3 Playa Estrella",
+     "href": "https://toursbocasdeltoro.com/tours/tours-3/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 1664
+    },
+    {
+     "texto": "Tours Ven a Bocas del Toro",
+     "href": "https://toursbocasdeltoro.com/tours/tours-ven-a-bocas-del-toro/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2062
+    },
+    {
+     "texto": "Tours #28 Cayo Zapatilla – Playa Estrella",
+     "href": "https://toursbocasdeltoro.com/tours/tours-28-cayo-zapatilla-tours-playa-estrella/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2403
+    },
+    {
+     "texto": "Tours #27 Rafting II-III",
+     "href": "https://toursbocasdeltoro.com/tours/tours-27-rafting-ii-iii/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2604
+    },
+    {
+     "texto": "Tours #26 Rafting I-II",
+     "href": "https://toursbocasdeltoro.com/tours/tours-26-rafting-i-i/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2780
+    },
+    {
+     "texto": "Tours #25 Discover Scuba Diving",
+     "href": "https://toursbocasdeltoro.com/tours/tours-25-discover-scuba-diving/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2956
+    },
+    {
+     "texto": "Tours #24 Bocas del Toro desde Sixaola",
+     "href": "https://toursbocasdeltoro.com/tours/tours-24-bocas-del-toro-desde-sixaola/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3132
+    },
+    {
+     "texto": "Tours #23 Bocas del Toro desde David",
+     "href": "https://toursbocasdeltoro.com/tours/tours-23-bocas-del-toro-desde-david/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3282
+    },
+    {
+     "texto": "Tours #22 Cascada Kiki",
+     "href": "https://toursbocasdeltoro.com/tours/tour-22-cascada-kiki-bocas-del-toro/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3432
+    },
+    {
+     "texto": "Tours #21 Cascada Klosay",
+     "href": "https://toursbocasdeltoro.com/tours/descubre-la-magia-de-klosay/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3608
+    },
+    {
+     "texto": "Tours #20 Manati",
+     "href": "https://toursbocasdeltoro.com/tours/tour-20-manati/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3816
+    },
+    {
+     "texto": "Tours #19 Isla de los Monos",
+     "href": "https://toursbocasdeltoro.com/tours/tours-19-isla-de-los-monos/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3992
+    },
+    {
+     "texto": "Tours #18 Ven a Bocas del Toro",
+     "href": "https://toursbocasdeltoro.com/tours/paquete-completo-aereo-a-bocas-del-toro/",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 4142
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "TOURS"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50765540072",
+      "numero": "50765540072",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "(507) 6554-0072"
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/tours.islacolon/",
+    "instagram": "https://www.instagram.com/tours.islacolon/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Tours+Bocas+del+Toro&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=toursbocasdeltoro.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat4": {
+  "nombre": "Pangea Bocas",
+  "web": "http://pangeabocas.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://pangeabocas.com/",
+   "url_final": "https://www.pangeabocas.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 19805,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71184!3i124242!4i256!2m3!1e0!2sm!3i805573002!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl",
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71185!3i124244!4i256!2m3!1e0!2sm!3i805572858!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl",
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71184!3i124244!4i256!2m3!1e0!2sm!3i805572858!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl",
+    "https://maps.googleapis.com/maps/vt?pb=!1m4!1m3!1i18!2i71184!3i124242!1m4!1m3!1i18!2i71185!3i124242!2m3!1e0!2sm!3i805573002!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartm",
+    "https://maps.googleapis.com/maps/vt?pb=!1m4!1m3!1i18!2i71184!3i124243!1m4!1m3!1i18!2i71185!3i124243!1m4!1m3!1i18!2i71184!3i124244!1m4!1m3!1i18!2i71185!3i124244!2m3!1e0!2sm!3i805573002!3m18!2sen!3sGB!5",
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71184!3i124243!4i256!2m3!1e0!2sm!3i805572858!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl",
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71185!3i124243!4i256!2m3!1e0!2sm!3i805572858!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl",
+    "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i71185!3i124242!4i256!2m3!1e0!2sm!3i805573002!3m18!2sen!3sGB!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyl"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 0,
+     "visibility": "hidden",
+     "y_px": 18966
+    },
+    {
+     "elemento": "img",
+     "texto": "yellow PANGEA_LOGOS.png",
+     "opacidad": 0,
+     "visibility": "hidden",
+     "y_px": 18966
+    },
+    {
+     "elemento": "picture.YX2qkL",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "img",
+     "texto": "PLAYA ESTRELLA 3 (1).jpg",
+     "opacidad": 0.92,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "img",
+     "texto": "SNORKEL BOCAS_edited.jpg",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "picture.YX2qkL",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "img",
+     "texto": "image3.jpeg_2K_202608281421.jpeg",
+     "opacidad": 0.92,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "img",
+     "texto": "bernd-dittrich-kD_Wjyck-B4-unsplash.jpg",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "picture.YX2qkL",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "img",
+     "texto": "Gemini_Generated_Image_ueyhnueyhnueyhnu.jpg",
+     "opacidad": 0.92,
+     "visibility": "hidden",
+     "y_px": 6
+    },
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "img",
+     "texto": "Friends_toasting_on_wooden_pier_202608241311.jpeg",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 473
+    },
+    {
+     "elemento": "img",
+     "texto": "https://static.wixstatic.com/media/1f256e_8b52e912cdfc49598dab64590ad78199f000.j",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 2542
+    },
+    {
+     "elemento": "button.rdJ5CS.P5MyWM",
+     "texto": "Pause",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 17231
+    },
+    {
+     "elemento": "img",
+     "texto": "-post-ai-image-78106.png",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 16984
+    },
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3903
+    },
+    {
+     "elemento": "img",
+     "texto": "_MG_6139_edited_edited_edited.jpg",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3903
+    },
+    {
+     "elemento": "picture",
+     "texto": "",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3903
+    },
+    {
+     "elemento": "img",
+     "texto": "Image by Kc Chong",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3903
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 33,
+    "pixeladas": [
+     {
+      "src": "https://static.wixstatic.com/media/c19833_166e10da203246c5bacf04471a05f6a6~mv2.jpeg/v1/crop/x_7,y_0,w_680,h_1344/fill/w_680,h_1296,fp_0.50_0.50,q_85,enc_avif,quality_auto/image3_jpeg_2K_202608281421.jpeg",
+      "natural": "340x648",
+      "mostrada": "391x747"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://static.wixstatic.com/media/6aeb12_c58a8908218a49928cc18028bdba776a~mv2.jpg/v1/crop/x_1196,y_0,w_1628,h_3078/fill/w_784,h_1494,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/PLAYA%20ESTRELLA%203%20(1).jpg",
+      "natural": "392x747",
+      "mostrada": "391x747"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_aa73da21e7bf458f9c83597045f06081~mv2.jpg/v1/crop/x_0,y_163,w_864,h_531/fill/w_786,h_370,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/SNORKEL%20BOCAS_edited.jpg",
+      "natural": "786x370",
+      "mostrada": "393x185"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_2d147e0775374ceda8127b1f067e3f89~mv2.jpg/v1/crop/x_271,y_0,w_777,h_1536/fill/w_777,h_1481,fp_0.50_0.50,q_85,enc_avif,quality_auto/Gemini_Generated_Image_s5kwp9s5kwp9s5kw.jpg",
+      "natural": "388x740",
+      "mostrada": "391x747"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_2d147e0775374ceda8127b1f067e3f89~mv2.jpg/v1/crop/x_110,y_174,w_2533,h_1188/fill/w_786,h_370,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Gemini_Generated_Image_s5kwp9s5kwp9s5kw.jpg",
+      "natural": "786x370",
+      "mostrada": "393x185"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_aef12bd35998481a8c13c96770d909da~mv2.jpg/v1/crop/x_0,y_1375,w_6240,h_2310/fill/w_786,h_370,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/bernd-dittrich-kD_Wjyck-B4-unsplash.jpg",
+      "natural": "786x370",
+      "mostrada": "393x185"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_fe624428062c4e2db2086b0ea620c353~mv2.jpg/v1/crop/x_776,y_0,w_777,h_1536/fill/w_777,h_1481,fp_0.50_0.50,q_85,enc_avif,quality_auto/Gemini_Generated_Image_ueyhnueyhnueyhnu.jpg",
+      "natural": "388x740",
+      "mostrada": "391x747"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_59826343581b4f6e9ba962629db56b1f~mv2.jpeg/v1/fill/w_786,h_370,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Friends_toasting_on_wooden_pier_202608241311.jpeg",
+      "natural": "786x370",
+      "mostrada": "393x185"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_f007689dc8b44cdba0649ac9d536c3de~mv2.jpg/v1/crop/x_402,y_0,w_2598,h_3000/fill/w_584,h_864,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/adam-eperjesi-7vV5WoGu2Fs-unsplash%20(2)_edited_edited.jpg",
+      "natural": "292x432",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_d22a54eb1f0242039de60ffae6188642~mv2.jpg/v1/crop/x_0,y_28,w_724,h_836/fill/w_565,h_836,fp_0.50_0.50,q_85,enc_avif,quality_auto/2024-12-20%20(2).jpg",
+      "natural": "282x418",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_367cb7d5f71e49288bdd2fdb56cc9dba~mv2.jpg/v1/crop/x_1095,y_0,w_2293,h_2648/fill/w_584,h_864,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/jonas-ducker-pN2RTB5C3Yc-unsplash%20(1).jpg",
+      "natural": "292x432",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_617c6a1ad29747b58842df4a7ac09044~mv2.webp/v1/fill/w_584,h_864,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0d1a6403.webp",
+      "natural": "292x432",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_546b6d702bf74dae91fb1275b9689ec1~mv2.png/v1/fill/w_584,h_864,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/M3%20(1).png",
+      "natural": "292x432",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_0d00d10712b14410b735627d2da0edaf~mv2.jpeg/v1/fill/w_584,h_864,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202026-08-26%20at%2010_25_16%20AM.jpeg",
+      "natural": "292x432",
+      "mostrada": "292x431"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_01c4b221bbf942ffbe98bc4162159cb0~mv2.jpg/v1/crop/x_851,y_12,w_1484,h_2097/fill/w_780,h_1060,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/dji_fly_20251016_145524_26_1760644530675_photo.jpg",
+      "natural": "780x1060",
+      "mostrada": "390x530"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/6aeb12_19e2f0280b0349b38da9a01f96d4cfa9~mv2.jpg/v1/fill/w_846,h_951,q_90,enc_avif,quality_auto/6aeb12_19e2f0280b0349b38da9a01f96d4cfa9~mv2.jpg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_5838801c8a17460ab21063967094e2ab~mv2.jpg/v1/fill/w_846,h_951,fp_0.76_0.5,q_90,enc_avif,quality_auto/1f256e_5838801c8a17460ab21063967094e2ab~mv2.jpg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_e7467bb5eb9e459eac6589a4b5d88090~mv2.jpg/v1/fill/w_846,h_951,fp_0.45_0.23,q_90,enc_avif,quality_auto/1f256e_e7467bb5eb9e459eac6589a4b5d88090~mv2.jpg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_e05febd8fc2d495bbef7db9815f3735e~mv2.jpeg/v1/fill/w_846,h_951,fp_0.47_0.51,q_90,enc_avif,quality_auto/1f256e_e05febd8fc2d495bbef7db9815f3735e~mv2.jpeg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/6aeb12_77a877c24b294fbd8497fbaba428c3e3~mv2.jpeg/v1/fill/w_846,h_951,q_90,enc_avif,quality_auto/6aeb12_77a877c24b294fbd8497fbaba428c3e3~mv2.jpeg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/6aeb12_80bef3a19566412690bcabe9dfe4c992~mv2.jpg/v1/fill/w_846,h_951,q_90,enc_avif,quality_auto/6aeb12_80bef3a19566412690bcabe9dfe4c992~mv2.jpg",
+      "natural": "423x475",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_06c6444fd2754d90b4141430df200b8a~mv2.jpg/v1/fill/w_831,h_934,q_90,enc_avif,quality_auto/1f256e_06c6444fd2754d90b4141430df200b8a~mv2.jpg",
+      "natural": "415x467",
+      "mostrada": "347x390"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_bb59167362534d17ab2e7f105aebcd51~mv2.jpg/v1/fill/w_780,h_1142,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1f256e_bb59167362534d17ab2e7f105aebcd51~mv2.jpg",
+      "natural": "780x1142",
+      "mostrada": "390x571"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_f007689dc8b44cdba0649ac9d536c3de~mv2.jpg/v1/fill/w_680,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/adam-eperjesi-7vV5WoGu2Fs-unsplash%20(2)_edited_edited.jpg",
+      "natural": "680x1000",
+      "mostrada": "340x500"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/1f256e_daca9f055a6a4fdd8e04d90e2ca6ddd9~mv2.jpg/v1/fill/w_680,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/_MG_6139_edited_edited_edited.jpg",
+      "natural": "680x1000",
+      "mostrada": "340x500"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/nsplsh_ba84bfc77b564e16941eea140c45111c~mv2.jpg/v1/fill/w_680,h_1000,fp_0.47_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Image%20by%20Kc%20Chong.jpg",
+      "natural": "680x1000",
+      "mostrada": "340x500"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/c19833_ae0cbbebdda141e482ccd02ec8ba6472~mv2.jpg/v1/fill/w_339,h_489,al_c,q_80,usm_0.33_1.00_0.00,enc_avif,quality_auto/c19833_ae0cbbebdda141e482ccd02ec8ba6472~mv2.jpg",
+      "natural": "339x489",
+      "mostrada": "339x489"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/boat4-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://pangeabocas.com/",
+   "url_final": "https://www.pangeabocas.com/",
+   "estado_http": 200,
+   "nombre": "Pangea Bocas",
+   "titulo": "Pangea Bocas | Boat Tours & Travel Agency | Bocas del Toro",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-M34H9VHZV5"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "contact us",
+     "href": "https://www.pangeabocas.com/about-pangea/contact-pangea",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 4
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.pangeabocas.com/our-tours-pangea/punta-hospital",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 5504
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.pangeabocas.com/our-tours-pangea/playa-estrella-private",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 6225
+    },
+    {
+     "texto": "book now",
+     "href": "https://www.pangeabocas.com/our-tours-pangea/bahia-delfines",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 6936
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.pangeabocas.com/nature-tours/monkey-tour",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 7894
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://www.pangeabocas.com/nature-tours/bocas-trails/chocolate-tour",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 8605
+    },
+    {
+     "texto": "book now",
+     "href": "https://www.pangeabocas.com/nature-tours/bocas-trails/red-frog-tour",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 9333
+    },
+    {
+     "texto": "+507 760 8024",
+     "href": "tel:+507 760 8024",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 17368
+    },
+    {
+     "texto": "+507 6965 6029",
+     "href": "tel:+507 760 8024",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 17451
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "contact us"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {},
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Pangea+Bocas&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=pangeabocas.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat5": {
+  "nombre": "Red Frog Beach Luxury Boat Tours",
+  "web": "http://redfrogboattours.com/",
+  "cap": {
+   "ok": false,
+   "url": "http://redfrogboattours.com/",
+   "error": "no cargó: Page.goto: net::ERR_CONNECTION_RESET at http://redfrogboattours.com/"
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://redfrogboattours.com/",
+   "url_final": "https://redfrogboattours.com/",
+   "estado_http": 200,
+   "nombre": "Red Frog Beach Luxury Boat Tours",
+   "titulo": "Bocas",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://www.godaddy.com/websites/website-builder?isc=pwugc&utm_source=wsb&utm_medium=applications&utm_campaign=en-us_corp_applications_base"
+   ],
+   "botones_principales": [
+    {
+     "texto": "PAY NOW FULL DAY TOURS",
+     "href": "https://poynt.godaddy.com/checkout/379abdac-9741-4c3e-a881-4b796e415315/0b08bacc-4f73-4b9b-8094-e03",
+     "destino": "externo:poynt.godaddy.com",
+     "primera_pantalla": false,
+     "y_px": 2196
+    },
+    {
+     "texto": "PAY NOW HALF DAY TOURS",
+     "href": "https://redfrogboattours.com/#",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2683
+    },
+    {
+     "texto": "Bocasboattours@gmail.com",
+     "href": "mailto:Bocasboattours@gmail.com",
+     "destino": "correo",
+     "primera_pantalla": false,
+     "y_px": 5876
+    },
+    {
+     "texto": "+12392977536",
+     "href": "tel:+12392977536",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 5924
+    },
+    {
+     "texto": "CONTACT",
+     "href": "https://redfrogboattours.com/contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 15281
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/redfrogbeachluxuryboattours"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Red+Frog+Beach+Luxury+Boat+Tours&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=redfrogboattours.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat8": {
+  "nombre": "Bocas Adventures - Bocas del Toro Panama",
+  "web": "https://www.bocasdeltoroadventures.com/",
+  "cap": {
+   "ok": true,
+   "url": "https://www.bocasdeltoroadventures.com/",
+   "url_final": "https://bocasdeltoroadventures.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 11940,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()",
+    "Failed to load resource: the server responded with a status of 403 ()"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "a.set-url-target",
+     "texto": "Phone",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 11733
+    },
+    {
+     "elemento": "p",
+     "texto": "Phone",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 11746
+    },
+    {
+     "elemento": "a.set-url-target",
+     "texto": "WhatsApp",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 11795
+    },
+    {
+     "elemento": "p",
+     "texto": "WhatsApp",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 11808
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 11,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/10/ZApatilla-para-dividir-2-1024x640.jpg",
+      "natural": "390x243",
+      "mostrada": "370x231"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/playa-estrella-total-adventure-768x480.png",
+      "natural": "370x231",
+      "mostrada": "370x231"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/Snorkel-in-bocas-768x480.png",
+      "natural": "370x231",
+      "mostrada": "370x231"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/Sea-Trek-Seccion.png",
+      "natural": "349x318",
+      "mostrada": "350x318"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/Imagenes-para-Web-768x694.png",
+      "natural": "320x289",
+      "mostrada": "320x289"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/DSD-IMAGE-768x694.png",
+      "natural": "320x289",
+      "mostrada": "320x289"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/explorer-30-curse-para-Web-768x694.png",
+      "natural": "320x289",
+      "mostrada": "320x289"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/12/we-take-768x119.jpg",
+      "natural": "270x41",
+      "mostrada": "270x42"
+     },
+     {
+      "src": "https://bocasdeltoroadventures.com/wp-content/uploads/2021/07/Logo-bocas-adventure-png-pequeno-blanco.png",
+      "natural": "370x162",
+      "mostrada": "370x163"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/boat8-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.bocasdeltoroadventures.com/",
+   "url_final": "https://bocasdeltoroadventures.com/",
+   "estado_http": 200,
+   "nombre": "Bocas Adventures - Bocas del Toro Panama",
+   "titulo": "Home - The Best Adventures",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOK",
+     "href": "https://bocasdeltoroadventures.com/products/",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 134
+    },
+    {
+     "texto": "Phone",
+     "href": "tel:+50764859821",
+     "destino": "telefono",
+     "primera_pantalla": true,
+     "y_px": 637
+    },
+    {
+     "texto": "WhatsApp",
+     "href": "https://wa.me/50764859821",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 699
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/Tour-Exuberancias-p518276829",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2050
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/TOUR-CONTACTO-NATURAL-p523198167",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 2779
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/Medio-DIA-DE-SNORKEL-p523207663",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3280
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/HELMET-DIVING-CAMINATA-SUB-ACUATICA-p523202122",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 3672
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/FUN-DIVE-p523201156",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 6139
+    },
+    {
+     "texto": "BOOK NOW",
+     "href": "https://bocasdeltoroadventures.com/products/DSD-BAUTIZO-p523200170",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 6987
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK",
+     "Phone",
+     "WhatsApp"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50764859821",
+      "numero": "50764859821",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "WhatsApp"
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/totaladventures.bocasdeltoro",
+    "instagram": "https://www.instagram.com/totaladventuresbocasdeltoro/",
+    "youtube": "https://www.youtube.com/channel/UCoJb3lWCKn2dRJDLloaAfVw"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Adventures+-+Bocas+del+Toro+Panama&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasdeltoroadventures.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat9": {
+  "nombre": "Bocas Islands Adventours",
+  "web": "http://www.bocasislandsadventours.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://www.bocasislandsadventours.com/",
+   "url_final": "https://www.bocasislandsadventours.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 9810,
+   "errores_consola": [
+    "Permissions policy violation: compute-pressure is not allowed in this document.",
+    "Fetch error from : "
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 3,
+    "pixeladas": [],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/tr/boat9-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.bocasislandsadventours.com/",
+   "url_final": "https://www.bocasislandsadventours.com/",
+   "estado_http": 200,
+   "nombre": "Bocas Islands Adventours",
+   "titulo": "Bocas del Toro Private Tours | Bocas Islands Adventours",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-P19B5ZMBNH"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Explore Tours",
+     "href": "https://www.bocasislandsadventours.com/tours",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 683
+    },
+    {
+     "texto": "Book Now",
+     "href": "https://www.bocasislandsadventours.com/contact",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 755
+    },
+    {
+     "texto": "private Bocas del Toro tours",
+     "href": "https://www.bocasislandsadventours.com/tours",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 1496
+    },
+    {
+     "texto": "Book Your Tour Now",
+     "href": "https://www.bocasislandsadventours.com/contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 8229
+    },
+    {
+     "texto": "All Tours",
+     "href": "https://www.bocasislandsadventours.com/tours",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 8942
+    },
+    {
+     "texto": "Contact",
+     "href": "https://www.bocasislandsadventours.com/contact",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 9238
+    },
+    {
+     "texto": "WhatsApp",
+     "href": "https://wa.me/50769014186",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 9274
+    },
+    {
+     "texto": "info@bocasislandsadventours.com",
+     "href": "mailto:info@bocasislandsadventours.com",
+     "destino": "correo",
+     "primera_pantalla": false,
+     "y_px": 9484
+    },
+    {
+     "texto": "Official Facebook page",
+     "href": "https://facebook.com/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 9641
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Explore Tours",
+     "Book Now"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50769014186",
+      "numero": "50769014186",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "WhatsApp"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/",
+    "tiktok": "https://www.tiktok.com/@bocasislandsadventours",
+    "youtube": "https://www.youtube.com/@bocasislandsadventours"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Islands+Adventours&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasislandsadventours.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat11": {
+  "nombre": "AZUL ADVENTURES",
+  "web": "http://www.bocasazuladventures.com/",
+  "cap": {
+   "ok": false,
+   "url": "http://www.bocasazuladventures.com/",
+   "error": "no cargó: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.bocasazuladventures.com/"
+  },
+  "pix": {
+   "error": "[Errno 2] No such file or directory: '/tmp/tr/boat11-pix.json'"
+  }
+ },
+ "boat13": {
+  "nombre": "Kawi Voyage",
+  "web": "http://www.kawivoyage.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://www.kawivoyage.com/",
+   "url_final": "https://www.kawivoyage.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 2601,
+   "errores_consola": [
+    "Failed to load resource: the server responded with a status of 400 ()"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 15,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://static.wixstatic.com/media/9cc74a_c3608170091949b187252523524665f2~mv2.jpg/v1/fit/w_380,h_214,q_90,enc_avif,quality_auto/9cc74a_c3608170091949b187252523524665f2~mv2.jpg",
+      "natural": "190x106",
+      "mostrada": "190x107"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/9cc74a_d9b625d9ae314534a7876c46acf5d3e4~mv2_d_6262_3844_s_4_2.jpg/v1/fit/w_425,h_261,q_90,enc_avif,quality_auto/9cc74a_d9b625d9ae314534a7876c46acf5d3e4~mv2_d_6262_3844_s_4_2.jpg",
+      "natural": "212x130",
+      "mostrada": "174x107"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/9cc74a_4dde3f7ee4f34e4387c183aeceb7265c~mv2.png/v1/crop/x_0,y_0,w_480,h_480/fill/w_492,h_492,al_c,lg_1,q_85,enc_avif,quality_auto/Plong%C3%A9_Bocas_del_Toro_Panama_edited.png",
+      "natural": "246x246",
+      "mostrada": "246x246"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/9cc74a_b7b684aa7ddf4411814ab31d41d54144~mv2.jpg/v1/fill/w_512,h_512,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cayo.jpg",
+      "natural": "256x256",
+      "mostrada": "256x256"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/9cc74a_f5685164703d4d8c8b5e36f6a4b0e324~mv2.jpg/v1/crop/x_0,y_0,w_584,h_609/fill/w_492,h_510,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/grenouille.jpg",
+      "natural": "246x255",
+      "mostrada": "246x255"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/boat13-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.kawivoyage.com/",
+   "url_final": "https://www.kawivoyage.com/",
+   "estado_http": 200,
+   "nombre": "Kawi Voyage",
+   "titulo": "Tour | Kawi Voyage - Bocas del Toro | Panama",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "",
+     "href": "https://wa.me/50765559954",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 62
+    },
+    {
+     "texto": "TOURS",
+     "href": "https://www.kawivoyage.com/activities",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 1345
+    },
+    {
+     "texto": "+(507) 6555 9954",
+     "href": "https://wa.me/50765559954",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 2418
+    },
+    {
+     "texto": "Facebook Social Icône",
+     "href": "https://www.facebook.com/kawivoyage/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 2455
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     ""
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50765559954",
+      "numero": "50765559954",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": ""
+     }
+    ]
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/kawivoyage/",
+    "instagram": "https://www.instagram.com/kawivoyagetours/?hl=fr",
+    "youtube": "https://www.youtube.com/channel/UC083wtBbJmoxOdgvf3TsV_g"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Kawi+Voyage&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=kawivoyage.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "boat17": {
+  "nombre": "SurfnSail",
+  "web": "http://www.surfnsail.pa/",
+  "cap": {
+   "ok": true,
+   "url": "http://www.surfnsail.pa/",
+   "url_final": "http://www.surfnsail.pa/en/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 11681,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "http://www.surfnsail.pa/hero.mp4"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 26,
+    "pixeladas": [],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/tr/boat17-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.surfnsail.pa/",
+   "url_final": "http://www.surfnsail.pa/en/",
+   "estado_http": 200,
+   "nombre": "SurfnSail",
+   "titulo": "Luxury Catamaran Charters in Bocas del Toro, Panama | Surfnsail",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOK NOW",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": true,
+     "y_px": 603
+    },
+    {
+     "texto": "Chat on WhatsApp",
+     "href": "https://wa.me/50760471107",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 782
+    },
+    {
+     "texto": "+507 6047 1107",
+     "href": "tel:+50760471107",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 11259
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/surfnsail.pa",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 11449
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK NOW",
+     "Chat on WhatsApp"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "https://wa.me/50760471107",
+      "numero": "50760471107",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "Chat on WhatsApp"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/surfnsail.pa",
+    "facebook": "https://www.facebook.com/surfnsail.pa"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=SurfnSail&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=surfnsail.pa"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf0": {
+  "nombre": "Mono Loco Surf School",
+  "web": "http://monolocosurfschool.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://monolocosurfschool.com/",
+   "url_final": "https://monolocosurfschool.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 1479,
+   "errores_consola": [
+    "Refused to apply style from 'https://monolocosurfschool.com/wp-content/themes/nu_element/page-logged-out.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+    "Refused to apply style from 'https://monolocosurfschool.com/wp-content/themes/nu_element/css/page-surf-bocas-del-toro.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+    "Refused to apply style from 'https://monolocosurfschool.com/wp-content/themes/nu_element/page-surf-bocas-del-toro.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+    "Refused to apply style from 'https://monolocosurfschool.com/wp-content/themes/nu_element/css/page-logged-out.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+    "pageerror: Cannot read properties of undefined (reading 'msie')",
+    "pageerror: Cannot read properties of undefined (reading 'msie')"
+   ],
+   "recursos_fallidos": [
+    "https://monolocosurfschool.com/wp-content/themes/nu_element/page-logged-out.css",
+    "https://monolocosurfschool.com/wp-content/themes/nu_element/css/page-surf-bocas-del-toro.css",
+    "https://monolocosurfschool.com/wp-content/themes/nu_element/page-surf-bocas-del-toro.css",
+    "https://monolocosurfschool.com/wp-content/themes/nu_element/css/page-logged-out.css"
+   ],
+   "invisibles_tras_scroll": [],
+   "imagenes": {
+    "total_medidas": 2,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://monolocosurfschool.com/wp-content/uploads/logo1.png",
+      "natural": "480x95",
+      "mostrada": "329x65"
+     },
+     {
+      "src": "https://monolocosurfschool.com/wp-content/uploads/MONOLOCO-1024x589.jpg",
+      "natural": "390x224",
+      "mostrada": "360x207"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/surf0-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://monolocosurfschool.com/",
+   "url_final": "https://monolocosurfschool.com/",
+   "estado_http": 200,
+   "nombre": "Mono Loco Surf School",
+   "titulo": "Surf Bocas del Toro | Mono Loco Surf School",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-MTERXGXNPJ"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+     "UA-84317555-1"
+    ]
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Let's Chat",
+     "href": "whatsapp://send?phone=50767169838",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 692
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Let's Chat"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+     {
+      "href": "whatsapp://send?phone=50767169838",
+      "numero": "50767169838",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": "Let's Chat"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/monolocosurfschool/",
+    "facebook": "https://www.facebook.com/monolocosurfschool"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Mono+Loco+Surf+School&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=monolocosurfschool.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf1": {
+  "nombre": "Bocas Surf Academy",
+  "web": "https://www.bocassurfacademy.com/",
+  "cap": {
+   "ok": true,
+   "url": "https://www.bocassurfacademy.com/",
+   "url_final": "https://www.bocassurfacademy.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 5083,
+   "errores_consola": [
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Permissions policy violation: unload is not allowed in this document.",
+    "Failed to load resource: the server responded with a status of 403 ()"
+   ],
+   "recursos_fallidos": [
+    "https://bam.nr-data.net/1/4474f5c124?a=77339425&sa=1&v=1184.ab39b52&t=Unnamed%20Transaction&rst=3991&ck=1&ref=https://www.powr.io/wix-manager&be=1758&fe=3608&dc=1893&af=err,xhr,stn,ins&perf=%7B%22timi"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "h2.font_2.wixui-rich-text__text",
+     "texto": "About us",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 811
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 6,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "https://static.wixstatic.com/media/4955be_bb85ad6443f44cfe9f82e54096846079~mv2.png/v1/fill/w_426,h_426,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_bb85ad6443f44cfe9f82e54096846079~mv2.png",
+      "natural": "213x213",
+      "mostrada": "213x213"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/4955be_a96cc821d9e64ad89ba27558c3cc0d29~mv2.jpg/v1/fill/w_640,h_342,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_a96cc821d9e64ad89ba27558c3cc0d29~mv2.jpg",
+      "natural": "640x342",
+      "mostrada": "320x171"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/4955be_043fde8c10434113a4843cf803ed1377~mv2.jpg/v1/fill/w_736,h_460,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_043fde8c10434113a4843cf803ed1377~mv2.jpg",
+      "natural": "736x460",
+      "mostrada": "320x200"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/4955be_3cfb846b740b47ac89b0a567daf2c624~mv2.jpg/v1/fill/w_736,h_460,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_3cfb846b740b47ac89b0a567daf2c624~mv2.jpg",
+      "natural": "736x460",
+      "mostrada": "320x200"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/4955be_74f7494d9a944520a1fd1ec85df71207~mv2.jpg/v1/fill/w_640,h_610,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_74f7494d9a944520a1fd1ec85df71207~mv2.jpg",
+      "natural": "640x610",
+      "mostrada": "320x305"
+     },
+     {
+      "src": "https://static.wixstatic.com/media/4955be_eefeec408b484dc69cabba39507fdece~mv2.jpg/v1/fill/w_640,h_264,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4955be_eefeec408b484dc69cabba39507fdece~mv2.jpg",
+      "natural": "640x264",
+      "mostrada": "320x132"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/surf1-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://www.bocassurfacademy.com/",
+   "url_final": "https://www.bocassurfacademy.com/",
+   "estado_http": 200,
+   "nombre": "Bocas Surf Academy",
+   "titulo": "Inicio | Bocas Surf Academy",
+   "idioma_html": "es",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "BOOK WITH US NOW",
+     "href": "https://www.bocassurfacademy.com/book-now",
+     "destino": "interno",
+     "primera_pantalla": true,
+     "y_px": 501
+    },
+    {
+     "texto": "+507 6922 3607",
+     "href": "tel:+507 6922 3607",
+     "destino": "telefono",
+     "primera_pantalla": false,
+     "y_px": 4632
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "BOOK WITH US NOW"
+    ]
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/bocassurfacademy_/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Surf+Academy&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocassurfacademy.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf2": {
+  "nombre": "Barrel Bocas",
+  "web": "https://barrelbocas.com/",
+  "cap": {
+   "ok": true,
+   "url": "https://barrelbocas.com/",
+   "url_final": "https://barrelbocas.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 4472,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "https://assets.zyrosite.com/17C8KY0sCRvVGwIA/ai-logo-Egavkur9JVIs7nYE.svg",
+    "https://assets.zyrosite.com/17C8KY0sCRvVGwIA/ai-logo-Egavkur9JVIs7nYE.svg",
+    "https://assets.zyrosite.com/17C8KY0sCRvVGwIA/ai-logo-Egavkur9JVIs7nYE.svg"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img.flag__img",
+     "texto": "en flag",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3943
+    },
+    {
+     "elemento": "img.flag__img",
+     "texto": "es flag",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 3987
+    },
+    {
+     "elemento": "img.flag__img",
+     "texto": "en flag",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 4027
+    },
+    {
+     "elemento": "img.flag__img",
+     "texto": "de flag",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 4067
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 9,
+    "pixeladas": [
+     {
+      "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/17C8KY0sCRvVGwIA/img_1670-JTacafDfUwG09Yd2.jpeg",
+      "natural": "800x533",
+      "mostrada": "390x659"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=1535,fit=crop/17C8KY0sCRvVGwIA/image00030-Wdm2f4ceRHdfXa5I.jpeg",
+      "natural": "480x719",
+      "mostrada": "443x664"
+     },
+     {
+      "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1024,h=684,fit=crop/17C8KY0sCRvVGwIA/img_1917-lskqLFuGqBRlVPRs.jpeg",
+      "natural": "430x287",
+      "mostrada": "396x265"
+     },
+     {
+      "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=512,fit=crop/17C8KY0sCRvVGwIA/dsc07009-LUpKeRIujsJMfTE7.JPG",
+      "natural": "320x213",
+      "mostrada": "300x200"
+     },
+     {
+      "src": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=504,fit=crop/17C8KY0sCRvVGwIA/img_6918-L2eAwScX6w8C70jR.jpeg",
+      "natural": "384x252",
+      "mostrada": "328x215"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/surf2-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "https://barrelbocas.com/",
+   "url_final": "https://barrelbocas.com/",
+   "estado_http": 200,
+   "nombre": "Barrel Bocas",
+   "titulo": "Surf Courses and Tours in Bocas del Toro with Ismael | Barrel Bocas",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [
+    "https://www.instagram.com/barrelbocas?igsh=MTJ6ZjAybWw1dDdkNw==&utm_source=qr"
+   ],
+   "botones_principales": [
+    {
+     "texto": "Book now",
+     "href": "https://wa.me/50767520237?text=Hello%20Barrel%20Bocas!%20I%20would%20like%20to%20book%20[Activity]%20on%20the%20[Date]%20for%20[Number]%20people.%20Our%20Surf%20Level%20ist%20[...].%20Thank%20you,%20[Name].",
+     "destino": "whatsapp",
+     "primera_pantalla": true,
+     "y_px": 515
+    },
+    {
+     "texto": "Go to Whatsapp page",
+     "href": "https://wa.me/50767520237",
+     "destino": "whatsapp",
+     "primera_pantalla": false,
+     "y_px": 4265
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+     "Book now"
+    ]
+   },
+   "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+     {
+      "href": "https://wa.me/50767520237",
+      "numero": "50767520237",
+      "con_texto": false,
+      "texto": null,
+      "texto_boton": ""
+     },
+     {
+      "href": "https://wa.me/50767520237?text=Hello%20Barrel%20Bocas!%20I%20would%20like%20to%20book%20[Activity]%20on%20the%20[Date]%20for%20[Number]%20people.%20Our%20Surf%20Level%20ist%20[...].%20Thank%20you,%20[Name].",
+      "numero": "50767520237",
+      "con_texto": true,
+      "texto": "Hello Barrel Bocas! I would like to book [Activity] on the [Date] for [Number] people. Our Surf Level ist [...]. Thank you, [Name].",
+      "texto_boton": "Book now"
+     }
+    ]
+   },
+   "redes": {
+    "instagram": "https://www.instagram.com/barrelbocas?igsh=MTJ6ZjAybWw1dDdkNw==&utm_source=qr"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Barrel+Bocas&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=barrelbocas.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf3": {
+  "nombre": "The Experience Surf Camp Panama - Bocas del Toro",
+  "web": "http://www.theexperiencesurfcamp.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://www.theexperiencesurfcamp.com/",
+   "url_final": "https://www.theexperiencesurfcamp.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 16035,
+   "errores_consola": [
+    "[Weglot] Cannot load Weglot because the project has been deleted",
+    "Failed to load resource: the server responded with a status of 401 ()"
+   ],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img.sqs-video-background-native__fallback-image.sqs-video-background-native__fallback-image--hidden",
+     "texto": "DSC_6999.jpg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 0
+    },
+    {
+     "elemento": "img.Avatar__StyledAvatar-sc-c825943f-4.hnLgJH",
+     "texto": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 4960
+    },
+    {
+     "elemento": "img.user-items-list-carousel__media",
+     "texto": "Group of 3 participants having fun at The Experience Surf Camp in Bocas del Toro",
+     "opacidad": 1,
+     "visibility": "hidden",
+     "y_px": 5371
+    },
+    {
+     "elemento": "img.Avatar__StyledAvatar-sc-c825943f-4.eha-dJn",
+     "texto": "The Experience Surf Camp",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 15709
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 17,
+    "pixeladas": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/271cd8d4-d06f-4637-8db8-d193371bdabb/AccommodationSurfCamp.jpg?format=1500w",
+      "natural": "237x156",
+      "mostrada": "275x276"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/cfcb5da1-6cbf-40b9-852c-957c776970d2/Surf-Vibe-surfing-includeit.jpg?format=1500w",
+      "natural": "312x207",
+      "mostrada": "275x276"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/a244d06e-e14a-4afd-9d11-9bc4ce45a0db/Local-Transportation-water-taxi-Opt.jpg?format=1000w",
+      "natural": "233x233",
+      "mostrada": "275x276"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/19b1c928-ce81-463d-9240-8c3aef618e87/Local-Guidance-Support-Opt.jpg?format=1000w",
+      "natural": "195x292",
+      "mostrada": "275x276"
+     },
+     {
+      "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjULP0znfhQFYCJcbLzL726AU1R93W7VqSt-ZS6FMnhbvJQvCB7-%3Ds64-c-rp-mo-br100",
+      "natural": "32x32",
+      "mostrada": "40x40"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/63277c42-7eec-4cda-8f63-14e2c4fbbe29/Accommodation-Don%CC%83a-Mara-Surf-Camp.jpg?format=750w",
+      "natural": "343x228",
+      "mostrada": "343x374"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/89a1873d-0f1a-4a17-b6b8-0131b1297af0/Island-Bocas-Panama-Location-Paradise.jpg?format=2500w",
+      "natural": "599x336",
+      "mostrada": "390x557"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/7f0ff993-d2f0-4149-a7e2-1ae6c65c5313/Surf-girl-beach-opt.jpg?format=2500w",
+      "natural": "599x399",
+      "mostrada": "390x557"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/6d7ffd9e-ba4f-41ce-b200-fe6c7d6fb429/Paradise-Panama-Surf-Camp-Blog.jpg?format=750w",
+      "natural": "343x192",
+      "mostrada": "343x339"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/1d6c1037-b01e-476c-a3ea-7f59a7a32cbd/BlackRock-Surf-Spot-Panama-Opt.jpg?format=2500w",
+      "natural": "599x336",
+      "mostrada": "390x580"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/f7f9b86d-60b1-427b-a880-b0cd1dee978a/Logo+Vibras++negro++%283%29.png?format=750w",
+      "natural": "343x343",
+      "mostrada": "343x444"
+     }
+    ],
+    "pequenas": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/72deac46-5a72-48e3-aa06-5cf709da38bb/Dinner-Vibes-Surf-Camp-Includeit.jpg?format=1000w",
+      "natural": "312x467",
+      "mostrada": "275x276"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/48a39c02-8b7d-4b1b-83f7-1032d4064a4b/Couple-Surfing-Bocas-del-Toro-Panama.jpg?format=750w",
+      "natural": "343x339",
+      "mostrada": "343x304"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/c0423d0c-63ce-4598-b8cb-c510803abba1/Lead-surf-instructor-students-surf-camp-bocas-panama.jpg?format=750w",
+      "natural": "343x346",
+      "mostrada": "343x374"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/8a745734-5b9e-4022-8203-2a25a3576477/Group+of+young+surfers+enjoying+in+the+boat+with+surf+boards+during+The+Experience+Surf+Camp.jpg?format=750w",
+      "natural": "255x382",
+      "mostrada": "255x304"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/bb0db97c-9d5e-48a5-bf27-a7fb06d6c78b/GirlWaves-Web.jpg?format=750w",
+      "natural": "255x255",
+      "mostrada": "255x199"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/surf3-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.theexperiencesurfcamp.com/",
+   "url_final": "https://www.theexperiencesurfcamp.com/",
+   "estado_http": 200,
+   "nombre": "The Experience Surf Camp Panama - Bocas del Toro",
+   "titulo": "THE EXPERIENCE SURF CAMP - Unforgettable Surfing Adventures in Bocas del Toro, Panama",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+     "1073347385403881"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+     "G-888KP2PTMR"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+     "GTM-T7QNBGG8"
+    ],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Book Now",
+     "href": "https://www.theexperiencesurfcamp.com/booking-form-start-your-the-experience-surf-camp",
+     "destino": "interno",
+     "primera_pantalla": false,
+     "y_px": 4513
+    },
+    {
+     "texto": "Can I book less than a seven days package?",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 13033
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/theexperiencesurfcamp",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 15423
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "instagram": "http://www.instagram.com/theexperiencesurfcamp",
+    "facebook": "https://www.facebook.com/theexperiencesurfcamp",
+    "tiktok": "https://www.tiktok.com/@theexperiencesurfcamp"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=The+Experience+Surf+Camp+Panama+-+Bocas+del+Toro&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=theexperiencesurfcamp.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf8": {
+  "nombre": "Escuela del Mar",
+  "web": "http://surfschoolpanama.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://surfschoolpanama.com/",
+   "url_final": "http://surfschoolpanama.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 11244,
+   "errores_consola": [],
+   "recursos_fallidos": [
+    "https://i.ytimg.com/vi_webp/v60GK2L0qE8/maxresdefault.webp",
+    "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1"
+   ],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img.alternate.avia-standard-logo",
+     "texto": "http://surfschoolpanama.com/wp-content/uploads/2017/02/logo-white.png",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 29
+    },
+    {
+     "elemento": "h1.ls-text-layer.ls-layer",
+     "texto": "BOCAS\nSURF SCHOOL",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 10017
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 6,
+    "pixeladas": [],
+    "pequenas": [
+     {
+      "src": "http://surfschoolpanama.com/wp-content/uploads/2025/02/Screenshot-2025-02-17-at-5.10.02%E2%80%AFPM.png",
+      "natural": "390x529",
+      "mostrada": "332x450"
+     },
+     {
+      "src": "http://surfschoolpanama.com/wp-content/uploads/2025/02/Screenshot-2025-02-17-at-5.14.34%E2%80%AFPM.png",
+      "natural": "390x561",
+      "mostrada": "332x478"
+     },
+     {
+      "src": "http://surfschoolpanama.com/wp-content/uploads/2025/02/Screenshot-2025-02-17-at-5.15.51%E2%80%AFPM.png",
+      "natural": "390x751",
+      "mostrada": "332x639"
+     },
+     {
+      "src": "http://surfschoolpanama.com/wp-content/uploads/2025/02/bocas-del-toro-restaurante-bar-1.jpg",
+      "natural": "390x259",
+      "mostrada": "390x259"
+     }
+    ]
+   },
+   "archivos": [
+    "/tmp/tr/surf8-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://surfschoolpanama.com/",
+   "url_final": "http://surfschoolpanama.com/",
+   "estado_http": 200,
+   "nombre": "Escuela del Mar",
+   "titulo": "Escuela del Mar SURF SCHOOL – Bocas de Toro Surf School",
+   "idioma_html": "en",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "Link to Facebook",
+     "href": "http://facebook.com/",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 11185
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "http://facebook.com/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Escuela+del+Mar&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=surfschoolpanama.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ },
+ "surf9": {
+  "nombre": "Bocas Del Toro Surfing",
+  "web": "http://www.bocasdeltorosurfing.com/",
+  "cap": {
+   "ok": true,
+   "url": "http://www.bocasdeltorosurfing.com/",
+   "url_final": "https://www.bocasdeltorosurfing.com/",
+   "estado_http": 200,
+   "dispositivo": "movil",
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "scroll_horizontal_px": 0,
+   "alto_pagina_px": 7536,
+   "errores_consola": [],
+   "recursos_fallidos": [],
+   "invisibles_tras_scroll": [
+    {
+     "elemento": "img",
+     "texto": "_MG_3178.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_1583.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "surfing Bocas del Toro",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "_DSC8995.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "5466d469-9b01-4e3f-a95b-b09879381af5.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_4942.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "surfing Bocas del Toro",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "a3c529ab-e946-40c2-97b4-5f7b8bafc3a6.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "surfing Bocas del Toro",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_2105.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "b9ae3a1d-4802-4594-bb06-f8b4e858b153.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "GPTempDownload.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_7847.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_4061.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "_DSC9190.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "_MG_3035.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_0731.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "58b66d78-5844-465a-8638-31bae47ddb89.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "IMG_9567.jpeg",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    },
+    {
+     "elemento": "img",
+     "texto": "surfing Bocas del Toro",
+     "opacidad": 0,
+     "visibility": "visible",
+     "y_px": 5668
+    }
+   ],
+   "imagenes": {
+    "total_medidas": 7,
+    "pixeladas": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/5efcc03398f0bb39eaa7fff1/dbb64d4d-c518-438f-b4c0-32e19f7226e6/3BBE7ECD-6366-4FAC-A382-3FC59DF89676.jpeg?format=2500w",
+      "natural": "780x520",
+      "mostrada": "390x785"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/5efcc03398f0bb39eaa7fff1/b67dbe90-0bcb-4797-b022-90f646427a94/surf_bocas_panama.jpg?format=1000w",
+      "natural": "374x499",
+      "mostrada": "390x633"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/5efcc03398f0bb39eaa7fff1/7d4321b1-29ea-4b6b-b245-c5b65b522512/swa+%281+of+1%29.jpg?format=1000w",
+      "natural": "390x292",
+      "mostrada": "390x633"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/5efcc03398f0bb39eaa7fff1/57367358-2cf0-4d74-afad-670ab85e05ad/_DSC8995.jpeg?format=2500w",
+      "natural": "780x520",
+      "mostrada": "390x2047"
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/5efcc03398f0bb39eaa7fff1/efd20495-7790-417b-9cde-17b9fe4eb30a/Bocas_logo.webp?format=1500w",
+      "natural": "149x69",
+      "mostrada": "343x160"
+     }
+    ],
+    "pequenas": []
+   },
+   "archivos": [
+    "/tmp/tr/surf9-movil.png"
+   ],
+   "recorrido": [],
+   "recorrido_truncado": false
+  },
+  "pix": {
+   "ok": true,
+   "url": "http://www.bocasdeltorosurfing.com/",
+   "url_final": "https://www.bocasdeltorosurfing.com/",
+   "estado_http": 200,
+   "nombre": "Bocas Del Toro Surfing",
+   "titulo": "Bocas del Toro Surfing - All-Inclusive Surf Retreats in Bocas del Toro, Panama. Guide to the best Surf Spots!",
+   "idioma_html": "en-US",
+   "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+     "G-PE8ER1X4S8"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+   },
+   "links_con_utm": [],
+   "botones_principales": [
+    {
+     "texto": "How do I book?",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 4931
+    },
+    {
+     "texto": "What is your cancellation policy for surf tours?",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 5014
+    },
+    {
+     "texto": "How far in advance should I book?",
+     "href": null,
+     "destino": "sin_link",
+     "primera_pantalla": false,
+     "y_px": 5495
+    },
+    {
+     "texto": "Facebook",
+     "href": "https://www.facebook.com/profile.php?id=100094229061546",
+     "destino": "facebook",
+     "primera_pantalla": false,
+     "y_px": 6422
+    }
+   ],
+   "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+   },
+   "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+   },
+   "redes": {
+    "facebook": "https://www.facebook.com/profile.php?id=100094229061546",
+    "instagram": "https://www.instagram.com/bocasdeltorosurfing/"
+   },
+   "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Del+Toro+Surfing&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasdeltorosurfing.com"
+   },
+   "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+  }
+ }
+}
