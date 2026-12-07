@@ -36,9 +36,10 @@ Rama pidió sumar las de tours y sacar las que no valen la pena. Quedan **8**, t
 
 ## Tarea programada
 
-"Motor: una marca por hora (top 10)" · id `trig_01QSPgwZ7y4mfUEj3S3TdmaN` · corre a los :48 de cada hora (la primera, 00:48 de Panamá del lun 7 dic). Se apaga con update_trigger enabled=false cuando la cola termina.
+"Motor: una marca por hora (cola de 8)" · id `trig_01NNQfPdsRkmKzornDikisJn` · primera corrida ya (7 dic 00:33 de Panamá), después a los :33 de cada hora. Se apaga con update_trigger enabled=false cuando la cola termina. (La tarea anterior, trig_01QSPgwZ7y4mfUEj3S3TdmaN, quedó apagada.)
 
 ## Bitácora de la cola
 
 - 2026-12-07 04:48 UTC · cola armada y tarea programada creada (hilo "Armar top 10 y correr casos de noche").
 - 2026-12-07 05:35 UTC · cola rehecha a pedido de Rama: 8 marcas (tours + Coral Bay), sin reservas.
+- 2026-12-07 05:34 UTC · tarea reemplazada para arrancar ya (pedido de Rama): trig_01NNQfPdsRkmKzornDikisJn.
