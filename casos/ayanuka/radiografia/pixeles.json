@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "url": "https://ayanuka.com/",
+  "url_final": "https://ayanuka.com/",
+  "estado_http": 200,
+  "nombre": "AYANUKA",
+  "titulo": "AYANUKA - Yoga Bocas Del Toro, Sound Healing Bocas, Yoga Meditation",
+  "idioma_html": "es-ES",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-13Y0YS5DYV"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "New season starts 23 November ´26 - Click here to book your session",
+      "href": "https://wa.me/50769334601",
+      "destino": "whatsapp",
+      "primera_pantalla": true,
+      "y_px": 4
+    },
+    {
+      "texto": "View Schedule",
+      "href": "https://ayanuka.com/schedule-1",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 629
+    },
+    {
+      "texto": "Join a Session",
+      "href": "https://wa.me/50769334601",
+      "destino": "whatsapp",
+      "primera_pantalla": false,
+      "y_px": 1110
+    },
+    {
+      "texto": "",
+      "href": "https://wa.me/50769334601",
+      "destino": "whatsapp",
+      "primera_pantalla": false,
+      "y_px": 1509
+    },
+    {
+      "texto": "Join the Experience",
+      "href": "https://wa.me/50769334601",
+      "destino": "whatsapp",
+      "primera_pantalla": false,
+      "y_px": 10054
+    },
+    {
+      "texto": "Schedule",
+      "href": "https://ayanuka.com/schedule-1",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10310
+    },
+    {
+      "texto": "Bookings",
+      "href": "https://ayanuka.com/bookings",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10337
+    },
+    {
+      "texto": "Contact",
+      "href": "https://ayanuka.com/contact",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10418
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "New season starts 23 November ´26 - Click here to book your session",
+      "View Schedule"
+    ]
+  },
+  "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+      {
+        "href": "https://wa.me/50769334601",
+        "numero": "50769334601",
+        "con_texto": false,
+        "texto": null,
+        "texto_boton": "New season starts 23 November ´26 - Click here to book your session"
+      }
+    ]
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/ayanuka.panama",
+    "youtube": "https://www.youtube.com/@yalisamusic"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=AYANUKA&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=ayanuka.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
