@@ -31,3 +31,6 @@ Frase: "Tienen Casa Sonadores en 1,4 millones frente al agua, y el video de la f
 No es un hotel: la demo es una portada de inmobiliaria, en inglés (la web y el público son extranjeros). Arriba, una propiedad destacada frente al agua (foto de su web) con un botón "Message us on WhatsApp". Debajo, 3 o 4 propiedades con precio real de su web y un bloque de video aéreo como lugar para el dron. No inventes propiedades ni precios.
 
 Fuentes: pixeles.json (buscador, 7 dic), contacto-movil.png y ficha-propiedad-movil.png (captura.py, 7 dic), páginas /about/ y /agents-2/ leídas con Playwright, YouTube oEmbed del video de la ficha, biblioteca-anuncios-meta.png, The Bocas Breeze y Expat Exchange (búsqueda web), ficha.md.
+
+## Decisión (7 dic 2026, con Rama)
+Rama confirmó desde su celu que @bvrealtypanama tiene unos 400 seguidores y no publica desde 2023: por la regla del CLAUDE.md (sin Instagram activo) el caso sale de la cadena y no va al arquitecto. Pero Ryan es amigo de Rama y Rama ya tiene contenido filmado de Casa Carenero (propiedad que vende esta inmobiliaria): queda como contacto directo de Rama, sin demo ni plan de Instagram. Lo que se le puede ofrecer: video de dron de las propiedades frente al agua (hoy usan video de otro canal) y WhatsApp en la portada.
