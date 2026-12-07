@@ -20,4 +20,4 @@ Para la llamada:
 - ¿Cuántas consultas te llegan por semana en temporada y por dónde (WhatsApp, IG, en Klika)?
 - ¿Qué ofrecen hoy y a qué precio: clase de grupo, privada, salida en bote, alquiler de tablas?
 - ¿Te pasa que la gente reserva con otra escuela porque esa tiene página para reservar?
-Frase para Rama: "Tienen 91 reseñas de 5 estrellas y todas hablan de los instructores, pero si alguien los busca en Google no encuentra ni una página para reservar con ustedes. Les armé una."
+Frase para Rama: "Tienen 91 reseñas con nota 5,0 y hablan de los instructores, pero si alguien los busca en Google no encuentra ni una página para reservar con ustedes. Les armé una."

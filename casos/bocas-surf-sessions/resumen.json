@@ -1,0 +1,286 @@
+{
+ "marca": "Bocas Surf Sessions",
+ "tipo": "Escuela de surf de instructores locales: clases, salidas en bote a las olas y alquiler de tablas",
+ "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá (base en Klika Hostel, Calle 1)",
+ "instagram": "bocassurfsessions",
+ "demo": "https://bocas-surf-sessions-ramalab.vercel.app",
+ "en_una_frase": "Tiene 5,0 con 91 reseñas en Google y ninguna web: quien los busca ve un teléfono y nada más, mientras 8 de las 10 escuelas de surf de Bocas tienen página. Le armamos la página con sus olas, sus reseñas y la reserva por WhatsApp a un toque.",
+ "ofrecer_primero": "La página con reserva directa por WhatsApp (ya está la demo). De segundo, video con dron de una sesión (bote + olas). Después, el agente de WhatsApp.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "Escuela de 5,0 sin web",
+  "por_que": [
+   "91 reseñas de 5,0 en Google y «Añadir sitio web»: no hay dónde ver clases, precios ni reservar.",
+   "El teléfono no aparece en ninguno de los 6 posteos visibles del IG.",
+   "8 de las 10 escuelas de surf de la búsqueda de Bocas sí tienen web."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "1.643 seguidores · 45 publicaciones · último posteo 5 oct 2026 (63 días)"
+   ],
+   [
+    "Es de ellos",
+    "Sí, por nombre y lugar: el IG dice que su base es @klika.hostel y la ficha de Google está en el mismo plus code que Klika (8QR6+86)."
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "5,0 · 91 reseñas (7 dic 2026)"
+   ],
+   [
+    "Reserva hoy",
+    "Llamada o DM de Instagram"
+   ],
+   [
+    "Contacto",
+    "+507 6810-4853 (Google; no se pudo verificar si es WhatsApp)"
+   ],
+   [
+    "Quién decide",
+    "No aparece. Instructores en las reseñas: Hernando, Juan y Josué. Etiquetan a @klitin19 (Juan Carlos Oliva), sin confirmar que sea el dueño."
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su ficha de Google hoy en el celu"
+   ],
+   [
+    "radiografia/instagram-ultimos-posteos.jpg",
+    "Sus 6 últimos posteos (7 jul al 5 oct)"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Nadie puede reservar sin llamar",
+  "fugas": [
+   [
+    "No hay dónde ver ni reservar las clases",
+    "Con 91 reseñas de 5,0, quien los encuentra en Google ve «Añadir sitio web» y un teléfono: no ve qué clases hay, cuánto salen ni cuándo. 8 de las 10 escuelas de surf de la misma búsqueda tienen web."
+   ],
+   [
+    "El contacto no está a mano",
+    "Sin botón de WhatsApp en Google y sin número en los posteos visibles: cada consulta arranca de cero y se contesta a mano."
+   ],
+   [
+    "Lo mejor no se usa para vender (a verificar)",
+    "Las reseñas repiten instructores locales, paciencia, bote y olas, y tienen fotos de olas de nivel, pero publican cada 2 o 3 semanas y no hay video bueno de una clase."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "1 toque a «Llamar» en Google y escribir de cero; en IG, mandar un DM"
+   ],
+   [
+    "Medición",
+    "No tiene web: sin píxel ni GA4"
+   ],
+   [
+    "Anuncios",
+    "0 en la Biblioteca de Meta (7 dic 2026 10:37 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Instagram EN (algo ES) · reseñas ES"
+   ],
+   [
+    "OTAs",
+    "No se pudo verificar"
+   ]
+  ],
+  "frase": "Tienen 91 reseñas con nota 5,0 y hablan de los instructores, pero si alguien los busca en Google no encuentra ni una página para reservar con ustedes. Les armé una.",
+  "capturas": [
+   [
+    "radiografia/google-resenas.png",
+    "Su ficha de Google: 5,0 · 91"
+   ],
+   [
+    "radiografia/biblioteca-anuncios.png",
+    "0 anuncios en Meta"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus olas, sus reseñas y la reserva a un toque",
+  "como_tapa_las_fugas": [
+   "Página con clases, salidas en bote y alquiler de tablas, y formulario (qué, fecha, personas, nivel) que abre WhatsApp con el mensaje armado.",
+   "WhatsApp en cada bloque y barra fija WhatsApp · Reservar en el celu.",
+   "Evento de medición listo para cuando pongan píxel y GA4. Su reel de surf en el hero del celu, sus fotos de olas y tus tomas de Red Frog, la playa con botes y el bote al atardecer. Bilingüe ES/EN."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su reel de surf con tu toma de Red Frog"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Clases con locales"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Sus olas"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "La base en Klika"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Nacidos en Bocas"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Reserva directa por WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Reseñas y cierre con tu toma del atardecer"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió sacar «todas de 5 estrellas» (no se puede probar), extender el fondo arena a 2560 px, suavizar el paso al bloque verde y cambiar una foto de 720 px que se estiraba."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada ni repetida."
+ },
+ "contacto": {
+  "idioma": "Los mensajes van en español, de tú (Panamá). Su IG está casi todo en inglés porque le habla al turista. Si contestan en inglés, seguí en inglés.",
+  "antes": "Antes del tiempo 4 buscá «Bocas surf sessions» en Google Maps desde el celu y fijate que siga diciendo «Añadir sitio web». Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Vie 18 a dom 20 de diciembre",
+    "pasos": [
+     "Vie 18: seguí @bocassurfsessions y me gusta al «Born in Bocas» (5 oct): https://www.instagram.com/p/DeHjmrVPaqI/",
+     "Sáb 19: me gusta a «Rooted in Bocas» (2 sep): https://www.instagram.com/p/Dcyn0u4FnBY/ Mirá sus historias.",
+     "Dom 20: me gusta a las olas de Paunch (14 sep): https://www.instagram.com/p/DdSPAgUFmjv/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Dom 20 a mié 23",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben una ola o una sesión buena",
+      "¡Qué ola! ¿Dónde estaba rompiendo así hoy?"
+     ],
+     [
+      "Si suben alumnos en la clase",
+      "Qué buena energía. ¿Cuántas olas le lleva a la mayoría pararse la primera vez?"
+     ],
+     [
+      "Si suben el bote saliendo",
+      "Lo de ir en bote al pico es lo que más le gusta a la gente, ¿no? ¿A dónde salieron hoy?"
+     ],
+     [
+      "Si suben algo de Klika o del pueblo",
+      "Qué buen lugar tienen ahí frente al agua. ¿Hace cuánto están en Klika?"
+     ],
+     [
+      "Si no suben historias hasta el mié 23: comentario en el posteo del 5 oct",
+      "Born in Bocas 🤙 Se nota en cada video."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "Gracias por responder. Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona. Sus olas desde arriba se verían brutales."
+     ],
+     [
+      "Para llevar a las reservas",
+      "Vi que en Google tienen 91 reseñas con 5,0 y que todos hablan de los instructores y del bote. ¿Cómo les llegan hoy las reservas: por WhatsApp, Instagram o la gente que pasa por Klika?"
+     ],
+     [
+      "Para la llamada",
+      "¿Cómo viene la temporada de olas este año?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el jue 24 si no contestaron)",
+    "pasos": [
+     "Antes, chequeá en Google Maps que sigan sin web."
+    ],
+    "mensajes": [
+     [
+      "DM (52 palabras)",
+      "Les cuento algo que vi: tienen 91 reseñas de 5,0 en Google, pero quien los busca no encuentra una página para ver las clases y reservar, solo un teléfono. Les armé cómo podría verse: https://bocas-surf-sessions-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos o paso por Klika?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les va mañana o el jueves, a una hora que no estén en el agua? 15 minutos, por llamada o paso por Klika."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página con reserva, que el WhatsApp conteste solo, o video también). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Nos manejamos bien así»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Y si algún día quieren video con dron de las clases o de las olas, estoy acá."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y tours de la zona."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después (lun 28 si mandaste el jue 24)",
+    "Se los dejo de nuevo por si se perdió: https://bocas-surf-sessions-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buenas olas!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio pasar por la base en Klika Hostel (Calle 1) o llamar al +507 6810-4853 desde tu teléfono."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Probá que el +507 6810-4853 tenga WhatsApp antes de mostrar la demo funcionando.",
+  "Mirá desde tu celu el link de la bio y las destacadas.",
+  "Falta video horizontal propio de una clase: ofrecé filmarlo con dron desde el bote.",
+  "Bocas Surf Academy (Tiempo 1 el jue 17) es competencia directa: no menciones una escuela a la otra."
+ ],
+ "no_decir": [
+  "Que el +507 6810-4853 es su WhatsApp (no se pudo verificar).",
+  "Quién es el dueño (no aparece).",
+  "Sus precios u horarios (no los publican).",
+  "Si están en TripAdvisor o Airbnb Experiencias (no se pudo verificar).",
+  "«IA» o «agente» en el primer contacto."
+ ],
+ "preguntas_llamada": [
+  "¿Cuántas consultas les llegan por semana en temporada y por dónde (WhatsApp, IG, en Klika)?",
+  "¿Qué ofrecen hoy y a qué precio: clase de grupo, privada, salida en bote, alquiler de tablas?",
+  "¿Les pasa que la gente reserva con otra escuela porque esa tiene página para reservar?"
+ ]
+}
