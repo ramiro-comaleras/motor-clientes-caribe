@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "url": "https://www.villasinarapuertoviejo.com/es/",
+  "url_final": "https://www.villasinarapuertoviejo.com/es/",
+  "estado_http": 200,
+  "nombre": "Villas INARA Puerto Viejo",
+  "titulo": "Villas Inara Puerto Viejo sitio web - Talamanca hoteles",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-5W35CB0GS8"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "RESERVA AHORA",
+      "href": "https://www.villasinarapuertoviejo.com/es/reservas",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 169
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://www.facebook.com/people/INARA-Puerto-Viejo/61550025356758/",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 995
+    },
+    {
+      "texto": "+506 8516 9690",
+      "href": "tel:+50685169690",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 1844
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "RESERVA AHORA"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/people/INARA-Puerto-Viejo/61550025356758/",
+    "instagram": "https://www.instagram.com/inara_pv/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Villas+INARA+Puerto+Viejo&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=villasinarapuertoviejo.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
