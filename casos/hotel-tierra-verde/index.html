@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Tierra Verde · Isla Carenero, Bocas del Toro</title>
+<meta name="description" content="Waterfront boutique hotel on Isla Carenero, Bocas del Toro, Panama. Suites, casitas and The Garden House among the palms. Book direct with the hotel.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d3a2c">
+<!-- Medición: acá van el píxel de Meta y GA4 del hotel (hoy la web no tiene ninguno). Cada botón de reserva y de WhatsApp ya dispara un evento (ver medir() abajo). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --selva:#1d3a2c; --selva-2:#28503d; --turquesa:#2f8f8a; --teja:#b4552f; --teja-osc:#933f1f;
+  --cal:#f6f2e9; --arena:#ece4d3; --crema:#f4ede0; --tinta:#1c2420; --gris:#59625c;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --ancho:1280px; --margen:clamp(20px,5vw,64px);
+  --display:"Caveat","Segoe Print",cursive; --lema:"Amatic SC","Caveat",cursive; --texto:"Figtree",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  /* degradado escalonado, solo abajo, con el verde de la marca; tope 0,72 */
+  --velo:linear-gradient(0deg,rgba(29,58,44,.72) 0%,rgba(29,58,44,.52) 12%,rgba(29,58,44,.32) 24%,rgba(29,58,44,.16) 36%,rgba(29,58,44,.05) 46%,rgba(29,58,44,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.05;letter-spacing:.005em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+/* franja propuesta */
+.franja{background:var(--tinta);color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+/* encabezado: transparente sobre el hero, translúcido al bajar */
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(29,58,44,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{text-decoration:none;font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,1.3rem + .6vw,1.9rem);line-height:1;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(244,237,224,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--selva)}
+@media (max-width:420px){.marca{font-size:1.4rem}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+/* botones: un sistema, píldora sólida + fantasma */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--teja);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--teja);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px}
+.boton:hover{background:var(--teja-osc);border-color:var(--teja-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(244,237,224,.85)}
+.fantasma:hover{background:var(--crema);color:var(--selva);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--cal)}
+.enlace{color:var(--teja);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.enlace:hover{text-decoration:underline}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--selva);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--selva)}
+.pleno video,.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(29,58,44,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(32px,4vw,56px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:88px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.75rem,4.4vw,4rem);font-weight:500;margin:10px 0 2px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(2.25rem,3.4vw,3.25rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .lema{font-family:var(--lema);font-weight:700;font-size:clamp(1.75rem,2.4vw,2.25rem);line-height:1.1;letter-spacing:.04em;max-width:none}
+.bloque .boton{margin-top:20px}
+/* el hero: la foto de su web, en loop lento como un video (zoom y paneo suaves) */
+.hero{min-height:calc(100svh - 28px)}
+.hero>img{object-position:62% 50%;transform-origin:68% 45%;animation:loop 22s ease-in-out infinite alternate;will-change:transform}
+@keyframes loop{0%{transform:scale(1) translate3d(0,0,0)}100%{transform:scale(1.09) translate3d(-1.5%,-1%,0)}}
+@media (max-width:759px){.hero>img{object-position:66% 50%}}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+
+/* reserva */
+.reserva{background:var(--selva);color:var(--crema);padding-block:clamp(32px,5vw,56px)}
+.reserva-caja{display:grid;gap:var(--s3);max-width:var(--ancho)}
+.reserva h2{font-size:clamp(2rem,1.6rem + 1.4vw,2.75rem)}
+.reserva .nota{color:rgba(244,237,224,.78);font-size:.9375rem;max-width:46ch;margin-top:6px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:600 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.75)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+.campos .boton{grid-column:1/-1;width:100%}
+@media (min-width:960px){.reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}.campos{grid-template-columns:repeat(4,1fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap}}
+
+/* C: mitad y mitad, foto al borde con el borde interior fundido */
+.mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(2.25rem,3.4vw,3.25rem);margin:10px 0 12px;color:var(--selva)}
+.mitad p{max-width:42ch;color:#3b443f}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,960px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,960px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:640px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+.lista{list-style:none;margin-top:var(--s3);border-top:1px solid #d8cfbd}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:13px 0;border-bottom:1px solid #d8cfbd}
+.lista b{font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--selva)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:var(--s4);align-self:flex-start}
+
+/* D: galería con epígrafe */
+.galeria{background:var(--selva);color:var(--crema);padding-block:clamp(48px,6vw,88px) clamp(56px,6vw,96px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto var(--s4);padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(2.25rem,3.4vw,3.25rem);margin-top:8px}
+.galeria .cabeza p{color:rgba(244,237,224,.82);max-width:48ch;margin-top:6px}
+.galeria .cabeza .etiqueta{color:#e8a785}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:var(--selva-2);height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:600 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.78);margin-top:12px}
+.galeria.clara{background:var(--cal);color:var(--tinta)}
+.galeria.clara .cabeza h2{color:var(--selva)}.galeria.clara .cabeza p{color:#3b443f}.galeria.clara .cabeza .etiqueta{color:var(--teja)}
+.galeria.clara .marco{background:var(--arena)}.galeria.clara figcaption{color:var(--gris)}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos */
+.datos{background:var(--arena);padding-block:clamp(72px,9vw,128px)}
+.cifras{display:grid;gap:var(--s5) var(--s4);grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--selva);padding-top:var(--s3)}
+.cifras b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--selva)}
+.cifras span{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.detalle{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:var(--s6);font-size:.9375rem;color:#3b443f}
+.detalle a{text-underline-offset:3px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+/* E: respiro */
+.respiro{background:var(--turquesa);color:#fff;text-align:center;padding-block:clamp(96px,13vw,176px)}
+.respiro h2{font-size:clamp(2.5rem,3.6vw,3.5rem);max-width:18ch;margin:12px auto 14px}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(255,255,255,.9)}
+.respiro .etiqueta{color:#fff}
+
+footer{background:var(--tinta);color:#cfc9be;font-size:.8125rem;padding:var(--s5) 0 calc(var(--s5) + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
+@media (min-width:760px){footer{padding-bottom:var(--s5)}}
+
+/* barra fija en el móvil */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,242,233,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c1}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--selva);border:1px solid var(--selva)}
+.barra .res{background:var(--teja);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+/* movimiento */
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+.js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="franja">Propuesta para Hotel Tierra Verde · Rama Lab</div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Hotel Tierra Verde">Tierra Verde</a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="boton chico" href="#reservar" data-evento="reserva-cabecera"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: la foto de su web (edificio entre palmeras) en loop lento, con su tipografía (Caveat + Amatic SC) -->
+  <section class="pleno hero sobre-imagen">
+    <img src="hotel-entre-palmeras.jpg" alt="Hotel Tierra Verde: the turquoise three-storey building among coconut palms, with its thatched bar in front" width="1536" height="1024" fetchpriority="high">
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <p class="etiqueta">Isla Carenero · Bocas&nbsp;del&nbsp;Toro</p>
+        <h1>Hotel Tierra&nbsp;Verde</h1>
+        <p class="lema">Serendipity of&nbsp;Bocas</p>
+        <a class="boton" href="#reservar" data-evento="reserva-hero"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserva" id="reservar" aria-labelledby="t-reserva">
+    <div class="contenedor reserva-caja">
+      <div>
+        <h2 id="t-reserva"><span data-lang="en">Check your&nbsp;dates</span><span data-lang="es">Consulta tus&nbsp;fechas</span></h2>
+        <p class="nota"><span data-lang="en">Your request goes straight to the hotel on WhatsApp. No middlemen, no&nbsp;commission.</span><span data-lang="es">Tu consulta llega directo al hotel por WhatsApp. Sin intermediarios ni&nbsp;comisiones.</span></p>
+      </div>
+      <form class="campos" id="form-reserva" novalidate>
+        <div class="campo"><label for="llegada"><span data-lang="en">Check-in</span><span data-lang="es">Llegada</span></label><input type="date" id="llegada" name="llegada"></div>
+        <div class="campo"><label for="salida"><span data-lang="en">Check-out</span><span data-lang="es">Salida</span></label><input type="date" id="salida" name="salida"></div>
+        <div class="campo"><label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
+          <select id="huespedes" name="huespedes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+        <div class="campo"><label for="habitacion"><span data-lang="en">Stay</span><span data-lang="es">Alojamiento</span></label>
+          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite</option><option>Casita</option><option>The Garden House</option></select></div>
+        <button class="boton" type="submit"><span data-lang="en">Ask on WhatsApp</span><span data-lang="es">Consultar por WhatsApp</span></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- B · playas de Bocas: toma de Rama de Cayos Zapatilla, título corto abajo al centro -->
+  <section class="pleno b con-v sobre-imagen" id="playas" style="--arriba:var(--selva);--abajo:var(--selva)" aria-labelledby="t-playas">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="cayos-zapatilla-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="cayos-zapatilla-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="cayos-zapatilla-aerea-alta-vertical.jpg" aria-hidden="true"><source src="cayos-zapatilla-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta">Cayos Zapatilla</p>
+        <h2 id="t-playas"><span data-lang="en">The beaches of&nbsp;Bocas</span><span data-lang="es">Las playas de&nbsp;Bocas</span></h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · galería de playas (tomas de Rama) -->
+  <section class="galeria" aria-labelledby="t-islas">
+    <div class="cabeza">
+      <p class="etiqueta revela"><span data-lang="en">Island days</span><span data-lang="es">Días de isla</span></p>
+      <h2 id="t-islas" class="revela d1"><span data-lang="en">Out the door, onto a&nbsp;boat</span><span data-lang="es">Sales del hotel y subes al&nbsp;bote</span></h2>
+      <p class="revela d2"><span data-lang="en">The hotel rents beach gear and books guided&nbsp;excursions.</span><span data-lang="es">El hotel alquila equipo de playa y organiza excursiones con&nbsp;guías.</span></p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="red-frog-orilla-cenital-horizontal.jpg" alt="Turquoise water meeting the sand at Red Frog beach, seen from above" width="1920" height="1080" loading="lazy" style="object-position:50% 50%"></div><figcaption>Red Frog</figcaption></figure>
+      <figure><div class="marco"><img src="playa-palmeras-botes-revelado-horizontal.jpg" alt="Palm-lined beach with boats anchored in clear water" width="1920" height="1080" loading="lazy" style="object-position:55% 50%"></div><figcaption><span data-lang="en">Palms and boats</span><span data-lang="es">Palmeras y botes</span></figcaption></figure>
+      <figure><div class="marco"><img src="selva-sobre-arrecife-cenital-horizontal.jpg" alt="Rainforest meeting the reef, seen from above" width="1920" height="1080" loading="lazy" style="object-position:45% 50%"></div><figcaption><span data-lang="en">Jungle over the reef</span><span data-lang="es">Selva sobre el arrecife</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- C · el hotel principal: balcón corrido al borde izquierdo -->
+  <section class="mitad" id="hotel" aria-labelledby="t-hotel">
+    <figure class="foto-borde"><img src="balcon-corrido.jpg" alt="The wraparound wooden balcony of the main building, with tables and the palms behind" width="2048" height="1363" loading="lazy" style="object-position:45% 50%"></figure>
+    <div class="texto">
+      <p class="etiqueta revela"><span data-lang="en">The main building</span><span data-lang="es">El edificio principal</span></p>
+      <h2 id="t-hotel" class="revela d1"><span data-lang="en">Eight suites among the&nbsp;palms</span><span data-lang="es">Ocho suites entre las&nbsp;palmeras</span></h2>
+      <p class="revela d2"><span data-lang="en">Three levels with a shared kitchen, lobby and bar. The second floor wraps around in a balcony with ocean&nbsp;views.</span><span data-lang="es">Tres niveles con cocina compartida, lobby y bar. El segundo piso tiene un balcón corrido con vista al&nbsp;mar.</span></p>
+      <ul class="lista revela d3">
+        <li><div><b><span data-lang="en">Top-floor suite</span><span data-lang="es">Suite del último piso</span></b><small><span data-lang="en">2 bedrooms · private balcony</span><span data-lang="es">2 dormitorios · balcón privado</span></small></div><a class="enlace" href="#reservar" data-hab="Suite"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b><span data-lang="en">Suites</span><span data-lang="es">Suites</span></b><small><span data-lang="en">wraparound balcony · ocean views</span><span data-lang="es">balcón corrido · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Suite"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- A · Red Frog: toma de Rama a pantalla completa, texto abajo a la izquierda -->
+  <section class="pleno con-v sobre-imagen" style="--arriba:var(--cal);--abajo:var(--cal)" aria-labelledby="t-redfrog">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta">Red Frog · Isla Bastimentos</p>
+        <h2 id="t-redfrog"><span data-lang="en">Palms down to the&nbsp;sea</span><span data-lang="es">Palmeras hasta el&nbsp;mar</span></h2>
+        <p><span data-lang="en">Ask the hotel to plan your boat to the beaches of&nbsp;Bocas.</span><span data-lang="es">Pide al hotel que te organice el bote a las playas de&nbsp;Bocas.</span></p>
+        <a class="boton fantasma" href="#" data-wa="tours"><span data-lang="en">Ask about excursions</span><span data-lang="es">Consulta por excursiones</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · casitas y Garden House: porche al borde derecho -->
+  <section class="mitad invertida" id="casitas" aria-labelledby="t-casitas">
+    <figure class="foto-borde"><img src="casita-porche.jpg" alt="Covered wooden deck of a yellow casita with lounge chairs, among tropical plants" width="1600" height="1348" loading="lazy" style="object-position:40% 55%"></figure>
+    <div class="texto">
+      <p class="etiqueta revela"><span data-lang="en">Casitas &amp; The Garden House</span><span data-lang="es">Casitas y The Garden House</span></p>
+      <h2 id="t-casitas" class="revela d1"><span data-lang="en">Room for the whole&nbsp;group</span><span data-lang="es">Lugar para todo el&nbsp;grupo</span></h2>
+      <p class="revela d2"><span data-lang="en">Two-level casitas with decks, balconies and hammocks, and a house with three suites for families, retreats and long&nbsp;stays.</span><span data-lang="es">Casitas de dos niveles con decks, balcones y hamacas, y una casa de tres suites para familias, retiros y estadías&nbsp;largas.</span></p>
+      <ul class="lista revela d3">
+        <li><div><b>Casitas</b><small><span data-lang="en">2 levels · master suite · decks &amp; hammocks</span><span data-lang="es">2 niveles · suite principal · decks y hamacas</span></small></div><a class="enlace" href="#reservar" data-hab="Casita"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+        <li><div><b>The Garden House</b><small><span data-lang="en">3 suites · shared kitchen · social patio</span><span data-lang="es">3 suites · cocina compartida · patio social</span></small></div><a class="enlace" href="#reservar" data-hab="The Garden House"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- E · respiro: a minutos del pueblo -->
+  <section class="respiro" aria-labelledby="t-taxi">
+    <div class="contenedor">
+      <p class="etiqueta revela">Isla Carenero</p>
+      <h2 id="t-taxi" class="revela d1"><span data-lang="en">Minutes from Bocas&nbsp;Town</span><span data-lang="es">A minutos de Bocas&nbsp;Town</span></h2>
+      <p class="revela d2"><span data-lang="en">Water taxis dock right in front of the hotel. Quiet island nights, the town a short ride&nbsp;away.</span><span data-lang="es">Los taxis acuáticos atracan frente al hotel. Noches tranquilas de isla y el pueblo a un viaje&nbsp;corto.</span></p>
+    </div>
+  </section>
+
+  <!-- D · galería del hotel (fotos de su web) -->
+  <section class="galeria clara" aria-labelledby="t-vida">
+    <div class="cabeza">
+      <p class="etiqueta revela"><span data-lang="en">At the hotel</span><span data-lang="es">En el hotel</span></p>
+      <h2 id="t-vida" class="revela d1"><span data-lang="en">Pool, gardens and&nbsp;hammocks</span><span data-lang="es">Piscina, jardines y&nbsp;hamacas</span></h2>
+      <p class="revela d2"><span data-lang="en">A waterfront pool and sun deck, tropical gardens and optional&nbsp;breakfast.</span><span data-lang="es">Piscina y solárium frente al agua, jardines tropicales y desayuno&nbsp;opcional.</span></p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="piscina.jpg" alt="The hotel pool with its wooden deck and palms behind" width="899" height="1599" loading="lazy" style="object-position:50% 40%"></div><figcaption><span data-lang="en">The pool</span><span data-lang="es">La piscina</span></figcaption></figure>
+      <figure><div class="marco"><img src="jardin-de-noche.jpg" alt="The garden at night with hammocks between the palms and the lit-up building behind" width="2048" height="1363" loading="lazy" style="object-position:40% 55%"></div><figcaption><span data-lang="en">The garden at night</span><span data-lang="es">El jardín de noche</span></figcaption></figure>
+      <figure><div class="marco"><img src="suite-azul.jpg" alt="Suite with a blue bed, wooden walls and two windows with blue curtains" width="1600" height="991" loading="lazy" style="object-position:55% 50%"></div><figcaption><span data-lang="en">A suite</span><span data-lang="es">Una suite</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- F · datos -->
+  <section class="datos" aria-label="Info">
+    <div class="contenedor">
+      <div class="cifras">
+        <div class="revela"><b>8,4</b><span data-lang="en">on Booking.com · 291 reviews</span><span data-lang="es">en Booking.com · 291 reseñas</span></div>
+        <div class="revela d1"><b>4,5</b><span data-lang="en">on Google · 104 reviews</span><span data-lang="es">en Google · 104 reseñas</span></div>
+        <div class="revela d2"><b>8</b><span data-lang="en">suites, 2 casitas and The Garden House</span><span data-lang="es">suites, 2 casitas y The Garden House</span></div>
+      </div>
+      <div class="detalle revela">
+        <span>Isla Carenero, Bocas del Toro, Panamá</span>
+        <a href="#" data-wa="general">WhatsApp +507 6423 4929</a>
+        <a href="mailto:hoteltierraverde507@gmail.com">hoteltierraverde507@gmail.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tierra+Verde+Isla+Carenero+Bocas+del+Toro" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- A · cierre: toma de Rama del bote al atardecer, con el botón de reservar -->
+  <section class="pleno con-v sobre-imagen" style="--arriba:var(--arena);--abajo:var(--tinta)" aria-labelledby="t-cierre">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque revela">
+        <p class="etiqueta"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></p>
+        <h2 id="t-cierre"><span data-lang="en">Your island stay starts&nbsp;here</span><span data-lang="es">Tu estadía en la isla empieza&nbsp;aquí</span></h2>
+        <p><span data-lang="en">Talk directly with the people who will welcome&nbsp;you.</span><span data-lang="es">Habla directo con quienes te van a&nbsp;recibir.</span></p>
+        <a class="boton" href="#reservar" data-evento="reserva-cierre"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <span>Hotel Tierra Verde · Isla Carenero, Bocas del Toro, Panamá</span>
+    <span>Propuesta de diseño por Rama Lab · no es la web oficial</span>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Quick actions">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="#reservar" data-evento="reserva-barra"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50764234929', PAGINA='hoteltierraverde.com';
+  // medición: cuando el hotel cargue su píxel y GA4, cada toque queda registrado
+  function medir(nombre){try{if(window.fbq)fbq('track','Contact',{origen:nombre});if(window.gtag)gtag('event',nombre)}catch(e){}}
+  function lang(){return d.lang==='es'?'es':'en'}
+  function setLang(l){
+    d.lang=l;
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.setLang===l?'true':'false')});
+    try{localStorage.setItem('tv-lang',l)}catch(e){}
+  }
+  var guard=null; try{guard=localStorage.getItem('tv-lang')}catch(e){}
+  setLang(guard||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'));
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.setLang)})});
+
+  function abrir(txt,nombre){medir(nombre||'whatsapp');window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var textos={
+    en:{general:'Hi! I found you on '+PAGINA+' and I\'d like to ask about a stay.',tours:'Hi! I found you on '+PAGINA+' and I\'d like to ask about excursions to the beaches.'},
+    es:{general:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por una estadía.',tours:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por excursiones a las playas.'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[lang()][a.dataset.wa],'whatsapp-'+a.dataset.wa)});
+  });
+  document.querySelectorAll('[data-evento]').forEach(function(a){a.addEventListener('click',function(){medir(a.dataset.evento)})});
+
+  var hoy=new Date(), f=function(x){return x.toISOString().slice(0,10)};
+  var ll=document.getElementById('llegada'), sa=document.getElementById('salida'), hab=document.getElementById('habitacion');
+  ll.min=f(hoy); sa.min=f(new Date(hoy.getTime()+864e5));
+  ll.addEventListener('change',function(){ if(ll.value){var n=new Date(ll.value);n.setDate(n.getDate()+1);sa.min=f(n); if(!sa.value||sa.value<=ll.value)sa.value=f(n);} });
+  document.querySelectorAll('[data-hab]').forEach(function(a){a.addEventListener('click',function(){hab.value=a.dataset.hab})});
+  document.getElementById('form-reserva').addEventListener('submit',function(e){
+    e.preventDefault();
+    var h=document.getElementById('huespedes').value, r=hab.value, es=lang()==='es';
+    var t=es?'¡Hola! Vengo de '+PAGINA+' y quiero reservar directo con el hotel.':'Hi! I\'m coming from '+PAGINA+' and I\'d like to book direct with the hotel.';
+    t+=es?'\nLlegada: '+(ll.value||'a definir')+'\nSalida: '+(sa.value||'a definir')+'\nHuéspedes: '+h:'\nCheck-in: '+(ll.value||'TBD')+'\nCheck-out: '+(sa.value||'TBD')+'\nGuests: '+h;
+    if(r)t+=(es?'\nAlojamiento: ':'\nStay: ')+r;
+    abrir(t,'reserva-whatsapp');
+  });
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>

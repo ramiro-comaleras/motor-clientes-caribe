@@ -4,8 +4,8 @@
 Uso:
   publicar.py casos/<slug>
 
-Sube SOLO index.html y los archivos locales del hero de video (src de
-<video>/<source> y su poster) al proyecto de Vercel <slug>-ramalab, en
+Sube index.html, los archivos locales del video (src de
+<video>/<source> y su poster) y las fotos locales de <img> al proyecto de Vercel <slug>-ramalab, en
 producción. Guarda la URL pública en casos/<slug>/url.txt.
 
 Variables de entorno:
@@ -84,7 +84,8 @@ def main():
 
     avisos, faltan = [], []
     rutas = {"index.html": index}
-    for ref in sorted(lector.hero):
+    # también las fotos locales de <img>/<source> (las URLs de Google Sites vencen, hay que servirlas desde la demo)
+    for ref in sorted(lector.hero | lector.otros):
         if not es_local(ref):
             continue
         rel = os.path.normpath(unquote(ref.split("?")[0].split("#")[0])).lstrip("/")
@@ -96,10 +97,6 @@ def main():
             rutas[rel] = ruta
         else:
             faltan.append(ref)
-    otros_locales = sorted(r for r in lector.otros - lector.hero if es_local(r))
-    if otros_locales:
-        avisos.append("hay archivos locales fuera del hero que NO se suben (usá URLs absolutas o data:): "
-                      + ", ".join(otros_locales[:10]))
     if faltan:
         salir({"ok": False, "publica": False, "error": "faltan archivos del hero", "faltan": faltan})
 

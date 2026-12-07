@@ -1,0 +1,44 @@
+# Diseño · Hotel Tierra Verde (7 dic 2026)
+
+## Dirección
+Arranca como su web actual, como pidió Rama: la foto del edificio turquesa entre palmeras, con su tipografía (Caveat para el nombre, Amatic SC para "Serendipity of Bocas"), y la foto se mueve en loop lento (zoom 1 → 1,09 con un paneo leve, 22 s ida y vuelta) para que se sienta como un video. Abajo, playas grandes de Bocas con tomas de Rama y el hotel con sus fotos, cada sección con su texto.
+
+Colores sacados del lugar: verde selva #1d3a2c (fondos y degradado), turquesa #2f8f8a (el edificio; sección respiro), teja #b4552f (el techo; botón principal), crema y arena.
+
+## Tipografía (decisión con excepción)
+- Títulos: **Caveat** 500/600 (la del hero de su web, medida: Caveat 400, ~93 px). Subí el peso a 500/600 para que se lea mejor (en Divers Rama marcó letras finas que no se leían).
+- Lema del hero: **Amatic SC** 700, solo en "Serendipity of Bocas". Es una tercera familia: el estándar pide 2 como máximo, pero Rama pidió explícitamente la tipografía del hero, así que va solo ahí.
+- Texto, etiquetas, listas y botones: **Figtree** (limpia; Caveat en textos chicos no se lee).
+- Título del hero a 64 px como máximo (su web usa ~93 px; el estándar manda ≤ 64).
+
+## Composición por sección
+1. A · Hero: foto de su web, texto abajo a la izquierda (el edificio queda libre a la derecha), botón "Reserva directo".
+2. Banda de reserva: fechas + huéspedes + alojamiento → WhatsApp con texto precargado.
+3. B · Video de Rama: Cayos Zapatilla, "Las playas de Bocas".
+4. D · Galería de playas (tomas de Rama): Red Frog, palmeras y botes, selva sobre el arrecife.
+5. C · Edificio principal (balcón corrido) con lista de suites.
+6. A · Video de Rama: Red Frog (costa con palmeras), botón de excursiones por WhatsApp.
+7. C invertida · Casitas y The Garden House con lista.
+8. E · Respiro turquesa: "A minutos de Bocas Town" (taxis acuáticos frente al hotel).
+9. D clara · Galería del hotel: piscina, jardín de noche, suite.
+10. F · Datos: 8,4 Booking (291), 4,5 Google (104), 8 suites + 2 casitas + The Garden House.
+11. A · Cierre: video de Rama del bote al atardecer, "Reserva directo".
+Seis composiciones distintas, ninguna repetida seguida.
+
+## Cómo tapa las fugas
+1. OTAs primero → no hay logos de Booking ni Airbnb; el botón principal es "Reserva directo" (hero, cabecera, barra del celu, cierre).
+2. Jotform sin fechas → formulario de fechas arriba que arma el mensaje y abre WhatsApp. (Con el hotel: motor con disponibilidad y pago.)
+3. WhatsApp sin link y dos números → un solo número, botón wa.me con texto precargado; cada toque llama a medir() para el píxel de Meta y GA4 (hueco marcado en el head).
+
+## Fuentes
+- Fotos del hotel: su web hoteltierraverde.com (Google Sites), bajadas el 7 dic y servidas desde la demo porque las URLs de Google vencen: hotel-entre-palmeras.jpg (1536×1024), balcon-corrido.jpg, jardin-de-noche.jpg, casita-porche.jpg, piscina.jpg, suite-azul.jpg.
+- Playas: tomas de Rama de biblioteca-web/ (cayos-zapatilla, red-frog-costa-palmeras, red-frog-orilla-cenital, playa-palmeras-botes, selva-sobre-arrecife, bocas-bote-atardecer). Los epígrafes nombran solo el lugar que dice el nombre de la toma; no digo que sean playas de Carenero.
+- Datos: ficha.md y radiografia.md (Booking 8,4 · 291; Google 4,5 · 104; 8 suites, casitas, Garden House, piscina, jardines, desayuno opcional, equipo de playa, excursiones con guías, taxis acuáticos frente al hotel).
+- WhatsApp: +507 6423 4929 (el de la portada). El +1 905 706 1164 de la página de reserva y de Google Maps queda afuera: preguntar en la llamada cuál es el bueno.
+
+## Excepción a revisar con Rama
+- La foto del hero mide 1536 px y es la más grande que da su web. En 1440 se estira 1,02× (nada), pero en 2560 se estira 1,8× y se ve blanda. Rama pidió esa foto; la solución de verdad es pedirle al hotel el original o filmarla con dron.
+
+## Falta
+- Precios: no aparecen (Google Maps muestra "$304" sin habitación ni fecha); no puse ninguno.
+- Fotos de la Garden House por dentro y de la suite del último piso: pedírselas a la marca.

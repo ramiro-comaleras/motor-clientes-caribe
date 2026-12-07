@@ -1,11 +1,11 @@
 {
   "slug": "hotel-tierra-verde",
   "creado": "2026-12-07T02:44:24+00:00",
-  "actualizado": "2026-12-07T02:49:50+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T03:00:38+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md; decide Jason (dueño); preferencias de Rama en ficha.md",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T02:44:24+00:00",
@@ -37,6 +37,27 @@
       "a": "arquitecto",
       "nota": "RADIOGRAFÍA en radiografia/radiografia.md; decide Jason (dueño); preferencias de Rama en ficha.md",
       "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T02:50:44+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T02:59:21+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 director de arte: APROBADA (hero blando en 2560, foto de 1536 px pedida por Rama)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T03:00:38+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
     }
   ]
 }
