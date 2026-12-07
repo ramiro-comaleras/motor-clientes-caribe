@@ -1,11 +1,11 @@
 {
   "slug": "crossing-with-sugar",
   "creado": "2026-12-07T05:35:53+00:00",
-  "actualizado": "2026-12-07T05:39:01+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "actualizado": "2026-12-07T05:45:15+00:00",
+  "siguiente": "comunicador",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T05:35:53+00:00",
@@ -42,6 +42,22 @@
       "fecha": "2026-12-07T05:39:01+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T05:44:46+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "ronda 1: fotos 720→1080, transiciones de la bioluminiscencia, sombra arriba del hero, encuadre reserva, 2560 centrado",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T05:45:15+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
     }
   ]
 }
