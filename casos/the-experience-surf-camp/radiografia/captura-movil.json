@@ -1,0 +1,140 @@
+{
+  "ok": true,
+  "url": "https://www.theexperiencesurfcamp.com/",
+  "url_final": "https://www.theexperiencesurfcamp.com/",
+  "estado_http": 200,
+  "dispositivo": "movil",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scroll_horizontal_px": 0,
+  "alto_pagina_px": 16035,
+  "errores_consola": [
+    "[Weglot] Cannot load Weglot because the project has been deleted",
+    "Failed to load resource: the server responded with a status of 401 ()"
+  ],
+  "recursos_fallidos": [],
+  "invisibles_tras_scroll": [
+    {
+      "elemento": "img.sqs-video-background-native__fallback-image.sqs-video-background-native__fallback-image--hidden",
+      "texto": "DSC_6999.jpg",
+      "opacidad": 0,
+      "visibility": "visible",
+      "y_px": 0
+    },
+    {
+      "elemento": "img.Avatar__StyledAvatar-sc-c825943f-4.hnLgJH",
+      "texto": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.",
+      "opacidad": 1,
+      "visibility": "hidden",
+      "y_px": 4960
+    },
+    {
+      "elemento": "img.user-items-list-carousel__media",
+      "texto": "Group of 3 participants having fun at The Experience Surf Camp in Bocas del Toro",
+      "opacidad": 1,
+      "visibility": "hidden",
+      "y_px": 5371
+    },
+    {
+      "elemento": "img.Avatar__StyledAvatar-sc-c825943f-4.eha-dJn",
+      "texto": "The Experience Surf Camp",
+      "opacidad": 0,
+      "visibility": "visible",
+      "y_px": 15709
+    }
+  ],
+  "imagenes": {
+    "total_medidas": 17,
+    "pixeladas": [
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/271cd8d4-d06f-4637-8db8-d193371bdabb/AccommodationSurfCamp.jpg?format=1500w",
+        "natural": "237x156",
+        "mostrada": "275x276"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/cfcb5da1-6cbf-40b9-852c-957c776970d2/Surf-Vibe-surfing-includeit.jpg?format=1500w",
+        "natural": "312x207",
+        "mostrada": "275x276"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/a244d06e-e14a-4afd-9d11-9bc4ce45a0db/Local-Transportation-water-taxi-Opt.jpg?format=1000w",
+        "natural": "233x233",
+        "mostrada": "275x276"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/19b1c928-ce81-463d-9240-8c3aef618e87/Local-Guidance-Support-Opt.jpg?format=1000w",
+        "natural": "195x292",
+        "mostrada": "275x276"
+      },
+      {
+        "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Flh3.googleusercontent.com%2Fa-%2FALV-UjULP0znfhQFYCJcbLzL726AU1R93W7VqSt-ZS6FMnhbvJQvCB7-%3Ds64-c-rp-mo-br100",
+        "natural": "32x32",
+        "mostrada": "40x40"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/63277c42-7eec-4cda-8f63-14e2c4fbbe29/Accommodation-Don%CC%83a-Mara-Surf-Camp.jpg?format=750w",
+        "natural": "343x228",
+        "mostrada": "343x374"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/89a1873d-0f1a-4a17-b6b8-0131b1297af0/Island-Bocas-Panama-Location-Paradise.jpg?format=2500w",
+        "natural": "599x336",
+        "mostrada": "390x557"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/7f0ff993-d2f0-4149-a7e2-1ae6c65c5313/Surf-girl-beach-opt.jpg?format=2500w",
+        "natural": "599x399",
+        "mostrada": "390x557"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/6d7ffd9e-ba4f-41ce-b200-fe6c7d6fb429/Paradise-Panama-Surf-Camp-Blog.jpg?format=750w",
+        "natural": "343x192",
+        "mostrada": "343x339"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/1d6c1037-b01e-476c-a3ea-7f59a7a32cbd/BlackRock-Surf-Spot-Panama-Opt.jpg?format=2500w",
+        "natural": "599x336",
+        "mostrada": "390x580"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/f7f9b86d-60b1-427b-a880-b0cd1dee978a/Logo+Vibras++negro++%283%29.png?format=750w",
+        "natural": "343x343",
+        "mostrada": "343x444"
+      }
+    ],
+    "pequenas": [
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/72deac46-5a72-48e3-aa06-5cf709da38bb/Dinner-Vibes-Surf-Camp-Includeit.jpg?format=1000w",
+        "natural": "312x467",
+        "mostrada": "275x276"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/48a39c02-8b7d-4b1b-83f7-1032d4064a4b/Couple-Surfing-Bocas-del-Toro-Panama.jpg?format=750w",
+        "natural": "343x339",
+        "mostrada": "343x304"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/c0423d0c-63ce-4598-b8cb-c510803abba1/Lead-surf-instructor-students-surf-camp-bocas-panama.jpg?format=750w",
+        "natural": "343x346",
+        "mostrada": "343x374"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/8a745734-5b9e-4022-8203-2a25a3576477/Group+of+young+surfers+enjoying+in+the+boat+with+surf+boards+during+The+Experience+Surf+Camp.jpg?format=750w",
+        "natural": "255x382",
+        "mostrada": "255x304"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/63a23d158edaba645554d211/bb0db97c-9d5e-48a5-bf27-a7fb06d6c78b/GirlWaves-Web.jpg?format=750w",
+        "natural": "255x255",
+        "mostrada": "255x199"
+      }
+    ]
+  },
+  "archivos": [
+    "casos/the-experience-surf-camp/antes-movil.png"
+  ],
+  "recorrido": [],
+  "recorrido_truncado": false
+}

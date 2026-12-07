@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "url": "https://www.theexperiencesurfcamp.com/",
+  "url_final": "https://www.theexperiencesurfcamp.com/",
+  "estado_http": 200,
+  "nombre": "The Experience Surf Camp",
+  "titulo": "THE EXPERIENCE SURF CAMP - Unforgettable Surfing Adventures in Bocas del Toro, Panama",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+      "1073347385403881"
+    ],
+    "ga4": true,
+    "ga4_ids": [
+      "G-888KP2PTMR"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+      "GTM-T7QNBGG8"
+    ],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Book Now",
+      "href": "https://www.theexperiencesurfcamp.com/booking-form-start-your-the-experience-surf-camp",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 4513
+    },
+    {
+      "texto": "Can I book less than a seven days package?",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": false,
+      "y_px": 13033
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://www.facebook.com/theexperiencesurfcamp",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 15423
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "instagram": "http://www.instagram.com/theexperiencesurfcamp",
+    "facebook": "https://www.facebook.com/theexperiencesurfcamp",
+    "tiktok": "https://www.tiktok.com/@theexperiencesurfcamp"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=The+Experience+Surf+Camp&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=theexperiencesurfcamp.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

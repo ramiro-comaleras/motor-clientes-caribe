@@ -1,0 +1,42 @@
+{
+  "slug": "the-experience-surf-camp",
+  "creado": "2026-12-07T11:38:12+00:00",
+  "actualizado": "2026-12-07T11:41:52+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "historial": [
+    {
+      "fecha": "2026-12-07T11:38:12+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T11:38:12+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T11:40:56+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T11:40:56+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-07T11:41:52+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    }
+  ]
+}
