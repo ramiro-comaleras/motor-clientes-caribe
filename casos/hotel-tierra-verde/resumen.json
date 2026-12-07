@@ -1,0 +1,292 @@
+{
+  "marca": "Hotel Tierra Verde",
+  "tipo": "Hotel boutique / B&B frente al agua: 8 suites, dos casitas y The Garden House, pileta frente al mar",
+  "lugar": "Isla Carenero, Bocas del Toro, Panamá",
+  "instagram": "hoteltierraverdebocas",
+  "demo": "https://hotel-tierra-verde-ramalab.vercel.app",
+  "en_una_frase": "Tienen 8,4 en Booking con 291 reseñas, pero el que entra a su web ve primero los botones de Airbnb y Booking, y el «Book Directly» es un formulario sin fechas ni pago. Les armamos la web con reserva directa y un solo WhatsApp.",
+  "ofrecer_primero": "Web con reserva directa (motor con disponibilidad y pago) y botón de WhatsApp de verdad. De segundo, agente de WhatsApp; después, dron.",
+  "portada": {
+    "antes": "antes-movil.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "Dueños nuevos y una web que manda a las OTAs",
+    "por_que": [
+      "La web manda al huésped a Airbnb y Booking, que se quedan con la comisión.",
+      "La «reserva directa» es un formulario que después contestan a mano por Gmail.",
+      "No miden nada: no pueden saber cuántas reservas se les van."
+    ],
+    "datos": [
+      [
+        "Web",
+        "hoteltierraverde.com (Google Sites): abre bien en el móvil, sin medición"
+      ],
+      [
+        "Instagram",
+        "228 seguidores · 8 posteos (embed público, 7 dic)"
+      ],
+      [
+        "Google",
+        "4,5 · 104 reseñas"
+      ],
+      [
+        "Reserva hoy",
+        "Airbnb, Booking.com y un formulario de pedido"
+      ],
+      [
+        "Contacto",
+        "WhatsApp +507 6423 4929 y hoteltierraverde507@gmail.com (portada) · +1 905-706-1164 (Google Maps)"
+      ],
+      [
+        "Quién decide",
+        "Jason y su esposa, dueños nuevos (apellido no aparece) · Edgar, encargado"
+      ]
+    ],
+    "descartadas": [
+      [
+        "Coral Bay Bungalows",
+        "La reserva directa existe pero el botón queda invisible en el móvil"
+      ],
+      [
+        "The Sea Monkey",
+        "Tiene motor de reservas, pero en otra página"
+      ]
+    ],
+    "capturas": [
+      [
+        "antes-movil.png",
+        "Su web hoy en el celu"
+      ],
+      [
+        "radiografia/airbnb-perfil-anfitrion.png",
+        "Perfil de Jason en Airbnb: «recently acquired the property»"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "El que quiere reservar directo termina pagando comisión",
+    "fugas": [
+      [
+        "La web empuja a las OTAs",
+        "Los botones de Airbnb y Booking.com van antes que la reserva directa (comisión típica de 15 % o más)."
+      ],
+      [
+        "La reserva directa es un Jotform",
+        "Sin disponibilidad ni pago: el huésped no confirma nada y queda esperando un mail a una casilla de Gmail."
+      ],
+      [
+        "WhatsApp sin link, dos números y cero medición",
+        "+507 y +1 canadiense, sin wa.me; sin píxel ni GA4 no saben cuántas consultas pierden."
+      ]
+    ],
+    "datos": [
+      [
+        "Booking",
+        "8,4 con 291 reseñas · ubicación 9,3"
+      ],
+      [
+        "Airbnb",
+        "Anfitrión Jason, 4,4 con 10 reseñas"
+      ],
+      [
+        "Toques hasta reservar directo",
+        "Bajar + 1 toque + formulario y esperar un mail"
+      ],
+      [
+        "Píxel · GA4 · GTM",
+        "No · No · No"
+      ],
+      [
+        "Anuncios de Meta",
+        "0 activos"
+      ],
+      [
+        "Prioridad",
+        "A: depende de OTAs y pierde reservas hoy"
+      ]
+    ],
+    "frase": "Tienen 8,4 en Booking con 291 reseñas, pero el que entra a su web ve primero los botones de Airbnb y Booking, y el 'Book Directly' es un formulario sin fechas ni pago. Ahí se les va la comisión.",
+    "capturas": [
+      [
+        "radiografia/reserva-movil.png",
+        "«Book Directly»: un Jotform sin fechas ni pago"
+      ],
+      [
+        "radiografia/booking.png",
+        "Booking: 8,4 con 291 reseñas"
+      ],
+      [
+        "instagram-ultimos-posteos.png",
+        "Su Instagram: 228 seguidores, 8 posteos"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "Arranca como su web y lleva a reservar directo",
+    "como_tapa_las_fugas": [
+      "Sin logos de Booking ni Airbnb: el botón principal es «Book direct» (hero, cabecera, barra del celu y cierre).",
+      "Formulario de fechas arriba que arma el mensaje y abre WhatsApp, en lugar del Jotform.",
+      "Un solo número con wa.me y texto precargado; cada toque deja lugar para medir con píxel y GA4."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero: su foto entre palmeras, con su tipografía"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "Fechas y huéspedes → WhatsApp"
+      ],
+      [
+        "despues-movil-recorrido-03.png",
+        "Las playas de Bocas, con tu toma de Cayos Zapatilla"
+      ],
+      [
+        "despues-movil-recorrido-05.png",
+        "El edificio principal y las suites"
+      ],
+      [
+        "despues-movil-recorrido-06.png",
+        "Red Frog, con tu toma de dron"
+      ],
+      [
+        "despues-movil-recorrido-08.png",
+        "A minutos de Bocas Town"
+      ],
+      [
+        "despues-movil-recorrido-11.png",
+        "Cierre: reserva directo"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "Con tus pedidos: hero igual a su web, Caveat + Amatic SC, foto en loop lento y playas de Bocas abajo. El director de arte la aprobó en la ronda 1."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0. Única foto estirada: el hero en 2560 (1536 px de su web), por tu pedido."
+  },
+  "contacto": {
+    "idioma": "Los mensajes van en inglés (web en inglés, Jason escribe en inglés). Si contesta Edgar o en español, seguí en tú.",
+    "antes": "Antes del tiempo 4 entrá a hoteltierraverde.com: fijate que Airbnb y Booking sigan primero y que «Book Directly» lleve al formulario. Si cambió, avisá.",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Mar 8 a jue 10 de diciembre",
+        "pasos": [
+          "Mar 8: seguí @hoteltierraverdebocas y dale me gusta al posteo del hotel entre palmeras.",
+          "Mié 9: me gusta al del perezoso. Mirá sus historias si hay.",
+          "Jue 10: me gusta al del muelle. Mirá sus historias si hay.",
+          "Nada más: sin comentar ni escribir todavía."
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Jue 10 a dom 13",
+        "pasos": [
+          "Una sola respuesta, según lo que suban. Lo más probable es que no suban: usá el comentario."
+        ],
+        "mensajes": [
+          [
+            "Si suben el hotel, la pileta o el jardín",
+            "Such a peaceful spot. Is the pool right on the water?"
+          ],
+          [
+            "Si suben playa o naturaleza",
+            "Bocas never gets old. Is that close to the hotel?"
+          ],
+          [
+            "Sin historias: comentario en el posteo del hotel",
+            "Love the hammocks under the palms. Beautiful place."
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contestan",
+        "pasos": [
+          "2 o 3 mensajes, sin vender. No lo llames Jason hasta que sepas que es él.",
+          "Cuando la charla fluye, pasá al ofrecimiento en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Quién sos",
+            "Thanks! I live here in Bocas and shoot drone video for hotels and tours around the islands. Carenero would look amazing from above."
+          ],
+          [
+            "Dueños nuevos",
+            "I saw the hotel changed hands recently, are you the new owners? How's it going so far?"
+          ],
+          [
+            "Pedir fotos de The Garden House",
+            "Do you have photos of The Garden House inside? I couldn't find any online."
+          ],
+          [
+            "Si es Edgar o en español",
+            "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de las islas. Carenero desde arriba se debe ver increíble."
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el mar 15 si nunca contestaron)",
+        "pasos": [
+          "Mirá su web antes de mandarlo."
+        ],
+        "mensajes": [
+          [
+            "DM en inglés",
+            "Quick thing I noticed: on your website the Airbnb and Booking buttons come first, and 'Book Directly' is a form with no dates or payment, so most guests end up booking with commission. I put together how it could look, with my drone shots of Bocas: https://hotel-tierra-verde-ramalab.vercel.app Want to go over it on a 15-minute call?"
+          ],
+          [
+            "DM en español",
+            "Te cuento algo que vi: en su web los botones de Airbnb y Booking aparecen primero, y el 'Book Directly' es un formulario sin fechas ni pago, así que casi todos terminan reservando con comisión. Les armé cómo podría verse, con mis tomas de dron de Bocas: https://hotel-tierra-verde-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
+          ],
+          [
+            "Seguimiento a los 4 días sin respuesta",
+            "Sharing it again in case it got lost: https://hotel-tierra-verde-ramalab.vercel.app If it's not the right time, just let me know and I won't insist. Greetings from Bocas!"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Yes, let's talk»",
+        "Great! Does tomorrow or Thursday work, any time you like? 15 minutes, on a call or I can come by the hotel."
+      ],
+      [
+        "«How much is it?»",
+        "It depends on what you need (just the website, website with bookings, or video too). In 15 minutes we can go over it and I'll send you a proposal with numbers."
+      ],
+      [
+        "«We're already working on it»",
+        "That's great! Keep the proposal as an idea. And if you ever want drone footage of the hotel and Carenero, I'm around."
+      ],
+      [
+        "«Who are you?»",
+        "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and direct booking for hotels and tours in the area."
+      ]
+    ],
+    "si_no_contestan": "Si para el domingo 13 no contestaron, mandá igual el DM en inglés el martes 15 y el seguimiento el sábado 19. Si tampoco, no insistas más por Instagram: queda a tu criterio escribir al +507 6423 4929 desde tu teléfono o pasar por el hotel en Carenero."
+  },
+  "pendientes": [
+    "Cuál WhatsApp es el bueno: guardá +507 6423 4929 y +1 905 706 1164 en tu teléfono y fijate cuál aparece en WhatsApp, sin mandar nada. La demo usa el +507.",
+    "Precios: la demo no muestra ninguno. Pedilos en la llamada.",
+    "Fotos de The Garden House por dentro y de la suite del último piso: pedíselas.",
+    "El Instagram tiene 8 posteos y 228 seguidores: lo más probable es que no haya historias para responder."
+  ],
+  "no_decir": [
+    "El apellido de Jason",
+    "Quién maneja el Instagram",
+    "Cuál WhatsApp es el de reservas",
+    "Precios (Google Maps muestra «$304» sin habitación ni fecha)",
+    "Cuánto les cobran Booking y Airbnb (15 % es la comisión típica, no la de ellos)"
+  ],
+  "preguntas_llamada": [
+    "¿Qué parte de las reservas les entra por Booking y Airbnb, y cuánto les queda después de la comisión?",
+    "Cuando alguien manda el formulario de la web, ¿cuánto tardan en contestarle y cuántos terminan reservando?",
+    "¿Cuál es el WhatsApp bueno para reservas, el de Panamá o el de Canadá?"
+  ]
+}
