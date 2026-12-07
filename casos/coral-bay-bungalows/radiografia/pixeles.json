@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "url": "https://www.coralbaybungalows.com/",
+  "url_final": "https://www.coralbaybungalows.com/",
+  "estado_http": 200,
+  "nombre": "Coral Bay Bungalows",
+  "titulo": "Coral Bay Bungalows | bocas del toro | Isla Solarte, Bastimentos Island, Panama",
+  "idioma_html": "en",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "DIRECT BOOKING",
+      "href": "https://www.coralbaybungalows.com/booking",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 20
+    },
+    {
+      "texto": "Horseback tours through the rainforest",
+      "href": "mailto:info@coralbaybungalows.com?subject=Take%20a%20ride%20with%20the%20horse...",
+      "destino": "correo",
+      "primera_pantalla": false,
+      "y_px": 5379
+    },
+    {
+      "texto": "+507 6606 8116",
+      "href": "tel:+507 6606 8116",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 7163
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "DIRECT BOOKING"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Coral+Bay+Bungalows&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=coralbaybungalows.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

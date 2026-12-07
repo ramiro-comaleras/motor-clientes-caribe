@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "coralbaybungalows.com",
+  "organizacion": "Coral Bay Bungalows",
+  "patron_correo": null,
+  "correos_genericos": [
+    "info@coralbaybungalows.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "support",
+      "correo": "info@coralbaybungalows.com",
+      "tipo_correo": "generic",
+      "confianza": 81,
+      "verificacion": null,
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://coralbaybungalows.com/about-4-2",
+        "https://coralbaybungalows.com/blog",
+        "https://coralbaybungalows.com/impressum"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}
