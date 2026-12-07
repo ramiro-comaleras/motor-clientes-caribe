@@ -1,0 +1,336 @@
+{
+ "marca": "Coral Bay Bungalows",
+ "tipo": "Hotel boutique de 6 bungalows sobre el agua, con bar y restaurante con room service",
+ "lugar": "Isla Solarte, Bastimentos, Bocas del Toro, Panamá",
+ "instagram": "coralbaybungalows",
+ "demo": "https://coral-bay-bungalows-ramalab.vercel.app",
+ "en_una_frase": "Tienen 5,0 con 85 reseñas, noches desde US$479 y motor de reservas propio, pero en Google Maps el botón de precio manda a Expedia y Hotels.com, no hay WhatsApp y el Instagram que enlaza la web está roto. Les armamos una web con video, la reserva directa al frente y WhatsApp con texto.",
+ "ofrecer_primero": "Video con dron de los bungalows sobre el arrecife (su mejor foto aérea mide 1280 px y es el ticket más alto de la cola). De segundo, la web con la reserva directa al frente y conectar su motor a Google. Después, agente de WhatsApp.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "El ticket más alto de la cola, con la reserva escondida",
+  "por_que": [
+   "Google Maps muestra Hotels.com y Expedia (509 US$ por noche) como opciones de reserva; su web no aparece.",
+   "El ícono de Instagram de la web lleva a @coralbaysolarte, que Instagram muestra como roto.",
+   "Sin WhatsApp, sin píxel de Meta ni GA4, web solo en inglés."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@coralbaybungalows · 232 seguidores · 68 publicaciones · último posteo 3 dic 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí, sin dudas: nombre y posteos de Coral Bay Bungalows (la web enlaza otro perfil, roto)"
+   ],
+   [
+    "Web",
+    "coralbaybungalows.com (Wix, en inglés)"
+   ],
+   [
+    "Google",
+    "5,0 · 85 reseñas (7 dic 2026); TripAdvisor 5/5 con 7 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Motor propio (Wix Hotels): 5 bungalows desde US$479 y Paradise Place desde US$699; en Google, Hotels.com y Expedia"
+   ],
+   [
+    "Contacto",
+    "Tel. web +507 6606 8116 · tel. Google +507 6671-1544 · info@coralbaybungalows.com · sin WhatsApp"
+   ],
+   [
+    "Quién decide",
+    "No aparece con cargo; las reseñas nombran a Alfred y Sonia"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su web hoy en la compu"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Google le manda la reserva a las agencias",
+  "fugas": [
+   [
+    "Google manda a Expedia y Hotels.com",
+    "En Maps el botón de precios muestra Hotels.com y Expedia (509 US$ por noche) y no su web, aunque tienen motor propio desde US$479."
+   ],
+   [
+    "No hay a quién escribirle",
+    "El Instagram que enlaza la web está roto, no hay WhatsApp en ningún lado y el teléfono de Google no es el de la web."
+   ],
+   [
+    "US$479 la noche sin video ni medición",
+    "Ni píxel de Meta ni GA4, ninguna toma aérea en los últimos posteos, la mejor aérea en 1280 px; en el celu la página de reservas abre con un cartel «Join us on the App» y el último botón de reserva queda invisible."
+   ]
+  ],
+  "datos": [
+   [
+    "OTAs",
+    "Hotels.com y Expedia: 509 US$ para 17–18 dic (569 con impuestos); «más precios a partir de 599 US$»"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 no · GTM no"
+   ],
+   [
+    "Anuncios de Meta",
+    "0 activos (7 dic 2026 07:41 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Web EN · Instagram EN · reseñas ES y EN"
+   ],
+   [
+    "Prioridad",
+    "A: tiene motor propio y Google le manda las reservas a las agencias"
+   ]
+  ],
+  "frase": "Tienes 5 estrellas con 85 reseñas y tu propio motor de reservas, pero en Google el botón de precio te manda a Expedia y Hotels.com. Te armé cómo se vería tu web con la reserva directa al frente y video del arrecife.",
+  "capturas": [
+   [
+    "radiografia/google.png",
+    "Google Maps: precios de Hotels.com y Expedia"
+   ],
+   [
+    "radiografia/booking-movil.png",
+    "Su página de reservas en el celu"
+   ],
+   [
+    "radiografia/biblioteca-anuncios.png",
+    "Biblioteca de anuncios: ninguno activo"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus bungalows en video, con la reserva al frente",
+  "como_tapa_las_fugas": [
+   "«Reserva directa · mejor precio aquí» con los 6 bungalows y su precio, botón de reservar en el hero, el encabezado y la barra fija, y enlace a su propio motor.",
+   "WhatsApp con texto (bungalow y fechas) en todos los botones; el pie enlaza el Instagram real.",
+   "Hero de video con sus bungalows y la raya bajo su muelle + tu toma aérea; lista para el píxel de Meta y GA4; ES/EN."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: la raya bajo su muelle y tu toma"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Del cuarto al mar"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Seis casas sobre pilotes"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Tu toma del arrecife"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "El bar al atardecer"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Reserva directa con precio y WhatsApp"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu: sus bungalows en el hero"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió sacar 27 px de scroll horizontal en el celu, que el logo no se parta, sacar una franja clara entre el bar y la reseña, no decir «Bahía de los Delfines» sobre una toma genérica y reencuadrar el desayuno."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada, sin fotos repetidas."
+ },
+ "contacto": {
+  "idioma": "Su Instagram y su web son en inglés y los dueños parecen europeos, pero contestan reseñas en español y en inglés. Abrí en inglés (cada mensaje tiene su versión en español, de tú). Si contestan en español, seguí en español.",
+  "antes": "Antes del tiempo 4 buscá «Coral Bay Bungalows» en Google Maps desde tu celu y fijate que el botón de precios siga mostrando Hotels.com y Expedia. Si ya aparece su web, usá el DM B.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 15 a jue 17 de diciembre",
+    "pasos": [
+     "Mar 15: seguí @coralbaybungalows y me gusta a las rayas bajo el muelle (30 sep): https://www.instagram.com/p/Dd61pA2pykF/",
+     "Mié 16: me gusta a los bungalows (9 oct): https://www.instagram.com/p/DeSi6trJa4V/ Mirá sus historias.",
+     "Jue 17: me gusta al bar nuevo (3 dic, o uno más nuevo si subieron): https://www.instagram.com/p/DggK88jOxtY/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Jue 17 a sáb 19",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben el agua o animales bajo el muelle (EN)",
+      "Those eagle rays under the dock are unreal. Do you see them every day?"
+     ],
+     [
+      "Si suben el agua o animales bajo el muelle (ES)",
+      "¡Qué rayas bajo el muelle! ¿Se ven todos los días?"
+     ],
+     [
+      "Si suben el bar o un atardecer (EN)",
+      "That sunset from the bar is the best of Solarte."
+     ],
+     [
+      "Si suben el bar o un atardecer (ES)",
+      "Ese atardecer desde el bar es lo mejor de Solarte."
+     ],
+     [
+      "Si suben comida o desayuno (EN)",
+      "Breakfast over the water, that's the dream. Is it served at every bungalow?"
+     ],
+     [
+      "Si suben comida o desayuno (ES)",
+      "Desayuno sobre el agua, qué sueño. ¿Lo llevan a cada bungalow?"
+     ],
+     [
+      "Si no suben historias hasta el sábado: comentario en las rayas (EN)",
+      "Rays right under the bungalows. Bocas at its best."
+     ],
+     [
+      "Si no suben historias hasta el sábado: comentario en las rayas (ES)",
+      "Rayas debajo de los bungalows. Bocas en su máxima expresión."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte (EN)",
+      "Thanks! I live here in Bocas and fly drones for hotels and tours around the islands."
+     ],
+     [
+      "Para presentarte (ES)",
+      "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de las islas."
+     ],
+     [
+      "Para abrir el tema reservas (EN)",
+      "5 stars with 85 reviews on Google, that's impressive. Do most guests book on your site or through Expedia?"
+     ],
+     [
+      "Para abrir el tema reservas (ES)",
+      "5 estrellas con 85 reseñas en Google, qué nivel. ¿La mayoría reserva en su web o por Expedia?"
+     ],
+     [
+      "Para saber quién decide y abrir el dron (EN)",
+      "Who makes your videos? Have you ever filmed the bungalows from above?"
+     ],
+     [
+      "Para saber quién decide y abrir el dron (ES)",
+      "¿Quién hace sus videos? ¿Alguna vez filmaron los bungalows desde arriba?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 22 si nunca contestaron)",
+    "pasos": [
+     "Mirá Google Maps antes de mandarlo."
+    ],
+    "mensajes": [
+     [
+      "DM A, Google sigue mandando a las agencias (EN)",
+      "Your place looks amazing, 5 stars with 85 reviews. One thing I noticed: on Google Maps the price button sends people to Expedia and Hotels.com, not to your own booking page. I put together how your site could look, with direct booking up front and video: https://coral-bay-bungalows-ramalab.vercel.app Want to see it on a 15-minute call?"
+     ],
+     [
+      "DM A (ES)",
+      "Tu lugar se ve increíble, 5 estrellas con 85 reseñas. Algo que vi: en Google Maps el botón de precio manda a Expedia y Hotels.com, no a tu página de reservas. Te armé cómo podría verse tu web, con la reserva directa al frente y video: https://coral-bay-bungalows-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "DM B, si Google ya muestra su web (EN)",
+      "Your bungalows deserve to be seen from above. I put together how your site could look, with video, direct booking up front and WhatsApp: https://coral-bay-bungalows-ramalab.vercel.app Want to see it on a 15-minute call?"
+     ],
+     [
+      "DM B (ES)",
+      "Tus bungalows merecen verse desde arriba. Te armé cómo podría verse tu web, con video, la reserva directa al frente y WhatsApp: https://coral-bay-bungalows-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "Seguimiento a los 4 días sin respuesta (EN)",
+      "Sharing it again in case it got lost: https://coral-bay-bungalows-ramalab.vercel.app If it's not the right time, just tell me and I won't insist. Greetings from Bocas!"
+     ],
+     [
+      "Seguimiento (ES)",
+      "Te lo dejo de nuevo por si se perdió: https://coral-bay-bungalows-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos» (EN)",
+    "Great! Tomorrow or Thursday? 15 minutes by call, or I can come over to Solarte."
+   ],
+   [
+    "«Sí, hablemos» (ES)",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada, o paso por Solarte."
+   ],
+   [
+    "«¿Cuánto cuesta?»",
+    "Depends on what you need (drone video, the site with direct booking, or WhatsApp that answers on its own). Let's see it in 15 minutes and I'll send you a proposal with numbers."
+   ],
+   [
+    "«Ya tenemos web» (EN)",
+    "Perfect! Keep the proposal as an idea. And if you want drone footage of the bungalows over the reef, I'm right here."
+   ],
+   [
+    "«Ya tenemos web» (ES)",
+    "¡Perfecto! Quédate con la propuesta como idea. Y si quieres tomas de dron de los bungalows sobre el arrecife, estoy acá."
+   ],
+   [
+    "«¿Quién eres?» (EN)",
+    "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and WhatsApp booking for hotels and tours in the area."
+   ],
+   [
+    "«¿Quién eres?» (ES)",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, webs y reservas por WhatsApp para hoteles y tours de la zona."
+   ]
+  ],
+  "si_no_contestan": "Si para el sábado 19 no contestaron, mandá igual el DM el martes 22 y el seguimiento el sábado 26 (o el lunes 28 si no querés escribir en Navidad). Si tampoco, no insistas más por Instagram: queda a tu criterio escribir a info@coralbaybungalows.com o al +507 6606 8116."
+ },
+ "pendientes": [
+  "Confirmar con ellos cuál teléfono tiene WhatsApp: la demo usa el de la web (+507 6606 8116).",
+  "Falta video con dron de los bungalows: es justo lo que vendés. Ofrecé filmarlos.",
+  "Conectar su motor de reservas a Google para que el botón de precio muestre su web (va en la llamada)."
+ ],
+ "no_decir": [
+  "Quién es el dueño (Alfred y Sonia salen en una reseña, sin cargo).",
+  "Cuánto les cobra Expedia, ni que el precio directo es más barato (no es la misma comparación).",
+  "«No tienen reserva directa»: sí tienen; decí «Google no la muestra».",
+  "Lo del Instagram roto de la web: guardalo para la llamada, no para el primer mensaje.",
+  "El link de la bio y las destacadas: miralos desde tu celu."
+ ],
+ "preguntas_llamada": [
+  "¿Qué parte de sus reservas les llega por Expedia y Hotels.com, y cuánto les pagan de comisión?",
+  "¿Tienen WhatsApp para huéspedes? ¿Cuál de los dos teléfonos contestan?",
+  "¿Tienen video con dron de los bungalows? ¿Lo usarían en Instagram, en la web y en Google?"
+ ]
+}
