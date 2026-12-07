@@ -1,11 +1,11 @@
 {
   "slug": "3-bamboo",
   "creado": "2026-12-07T21:01:48+00:00",
-  "actualizado": "2026-12-07T21:03:49+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T21:09:47+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T21:01:48+00:00",
@@ -37,6 +37,27 @@
       "a": "arquitecto",
       "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
       "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T21:09:09+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T21:09:09+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 director de arte: espacios duros, encuadre retrato, título de datos",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T21:09:47+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
     }
   ]
 }
