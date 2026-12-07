@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tours Bocas del Toro · Tours en bote por las islas</title>
+<meta name="description" content="Cayo Zapatilla desde US$45 y Playa Estrella desde US$35, con traslado desde tu hotel. 5,0 en Google con 180 reseñas. Reserva directo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d3540">
+<!-- Medición: acá van el píxel de Meta (hoy no lo tienen, y pagan anuncios) y su GA4 G-MZFZMYE83P. Cada pedido por WhatsApp dispara el evento Contact con el tour. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mar:#0d3540; --mar-2:#13505c; --noche:#082129; --glow:#7fe0d6;
+  --sol:#0b7f79; --sol-osc:#086661; --crema:#f6f2ea; --arena:#e8efe9; --tinta:#14232a; --gris:#5d6a6e;
+  --margen:clamp(20px,5vw,64px); --ancho:1280px;
+  --display:"Archivo",system-ui,sans-serif; --texto:"Figtree",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  --velo:linear-gradient(0deg,rgba(13,53,64,.74) 0%,rgba(13,53,64,.54) 12%,rgba(13,53,64,.33) 24%,rgba(13,53,64,.16) 36%,rgba(13,53,64,.05) 46%,rgba(13,53,64,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--crema);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;font-stretch:118%;line-height:1.06;letter-spacing:-.005em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--sol-osc)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+.franja{background:var(--noche);color:#e6ecec;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(13,53,64,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{display:block;line-height:0;filter:drop-shadow(0 1px 10px rgba(0,0,0,.35))}.marca img{height:clamp(44px,4vw,58px);width:auto}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(247,241,230,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--mar)}
+@media (max-width:420px){.marca img{height:40px}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 28px;min-height:50px;border-radius:99px;border:1px solid var(--sol);cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.boton:hover{background:var(--sol-osc);border-color:var(--sol-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(247,241,230,.85)}
+.fantasma:hover{background:var(--crema);color:var(--mar);border-color:var(--crema)}
+.fantasma.tinta{color:var(--mar);border-color:var(--mar)}
+.fantasma.tinta:hover{background:var(--mar);color:var(--crema)}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--mar);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--mar)}
+.pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno .h{display:none}.pleno .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(13,53,64,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(40px,5vw,72px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:92px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);margin:10px 0 8px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .boton{margin-top:22px}
+.hero{min-height:calc(100svh - 28px)}
+.hero::before{height:140px}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+.pleno.derecha .contenedor{display:flex;justify-content:flex-end}
+@media (max-width:899px){.pleno.derecha .contenedor{display:block}}
+
+/* C: mitad y mitad */
+.mitad{display:grid;background:var(--crema);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--mar)}
+.mitad p{max-width:42ch;color:#33444a}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,1080px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,1080px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(72vh,700px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:660px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+@media (min-width:1900px){
+  .mitad{max-width:1860px;margin-inline:auto}
+  .mitad>.foto-borde,.mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+}
+.lista{list-style:none;margin-top:24px;border-top:1px solid #d9ccb6}
+.lista li{padding:12px 0;border-bottom:1px solid #d9ccb6;display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:baseline}.lista li>i{font:700 .8125rem/1.3 var(--texto);font-style:normal;color:var(--sol);letter-spacing:.04em}.lista li>span{display:block}
+.lista b{display:block;font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--mar)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:32px;align-self:flex-start}
+
+/* formulario de reserva */
+.form{display:grid;gap:14px;margin-top:24px;max-width:460px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:700 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:1px solid #d9ccb6;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .boton{width:100%;margin-top:4px}
+.form .nota{font-size:.875rem;color:var(--gris)}
+
+/* E: respiro, bioluminiscencia */
+.respiro{background:radial-gradient(ellipse 70% 60% at 50% 100%,#123c46 0%,var(--noche) 70%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
+.respiro{position:relative}
+.respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--crema),rgba(8,22,29,0))}
+.respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(8,22,29,0))}
+.respiro .etiqueta{color:var(--glow)}
+.respiro h2{font-size:clamp(1.6rem,2.6vw,2.4rem);max-width:24ch;margin:14px auto 16px;font-weight:500}
+.respiro h2 em{font-style:normal;color:var(--glow);text-shadow:0 0 22px rgba(142,230,223,.45)}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(247,241,230,.86)}
+.respiro .cita{font-family:var(--texto);font-weight:500;font-size:clamp(1.25rem,1.1rem + .5vw,1.5rem);color:#fff;margin-top:36px}
+.respiro .firma{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,241,230,.6);margin-top:8px}
+.respiro .fantasma{margin-top:32px}
+
+/* D: galería */
+.galeria{background:var(--arena);padding-block:clamp(56px,7vw,96px) clamp(56px,7vw,104px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto 32px;padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px;color:var(--mar)}
+.galeria .cabeza p{color:#33444a;max-width:48ch;margin-top:6px}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:#e2d3b9;height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:700 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos + reseñas */
+.datos{background:var(--crema);padding-block:clamp(72px,9vw,128px)}
+.datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin:8px 0 40px}
+.cifras{display:grid;gap:40px 32px;grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--mar);padding-top:24px}
+.cifras b{display:block;font-family:var(--display);font-weight:600;font-stretch:118%;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--mar)}
+.cifras span{display:block;font:700 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.resenas{display:grid;gap:28px;margin-top:64px}
+.resenas blockquote{border-left:2px solid var(--sol);padding-left:20px}
+.resenas p{font-family:var(--texto);font-weight:500;font-size:clamp(1.15rem,1.05rem + .35vw,1.35rem);line-height:1.35;color:var(--tinta)}
+.resenas cite{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-style:normal;margin-top:10px}
+.fuente{font-size:.875rem;color:var(--gris);margin-top:32px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}.resenas{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+footer{background:var(--noche);color:#c9d2d3;font-size:.875rem;padding:48px 0 calc(48px + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}
+footer a{text-underline-offset:3px}
+@media (min-width:760px){footer{padding-bottom:48px}}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,230,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #e2d6c1}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--mar);border:1px solid var(--mar)}
+.barra .res{background:var(--sol);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+/* tarjetas de los más vendidos */
+.galeria .marco{border-radius:0}
+@media (max-width:759px){.galeria .marco{height:auto;max-height:none;aspect-ratio:4/3}}
+@media (min-width:760px){.galeria .marco{aspect-ratio:4/3}}
+.tarjeta h3{font-size:clamp(1.25rem,1.1rem + .5vw,1.55rem);color:var(--mar);margin-top:16px}
+.tarjeta .precio{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px;border-top:1px solid #c9d8d1;padding-top:12px}
+.tarjeta .precio b{font:600 1.0625rem/1.2 var(--texto);color:var(--tinta)}
+.tarjeta .precio small{font-size:.8125rem;color:var(--gris)}
+.tarjeta p{font-size:.95rem;color:#33444a;margin-top:6px}
+.enlace{font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--sol);text-decoration:none;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:3px}
+@media (min-width:1900px){.galeria .cabeza,.galeria .fila{max-width:1860px}}
+.respiro{--trans:56px}
+.galeria .pie{max-width:1560px;margin:28px auto 0;padding-inline:var(--margen);font-size:.875rem;color:var(--gris)}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para Tours Bocas del Toro · Rama Lab</span><span data-lang="en">Proposal for Tours Bocas del Toro · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Tours Bocas del Toro"><img src="fotos/logo-blanco.png" alt="Tours Bocas del Toro, Panamá" width="360" height="292"></a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero con video de Rama: Cayo Zapatilla, su tour más vendido -->
+  <section class="pleno hero sobre-imagen" style="--arriba:rgba(13,53,64,.55);--abajo:var(--arena)">
+    <video class="h" data-auto muted loop playsinline preload="metadata" poster="cayos-zapatilla-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="cayos-zapatilla-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="metadata" poster="cayos-zapatilla-aerea-alta-vertical.jpg" aria-hidden="true"><source src="cayos-zapatilla-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta">Bocas del Toro · Panamá</span>
+        <h1 data-lang="es">Las islas de Bocas, en&nbsp;bote</h1>
+        <h1 data-lang="en">Bocas islands, by&nbsp;boat</h1>
+        <p data-lang="es">Cayo Zapatilla desde US$45 por persona, con traslado desde tu hotel. 5,0 en Google.</p>
+        <p data-lang="en">Zapatilla Cay from US$45 per person, with hotel pickup. Rated 5.0 on Google.</p>
+        <a class="boton" href="#mas-vendidos"><span data-lang="es">Ver los tours</span><span data-lang="en">See the tours</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · galería: los más vendidos, con precio y botón directo -->
+  <section class="galeria" id="mas-vendidos">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Los más vendidos</span><span class="etiqueta" data-lang="en">Best sellers</span>
+      <h2 data-lang="es">Elige tu día de&nbsp;isla</h2>
+      <h2 data-lang="en">Pick your island&nbsp;day</h2>
+      <p data-lang="es">Precio por adulto, mínimo 2 personas. Reservas directo, sin intermediarios.</p>
+      <p data-lang="en">Price per adult, 2 people minimum. Book direct, no middlemen.</p>
+    </div>
+    <div class="fila">
+      <figure class="tarjeta"><div class="marco"><img src="fotos/cayo-zapatilla.jpg" alt="Cayo Zapatilla: isla de palmeras sobre agua turquesa" width="1162" height="804" loading="lazy"></div>
+        <h3>Cayo Zapatilla</h3>
+        <p data-lang="es">Bahía de los Delfines, Cayo Coral y Zapatilla. De 10:00 a 16:00.</p>
+        <p data-lang="en">Dolphin Bay, Coral Cay and Zapatilla. 10 am to 4 pm.</p>
+        <div class="precio"><b><span data-lang="es">Desde US$45</span><span data-lang="en">From US$45</span></b><a class="enlace" href="#reserva" data-tour="zapatilla"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div>
+      </figure>
+      <figure class="tarjeta"><div class="marco"><img src="fotos/playa-estrella.jpg" alt="Playa de arena blanca con palmeras vista desde el agua" width="1800" height="1350" loading="lazy" style="object-position:50% 60%"></div>
+        <h3>Playa Estrella</h3>
+        <p data-lang="es">Agua cristalina y estrellas de mar en Isla Colón.</p>
+        <p data-lang="en">Crystal-clear water and starfish on Isla Colón.</p>
+        <div class="precio"><b><span data-lang="es">Desde US$35</span><span data-lang="en">From US$35</span></b><a class="enlace" href="#reserva" data-tour="estrella"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div>
+      </figure>
+      <figure class="tarjeta"><div class="marco"><img src="fotos/letras-bocas.jpg" alt="Letras de colores de Bocas del Toro frente al mar" width="804" height="603" loading="lazy"></div>
+        <h3 data-lang="es">Ven a Bocas del Toro</h3>
+        <h3 data-lang="en">Come to Bocas del Toro</h3>
+        <p data-lang="es">Paquete completo por tierra o por aire, con hospedaje y tours.</p>
+        <p data-lang="en">Full package by land or by air, with lodging and tours.</p>
+        <div class="precio"><b><small data-lang="es">Precio por WhatsApp</small><small data-lang="en">Price on WhatsApp</small></b><a class="enlace" href="#reserva" data-tour="paquete"><span data-lang="es">Consultar</span><span data-lang="en">Ask</span></a></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- B · separador con video de Rama: playa con botes -->
+  <section class="pleno b sobre-imagen" style="--arriba:var(--arena);--abajo:var(--crema)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta" data-lang="es">Archipiélago de Bocas</span><span class="etiqueta" data-lang="en">Bocas archipelago</span>
+        <h2 data-lang="es">Del muelle a la&nbsp;isla</h2>
+        <h2 data-lang="en">From dock to&nbsp;island</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · el día en Zapatilla, con su itinerario real -->
+  <section class="mitad">
+    <figure class="foto-borde"><img src="fotos/isla-aerea.jpg" alt="Vista aérea de una isla con casas sobre el agua y arrecife" width="2304" height="1296" loading="lazy" style="object-position:40% 60%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Así es el día</span><span class="etiqueta" data-lang="en">How the day goes</span>
+      <h2 data-lang="es">Un día en&nbsp;Zapatilla</h2>
+      <h2 data-lang="en">A day at&nbsp;Zapatilla</h2>
+      <p data-lang="es">Te buscamos en tu hotel del centro y te devolvemos al final. Chalecos, cooler, hielo y agua incluidos.</p>
+      <p data-lang="en">We pick you up at your hotel in town and drop you back. Life jackets, cooler, ice and water included.</p>
+      <ul class="lista">
+        <li><i>10:00</i><span><b data-lang="es">Salida en bote</b><b data-lang="en">Boat departure</b></span></li>
+        <li><i>11:00</i><span><b data-lang="es">Bahía de los Delfines</b><b data-lang="en">Dolphin Bay</b></span></li>
+        <li><i>12:00</i><span><b>Cayo Coral</b></span></li>
+        <li><i>14:00</i><span><b>Cayo Zapatilla</b></span></li>
+        <li><i>16:00</i><span><b data-lang="es">Regreso</b><b data-lang="en">Back in town</b><small data-lang="es">No incluye comida ni la entrada al Parque Nacional Marino Isla Bastimentos</small><small data-lang="en">Food and Bastimentos Marine National Park fee not included</small></span></li>
+      </ul>
+      <a class="boton fantasma tinta" href="#reserva" data-tour="zapatilla"><span data-lang="es">Reservar Zapatilla</span><span data-lang="en">Book Zapatilla</span></a>
+    </div>
+  </section>
+
+  <!-- E · respiro: lo que dicen, textual de Google -->
+  <section class="respiro">
+    <div class="contenedor revela">
+      <span class="etiqueta" data-lang="es">Reseña de Google</span><span class="etiqueta" data-lang="en">Google review</span>
+      <h2>“Vimos delfines y estuvimos en una de las islas más&nbsp;bonitas.”</h2>
+      <p class="firma">Marta Cambra · Cayo Zapatilla</p>
+      <a class="boton fantasma" href="#reserva" data-tour="zapatilla"><span data-lang="es">Quiero ese día</span><span data-lang="en">I want that day</span></a>
+    </div>
+  </section>
+
+  <!-- C invertida · reserva directa por WhatsApp con todos los tours -->
+  <section class="mitad invertida" id="reserva">
+    <figure class="foto-borde"><img src="fotos/isla-selva.jpg" alt="Isla rocosa cubierta de selva sobre agua turquesa" width="2200" height="1467" loading="lazy" style="object-position:55% 55%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Reserva directa</span><span class="etiqueta" data-lang="en">Book direct</span>
+      <h2 data-lang="es">Arma tu&nbsp;salida</h2>
+      <h2 data-lang="en">Plan your&nbsp;trip</h2>
+      <p data-lang="es">Elige el tour, el día y cuántos son. Te confirmamos por WhatsApp.</p>
+      <p data-lang="en">Choose the tour, the day and how many. We confirm on WhatsApp.</p>
+      <form class="form" id="form-reserva">
+        <div class="campo">
+          <label for="tour"><span data-lang="es">Tour</span><span data-lang="en">Tour</span></label>
+          <select id="tour">
+            <option value="zapatilla" data-es="Cayo Zapatilla (desde US$45)" data-en="Zapatilla Cay (from US$45)">Cayo Zapatilla (desde US$45)</option>
+            <option value="estrella" data-es="Playa Estrella (desde US$35)" data-en="Starfish Beach (from US$35)">Playa Estrella (desde US$35)</option>
+            <option value="dos-dias" data-es="Zapatilla y Playa Estrella (2 días)" data-en="Zapatilla + Starfish Beach (2 days)">Zapatilla y Playa Estrella (2 días)</option>
+            <option value="bio" data-es="Bioluminiscencia" data-en="Bioluminescence">Bioluminiscencia</option>
+            <option value="catamaran" data-es="Catamarán por el archipiélago" data-en="Catamaran around the archipelago">Catamarán por el archipiélago</option>
+            <option value="monos" data-es="Isla de los Monos" data-en="Monkey Island">Isla de los Monos</option>
+            <option value="manati" data-es="Manatíes en San San Pond Sak" data-en="Manatees at San San Pond Sak">Manatíes en San San Pond Sak</option>
+            <option value="cascadas" data-es="Cascada Kiki o Cascada Klosay" data-en="Kiki or Klosay waterfall">Cascada Kiki o Cascada Klosay</option>
+            <option value="gruta" data-es="La Gruta" data-en="La Gruta cave">La Gruta</option>
+            <option value="rafting" data-es="Rafting (I-II o II-III)" data-en="Rafting (class I-II or II-III)">Rafting (I-II o II-III)</option>
+            <option value="buceo" data-es="Buceo para principiantes" data-en="Discover Scuba Diving">Buceo para principiantes</option>
+            <option value="paquete" data-es="Paquete completo a Bocas (aéreo o terrestre)" data-en="Full package to Bocas (by air or land)">Paquete completo a Bocas (aéreo o terrestre)</option>
+            <option value="traslado" data-es="Traslado desde David o Sixaola" data-en="Transfer from David or Sixaola">Traslado desde David o Sixaola</option>
+          </select>
+        </div>
+        <div class="dos">
+          <div class="campo">
+            <label for="fecha"><span data-lang="es">Fecha</span><span data-lang="en">Date</span></label>
+            <input type="date" id="fecha">
+          </div>
+          <div class="campo">
+            <label for="personas"><span data-lang="es">Personas</span><span data-lang="en">Guests</span></label>
+            <select id="personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="9+">9+</option></select>
+          </div>
+        </div>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+        <p class="nota" data-lang="es">Agencia de viajes certificada por la Autoridad de Turismo de Panamá (842-AV).</p>
+        <p class="nota" data-lang="en">Travel agency certified by the Panama Tourism Authority (842-AV).</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- F · datos y reseñas verificadas (Google e Instagram, 7 dic 2026) -->
+  <section class="datos">
+    <div class="contenedor">
+      <span class="etiqueta" data-lang="es">Lo que dicen</span><span class="etiqueta" data-lang="en">What guests say</span>
+      <h2 data-lang="es">180 reseñas de cinco&nbsp;estrellas</h2>
+      <h2 data-lang="en">180 five-star&nbsp;reviews</h2>
+      <div class="cifras revela">
+        <div><b>5,0</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+        <div><b>180</b><span data-lang="es">Reseñas</span><span data-lang="en">Reviews</span></div>
+        <div><b>25 mil</b><span data-lang="es">Seguidores en Instagram</span><span data-lang="en">Instagram followers</span></div>
+      </div>
+      <div class="resenas revela">
+        <blockquote><p>“Hice el tour a cayo zapatilla, con el capitán Jorge al frente y fue&nbsp;estupendo!”</p><cite>Patricia Calderon Fernandez · Google</cite></blockquote>
+        <blockquote><p>“Manuel y Carlos fueron muy atentos, agradables y&nbsp;profesionales.”</p><cite>Marta Cambra · Google</cite></blockquote>
+        <blockquote><p>“Su explicación al tours fue&nbsp;excelente.”</p><cite>esther pinto · Google</cite></blockquote>
+      </div>
+      <p class="fuente" data-lang="es">Reseñas de Google, textuales.</p>
+      <p class="fuente" data-lang="en">Google reviews, quoted in their original Spanish.</p>
+    </div>
+  </section>
+
+  <!-- A · cierre con video de Rama: bote al atardecer -->
+  <section class="pleno sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <h2 data-lang="es">Separa tu cupo&nbsp;hoy</h2>
+        <h2 data-lang="en">Save your spot&nbsp;today</h2>
+        <p data-lang="es">Escríbenos y armamos tu día en Bocas del Toro.</p>
+        <p data-lang="en">Message us and we'll plan your day in Bocas del Toro.</p>
+        <a class="boton" href="#" data-wa="general"><span data-lang="es">Escribir por WhatsApp</span><span data-lang="en">Chat on WhatsApp</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div><b style="font-family:var(--display);font-weight:600;font-stretch:118%;font-size:1.2rem;color:#fff">Tours Bocas del Toro</b><br>Bocas del Toro, Panamá · ATP 842-AV</div>
+    <div>WhatsApp <a href="#" data-wa="general">+507 6554-0072</a><br><a href="mailto:info@toursbocasdeltoro.com">info@toursbocasdeltoro.com</a><br>Instagram <a href="https://www.instagram.com/tours.islacolon/" target="_blank" rel="noopener">@tours.islacolon</a></div>
+    <div data-lang="es">Propuesta de Rama Lab · fotos de su web<br>y tomas aéreas de Rama Lab</div>
+    <div data-lang="en">Proposal by Rama Lab · photos from their website<br>and aerial footage by Rama Lab</div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Acciones">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50765540072';
+  function lang(){return d.lang==='en'?'en':'es'}
+  // Medición: con el píxel de Meta y GA4 puestos, cada pedido por WhatsApp cuenta como conversión de los anuncios.
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{content_name:t});if(window.gtag)gtag('event','reserva_whatsapp',{tour:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var general={es:'¡Hola! Vi su página y quiero saber qué tours tienen para estos días.',en:'Hi! I saw your website and I\'d like to know which tours you have these days.'};
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();abrir(general[lang()],'general')})});
+
+  function poner(l){
+    d.lang=l;
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.querySelectorAll('#tour option').forEach(function(o){o.textContent=o.dataset[l]});
+    try{localStorage.setItem('tbt-idioma',l)}catch(e){}
+  }
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var guardado=null;try{guardado=localStorage.getItem('tbt-idioma')}catch(e){}
+  if(guardado){poner(guardado)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var fecha=document.getElementById('fecha');
+  var hoy=new Date(Date.now()-5*36e5).toISOString().slice(0,10); fecha.min=hoy;
+  document.querySelectorAll('[data-tour]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('tour').value=a.dataset.tour})});
+  document.getElementById('form-reserva').addEventListener('submit',function(e){
+    e.preventDefault();
+    var s=document.getElementById('tour'), t=s.options[s.selectedIndex].textContent, n=document.getElementById('personas').value, f=fecha.value, l=lang();
+    var fl=f?f.split('-').reverse().join('/'):'';
+    var txt=l==='en'
+      ? 'Hi! I\'d like to book: '+t+(fl?', on '+fl:'')+', for '+n+' people. (from your website)'
+      : '¡Hola! Quiero reservar: '+t+(fl?', el '+fl:'')+', para '+n+' personas. (desde su página)';
+    abrir(txt,s.value);
+  });
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>
