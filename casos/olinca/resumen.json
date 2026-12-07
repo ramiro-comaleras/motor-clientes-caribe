@@ -1,0 +1,288 @@
+{
+ "marca": "Olinca Boutique Hotel",
+ "tipo": "Hotel boutique: suites, villas y habitaciones con desayuno incluido, piscina y restaurante Sage",
+ "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "olincaboutiquehotel",
+ "demo": "https://olinca-ramalab.vercel.app",
+ "en_una_frase": "En el celu la primera pantalla de su web se ve en negro (el video de YouTube no carga) y la web no mide nada. Le armamos una web tipo revista con sus fotos, un video arriba que sí carga y la reserva directa a la vista.",
+ "ofrecer_primero": "La web nueva (la portada negra es lo que más reservas les cuesta hoy). De segundo, video con dron y reels para 2027.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "propuesta-movil.png"
+ },
+ "buscador": {
+  "titulo": "Buenas fotos, portada en negro",
+  "por_que": [
+   "En el celu la primera pantalla queda en negro: el hero es un video de YouTube que no carga.",
+   "11 fotos pixeladas en el celu y una página de 17.000 px.",
+   "Sin ninguna medición: ni píxel de Meta, ni GA4, ni GTM."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@olincaboutiquehotel · 2.107 seguidores · 75 posteos · último 1 dic 2026 (6 videos el mismo día)"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web lo enlaza."
+   ],
+   [
+    "Web",
+    "hotelolinca.com (WordPress, ES y EN; «Web & Technology Partner SHC»)"
+   ],
+   [
+    "Google",
+    "4,6 · 197 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Motor externo SimpleBooking (USD) + WhatsApp sin texto + teléfono y correo"
+   ],
+   [
+    "Contacto",
+    "WhatsApp +506 8745 4077 · teléfono +506 2229 5495 · info@olincahotel.com"
+   ],
+   [
+    "Quién decide",
+    "No aparece (ni web, ni IG, ni Hunter)."
+   ],
+   [
+    "Precios publicados",
+    "No publica (solo en el motor)."
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: la primera pantalla en negro"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "La portada no carga y nada se mide",
+  "fugas": [
+   [
+    "Portada negra en el celu",
+    "El hero es un video de YouTube embebido que no se ve: el que llega desde Instagram o Maps ve un logo, un botón y una pantalla negra."
+   ],
+   [
+    "No mide nada",
+    "Ni píxel de Meta ni Google Analytics: no sabe cuántos de los que entran terminan reservando, ni puede volver a mostrarle el hotel a quien se fue."
+   ],
+   [
+    "Fotos buenas, mal servidas",
+    "Fotos profesionales a 390 px y estiradas (11 pixeladas). Reservar lleva 3 toques y un cartel de cookies del motor."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta ver precio",
+    "3 como mínimo (Reservar → calendario de SimpleBooking con cartel de cookies → fechas → Consulta disponibilidad)"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 no · GTM no"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 activos (7 dic, ~20:15 UTC)"
+   ],
+   [
+    "WhatsApp",
+    "Sin texto precargado"
+   ],
+   [
+    "Booking / Airbnb",
+    "No se pudo verificar"
+   ],
+   [
+    "Idiomas",
+    "Web ES y EN · IG no se pudo verificar"
+   ]
+  ],
+  "frase": "Entré a la web desde el celu y la primera pantalla se ve en negro: el video no carga. Tienen fotos buenísimas de la piscina y el jardín; les armé una propuesta con ellas y un video arriba que sí carga.",
+  "capturas": [
+   [
+    "radiografia/reservas-movil.png",
+    "Su motor SimpleBooking en el celu, con el cartel de cookies"
+   ],
+   [
+    "radiografia/meta-anuncios.png",
+    "0 anuncios activos en la Biblioteca de Meta (7 dic)"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su hotel como revista, con un video que carga",
+  "como_tapa_las_fugas": [
+   "Hero con video propio en MP4 liviano (1,6 MB en el celu) y foto de arranque: nunca más pantalla negra.",
+   "Lugar para el píxel de Meta y GA4: cada consulta por WhatsApp y cada ida al motor disparan un evento.",
+   "Sus fotos a su tamaño real (0 pixeladas), «Reservar» siempre a la vista y WhatsApp con habitación y fechas escritas."
+  ],
+  "capturas": [
+   [
+    "propuesta-movil.png",
+    "Hero: su piscina y el rancho con tu toma aérea"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Las 5 habitaciones"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Restaurante Sage"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Galería"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Reserva directa con WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Sus notas"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió bajar el alto de la piscina de la reserva (se estiraba un 15 % a 2560 px) y agrandar el logo en el celu."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada ni repetida."
+ },
+ "contacto": {
+  "idioma": "Su web está en español (de usted) y en inglés: escribí de tú (Costa Rica), nunca voseo. Si te contestan en inglés, seguí en inglés.",
+  "antes": "Antes del tiempo 4 abrí hotelolinca.com desde tu celu y fijate que la primera pantalla siga en negro (el video de arriba no carga). Si ya lo arreglaron, avisá y se reescribe el DM con la fuga 2 (no miden nada).",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mié 23 a lun 28 de diciembre",
+    "pasos": [
+     "Mié 23: seguí @olincaboutiquehotel y me gusta al posteo 1: https://www.instagram.com/p/DgamzxaAIPh/",
+     "Sáb 26 (24 y 25 no): me gusta al posteo 4: https://www.instagram.com/p/DgY_YxGRkRn/ Mirá sus historias.",
+     "Lun 28: me gusta a un posteo nuevo si subieron algo; si no, al posteo 6: https://www.instagram.com/p/DgY_SbmxlEp/ Mirá sus historias.",
+     "Los 6 videos que se ven son del 1 dic y el embed no trae los textos: mirá de qué es cada uno antes del me gusta."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Lun 28 a mié 30",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben la piscina o el jardín",
+      "¡Qué verde está ese jardín! ¿La piscina la usan más de día o de noche los huéspedes?"
+     ],
+     [
+      "Si suben el desayuno o el restaurante",
+      "Ese desayuno se ve buenísimo. ¿El gallo pinto es receta de la casa?"
+     ],
+     [
+      "Si suben huéspedes o familias",
+      "Se nota que la están pasando bien. ¿Les llegan más familias o parejas en esta época?"
+     ],
+     [
+      "Si suben Puerto Viejo o la playa",
+      "Puerto Viejo en fin de año no tiene comparación. ¿Qué playa les recomiendas a los huéspedes?"
+     ],
+     [
+      "Si no suben historias hasta el mié 30: comentario en un posteo reciente",
+      "Qué lindo se ve todo ese verde 🌿"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias! Estoy en Bocas del Toro, acá al lado, y hago video con dron para hoteles de la zona. La piscina con los ranchos y la selva alrededor, desde arriba, debe verse increíble."
+     ],
+     [
+      "Para hablar del video",
+      "Vi que tienen un video del hotel en YouTube. ¿Lo usan también en la web o en Instagram?"
+     ],
+     [
+      "Para la llamada",
+      "¿Las villas las toman más familias o grupos de amigos?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o sáb 2 de enero si no contestaron)",
+    "pasos": [
+     "Antes, hacé el chequeo de arriba."
+    ],
+    "mensajes": [
+     [
+      "DM (55 palabras)",
+      "¡Hola! Algo que vi: en el celu la primera pantalla de su web se ve en negro, el video de arriba no carga. Y tienen fotos buenísimas de la piscina y el jardín. Les armé cómo podría verse, con sus fotos y un video que sí carga: https://olinca-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada o videollamada, como te quede mejor."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesites: la web nueva con reserva directa y medición, video con dron y reels para 2027, o las dos cosas. En 15 minutos lo vemos y te mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» (la web dice «Web & Technology Partner SHC»)",
+    "¡Qué bueno! Quédate con la propuesta como idea, se la puedes pasar a ellos. Y si algún día quieres video con dron del hotel, estoy acá al lado."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (mié 6 de enero)",
+    "Te lo dejo de nuevo por si se perdió: https://olinca-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Feliz año!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio escribir al WhatsApp +506 8745 4077 (el que enlaza su web) desde tu teléfono, o al correo info@olincahotel.com."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Mirá desde tu celu el link de la bio, las destacadas y de qué son los 6 videos de @olincaboutiquehotel.",
+  "Si querés, fijate desde tu celu si están en Booking o Airbnb."
+ ],
+ "no_decir": [
+  "Quién es el dueño o gerente (no aparece).",
+  "Si están en Booking o Airbnb y a qué precio (no se pudo verificar).",
+  "Los precios de su motor (no los consultamos).",
+  "«IA», «funnel» o «píxel» en el primer contacto."
+ ],
+ "preguntas_llamada": [
+  "¿Qué parte de las reservas entra por la web/SimpleBooking, cuánta por WhatsApp y cuánta por Booking u otras?",
+  "¿Sabían que en el celu la portada se ve en negro? ¿Quién les maneja la web hoy?",
+  "¿Qué temporada les cuesta más llenar en 2027 y qué huésped quieren (familias, parejas, grupos en las villas)?"
+ ]
+}
