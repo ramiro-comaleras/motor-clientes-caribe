@@ -1,11 +1,11 @@
 {
   "slug": "olinca",
   "creado": "2026-12-07T20:00:34+00:00",
-  "actualizado": "2026-12-07T20:05:33+00:00",
-  "siguiente": "radiologo",
-  "en_curso": "radiologo",
+  "actualizado": "2026-12-07T20:07:06+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": null,
   "rondas": 0,
-  "nota": "FICHA en ficha.md",
+  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
   "historial": [
     {
       "fecha": "2026-12-07T20:00:34+00:00",
@@ -29,6 +29,14 @@
       "fecha": "2026-12-07T20:05:33+00:00",
       "accion": "tomar",
       "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-07T20:07:06+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
     }
   ]
 }
