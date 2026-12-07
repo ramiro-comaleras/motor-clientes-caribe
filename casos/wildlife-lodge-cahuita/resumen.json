@@ -1,0 +1,285 @@
+{
+ "marca": "Wildlife Lodge Cahuita",
+ "tipo": "Eco lodge con 4 bungalows de cocina propia y una Jungle Room con aire",
+ "lugar": "Playa Grande, Cahuita, Limón, Costa Rica",
+ "instagram": "wildlife_lodge_cahuita",
+ "demo": "https://wildlife-lodge-cahuita-ramalab.vercel.app",
+ "en_una_frase": "Muy bien valorado (4,8 en Google, 8,8 en Booking con 293 comentarios), pero en su web no se puede reservar: el botón de la primera pantalla pide el correo y no muestra ni precio ni disponibilidad, así que la reserva se va a Booking. Le armamos una web tipo revista con su aérea del lodge en video, precios a la vista y reserva por WhatsApp con fechas, en español e inglés.",
+ "ofrecer_primero": "La web con reserva directa (cada reserva que se va a Booking les cuesta comisión). De segundo, video con dron y reels de la fauna y la caminata nocturna para 2027.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "propuesta-movil.png"
+ },
+ "buscador": {
+  "titulo": "Lodge querido, web que no reserva",
+  "por_que": [
+   "«Check availability» y la página Reservations solo mandan un pedido por correo: sin precio, sin disponibilidad.",
+   "Los íconos de Instagram, Facebook y YouTube de la web van a «#».",
+   "Web solo en inglés con traductor automático, 16 fotos chicas, pósters e imágenes hechas con IA; sin píxel de Meta."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@wildlife_lodge_cahuita · 1.168 seguidores · 467 posteos · último 21 nov 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web no lo enlaza, pero sus captions nombran «Wildlife Lodge Cahuita, Playa Grande», la web www.wildlifelodge-cahuita.com y etiquetan la ubicación."
+   ],
+   [
+    "Web",
+    "wildlifelodge-cahuita.com (WordPress + Elementor, solo inglés)"
+   ],
+   [
+    "Google",
+    "4,8 · 55 reseñas"
+   ],
+   [
+    "Booking",
+    "8,8 · 293 comentarios"
+   ],
+   [
+    "Reserva hoy",
+    "Formulario de pedido por correo + burbuja de WhatsApp. No hay motor."
+   ],
+   [
+    "Contacto",
+    "WhatsApp +506 8862 4218 · cahuitawildlifelodge@gmail.com"
+   ],
+   [
+    "Quién decide",
+    "No aparece. Los huéspedes nombran a Isaac, Antonio y Fernando como anfitriones. Hunter: nada."
+   ],
+   [
+    "Precio publicado",
+    "Desde USD 85 la noche en doble (su web)"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Hotel Escape Caribeño",
+    "Su web es nueva y anda: el «VER PRECIOS» es un buscador de fechas con motor propio (probado a mano). Falso positivo de la medición, como SurfnSail."
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: formulario que pide el correo"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Mucha demanda, reserva por correo",
+  "fugas": [
+   [
+    "Sin reserva directa",
+    "El botón de la primera pantalla y Reservations mandan un pedido por correo; sin precio ni lugar, el huésped reserva en Booking (293 comentarios ahí)."
+   ],
+   [
+    "Instagram y web no se hablan",
+    "Los íconos de la web van a «#» y los reels mandan a «link in bio»; sin píxel no pueden volver a mostrarle el lodge a quien vio un reel."
+   ],
+   [
+    "La web no muestra el lugar",
+    "Fotos chicas, pósters con texto e imágenes de IA en vez de video; todo en inglés con traductor automático."
+   ]
+  ],
+  "datos": [
+   [
+    "Reserva",
+    "Formulario de pedido por correo; precio solo como «desde USD 85» en cada habitación. Clic probado, nada completado."
+   ],
+   [
+    "OTAs",
+    "Booking sí (8,8 · 293). Airbnb, Expedia y TripAdvisor: no se pudo verificar"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 sí · GTM no"
+   ],
+   [
+    "Anuncios",
+    "0 activos en Costa Rica (7 dic, ~23:20 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Web solo inglés · IG en inglés · reseñas en español, alemán e inglés"
+   ]
+  ],
+  "frase": "Vi la caminata nocturna en su Instagram y fui a la web a reservar: el botón me pide el correo y no me dice ni precio ni si hay lugar. Les armé una propuesta con sus fotos y un video arriba.",
+  "capturas": [
+   [
+    "radiografia/meta-anuncios.png",
+    "Biblioteca de anuncios: 0 activos"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Bungalows en la selva, con precio y reserva a la vista",
+  "como_tapa_las_fugas": [
+   "Precio «desde USD 85» arriba y un formulario de fechas que arma el WhatsApp con fechas, personas y alojamiento (en la versión real, motor de reservas).",
+   "El pie apunta a @wildlife_lodge_cahuita.",
+   "Solo fotos reales del lugar (sin pósters ni IA), su aérea del lodge en video arriba, en español e inglés. Evento de WhatsApp listo para el píxel. El video es lo que vendés vos."
+  ],
+  "capturas": [
+   [
+    "propuesta-movil.png",
+    "Hero: su aérea del lodge con tu toma"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Los bungalows"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La vida en el lodge"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "La caminata nocturna"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Reserva directa por WhatsApp"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "APROBADA (con un ajuste: la etiqueta sobre tu toma decía «Caribe Sur» y ahora dice «Selva y arrecife», para no dar a entender que es Cahuita)."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+ },
+ "contacto": {
+  "idioma": "Su web e IG están en inglés, pero el equipo y la mitad de las reseñas son en español: escribí de tú (Costa Rica), nunca voseo. Si contestan en inglés, seguí en inglés.",
+  "antes": "Antes del tiempo 4 abrí wildlifelodge-cahuita.com desde tu celu, tocá «Check availability» y fijate que siga pidiendo el correo sin mostrar precio (no completes nada). Si ya pusieron motor, avisá y se reescribe el DM con la fuga 2 (íconos a «#»).",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mié 30 de diciembre a mar 5 de enero",
+    "pasos": [
+     "Mié 30: seguí @wildlife_lodge_cahuita y me gusta al reel de la caminata nocturna: https://www.instagram.com/p/Df_GW3YBvPp/",
+     "Lun 4 de enero (31 y 1 no): me gusta al reel de los monos en la entrada: https://www.instagram.com/p/DfNxcQLhRt4/ Mirá sus historias.",
+     "Mar 5: me gusta a un posteo nuevo si subieron algo; si no, al del retiro: https://www.instagram.com/p/DdkI-o3TOvU/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 6 a vie 8 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben animales",
+      "¡Qué cerca! ¿Esto fue ahí mismo en el lodge?"
+     ],
+     [
+      "Si suben la caminata nocturna",
+      "Qué buena la caminata de noche. ¿Cuál es el animal que más le sorprende a la gente?"
+     ],
+     [
+      "Si suben los bungalows o las hamacas",
+      "Esa terraza con hamaca es todo lo que uno quiere en Cahuita. 🙌"
+     ],
+     [
+      "Si suben un retiro",
+      "¡Qué lindo plan! ¿Ya tienen fechas para los retiros de 2027?"
+     ],
+     [
+      "Si no hay historias hasta el vie 8: comentario en el reel de la caminata",
+      "¡Qué ranas! 🐸😍"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias! Estoy en Bocas del Toro, acá cerca, y hago video con dron para hoteles del Caribe. El lodge entre los árboles, desde arriba, se ve increíble."
+     ],
+     [
+      "Para la llamada",
+      "Los reels de la caminata nocturna andan muy bien. ¿Les traen reservas o la gente reserva más por Booking?"
+     ],
+     [
+      "Para conocerlos",
+      "¿Les llegan más familias o parejas en esta época?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o lun 11 de enero si no contestaron)",
+    "pasos": [
+     "Antes, hacé el chequeo de arriba."
+    ],
+    "mensajes": [
+     [
+      "DM en español (56 palabras)",
+      "¡Hola! Vi la caminata nocturna en su Instagram y fui a la web a reservar: el botón me pide el correo y no me dice ni el precio ni si hay lugar. Les armé cómo podría verse, con sus fotos y un video arriba: https://wildlife-lodge-cahuita-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "DM en inglés (si la charla fue en inglés)",
+      "Hi! I saw your night walk on Instagram and went to your website to book: the button asks for my email but doesn't show a price or whether there's room. I put together how it could look, with your photos and a video up top: https://wildlife-lodge-cahuita-ramalab.vercel.app Could we talk for 15 minutes?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada o videollamada, como les quede mejor."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten: la web nueva con reserva directa, video con dron y reels para 2027, o las dos cosas. En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos web»",
+    "¡Sí, la vi! La idea es que el que llega desde un reel pueda ver precio y reservar ahí mismo, sin pasar por Booking. Lo vemos en la llamada."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (vie 15 de enero)",
+    "Te lo dejo de nuevo por si se perdió: https://wildlife-lodge-cahuita-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Feliz año!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio escribir al WhatsApp +506 8862 4218 desde tu teléfono, o al correo cahuitawildlifelodge@gmail.com."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Mirá desde tu celu el link de la bio y las destacadas de @wildlife_lodge_cahuita.",
+  "Pedirles fotos grandes y video del lodge (las suyas no pasan de 1600 px).",
+  "Tiempo 1 arranca el mié 30 de diciembre."
+ ],
+ "no_decir": [
+  "El link de la bio y las destacadas (no se pudo verificar).",
+  "Si están en Airbnb, Expedia o TripAdvisor.",
+  "Cuánto reservan por la web o por Booking, y quién es el dueño.",
+  "En el primer contacto: «IA», «funnel» ni «píxel»."
+ ],
+ "preguntas_llamada": [
+  "¿Qué parte de las reservas les llega por Booking y cuánta por el formulario o WhatsApp?",
+  "¿Cuánto tardan en contestar un pedido del formulario, y cuántos se pierden en el medio?",
+  "¿Los retiros de 2027 ya tienen fechas? ¿Cómo los venden hoy?"
+ ]
+}
