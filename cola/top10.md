@@ -35,4 +35,10 @@ Excluidas: los casos ya hechos (divers-paradise-bocas, hotel-tierra-verde, bocas
 - **Fechas del Tiempo 1:** cada marca que llega a `listo` toma la primera fecha libre de esta lista, en orden: vie 11, lun 14, mar 15, mié 16, jue 17, vie 18, lun 21, mar 22, mié 23, jue 24, vie 25 dic. Si una se saltea, su fecha pasa a la siguiente. Ya ocupadas: lun 7 (Divers), mar 8 (Tierra Verde), mié 9 (BREG), jue 10 (AYANUKA).
 - Cuando no quedan filas `pendiente` (ni reservas que pasen la regla), la cola está terminada y la tarea se apaga.
 
+## Tarea programada
+
+"Motor: una marca por hora (top 10)" · id `trig_01QSPgwZ7y4mfUEj3S3TdmaN` · corre a los :48 de cada hora (la primera, 00:48 de Panamá del lun 7 dic). Se apaga con update_trigger enabled=false cuando la cola termina.
+
 ## Bitácora de la cola
+
+- 2026-12-07 04:48 UTC · cola armada y tarea programada creada (hilo "Armar top 10 y correr casos de noche").
