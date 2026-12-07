@@ -1,11 +1,11 @@
 {
   "slug": "buena-vista-realty",
   "creado": "2026-12-07T03:20:01+00:00",
-  "actualizado": "2026-12-07T03:20:40+00:00",
-  "siguiente": "radiologo",
+  "actualizado": "2026-12-07T03:31:09+00:00",
+  "siguiente": "humano",
   "en_curso": null,
   "rondas": 0,
-  "nota": "FICHA en ficha.md",
+  "nota": "Fuera de la cadena: IG inactivo desde 2023 (dato de Rama) y Ryan es amigo de Rama; lo encara él directo.",
   "historial": [
     {
       "fecha": "2026-12-07T03:20:01+00:00",
@@ -23,6 +23,14 @@
       "de": "buscador",
       "a": "radiologo",
       "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T03:31:09+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "humano",
+      "nota": "Fuera de la cadena: IG inactivo desde 2023 (dato de Rama) y Ryan es amigo de Rama; lo encara él directo.",
       "rondas": 0
     }
   ]

@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "url": "http://www.bocasrealestategroup.com/",
+  "url_final": "https://www.bocasrealestategroup.com/",
+  "estado_http": 200,
+  "nombre": "Bocas Real Estate Group",
+  "titulo": "Bocas del Toro Real Estate for Sale | Homes, Land & Islands",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-RBPPS7T37L",
+      "G-X0MS3EDZ39"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": [
+      "UA-238872777-1"
+    ]
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "How to buy property in Panama as a foreigner",
+      "href": "https://www.bocasrealestategroup.com/how-to-buy-property-in-panama-as-a-foreigner-a-step-by-step-guide/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 9119
+    },
+    {
+      "texto": "Contact us",
+      "href": "https://www.bocasrealestategroup.com/contact-us/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 9982
+    },
+    {
+      "texto": "CONTACT MARIA & JUAN",
+      "href": "https://www.bocasrealestategroup.com/contact-us/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10170
+    },
+    {
+      "texto": "Contact",
+      "href": "https://www.bocasrealestategroup.com/contact/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 11442
+    },
+    {
+      "texto": "Facebook-f",
+      "href": "https://www.facebook.com/bocasrealestategroup",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 11709
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+  },
+  "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": false,
+    "links": [
+      {
+        "href": "https://api.whatsapp.com/send?phone=50769496463",
+        "numero": "50769496463",
+        "con_texto": false,
+        "texto": null,
+        "texto_boton": "WhatsApp"
+      }
+    ]
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/bocasrealestate/",
+    "facebook": "https://www.facebook.com/bocasrealestategroup"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Bocas+Real+Estate+Group&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=bocasrealestategroup.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
