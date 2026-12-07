@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "url": "http://hoteltierraverde.com/",
+  "url_final": "https://www.hoteltierraverde.com/",
+  "estado_http": 200,
+  "nombre": "Hotel Tierra Verde",
+  "titulo": "Home",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "",
+      "href": "https://www.google.com/url?q=https%3A%2F%2Fwww.airbnb.ie%2Fusers%2Fprofile%2F1465271523429266024%3Fprevious_page_name%3DPdpHomeMarketplace&sa=D&sntz=1&usg=AOvVaw1v85x1HWtXbfBB_nRXUsGV",
+      "destino": "airbnb",
+      "primera_pantalla": true,
+      "y_px": 752
+    },
+    {
+      "texto": "Book with AirBnb",
+      "href": "https://www.airbnb.ie/users/profile/1465271523429266024?previous_page_name=PdpHomeMarketplace",
+      "destino": "airbnb",
+      "primera_pantalla": false,
+      "y_px": 913
+    },
+    {
+      "texto": "Book Directly with us!",
+      "href": "https://www.hoteltierraverde.com/home/booking",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 923
+    },
+    {
+      "texto": "",
+      "href": "https://www.google.com/url?q=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fpa%2Ftierra-verde-bocas-del-toro2.en-gb.html%3Faid%3D356980%26label%3Dgog235jc-10CAsosAFCHHRpZXJyYS12ZXJkZS1ib2Nhcy1kZWwtdG9ybzJIM1gDaCeIAQGYATO4ARnIAQzYAQPoAQH4AQGIAgGoAgG4AqWZzNEGwAIB0gIkNzM5OTFkNDgtMjFjZS00NjhjLWFiMjktMTQ5YWQwMj",
+      "destino": "booking",
+      "primera_pantalla": false,
+      "y_px": 1007
+    },
+    {
+      "texto": "Book with Booking.com",
+      "href": "https://www.booking.com/hotel/pa/tierra-verde-bocas-del-toro2.en-gb.html?aid=356980&label=gog235jc-10CAsosAFCHHRpZXJyYS12ZXJkZS1ib2Nhcy1kZWwtdG9ybzJIM1gDaCeIAQGYATO4ARnIAQzYAQPoAQH4AQGIAgGoAgG4AqWZzNEGwAIB0gIkNzM5OTFkNDgtMjFjZS00NjhjLWFiMjktMTQ5YWQwMjVjOGY12AIB4AIB&sid=5cf76591296350711bfc247bcfc390",
+      "destino": "booking",
+      "primera_pantalla": false,
+      "y_px": 1185
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      ""
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2FHotelTierraVerde%2F&sa=D&sntz=1&usg=AOvVaw2DyVoz2mwpGr4ihdan9Vju",
+    "instagram": "https://www.google.com/url?q=https%3A%2F%2Fwww.instagram.com%2Fhoteltierraverdebocas%2F&sa=D&sntz=1&usg=AOvVaw2t1Rblwf-acZOrvfe0CG-H"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Hotel+Tierra+Verde&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=hoteltierraverde.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
