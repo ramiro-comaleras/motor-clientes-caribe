@@ -1,11 +1,11 @@
 {
   "slug": "villas-inara",
   "creado": "2026-12-07T19:05:29+00:00",
-  "actualizado": "2026-12-07T19:11:53+00:00",
-  "siguiente": "comunicador",
+  "actualizado": "2026-12-07T19:12:49+00:00",
+  "siguiente": "humano",
   "en_curso": null,
   "rondas": 2,
-  "nota": "APROBADA; URL en url.txt",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (mar 22 dic)",
   "historial": [
     {
       "fecha": "2026-12-07T19:05:29+00:00",
@@ -65,6 +65,19 @@
       "de": "arquitecto",
       "a": "comunicador",
       "nota": "APROBADA; URL en url.txt",
+      "rondas": 2
+    },
+    {
+      "fecha": "2026-12-07T19:12:07+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-07T19:12:49+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (mar 22 dic)",
       "rondas": 2
     }
   ]
