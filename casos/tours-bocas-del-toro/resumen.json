@@ -1,0 +1,289 @@
+{
+ "marca": "Tours Bocas del Toro",
+ "tipo": "Agencia de viajes y turoperador: tours en bote (Cayo Zapatilla, Playa Estrella), paquetes y traslados",
+ "lugar": "Bocas del Toro, Isla Colón, Panamá",
+ "instagram": "tours.islacolon",
+ "demo": "https://tours-bocas-del-toro-ramalab.vercel.app",
+ "en_una_frase": "Tienen 25 mil seguidores, 5,0 con 180 reseñas y anuncios de Meta corriendo, pero la web se corre de costado en el celular y no tiene el píxel de Meta. Les armamos una web ordenada por sus tours más vendidos, con precio y reserva por WhatsApp a un toque.",
+ "ofrecer_primero": "Web ordenada con reserva directa y píxel para sus anuncios (ya está la demo). De segundo, video con dron de Zapatilla y Playa Estrella para el hero y los anuncios. Después, agente de WhatsApp.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "El Instagram más grande de la cola, con la web rota en el celu",
+  "por_que": [
+   "En el móvil la web tiene 8 px de scroll horizontal, 17.077 px de alto, 24 imágenes chicas y 1 pixelada.",
+   "Lo primero que se ve es un cartel de notificaciones en inglés que tapa el logo; arriba solo «SUITES» y «TOURS».",
+   "Pagan anuncios de Meta activos (desde el 14 y 15 nov) y la web no tiene píxel de Meta."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@tours.islacolon · 25.082 seguidores · 603 publicaciones · último posteo 24 nov 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: la web enlaza @tours.islacolon y muestra su feed"
+   ],
+   [
+    "Web",
+    "toursbocasdeltoro.com (WordPress con carrito de tours)"
+   ],
+   [
+    "Google",
+    "5,0 · 180 reseñas (7 dic 2026)"
+   ],
+   [
+    "Reserva hoy",
+    "Carrito propio en la web + WhatsApp sin texto + anuncios que llevan a WhatsApp"
+   ],
+   [
+    "Precios publicados",
+    "Cayo Zapatilla desde US$45 y Playa Estrella desde US$35 por adulto"
+   ],
+   [
+    "Contacto",
+    "WhatsApp +507 6554-0072 · info@toursbocasdeltoro.com"
+   ],
+   [
+    "Quién decide",
+    "No aparece con nombre; las reseñas nombran al capitán Jorge y a los guías Manuel y Carlos"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: cartel de notificaciones arriba"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su web hoy en la compu"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Pagan anuncios hacia una web que no mide",
+  "fugas": [
+   [
+    "Anuncios sin píxel de Meta",
+    "2 anuncios activos desde mediados de noviembre y la web no tiene píxel: Meta no puede optimizar por reservas ni volver a mostrarle el tour a quien entró."
+   ],
+   [
+    "La web se rompe en el celular",
+    "8 px de scroll horizontal, 17.077 px de alto, 24 imágenes chicas y 1 pixelada; el más vendido aparece recién a 1.270 px."
+   ],
+   [
+    "El WhatsApp no trae texto",
+    "Cada consulta llega sin tour, fecha ni personas, justo el canal al que empujan los anuncios."
+   ]
+  ],
+  "datos": [
+   [
+    "Anuncios de Meta",
+    "2 activos, «Bocas del Toro: Tu Próxima Aventura desde B/199.00», botón WhatsApp (7 dic 2026 06:37 UTC)"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 sí · GTM sí"
+   ],
+   [
+    "OTAs",
+    "No se pudo verificar"
+   ],
+   [
+    "Temas de sus reseñas",
+    "desayuno 11 · transporte 7 · cómodas 6 · estrellas de mar 3 · delfines 2"
+   ],
+   [
+    "Prioridad",
+    "A: paga anuncios hoy hacia una web que se rompe y no mide"
+   ]
+  ],
+  "frase": "Tenés 25 mil seguidores, 180 reseñas de 5 estrellas y anuncios corriendo, pero la web en el celu se corre de costado y no tiene el píxel de Meta. Te armé cómo se vería ordenada por tus tours más vendidos.",
+  "capturas": [
+   [
+    "radiografia/biblioteca-anuncios.png",
+    "Biblioteca de anuncios: 2 activos de Tours Bocas Del toro"
+   ],
+   [
+    "radiografia/google-resenas.png",
+    "Google: 5,0 con 180 reseñas"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus tours más vendidos, con precio y a un toque",
+  "como_tapa_las_fugas": [
+   "Lista para el píxel de Meta: cada pedido por WhatsApp cuenta como conversión de sus anuncios (y en su GA4).",
+   "0 px de scroll horizontal, página corta, los 3 más vendidos con precio en la segunda pantalla, sin cartel de notificaciones.",
+   "Todos los botones abren WhatsApp con texto; el formulario manda tour, fecha y personas. Bilingüe ES/EN."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: Cayo Zapatilla con tu toma de dron"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Los más vendidos, con precio"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Del muelle a la isla, tu toma"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Un día en Zapatilla, su itinerario real"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Reserva directa por WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "5,0 · 180 · 25 mil y sus reseñas"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Cierre con tu toma del bote al atardecer"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte agrandó la galería en pantallas de 2560 y acortó las transiciones del respiro, que se veían como una franja gris."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+ },
+ "contacto": {
+  "idioma": "Los mensajes van en español, de tú (Panamá), y en plural («ustedes») porque es una agencia con equipo.",
+  "antes": "Antes del tiempo 4 buscá «Tours Bocas del Toro» en la Biblioteca de anuncios de Meta (Panamá) y fijate que sigan los anuncios activos. Si ya no hay, usá el DM B.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 14 a mié 16 de diciembre",
+    "pasos": [
+     "Lun 14: seguí @tours.islacolon y me gusta a la aérea de los cayos (20 nov): https://www.instagram.com/p/Df-GssIpI1G/",
+     "Mar 15: me gusta al atardecer en el muelle (8 nov): https://www.instagram.com/p/DffB48OsFUH/ Mirá sus historias.",
+     "Mié 16: me gusta al más nuevo (24 nov, o uno más nuevo si subieron): https://www.instagram.com/p/DgIOhhThCZx/ Mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 16 a vie 18",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben Cayo Zapatilla o delfines",
+      "¡Qué agua! ¿Los delfines se ven todo el año en la bahía o hay temporada?"
+     ],
+     [
+      "Si suben una toma aérea",
+      "Esa toma está tremenda. Yo vuelo dron acá en Bocas y esa vista nunca cansa."
+     ],
+     [
+      "Si suben un grupo en el bote",
+      "Se ve buenísimo el día. ¿Ese fue el de Zapatilla o el de Playa Estrella?"
+     ],
+     [
+      "Si suben un anuncio o el paquete a Bocas",
+      "Buena idea el paquete completo. ¿Viene mucha gente desde Ciudad de Panamá?"
+     ],
+     [
+      "Si no suben historias hasta el viernes (comentario en la aérea de los cayos)",
+      "Esa vista de los cayos desde arriba es Bocas puro."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona."
+     ],
+     [
+      "Para abrir el tema reservas",
+      "Vi que tienen 180 reseñas de 5 estrellas en Google, qué nivel. ¿La mayoría les reserva por WhatsApp o por la web?"
+     ],
+     [
+      "Para saber quién decide",
+      "¿Quién arma los videos de la cuenta? Están muy bien."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el lun 21 si nunca contestaron)",
+    "pasos": [
+     "Mirá la Biblioteca de anuncios antes de mandarlo."
+    ],
+    "mensajes": [
+     [
+      "DM A, con anuncios activos",
+      "Vi que tienen anuncios corriendo con el paquete a Bocas, y la web no tiene el píxel de Meta: los anuncios no saben quién terminó reservando. Además en el celular se corre de costado. Les armé cómo podría verse, con los tours más vendidos arriba: https://tours-bocas-del-toro-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "DM B, sin anuncios",
+      "Tienen 25 mil seguidores y 180 reseñas de 5 estrellas, pero en el celular la web se corre de costado y el tour más vendido aparece muy abajo. Les armé cómo podría verse: https://tours-bocas-del-toro-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "Seguimiento a los 4 días sin respuesta",
+      "Se los dejo de nuevo por si se perdió: https://tours-bocas-del-toro-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Saludos desde Bocas!"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les va mañana o el jueves? 15 minutos, por llamada o paso por la oficina."
+   ],
+   [
+    "«¿Cuánto cuesta?»",
+    "Depende de lo que necesiten (la web con reservas y el píxel, que el WhatsApp conteste solo, o video con dron para los anuncios). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos web» / «Ya tenemos quien la hace»",
+    "¡Perfecto! Quédense con la propuesta como idea. Y si quieren tomas de dron de sus tours para los anuncios, estoy acá."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y tours de la zona."
+   ]
+  ],
+  "si_no_contestan": "Si para el viernes 18 no contestaron, mandá igual el DM el lunes 21 y el seguimiento el viernes 25 (o el sábado 26 si no querés escribir en Navidad). Si tampoco, no insistas más por Instagram: queda a tu criterio escribir al +507 6554-0072 o a info@toursbocasdeltoro.com."
+ },
+ "pendientes": [
+  "Fotos propias de los tours (bote, guías, snorkel): la demo usa fotos de su web y tus tomas. Ofrecé filmar un tour.",
+  "Mirá desde tu celu el link de la bio y las destacadas de @tours.islacolon (no se pudieron ver).",
+  "Precio del paquete completo: en la demo va «precio por WhatsApp»."
+ ],
+ "no_decir": [
+  "Quién es el dueño o quién decide",
+  "Que no miden nada: tienen GA4 y GTM; lo que falta es el píxel de Meta",
+  "Si venden en TripAdvisor, Viator o GetYourGuide",
+  "El B/199 del paquete fuera del anuncio",
+  "Que las reservas online no son reembolsables (en el primer contacto)",
+  "«IA» o «agente» en el primer contacto"
+ ],
+ "preguntas_llamada": [
+  "¿Cuántas reservas les entran por la web y cuántas por WhatsApp en un mes de temporada?",
+  "¿Los anuncios del paquete a B/199 traen ventas? ¿Cómo saben cuáles vienen de ahí?",
+  "¿Cuáles son sus 3 tours que más salen, y quién contesta el WhatsApp?"
+ ]
+}
