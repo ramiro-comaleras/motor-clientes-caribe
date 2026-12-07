@@ -1,11 +1,11 @@
 {
   "slug": "wildlife-lodge-cahuita",
   "creado": "2026-12-07T23:03:23+00:00",
-  "actualizado": "2026-12-07T23:07:09+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T23:12:21+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
   "rondas": 0,
-  "nota": "radiografía lista; demo en tú (y EN), fuga: sin reserva directa",
+  "nota": "demo aprobada (ronda 1) y publicada",
   "historial": [
     {
       "fecha": "2026-12-07T23:03:23+00:00",
@@ -36,6 +36,19 @@
       "de": "radiologo",
       "a": "arquitecto",
       "nota": "radiografía lista; demo en tú (y EN), fuga: sin reserva directa",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T23:09:41+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T23:12:21+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "demo aprobada (ronda 1) y publicada",
       "rondas": 0
     }
   ]
