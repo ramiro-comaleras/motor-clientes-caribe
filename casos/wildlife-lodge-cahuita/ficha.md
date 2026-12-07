@@ -1,0 +1,18 @@
+FICHA — Wildlife Lodge Cahuita (7 dic 2026)
+Tipo: eco lodge chico (bungalows de madera con techo de palma y cocina propia + 1 "Modern Jungle Room" con aire) · Lugar: Playa Grande, Cahuita, Limón ("a 5 minutos caminando de la playa", según su web) · País: Costa Rica
+Web: https://wildlifelodge-cahuita.com/ (WordPress + Elementor, solo en inglés con traductor automático GTranslate; en GoDaddy)
+Instagram: @wildlife_lodge_cahuita ("Natural Bungalows in Cahuita") · seguidores: 1.168 · 467 posteos · último posteo: 21 nov 2026 (16 días; dentro de la regla de 90) · ritmo: 6 posteos entre el 20 sep y el 21 nov (4 videos) · link en bio: no se pudo verificar (el embed no trae la bio)
+  Confirmación de que es de ellos: la web NO lo enlaza (los íconos de Facebook, Instagram y YouTube del pie llevan a "#"). Confirmado por los captions: "Just outside the main entrance of Wildlife Lodge Cahuita, in Playa Grande", "📍 Wildlife Lodge Cahuita 🌴 Playa Grande, Cahuita", "🌐 www.wildlifelodge-cahuita.com", hashtag #WildlifeLodgeCahuita y ubicación etiquetada "Cahuita Wildlife Lodge" (embed, 7 dic). Confirmado.
+Reserva hoy: NO hay motor de reservas. El "Check availability" de la primera pantalla y la página /reservations son formularios de Elementor que mandan un pedido por correo ("Send Reservation Request"): sin precio, sin disponibilidad y sin confirmación al momento. Probado a mano el 7 dic: el clic en "Check availability" sin datos no lleva a ningún lado (misma URL). No se completó ningún formulario.
+WhatsApp: burbuja flotante (Joinchat) al +506 8862 4218, con mensaje armado en inglés.
+Quién decide: no aparece en la web. En las reseñas de Google que muestra la web, los huéspedes nombran como anfitriones a Isaac, Antonio, Fernando y "Tanos"; qué rol tiene cada uno: no aparece. Hunter (1 consulta, wildlifelodge-cahuita.com): sin personas ni correos.
+Contacto público: cahuitawildlifelodge@gmail.com (web) · +506 8862 4218 (web y Google Maps)
+Google: 4,8 · 55 reseñas (SerpAPI, 7 dic; dato de la búsqueda del ranking) · precio de referencia en Maps USD 68 · Booking: 8,8 "Fabuloso" · 293 comentarios (ficha directa, 7 dic)
+Qué vende: 4 bungalows (Congo, Tucán, Rana, Perezoso): 1 queen + 2 individuales, hasta 4 personas, cocina equipada y terraza con hamaca, "desde USD 85 la noche en doble" · Modern Jungle Room con A/C (Iguana): 1 cama full, 2 personas, desde USD 85 · tours propios (caminata nocturna USD 45 por persona en el jardín etnobotánico AlmaVerde, snorkel, kayak, plantas medicinales, chocolate, avistamiento de aves) · retiros (propios y para grupos que traen su programa: reiki, meditación, plantas medicinales) (todo de su web, 7 dic).
+Por qué la frena (medido 7 dic, captura.py y pixeles.py en el celu):
+- No se puede reservar en la web: el botón de la primera pantalla pide el correo y manda un pedido; el huésped no ve precio ni si hay lugar. En Booking tienen 293 comentarios: la reserva se va a la plataforma y su comisión.
+- La web no enlaza su Instagram (los íconos van a "#") y es solo en inglés, con traductor automático.
+- 16 fotos chicas en el celu (menos de 800 px a media pantalla o más); sin píxel de Meta ni GTM (sí GA4 G-C6EM275M75). Varias imágenes de la web son ilustraciones hechas con IA (archivos "ChatGPT-Image-…") y pósters con texto.
+Oportunidad para Rama Lab: web nueva móvil primero con reserva directa de verdad (motor o, mínimo, WhatsApp con fechas armadas), en español y en inglés, el IG enlazado, y contenido 2027: el lugar tiene lo que el video vende (selva, monos, ranas, caminata nocturna, retiros) y el IG ya hace reels.
+Escritorio: carga bien (antes-escritorio.png).
+Descartadas: Hotel Escape Caribeño (n.º 5 de la cola) salteada en esta corrida: su web es nueva y su "VER PRECIOS" anda (motor propio).

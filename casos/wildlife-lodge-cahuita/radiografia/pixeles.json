@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "url": "https://wildlifelodge-cahuita.com/",
+  "url_final": "https://wildlifelodge-cahuita.com/",
+  "estado_http": 200,
+  "nombre": "Wildlife Lodge",
+  "titulo": "Eco Lodge in Cahuita Costa Rica | Wildlife Lodge",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-C6EM275M75"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [
+    "https://join.chat/en/powered/?utm_medium=widget&utm_source=wildlifelodge-cahuita.com"
+  ],
+  "botones_principales": [
+    {
+      "texto": "Check availability",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": true,
+      "y_px": 786
+    },
+    {
+      "texto": "Tours",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": false,
+      "y_px": 4377
+    },
+    {
+      "texto": "Book Now",
+      "href": "https://wildlifelodge-cahuita.com/reservations/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 9949
+    },
+    {
+      "texto": "Reservations",
+      "href": "https://wildlifelodge-cahuita.com/#",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10341
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://wildlifelodge-cahuita.com/#",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 10466
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Check availability"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Wildlife+Lodge&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=wildlifelodge-cahuita.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
