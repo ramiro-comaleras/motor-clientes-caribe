@@ -1,11 +1,11 @@
 {
   "slug": "villas-inara",
   "creado": "2026-12-07T19:05:29+00:00",
-  "actualizado": "2026-12-07T19:06:30+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T19:11:53+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "rondas": 2,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T19:05:29+00:00",
@@ -37,6 +37,35 @@
       "a": "arquitecto",
       "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
       "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T19:06:41+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T19:10:17+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: hero móvil con poco contraste (velo más firme, máx. .75), frase del respiro fiel a su web, título de datos sin afirmación no verificada",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T19:11:20+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 2: APROBADA",
+      "rondas": 2
+    },
+    {
+      "fecha": "2026-12-07T19:11:53+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 2
     }
   ]
 }
