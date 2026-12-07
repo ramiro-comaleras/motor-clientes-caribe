@@ -1,11 +1,11 @@
 {
   "slug": "black-bamboo",
   "creado": "2026-12-07T22:01:38+00:00",
-  "actualizado": "2026-12-07T22:03:44+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "radiografía lista: 3 fugas comprobadas",
+  "actualizado": "2026-12-07T22:10:19+00:00",
+  "siguiente": "comunicador",
+  "en_curso": "comunicador",
+  "rondas": 2,
+  "nota": "demo publicada: https://black-bamboo-ramalab.vercel.app",
   "historial": [
     {
       "fecha": "2026-12-07T22:01:38+00:00",
@@ -42,6 +42,35 @@
       "fecha": "2026-12-07T22:03:44+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T22:08:39+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "ronda 1 del director de arte: corte duro entre el respiro oscuro y el jardín (banda clara); se funde a oscuro",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T22:09:45+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "ronda 2: aprobada por el director de arte",
+      "rondas": 2
+    },
+    {
+      "fecha": "2026-12-07T22:10:19+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "demo publicada: https://black-bamboo-ramalab.vercel.app",
+      "rondas": 2
+    },
+    {
+      "fecha": "2026-12-07T22:10:19+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
     }
   ]
 }
