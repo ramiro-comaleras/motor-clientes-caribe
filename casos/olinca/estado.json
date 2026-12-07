@@ -1,0 +1,34 @@
+{
+  "slug": "olinca",
+  "creado": "2026-12-07T20:00:34+00:00",
+  "actualizado": "2026-12-07T20:05:33+00:00",
+  "siguiente": "radiologo",
+  "en_curso": "radiologo",
+  "rondas": 0,
+  "nota": "FICHA en ficha.md",
+  "historial": [
+    {
+      "fecha": "2026-12-07T20:00:34+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T20:00:34+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-07T20:05:33+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T20:05:33+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "olincahotel.com",
+  "organizacion": null,
+  "patron_correo": null,
+  "correos_genericos": [
+    "info@olincahotel.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "support",
+      "correo": "info@olincahotel.com",
+      "tipo_correo": "generic",
+      "confianza": 60,
+      "verificacion": null,
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://hotelolinca.com",
+        "https://hotelolinca.com/actividades",
+        "https://hotelolinca.com/en"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}

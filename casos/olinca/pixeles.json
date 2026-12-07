@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "url": "https://hotelolinca.com/",
+  "url_final": "https://hotelolinca.com/",
+  "estado_http": 200,
+  "nombre": "Olinca Boutique Hotel",
+  "titulo": "Olinca Boutique Hotel",
+  "idioma_html": "es-ES",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Reservar",
+      "href": "https://www.simplebooking.it/ibe2/hotel/9772?lang=ES&cur=USD",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": true,
+      "y_px": 119
+    },
+    {
+      "texto": "Contacto",
+      "href": "https://hotelolinca.com/contacto/",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 331
+    },
+    {
+      "texto": "Comprobar Disponibilidad",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": false,
+      "y_px": 2154
+    },
+    {
+      "texto": "modificar / cancelar una reserva ya existente",
+      "href": "https://hotelolinca.com/#",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 2255
+    },
+    {
+      "texto": "Reservar Ahora",
+      "href": "https://www.simplebooking.it/ibe2/hotel/9772?lang=ES&cur=USD",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": false,
+      "y_px": 6382
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://www.facebook.com/olincaboutiquehotel",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 15145
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Reservar",
+      "Contacto"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/olincaboutiquehotel",
+    "instagram": "https://www.instagram.com/olincaboutiquehotel/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Olinca+Boutique+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=hotelolinca.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
