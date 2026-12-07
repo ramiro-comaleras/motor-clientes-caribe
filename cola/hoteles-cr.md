@@ -1,0 +1,33 @@
+# Cola: hoteles del Caribe de Costa Rica (7 dic 2026)
+
+Pedido de Rama: paquete conjunto de renovación de web + contenido para 2027. Rama eligió los **8 con fuga fuerte** del ranking `busquedas/2026-12-07-hoteles-caribe-cr/ranking.md` (ahí están el por qué de cada uno, los crudos de `cazar.py`, las mediciones de las webs y `instagram.json`). Reglas de cada corrida: `cola/corrida-hoteles-cr.md`.
+
+**Regla de Instagram activo:** último posteo hace 90 días o menos.
+
+| # | Marca | Lugar | Web | Instagram (7 dic) | Fuga medida | Tiempo 1 | Estado |
+|---|---|---|---|---|---|---|---|
+| 1 | Villas Inara Puerto Viejo | Puerto Viejo | villasinarapuertoviejo.com/es/ | @inara_pv (lo enlaza la web) · 14.306 seg. · último 4 dic | Anuncios activos en Meta (anunciante "Villas INARA Puerto Viejo") y la web sin píxel de Meta; web mínima (2.051 px). | | pendiente |
+| 2 | Olinca Boutique Hotel | Puerto Viejo | hotelolinca.com | @olincaboutiquehotel (Maps) · 2.107 seg. · último 1 dic | Primera pantalla en negro en el celu (hero no carga), 11 fotos pixeladas, 17.000 px, sin medición. | | pendiente |
+| 3 | Hotel 3 Bamboo Ecolodge | Cahuita | 3bamboo.com | @3_bamboo* · 2.030 seg. · último 25 sep | 157 px de scroll horizontal en el celu, logo roto, reserva en wubook. | | pendiente |
+| 4 | Black Bamboo | Puerto Viejo | blackbamboobb.com | @blackbamboo.cr* · 1.473 seg. · último 28 nov | La web enlaza un IG que ya no existe (@blackbamboo_bedandbreakfast); portada = formulario sin foto; sin medición. | | pendiente |
+| 5 | Hotel Escape Caribeño | Puerto Viejo | escapecaribeno.com | @hotelescapecaribeno (Maps) · 1.757 seg. · último 30 sep | 8 fotos pixeladas; "VER PRECIOS" sin destino según pixeles.py (confirmar a mano). | | pendiente |
+| 6 | Wildlife Lodge Cahuita | Cahuita | wildlifelodge-cahuita.com | @wildlife_lodge_cahuita* ("Natural Bungalows in Cahuita") · 1.168 seg. · último 21 nov | 16 fotos chicas; "Check availability" sin destino según pixeles.py (confirmar a mano). | | pendiente |
+| 7 | Umami Hotel | Puerto Viejo | umamihotel.com | @umamihotel* · 40.279 seg. · último 5 dic | Web corta y vieja que no enlaza el IG; sin Google Analytics (sí píxel de Meta). | | pendiente |
+| 8 | Playa 506 Beachfront Hostel & Ecolodge | Playa Cocles | playa506.com | @playa506 (Maps) · 1.953 seg. · último 16 nov | 913 reseñas; sin ninguna medición; reserva en motor externo (frontdeskmaster); portada oscura. | | pendiente |
+
+\* **IG que no enlaza ni la web ni Maps** (encontrado en DuckDuckGo). Antes de abrir el caso, confirmar que es de ellos: mismo teléfono/WhatsApp que en Google Maps (`busquedas/2026-12-07-hoteles-caribe-cr/cazar-*.json`) o que la web, mismas fotos del lugar, o el mismo nombre y lugar sin dudas. Si no se puede confirmar, se saltea.
+
+## Cómo se usa (lo lee la tarea programada)
+
+- Cada corrida toma la **primera fila `pendiente`** (o retoma un caso de esta cola que quedó a medias).
+- Estados: `pendiente` → `en curso (<slug>)` → `listo (<slug>)` o `salteada: <motivo>`.
+- **Fechas del Tiempo 1** (los de Bocas ocupan hasta el lun 21 dic): cada marca que llega a `listo` toma la primera fecha libre, en orden: mar 22, mié 23, lun 28, mar 29, mié 30 dic, lun 4, mar 5, mié 6 ene. Se saltean 24, 25 y 31 dic y 1 ene. Si una marca se saltea, su fecha pasa a la siguiente.
+- **Fin:** la corrida que deja la última fila en `listo` o `salteada` (no queda ninguna `pendiente` ni `en curso`) apaga la tarea programada en ese mismo momento.
+
+## Tarea programada
+
+"Motor: hoteles CR, uno por hora" · id `PENDIENTE` · primera corrida ya (7 dic), después una por hora. Se apaga con update_trigger enabled=false cuando la cola termina.
+
+## Bitácora de la cola
+
+- 2026-12-07 19:05 UTC · cola armada con los 8 que eligió Rama (hilo "Conseguir 10 hoteles del Caribe tico").
