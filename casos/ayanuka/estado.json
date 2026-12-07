@@ -1,11 +1,11 @@
 {
   "slug": "ayanuka",
   "creado": "2026-12-07T04:09:46+00:00",
-  "actualizado": "2026-12-07T04:14:56+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-07T04:21:28+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md (wellness, demo en inglés)",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-07T04:09:46+00:00",
@@ -37,6 +37,27 @@
       "a": "arquitecto",
       "nota": "RADIOGRAFÍA en radiografia/radiografia.md (wellness, demo en inglés)",
       "rondas": 0
+    },
+    {
+      "fecha": "2026-12-07T04:15:25+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-07T04:20:53+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 director de arte: degradado del separador y agenda; APROBADA",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-07T04:21:28+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
     }
   ]
 }
