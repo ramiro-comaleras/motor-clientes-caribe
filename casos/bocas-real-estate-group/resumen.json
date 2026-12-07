@@ -1,0 +1,293 @@
+{
+  "marca": "Bocas Real Estate Group",
+  "tipo": "Inmobiliaria familiar: casas, terrenos titulados, lotes, propiedades sobre el agua e islas privadas",
+  "lugar": "Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "bocasrealestate",
+  "demo": "https://bocas-real-estate-group-ramalab.vercel.app",
+  "en_una_frase": "Tienen una isla privada y un frente de playa de 4 millones, y la web promete drone footage, pero las fichas no tienen video y el WhatsApp llega en blanco. Les armamos la demo con tus tomas de dron y un WhatsApp por propiedad.",
+  "ofrecer_primero": "Video con dron de cada propiedad. De segundo, WhatsApp con texto precargado por propiedad y un agente que califique al comprador.",
+  "portada": {
+    "antes": "antes-movil.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "La inmobiliaria con el Instagram más activo de Bocas",
+    "por_que": [
+      "El comprador extranjero ve propiedades sobre el agua y en islas con fotos de 390 px.",
+      "No hay un botón claro arriba ni píxel de Meta para volver a mostrarle la propiedad.",
+      "Ellos mismos ofrecen video y dron como argumento de venta."
+    ],
+    "datos": [
+      [
+        "Web",
+        "bocasrealestategroup.com: abre bien en el móvil, 11.860 px de alto, GA4"
+      ],
+      [
+        "Instagram",
+        "731 seguidores · posteos del 2 y 5 dic 2026"
+      ],
+      [
+        "Google",
+        "5,0 · 1 reseña (en Bocas ninguna inmobiliaria activa llega a 20)"
+      ],
+      [
+        "Portada",
+        "22 lotes, 11 casas, 7 propiedades comerciales"
+      ],
+      [
+        "Contacto",
+        "WhatsApp +507 6949-6463 · info@bocasrealestategroup.com"
+      ],
+      [
+        "Quién decide",
+        "Maria Fernandez y Juan Caraballo («Maria & Juan», agencia familiar)"
+      ]
+    ],
+    "descartadas": [
+      [
+        "United Country",
+        "Es franquicia"
+      ],
+      [
+        "Buena Vista",
+        "Instagram inactivo desde 2023; Ryan es amigo de Rama"
+      ],
+      [
+        "Bluff Beach and Forest",
+        "Instagram con 59 seguidores y sin posteos desde 2022"
+      ],
+      [
+        "Santuarios del Mar",
+        "Último posteo en junio de 2023"
+      ],
+      [
+        "Bocas Best Property International",
+        "Ya tiene WhatsApp visible, GTM y GA4"
+      ]
+    ],
+    "capturas": [
+      [
+        "antes-movil.png",
+        "Su web hoy en el celu"
+      ],
+      [
+        "instagram-ultimos-posteos.png",
+        "Su Instagram"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "Prometen drone footage y las fichas no tienen video",
+    "fugas": [
+      [
+        "El WhatsApp llega en blanco",
+        "La burbuja no trae texto, ni en la ficha de US$4.000.000: no saben de qué propiedad les escriben. La portada no tiene otro botón hasta los 10.000 px."
+      ],
+      [
+        "Fichas con fotos y sin video",
+        "3 de 4 fichas sin video, aunque la web promete drone footage y video walk-throughs. Ya vuelan dron (fotos DJI)."
+      ],
+      [
+        "Fotos de 390 px y sin píxel",
+        "Las tomas de dron se ven blandas en el celu y no pueden volver a mostrarle la propiedad a quien la miró."
+      ]
+    ],
+    "datos": [
+      [
+        "Precios publicados",
+        "De US$150.000 a US$10.000.000"
+      ],
+      [
+        "Primer botón en la portada",
+        "A 9.982 px"
+      ],
+      [
+        "GA4 · píxel · GTM",
+        "Sí · No · No"
+      ],
+      [
+        "Anuncios de Meta",
+        "0 activos"
+      ],
+      [
+        "Portales",
+        "No se pudo verificar"
+      ],
+      [
+        "Prioridad",
+        "B: lugar bueno mal mostrado"
+      ]
+    ],
+    "frase": "Tienen una isla privada y un hotel frente a la playa de 4 millones, y la web promete drone footage, pero las fichas no tienen video. Les hago el de una propiedad para que vean la diferencia.",
+    "capturas": [
+      [
+        "radiografia/portada-movil.png",
+        "Portada en el celu: sin botón"
+      ],
+      [
+        "radiografia/ficha-propiedad-movil.png",
+        "Una ficha de propiedad"
+      ],
+      [
+        "radiografia/biblioteca-anuncios-meta.png",
+        "Biblioteca de anuncios de Meta: ninguno activo"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "Propiedades reales con su precio y tu dron a pantalla completa",
+    "como_tapa_las_fugas": [
+      "Cada propiedad tiene su botón de WhatsApp con texto que nombra la propiedad y el precio; el buscador manda tipo, isla y presupuesto.",
+      "Tus tomas de dron muestran lo que se ve con video aéreo; cada botón pide drone footage o un walk-through.",
+      "Fotos con el archivo grande de su web (2048 px), nunca estiradas; lugar para el píxel de Meta."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero con tu toma de dron y WhatsApp arriba"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "Buscador: tipo, isla y presupuesto → WhatsApp"
+      ],
+      [
+        "despues-movil-recorrido-03.png",
+        "Frente de playa en Carenero, US$4.000.000"
+      ],
+      [
+        "despues-movil-recorrido-04.png",
+        "See it before you fly"
+      ],
+      [
+        "despues-movil-recorrido-05.png",
+        "Casa en Paunch, US$750.000"
+      ],
+      [
+        "despues-movil-recorrido-11.png",
+        "Cierre: Maria & Juan, Start with a message"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "El director de arte cambió la toma del cierre (se leía mal) y acortó la etiqueta del hero. Aprobada en la ronda 1."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px: scroll horizontal 0, errores 0, ninguna foto estirada."
+  },
+  "contacto": {
+    "idioma": "Los mensajes van en español de tú, de local a local. Si contestan en inglés, usá la versión en inglés.",
+    "antes": "Antes del tiempo 4 abrí 2 o 3 fichas de su web y fijate que sigan sin video. Y desde tu celu fijate cuál cuenta es la activa: @bocasrealestate o @bocas_real_estate_group.",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Mié 9 a vie 11 de diciembre",
+        "pasos": [
+          "Mié 9: seguí la cuenta y dale me gusta al posteo de Solarte off-grid (US$225.000).",
+          "Jue 10: me gusta a «Who we are?». Mirá sus historias.",
+          "Vie 11: me gusta al reel de las olas. Mirá sus historias.",
+          "Nada más: sin comentar ni escribir todavía."
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Vie 11 a lun 14",
+        "pasos": [
+          "Una sola respuesta, según lo que suban."
+        ],
+        "mensajes": [
+          [
+            "Si suben una propiedad",
+            "¡Qué lugar! ¿Está titulado o es ROP?"
+          ],
+          [
+            "Si suben agua, islas o atardecer",
+            "Bocas desde el agua no falla. ¿Eso es por Solarte?"
+          ],
+          [
+            "Sin historias: comentario en «Titled or ROP?»",
+            "Muy necesario este tema, mucha gente llega a Bocas sin saber la diferencia."
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contestan",
+        "pasos": [
+          "2 o 3 mensajes, sin vender.",
+          "Cuando la charla fluye, pasá al ofrecimiento en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Quién sos",
+            "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles, tours y propiedades. Vi que ustedes también vuelan: las fotos de las fichas son de dron."
+          ],
+          [
+            "Quién filma",
+            "¿Quién filma las propiedades, ustedes mismos?"
+          ],
+          [
+            "Los compradores",
+            "¿Los compradores les escriben más desde afuera o ya estando en Bocas?"
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el mié 16 si nunca contestaron)",
+        "pasos": [
+          "Mirá sus fichas antes de mandarlo."
+        ],
+        "mensajes": [
+          [
+            "DM en español",
+            "Les cuento algo que vi: la web promete drone footage y video walk-throughs, pero 3 de las 4 fichas que miré no tienen video, ni la del frente de playa en Carenero de US$4.000.000. Les armé cómo podría verse, con mis tomas de dron de Bocas: https://bocas-real-estate-group-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+          ],
+          [
+            "DM en inglés",
+            "Quick thing I noticed: your website promises drone footage and video walk-throughs, but 3 of the 4 listings I checked have no video, not even the US$4,000,000 beachfront in Carenero. I put together how it could look, with my drone shots of Bocas: https://bocas-real-estate-group-ramalab.vercel.app Want to go over it on a 15-minute call?"
+          ],
+          [
+            "Seguimiento a los 4 días sin respuesta",
+            "Les dejo de nuevo la propuesta por si se perdió: https://bocas-real-estate-group-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Saludos desde Bocas!"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Sí, veámoslo»",
+        "¡Genial! ¿Les queda bien mañana o el jueves, a la hora que quieran? Son 15 minutos, por llamada o paso por la oficina."
+      ],
+      [
+        "«¿Cuánto sale?»",
+        "Depende de lo que necesiten (video de una propiedad, de varias, o también la web). En 15 minutos lo vemos y les mando la propuesta con números."
+      ],
+      [
+        "«Ya tenemos quien filme»",
+        "¡Buenísimo! Quédense la propuesta como idea. Y si en algún momento necesitan video de una propiedad que cueste vender a distancia, acá estoy."
+      ],
+      [
+        "«¿Quién eres?»",
+        "Soy Rama, vivo en Bocas y tengo Rama Lab: hago video con dron, webs y WhatsApp para hoteles, tours y propiedades de la zona."
+      ]
+    ],
+    "si_no_contestan": "Si para el lunes 14 no contestaron, mandá igual el DM en español el miércoles 16 y el seguimiento el domingo 20. Si tampoco, no insistas más por Instagram: queda a tu criterio escribir al +507 6949-6463 (Maria) desde tu teléfono o pasar por la oficina."
+  },
+  "pendientes": [
+    "Fijate cuál cuenta de Instagram es la activa (@bocasrealestate o @bocas_real_estate_group) y seguí esa.",
+    "Para la llamada: la muestra ideal de video es la isla de Solarte o el frente de playa de Carenero."
+  ],
+  "no_decir": [
+    "El cargo de cada uno",
+    "Que la isla de Solarte (US$269.000) está titulada: es ROP con titulación en curso",
+    "Si están en portales (Point2, Encuentra24, JamesEdition)",
+    "Cuántas consultas les llegan"
+  ],
+  "preguntas_llamada": [
+    "¿Cuántas consultas les llegan por WhatsApp por semana, y cuántas sin decir qué propiedad les interesa?",
+    "¿Quién filma hoy con el dron, y por qué no está el video en las fichas?",
+    "¿Qué propiedad les cuesta más vender a alguien que no viajó a Bocas?"
+  ]
+}
