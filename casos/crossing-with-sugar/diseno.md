@@ -35,3 +35,10 @@ Medición: comentario en el `<head>` y evento `Contact` / `reserva_whatsapp` lis
 
 ## Números (ronda 2)
 Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · fotos estiradas 0 en 393/1440/2560 · títulos: hero 56 px, secciones 44 px, respiro 52 px.
+
+## Cambios 8 dic 2026 (revisión de Rama desde el celu)
+- **Marca protagonista:** el h1 del hero es ahora "Crossing with Sugar" (48 px en el celu, 76 px en escritorio) y "Bocas, en bote con Sugar" pasa a bajada. Supera los 64 px del estándar a propósito: Rama pidió el nombre más grande. Encabezado más grande también.
+- **Qué ofrece cada tour:** sección nueva con 4 tarjetas (foto, qué ves, datos y botón que abre el formulario con ese tour). Datos solo verificados: bioluminiscencia 1 h 30 de noche, fechas según la luna (posteo del 16 feb 2024 con el calendario y "precios dobles después de las 12"), incluye bebidas, agua de coco y piña (reseña de Chantal Martin). Snorkel: corales y "no tocar las estrellas" (posteos del 29 ago 2026 y 14 feb 2024). Perezosos en Bastimentos (posteo DWFC0YCD1Zr). Precio y horario: "te los confirma Sugar" en todos, porque no están publicados.
+- **Fotos nuevas de su IG** (carrusel del 14 oct 2026, 1440 px y un cuadro del reel de coral del 29 ago): noche en la bahía, playa turquesa, arrecife, perezoso, martín pescador.
+- **Falta y hay que pedírselo a Sugar:** video o foto de la bioluminiscencia (tiene reels del 21 sep 2026 y 16 feb 2024, pero el video no se puede bajar sin sesión) y fotos propias de snorkel en alta (la del arrecife es un cuadro de 640 px de TikTok, recortado sin las marcas).
+- Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0.

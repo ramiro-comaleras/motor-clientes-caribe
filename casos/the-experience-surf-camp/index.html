@@ -122,7 +122,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .respiro{background:radial-gradient(ellipse 70% 55% at 50% 108%,#5a3a12 0%,#1b1712 45%,var(--noche) 78%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
 .respiro{position:relative}
 .respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
-.respiro::before{top:0;background:linear-gradient(180deg,var(--noche),rgba(17,17,17,0))}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--arena),rgba(235,228,214,0))}
 .respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(17,17,17,0))}
 .respiro .etiqueta{color:var(--amarillo)}
 .respiro h2{font-size:clamp(2.1rem,3.6vw,3.25rem);max-width:16ch;margin:14px auto 16px}
@@ -187,6 +187,17 @@ footer a{text-underline-offset:3px}
 .horario b{flex:0 0 78px;font-weight:600;color:var(--amarillo);font-variant-numeric:tabular-nums}
 .campo input[type=date]{min-height:50px}
 .aviso{font-size:.8125rem;color:#a2462a;min-height:1em}
+/* feedback Rama 8 dic: logo protagonista y texto legible */
+.logo-hero{display:block;width:clamp(150px,22vw,230px);height:auto;margin:0 0 18px;filter:drop-shadow(0 2px 18px rgba(0,0,0,.45))}
+.marca img{height:46px;width:auto;border-radius:0;background:none}
+.velo.fuerte{background:linear-gradient(0deg,rgba(17,17,17,.75) 0%,rgba(17,17,17,.62) 12%,rgba(17,17,17,.44) 24%,rgba(17,17,17,.24) 36%,rgba(17,17,17,.08) 48%,rgba(17,17,17,0) 56%)}
+.galeria.casas .fila{max-width:1320px}
+@media (min-width:1100px){.galeria.casas .fila{grid-template-columns:repeat(4,1fr)}}
+.galeria.casas figcaption b{display:block;font:600 1rem/1.3 var(--texto);letter-spacing:0;text-transform:none;color:var(--mar);margin-bottom:2px}
+.galeria.casas figcaption{text-transform:none;letter-spacing:.02em;font-weight:500;font-size:.875rem}
+.incluye{list-style:none;display:grid;gap:8px;margin-top:22px;max-width:520px}
+.incluye li{padding-left:22px;position:relative;color:#33444a}
+.incluye li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--sol-osc)}
 </style>
 </head>
 <body>
@@ -194,7 +205,7 @@ footer a{text-underline-offset:3px}
 
 <header class="cabecera" id="cabecera">
   <div class="contenedor">
-    <a class="marca" href="#inicio"><img src="fotos/logo.jpg" alt="" width="38" height="38">The Experience</a>
+    <a class="marca" href="#inicio"><img src="fotos/logo-transparente.png" alt="" width="34" height="46">The Experience</a>
     <div class="acciones">
       <div class="idioma" role="group" aria-label="Idioma">
         <button type="button" data-set="es" aria-pressed="true">ES</button>
@@ -213,6 +224,7 @@ footer a{text-underline-offset:3px}
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
+        <img class="logo-hero" src="fotos/logo-transparente.png" alt="The Experience Surf Camp" width="442" height="600">
         <span class="etiqueta">Surf camp · Isla Carenero, Bocas del Toro</span>
         <h1 data-lang="es">Una semana de surf en&nbsp;Carenero</h1>
         <h1 data-lang="en">A surf week on Carenero&nbsp;Island</h1>
@@ -232,6 +244,8 @@ footer a{text-underline-offset:3px}
       <h2 data-lang="en">All organized, you just&nbsp;surf</h2>
       <p data-lang="es">Habitación con baño privado, desayuno, sesiones de surf con equipo y bote, cenas y traslados.</p>
       <p data-lang="en">Room with private bathroom, breakfast, surf sessions with gear and boat, dinners and transfers.</p>
+      <ul class="incluye" data-lang="es"><li>Alojamiento con baño privado y desayuno diario</li><li>Sesiones de surf con equipo, instructor y bote a la ola</li><li>Cenas en comunidad, una de ellas en otra isla</li><li>Traslados de llegada y salida, y anfitrión todo el viaje</li></ul>
+      <ul class="incluye" data-lang="en"><li>Stay with private bathroom and daily breakfast</li><li>Surf sessions with gear, instructor and boat to the wave</li><li>Community dinners, one of them on another island</li><li>Arrival and departure transfers, and a host the whole trip</li></ul>
       <ul class="lista">
         <li><span><b>Quick Surf Trip</b><small data-lang="es">5 días · 4 noches · 3 sesiones</small><small data-lang="en">5 days · 4 nights · 3 sessions</small></span><span class="precio" data-lang="es">desde US$600</span><span class="precio" data-lang="en">from US$600</span></li>
         <li><span><b>Full Surf Camp</b><small data-lang="es">7 días · 6 noches · 5 sesiones</small><small data-lang="en">7 days · 6 nights · 5 sessions</small></span><span class="precio" data-lang="es">desde US$890</span><span class="precio" data-lang="en">from US$890</span></li>
@@ -261,7 +275,7 @@ footer a{text-underline-offset:3px}
   <section class="pleno b sobre-imagen" style="--arriba:var(--arena);--abajo:var(--crema)">
     <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
+    <div class="velo fuerte"></div>
     <div class="contenedor">
       <div class="bloque">
         <span class="etiqueta" data-lang="es">Surf · comida · isla</span><span class="etiqueta" data-lang="en">Surf · food · island</span>
@@ -278,14 +292,31 @@ footer a{text-underline-offset:3px}
       <span class="etiqueta" data-lang="es">Alojamiento</span><span class="etiqueta" data-lang="en">Where you stay</span>
       <h2 data-lang="es">Casas frente al&nbsp;Caribe</h2>
       <h2 data-lang="en">Surf houses on the&nbsp;Caribbean</h2>
-      <p data-lang="es">Con sus alojamientos socios en la isla. Eliges la casa y el tipo de habitación al reservar.</p>
-      <p data-lang="en">With their partner stays on the island. Choose the house and room type when you book.</p>
+      <p data-lang="es">Casas de surf en Isla Carenero, simples, cómodas y a pasos de la ola. Todas las habitaciones tienen baño privado.</p>
+      <p data-lang="en">Surf houses on Carenero Island: simple, comfortable and steps from the wave. Every room has a private bathroom.</p>
       <ul class="lista">
         <li><span><b>Caribbean Oceanfront</b><small data-lang="es">Frente al mar</small><small data-lang="en">On the water</small></span></li>
         <li><span><b>Island Villas</b><small data-lang="es">Villas en la isla</small><small data-lang="en">Island villas</small></span></li>
         <li><span><b data-lang="es">Habitación privada o compartida</b><b data-lang="en">Private or shared room</b><small data-lang="es">De 1 a 4 personas por habitación</small><small data-lang="en">1 to 4 guests per room</small></span></li>
       </ul>
       <a class="boton fantasma tinta" href="#reserva"><span data-lang="es">Ver disponibilidad</span><span data-lang="en">Check availability</span></a>
+    </div>
+  </section>
+
+  <!-- D · galería: las casas (fotos de su web, /accommodation) -->
+  <section class="galeria casas" id="casas">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Dónde duermes</span><span class="etiqueta" data-lang="en">Where you sleep</span>
+      <h2 data-lang="es">Tu casa en la&nbsp;isla</h2>
+      <h2 data-lang="en">Your island&nbsp;home</h2>
+      <p data-lang="es">Desayuno todos los días y cena en comunidad. Habitación compartida o privada, de 1 a 4&nbsp;personas.</p>
+      <p data-lang="en">Breakfast every day and community dinners. Shared or private room, 1 to 4&nbsp;guests.</p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="fotos/aloj-casa-frente.jpg" alt="Casa de surf entre palmeras, frente a la playa" width="800" height="533" loading="lazy" style="object-position:55% 50%"></div><figcaption><b>Front Beach Surf Houses</b><span data-lang="es">Frente a la playa de Carenero</span><span data-lang="en">On Carenero's front beach</span></figcaption></figure>
+      <figure><div class="marco"><img src="fotos/aloj-galeria.jpg" alt="Galería de la casa con sillones de madera y vista al jardín" width="1200" height="547" loading="lazy" style="object-position:50% 50%"></div><figcaption><b data-lang="es">Galería de la casa</b><b data-lang="en">The porch</b><span data-lang="es">Para el descanso entre sesiones</span><span data-lang="en">For downtime between sessions</span></figcaption></figure>
+      <figure><div class="marco"><img src="fotos/aloj-island-villas.jpg" alt="Island Villas: casas con piscina y reposeras en el jardín" width="800" height="450" loading="lazy" style="object-position:40% 50%"></div><figcaption><b>Island Villas</b><span data-lang="es">Casas con piscina en la isla</span><span data-lang="en">Houses with a pool on the island</span></figcaption></figure>
+      <figure><div class="marco"><img src="fotos/aloj-dona-mara-playa.jpg" alt="Reposeras bajo un parasol de palma frente al mar" width="634" height="632" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>Doña Mara</b><span data-lang="es">Playa frente al alojamiento</span><span data-lang="en">The beach out front</span></figcaption></figure>
     </div>
   </section>
 
@@ -369,11 +400,11 @@ footer a{text-underline-offset:3px}
     </div>
   </section>
 
-  <!-- A · cierre con video de Rama: orilla de Red Frog desde arriba -->
+  <!-- A · cierre con video de Rama: atardecer sobre Bocas (antes era la orilla de arena clara y el texto blanco no se leía) -->
   <section class="pleno sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-horizontal.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-vertical.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo fuerte"></div>
     <div class="contenedor">
       <div class="bloque">
         <h2 data-lang="es">Temporada 26/27,&nbsp;abierta</h2>
