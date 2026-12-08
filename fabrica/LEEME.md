@@ -28,7 +28,7 @@ Todo lo demás lo hacen los agentes.
 
 ## El día a día
 
-- Cada mañana, la tarea programada «Fábrica: hoja de hoy» sigue `fabrica/corrida-diaria.md`: abre fichas de casos nuevos, arma las propuestas que falten, genera la Hoja de hoy y la manda si hay algo para hacer.
+- La corrida diaria sigue `fabrica/corrida-diaria.md`: abre fichas de casos nuevos, arma las propuestas que falten, genera la Hoja de hoy y la republica siempre en el mismo link (`fabrica/hoja-url.txt`). No manda correos. Hoy corre cuando Rama pide «la hoja»; queda automática cada mañana cuando él apruebe la tarea programada.
 - Rama abre la Hoja, hace los toques, marca «Hecho» y pega el reporte en el chat.
 - El coordinador corre `venta.py reporte`: queda la bitácora y se calcula el próximo paso.
 - Si alguien contesta, el `vendedor` deja la respuesta lista en la Hoja. Si pregunta el precio, la respuesta es el link de la propuesta.

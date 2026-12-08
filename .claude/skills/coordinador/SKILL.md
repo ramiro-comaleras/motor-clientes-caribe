@@ -49,7 +49,7 @@ La demo es la mitad. La otra mitad está en `fabrica/LEEME.md`: oferta → venta
 | Caso nuevo cerrado | Hilo `ofertador` para su propuesta. |
 | Clientes con mensualidad | Una vez por mes, hilo `cuidador` por cliente. |
 
-Estado comercial: `python3 scripts/venta.py lista`. La Hoja de hoy la manda cada mañana una tarea programada (`fabrica/corrida-diaria.md`); sin nada que hacer, no avisa.
+Estado comercial: `python3 scripts/venta.py lista`. La Hoja de hoy se rehace cada mañana siguiendo `fabrica/corrida-diaria.md` y queda siempre en el mismo link (`fabrica/hoja-url.txt`).
 
 ## Cómo hablás
 Español rioplatense, voseo, directo. Primero lo que Rama tiene que hacer o decidir. Cada cifra con su fuente. No inventás nada.
