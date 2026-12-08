@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-07",
   "fecha_txt": "lunes 7 de diciembre",
-  "generado": "07/12 19:35 de Panamá",
+  "generado": "07/12 19:46 de Panamá",
   "hoy": [
     {
       "slug": "divers-paradise-bocas",
@@ -131,11 +131,17 @@
       "accion": "Tiempo 1 · seguir y dar me gusta",
       "fecha_txt": "mié 30 dic",
       "en": "en 23 días"
+    },
+    {
+      "marca": "Umami Hotel Garden Spa",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "lun 4 ene",
+      "en": "en 28 días"
     }
   ],
   "minutos": 2,
   "numeros": {
-    "demos": 16,
+    "demos": 17,
     "tocadas": 0,
     "charlas": 0,
     "ventas": 0
@@ -143,7 +149,7 @@
   "embudo": [
     [
       "Demos sin tocar",
-      16
+      17
     ],
     [
       "Calentando",
@@ -248,7 +254,7 @@
       "demo": "https://crossing-with-sugar-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/SJ6eduZ7HkM1VEhfuvGp88",
       "propuesta": null,
-      "precio": null
+      "precio": "USD 790 + 190/mes (borrador)"
     },
     {
       "slug": "tours-bocas-del-toro",
@@ -378,7 +384,7 @@
       "demo": "https://black-bamboo-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/KSoB6E16BkZfzKN7eM3WbM",
       "propuesta": null,
-      "precio": null
+      "precio": "USD 790 + 190/mes (borrador)"
     },
     {
       "slug": "wildlife-lodge-cahuita",
@@ -390,6 +396,19 @@
       "fecha_txt": "mié 30 dic",
       "demo": "https://wildlife-lodge-cahuita-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/ExBDhmm4UZNVRayE2trv6G",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "umami-hotel",
+      "marca": "Umami Hotel Garden Spa",
+      "ig": "umamihotel",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "lun 4 ene",
+      "demo": "https://umami-hotel-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/3uGV2ArB1KPVDUj2zAKv7V",
       "propuesta": null,
       "precio": null
     }
