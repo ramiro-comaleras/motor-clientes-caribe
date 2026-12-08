@@ -1,11 +1,11 @@
 {
   "slug": "umami-hotel",
   "creado": "2026-12-08T00:04:23+00:00",
-  "actualizado": "2026-12-08T00:04:42+00:00",
-  "siguiente": "arquitecto",
+  "actualizado": "2026-12-08T00:10:11+00:00",
+  "siguiente": "comunicador",
   "en_curso": null,
   "rondas": 0,
-  "nota": "radiografía lista; demo en tú (y EN); fuga: IG 40k sin camino a la reserva",
+  "nota": "demo aprobada (ronda 1) y publicada",
   "historial": [
     {
       "fecha": "2026-12-08T00:04:23+00:00",
@@ -36,6 +36,24 @@
       "de": "radiologo",
       "a": "arquitecto",
       "nota": "radiografía lista; demo en tú (y EN); fuga: IG 40k sin camino a la reserva",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-08T00:07:32+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-08T00:07:32+00:00",
+      "accion": "retomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-08T00:10:11+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "demo aprobada (ronda 1) y publicada",
       "rondas": 0
     }
   ]
