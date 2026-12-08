@@ -1,0 +1,293 @@
+{
+ "marca": "Playa 506 Beachfront Hostel & Ecolodge",
+ "tipo": "Ecolodge y hostel frente al mar, con restaurante (SAGE), shala de yoga (KONA) y retiros de grupo",
+ "lugar": "Playa Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "playa506",
+ "demo": "https://playa-506-ramalab.vercel.app",
+ "en_una_frase": "El hostel con más reseñas de la búsqueda (4,4 en Google con 913) y fotos profesionales muy buenas, pero su web no mide nada, está solo en inglés y abre con una foto chica y oscura. Le armamos una web tipo revista con su cartel frente al mar en video, en español e inglés, con su propio motor como botón principal.",
+ "ofrecer_primero": "La web con medición (tapa la fuga de no saber nada de 913 reseñas de gente que pasó). De segundo, dron y reels de Cocles, el shala y el beer garden.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "propuesta-movil.png"
+ },
+ "buscador": {
+  "titulo": "913 reseñas y una web que no mide nada",
+  "por_que": [
+   "Cero medición: ni Google Analytics, ni GTM, ni píxel de Meta.",
+   "Web solo en inglés, cuando el IG ya habla en español a la gente de la zona.",
+   "La portada se ve apagada: foto de 1.024 px estirada con un velo oscuro; en el celu el menú queda debajo. Sus fotos buenas de 2023 no están arriba y no hay ni un video."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "@playa506 · 1.953 seguidores · último 16 nov 2026"
+   ],
+   [
+    "Es de ellos",
+    "Sí: lo enlaza la web (y Google Maps)."
+   ],
+   [
+    "Web",
+    "playa506.com (WordPress, solo en inglés)"
+   ],
+   [
+    "Google",
+    "4,4 · 913 reseñas · referencia USD 52"
+   ],
+   [
+    "Booking",
+    "No se pudo verificar"
+   ],
+   [
+    "Reserva hoy",
+    "Motor externo frontdeskmaster (botón «CHECK AVAILABILITY»); desde la nube queda en blanco por Cloudflare: si anda para el huésped, no se pudo verificar. WhatsApp con texto en inglés y formulario."
+   ],
+   [
+    "Contacto",
+    "WhatsApp +506 8593-7485 · +506 2750 3158 · info@playa506.com"
+   ],
+   [
+    "Quién decide",
+    "No aparece con nombre: lo fundaron dos amigos de Italia y Venezuela en 2014 y uno vive en el lugar (su web). Hunter: solo info@playa506.com."
+   ],
+   [
+    "Precio publicado",
+    "La web no publica precios"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: foto oscura y el menú abajo"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su web hoy en la compu"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Mucha gente pasa, nadie la cuenta",
+  "fugas": [
+   [
+    "Cero medición",
+    "Ni Analytics, ni GTM, ni píxel con 913 reseñas: no saben cuántos llegan del IG o de Google ni cuántos tocan «CHECK AVAILABILITY» y se van; tampoco pueden hacer anuncios a quien ya visitó."
+   ],
+   [
+    "Un solo idioma",
+    "Web solo en inglés mientras el IG le habla en español al público tico; los retiros de grupo y de yoga (el ticket más alto) quedan en un párrafo con «Contact us»."
+   ],
+   [
+    "La portada no vende el lugar",
+    "Foto chica estirada con velo oscuro, menú debajo en el celu, 8.123 px; las mejores fotos y el video no aparecen arriba."
+   ]
+  ],
+  "datos": [
+   [
+    "Reserva",
+    "Motor frontdeskmaster: no se pudo verificar desde la nube (403 de Cloudflare)"
+   ],
+   [
+    "OTAs",
+    "Booking, Hostelworld, Airbnb, Expedia y TripAdvisor: no se pudo verificar"
+   ],
+   [
+    "Medición",
+    "Píxel de Meta no · GA4 no · GTM no"
+   ],
+   [
+    "Anuncios",
+    "0 activos en Costa Rica (8 dic, ~01:00 UTC)"
+   ],
+   [
+    "Idiomas",
+    "Web solo inglés · IG inglés y español · menú de SAGE en los dos"
+   ]
+  ],
+  "frase": "Tienen 913 reseñas y fotos de 2023 buenísimas, pero la web no mide nada y la portada es una foto chica con un velo oscuro. Les armé una propuesta donde se ve la playa y el shala apenas entrás, en español y en inglés.",
+  "capturas": [
+   [
+    "radiografia/meta-anuncios.png",
+    "Biblioteca de anuncios: 0 activos"
+   ],
+   [
+    "radiografia/motor-reservas-movil.png",
+    "Su motor desde la nube: en blanco (Cloudflare), no se pudo verificar"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Frente al mar en Playa Cocles, en dos idiomas",
+  "como_tapa_las_fugas": [
+   "Lugar marcado para GA4 y el píxel, con eventos listos: clic al motor, WhatsApp, yoga, retiros y restaurante por separado.",
+   "ES y EN con selector; WhatsApp con el mensaje en el idioma del visitante.",
+   "Su cartel frente al mar en video arriba, sus mejores fotos de 2.000 px, y retiros y shala con su propio botón. Su motor es el botón principal (hero, cabecera, barra del celu, reserva y cierre)."
+  ],
+  "capturas": [
+   [
+    "propuesta-movil.png",
+    "Hero: su cartel con tu toma"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Habitaciones y dormitorios"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "KONA Shala"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Retiros y SAGE"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Reserva directa con su motor"
+   ],
+   [
+    "despues-escritorio-recorrido-01.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "La foto vertical del shala dejaba solo un torso en la compu y la foto de la reserva era casi todo cielo en el celu."
+   ],
+   [
+    "Versión 2",
+    "APROBADA: yoga frente al mar en el shala y palmeras con hamacas en la reserva."
+   ]
+  ],
+  "medido": "Revisada en 393 y 1440 px y fotos medidas a 2560: scroll horizontal 0, errores 0, ninguna foto estirada (máx. 0,86×)."
+ },
+ "contacto": {
+  "idioma": "Su IG escribe en inglés y en español: escribí de tú (Costa Rica), nunca voseo. Si contestan en inglés, seguí en inglés.",
+  "antes": "Antes del tiempo 4 abrí playa506.com desde tu celu y fijate que siga solo en inglés y con la foto oscura arriba (no completes nada). Si cambiaron la web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 5 a jue 7 de enero",
+    "pasos": [
+     "Mar 5: seguí @playa506 y me gusta al posteo del 16 nov (o al más nuevo): https://www.instagram.com/p/Df0Z0qrIO--/",
+     "Mié 6: me gusta al video del 11 nov: https://www.instagram.com/p/DfnDmAkjxRZ/ · mirá sus historias.",
+     "Jue 7: me gusta al video «Nature has its own rhythm» del 23 oct: https://www.instagram.com/p/De2HX1Ajdzp/ · mirá sus historias."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Vie 8 a mar 12 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben el beer garden, un DJ o música en vivo",
+      "¡Qué ambiente! ¿Esto es en SAGE? ¿Qué día suele haber música?"
+     ],
+     [
+      "Si suben yoga o el shala",
+      "Qué lugar para practicar, con el mar ahí nomás 🙏 ¿Las clases son para cualquier nivel?"
+     ],
+     [
+      "Si suben surf o la playa (cambiá el lugar si el posteo lo dice)",
+      "¡Qué olas! ¿Esto es Cocles?"
+     ],
+     [
+      "Si suben el coworking o huéspedes",
+      "Así sí dan ganas de trabajar 😄 ¿Les llegan muchos nómadas digitales?"
+     ],
+     [
+      "Si no hay historias hasta el mar 12: comentario en el posteo más nuevo",
+      "¡Qué buena energía! 🌴"
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Presentarte",
+      "¡Gracias! Estoy en Bocas del Toro, acá cerca, y hago video con dron para hoteles del Caribe. Ese pedazo de Cocles con el shala, desde arriba, debe verse increíble."
+     ],
+     [
+      "Sirve para la llamada",
+      "Vi que están auspiciando el ranking de surf, ¡buenísimo! ¿La gente les reserva más por Instagram o por Booking y Hostelworld?"
+     ],
+     [
+      "Seguir la charla",
+      "¿Hacen muchos retiros de grupo en el shala?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando la charla está caliente (o el mié 13 de enero si nunca contestaron)",
+    "pasos": [
+     "Antes, revisá la web desde tu celu (arriba)."
+    ],
+    "mensajes": [
+     [
+      "DM en español (56 palabras)",
+      "¡Hola! Me encanta la onda de Playa 506 en Instagram. Entré a la web y está solo en inglés, con una foto chica y oscura arriba, y sus fotos buenas quedan escondidas. Les armé cómo podría verse, en español e inglés y con video: https://playa-506-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "DM en inglés (si la charla fue en inglés)",
+      "Hi! I love Playa 506's vibe on Instagram. I checked your website: the top photo is small and dark, and your best photos are hidden further down. I put together how it could look, with video and in English and Spanish: https://playa-506-ramalab.vercel.app Could we talk for 15 minutes?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada o videollamada, como les quede mejor."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten: la web nueva, video con dron y reels para 2027, o las dos cosas. En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos web y motor»",
+    "¡Sí, lo vi! La idea es que se vea el lugar apenas entras, en español y en inglés, y que sepan cuánta gente llega del Instagram y de Google y cuántos reservan. Lo vemos en la llamada."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, lun 18 de enero (4 días sin respuesta)",
+    "Te lo dejo de nuevo por si se perdió: https://playa-506-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Buen año!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda a tu criterio escribir al WhatsApp +506 8593 7485 (el de su web) desde tu teléfono, o al correo info@playa506.com."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Para la versión real: video propio (dron de Playa Cocles, el shala, el beer garden de noche) y una foto horizontal del shala.",
+  "Probar el motor frontdeskmaster desde tu celu (desde la nube no carga)."
+ ],
+ "no_decir": [
+  "Si el motor les anda o no (no se pudo verificar)",
+  "Link de la bio y destacadas",
+  "Nota en Booking o Hostelworld",
+  "Si el precio directo es más barato que en las OTAs",
+  "Nombre del dueño o gerente",
+  "«IA», «funnel» o «píxel» en el primer contacto"
+ ],
+ "preguntas_llamada": [
+  "¿Qué parte de las reservas entra directo (motor o WhatsApp) y cuánta por Booking o Hostelworld?",
+  "¿Cuántos retiros de grupo o de yoga hacen por año y cómo les llegan?",
+  "¿Quién les maneja hoy la web y el Instagram?"
+ ]
+}

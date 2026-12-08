@@ -1,0 +1,50 @@
+{
+  "slug": "playa-506",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Playa 506 Beachfront Hostel & Ecolodge",
+  "instagram": "playa506",
+  "lugar": "Playa Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-01-05",
+      "hasta": "2027-01-07",
+      "pasos": [
+        {
+          "fecha": "2027-01-05",
+          "texto": "Mar 5: seguí @playa506 y me gusta al posteo del 16 nov (o al más nuevo): https://www.instagram.com/p/Df0Z0qrIO--/"
+        },
+        {
+          "fecha": "2027-01-06",
+          "texto": "Mié 6: me gusta al video del 11 nov: https://www.instagram.com/p/DfnDmAkjxRZ/ · mirá sus historias."
+        },
+        {
+          "fecha": "2027-01-07",
+          "texto": "Jue 7: me gusta al video «Nature has its own rhythm» del 23 oct: https://www.instagram.com/p/De2HX1Ajdzp/ · mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-08",
+      "hasta": "2027-01-12"
+    },
+    "t4": {
+      "tope": "2027-01-13"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-01-05"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}
