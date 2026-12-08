@@ -181,6 +181,32 @@ footer a{text-underline-offset:3px}
 .lista .precio{flex:0 0 auto;text-align:right}
 .estimado{background:#fff;border:1px solid #d9ccb6;border-radius:10px;padding:14px;font-size:.95rem;color:var(--tinta)}
 .estimado b{color:var(--mar)}
+/* feedback Rama 8 dic: logo original protagonista, más contenido de su web, texto legible */
+.logo-hero{display:block;width:clamp(160px,20vw,230px);height:auto;margin:0 0 18px;border-radius:50%;background:radial-gradient(circle,rgba(10,32,40,.72) 0,rgba(10,32,40,.62) 62%,rgba(10,32,40,0) 72%);filter:drop-shadow(0 2px 14px rgba(0,0,0,.35))}
+.marca img{height:46px;width:auto;border-radius:0}
+.velo.fuerte{background:linear-gradient(0deg,rgba(12,30,36,.75) 0%,rgba(12,30,36,.62) 12%,rgba(12,30,36,.44) 24%,rgba(12,30,36,.24) 36%,rgba(12,30,36,.08) 48%,rgba(12,30,36,0) 56%)}
+.incluye{list-style:none;display:grid;gap:7px;margin-top:20px}
+.incluye li{padding-left:22px;position:relative;color:#33444a;font-size:.96rem}
+.incluye li::before{content:"";position:absolute;left:0;top:.66em;width:10px;height:2px;background:var(--sol)}
+.galeria .cabeza .incluye{max-width:640px}
+.tabla{width:100%;border-collapse:collapse;margin-top:24px;font-variant-numeric:tabular-nums;font-size:.95rem}
+.tabla th,.tabla td{padding:9px 6px;border-bottom:1px solid #d9ccb6;text-align:right}
+.tabla th:first-child,.tabla td:first-child{text-align:left}
+.tabla thead th{font:700 .6875rem/1.2 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.tabla td{color:var(--mar);font-weight:600}.tabla td:first-child{color:var(--tinta);font-weight:500}
+.planes{display:grid;gap:14px;margin-top:22px;max-width:760px}
+.planes div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #d9ccb6;padding-bottom:10px}
+.planes b{color:var(--mar);font-weight:600}.planes span{font-variant-numeric:tabular-nums;color:#33444a;text-align:right}
+@media (min-width:760px){.planes{grid-template-columns:repeat(3,1fr)}.planes div{flex-direction:column}.planes span{text-align:left}}
+.metodo{background:var(--crema);padding-block:clamp(72px,9vw,120px)}
+.metodo h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin:8px 0 12px}
+.metodo>.contenedor>p{max-width:52ch;color:#33444a}
+.pasos{list-style:none;display:grid;gap:28px;margin-top:44px;counter-reset:p}
+.pasos li{border-top:1px solid var(--mar);padding-top:18px;counter-increment:p}
+.pasos li::before{content:"0" counter(p);display:block;font-family:var(--display);font-weight:600;font-stretch:125%;font-size:2.4rem;line-height:1;color:var(--sol);margin-bottom:10px}
+.pasos b{display:block;color:var(--mar);font-weight:600;font-size:1.0625rem}
+.pasos span{display:block;color:#33444a;font-size:.95rem;margin-top:4px}
+@media (min-width:900px){.pasos{grid-template-columns:repeat(5,1fr)}}
 </style>
 </head>
 <body>
@@ -188,7 +214,7 @@ footer a{text-underline-offset:3px}
 
 <header class="cabecera" id="cabecera">
   <div class="contenedor">
-    <a class="marca" href="#inicio"><img src="fotos/logo.jpg" alt="" width="38" height="38">BSA</a>
+    <a class="marca" href="#inicio"><img src="fotos/logo-blanco.png" alt="" width="44" height="46">BSA</a>
     <div class="acciones">
       <div class="idioma" role="group" aria-label="Idioma">
         <button type="button" data-set="es" aria-pressed="true">ES</button>
@@ -207,6 +233,7 @@ footer a{text-underline-offset:3px}
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
+        <img class="logo-hero" src="fotos/logo-blanco.png" alt="Bocas Surf Academy · Elevated surf experience" width="618" height="640">
         <span class="etiqueta">Bocas Surf Academy · Bocas del Toro</span>
         <h1 data-lang="es">Surfea mejor en&nbsp;Bocas</h1>
         <h1 data-lang="en">Surf better in&nbsp;Bocas</h1>
@@ -226,12 +253,38 @@ footer a{text-underline-offset:3px}
       <h2 data-lang="en">For every&nbsp;level</h2>
       <p data-lang="es">Teoría de 45 minutos, 1,5 a 2 horas en el agua y corrección con video. Bote y tablas incluidos.</p>
       <p data-lang="en">A 45-minute theory class, 1.5 to 2 hours in the water and video correction. Boat and boards included.</p>
-      <ul class="lista">
-        <li><span><b data-lang="es">Privada</b><b data-lang="en">Private</b><small data-lang="es">1 sesión</small><small data-lang="en">1 session</small></span><span class="precio">US$100</span></li>
-        <li><span><b data-lang="es">Semiprivada</b><b data-lang="en">Semi-private</b><small data-lang="es">1 sesión</small><small data-lang="en">1 session</small></span><span class="precio">US$85</span></li>
-        <li><span><b data-lang="es">Grupo</b><b data-lang="en">Group</b><small data-lang="es">1 sesión (hay paquetes)</small><small data-lang="en">1 session (packs available)</small></span><span class="precio">US$65</span></li>
-      </ul>
+      <ul class="incluye" data-lang="es"><li>Bote privado al pico y la tabla que necesites</li><li>Clase de teoría de 45 minutos y 1,5 a 2 horas en el agua</li><li>Corrección con video (y opción de comprarlo)</li><li>Cooler con bebidas, fruta, snacks y música</li></ul>
+      <ul class="incluye" data-lang="en"><li>Private boat to the peak and any board you need</li><li>45-minute theory class and 1.5 to 2 hours in the water</li><li>Video correction (with the option to buy it)</li><li>Cooler with drinks, fruit, snacks and music</li></ul>
+      <table class="tabla">
+        <thead><tr><th data-lang="es">Sesiones</th><th data-lang="en">Sessions</th><th data-lang="es">Privada</th><th data-lang="en">Private</th><th data-lang="es">Semi</th><th data-lang="en">Semi</th><th data-lang="es">Grupo</th><th data-lang="en">Group</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>$100</td><td>$85</td><td>$65</td></tr>
+          <tr><td>3</td><td>$285</td><td>$240</td><td>$185</td></tr>
+          <tr><td>5</td><td>$450</td><td>$375</td><td>$275</td></tr>
+          <tr><td>7</td><td>$610</td><td>$490</td><td>$350</td></tr>
+        </tbody>
+      </table>
+      <p class="nota" style="font-size:.875rem;color:var(--gris);margin-top:10px" data-lang="es">Precios en US$ de su web (también hay 2, 4 y 6 sesiones). Coaching exclusivo, con bote solo para ti y te buscamos donde estés: US$150 privado, US$100 pp en dúo, US$85 pp de 3 a 6.</p>
+      <p class="nota" style="font-size:.875rem;color:var(--gris);margin-top:10px" data-lang="en">US$ prices from their website (2, 4 and 6-session packs too). Exclusive coaching, your own boat and pick-up anywhere: US$150 private, US$100 pp duo, US$85 pp for 3 to 6.</p>
       <a class="boton fantasma tinta" href="#reserva" data-servicio="grupo"><span data-lang="es">Elegir fecha</span><span data-lang="en">Pick a date</span></a>
+    </div>
+  </section>
+
+  <!-- F' · el método (de su posteo de IG del 4 dic 2026, "The Method") -->
+  <section class="metodo" id="metodo">
+    <div class="contenedor revela">
+      <span class="etiqueta" data-lang="es">El método BSA</span><span class="etiqueta" data-lang="en">The BSA method</span>
+      <h2 data-lang="es">Progreso con&nbsp;propósito</h2>
+      <h2 data-lang="en">Progress with&nbsp;purpose</h2>
+      <p data-lang="es">Una escuela de alto rendimiento: cada alumno recibe teoría, ejercicios y consejos pensados para su nivel, sea su primera ola o su próximo&nbsp;tubo.</p>
+      <p data-lang="en">A high-performance school: every student gets theory, drills and tips built for their level, from a first wave to the next&nbsp;barrel.</p>
+      <ol class="pasos">
+        <li><b data-lang="es">Teoría</b><b data-lang="en">Theory</b><span data-lang="es">Entender lo básico antes de entrar.</span><span data-lang="en">Understand the fundamentals.</span></li>
+        <li><b data-lang="es">Práctica</b><b data-lang="en">Practice</b><span data-lang="es">Aprender y pulir la técnica en tierra.</span><span data-lang="en">Learn and refine technique on land.</span></li>
+        <li><b data-lang="es">Coaching en el agua</b><b data-lang="en">In-water coaching</b><span data-lang="es">Guía a tu medida, ola por ola.</span><span data-lang="en">Guidance tailored to your level.</span></li>
+        <li><b data-lang="es">Análisis</b><b data-lang="en">Analysis</b><span data-lang="es">Con video, ves qué mejorar.</span><span data-lang="en">On video, see what to improve.</span></li>
+        <li><b data-lang="es">Afianzar</b><b data-lang="en">Refine &amp; reinforce</b><span data-lang="es">Repetir hasta que quede.</span><span data-lang="en">Lock in the progress.</span></li>
+      </ol>
     </div>
   </section>
 
@@ -241,8 +294,13 @@ footer a{text-underline-offset:3px}
       <span class="etiqueta">Surf guiding</span>
       <h2 data-lang="es">Las mejores olas, en&nbsp;bote</h2>
       <h2 data-lang="en">The best waves, by&nbsp;boat</h2>
-      <p data-lang="es">Un surfista local te lleva al pico del día. Medio día desde US$65 por persona (3 a 6); privado US$140.</p>
-      <p data-lang="en">A local pro takes you to the spot of the day. Half day from US$65 per person (3 to 6); private US$140.</p>
+      <p data-lang="es">Para quien ya surfea: un surfista profesional local te lleva en bote a las mejores olas del día y te explica cada pico. Incluye tabla, agua y snacks; almuerzo en el día completo; fotógrafo a pedido.</p>
+      <p data-lang="en">For surfers: a local pro takes you by boat to the best waves of the day and explains each peak. Board, water and snacks included; lunch on full days; photographer on request.</p>
+      <div class="planes">
+        <div><b data-lang="es">Privado</b><b data-lang="en">Private</b><span data-lang="es">3 h US$140 · 6 h US$250</span><span data-lang="en">3 h US$140 · 6 h US$250</span></div>
+        <div><b data-lang="es">Dúo</b><b data-lang="en">Duo</b><span data-lang="es">3 h US$90 pp · 6 h US$150 pp</span><span data-lang="en">3 h US$90 pp · 6 h US$150 pp</span></div>
+        <div><b data-lang="es">De 3 a 6</b><b data-lang="en">3 to 6</b><span data-lang="es">3 h US$65 pp · 6 h US$105 pp</span><span data-lang="en">3 h US$65 pp · 6 h US$105 pp</span></div>
+      </div>
     </div>
     <div class="fila">
       <figure><div class="marco"><img src="fotos/tubo.jpg" alt="Surfista dentro del tubo de una ola verde" width="2400" height="1600" loading="eager" style="object-position:40% 50%"></div><figcaption data-lang="es">Tubos</figcaption><figcaption data-lang="en">Barrels</figcaption></figure>
@@ -255,7 +313,7 @@ footer a{text-underline-offset:3px}
   <section class="pleno b sobre-imagen" style="--arriba:var(--arena);--abajo:var(--crema)">
     <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
+    <div class="velo fuerte"></div>
     <div class="contenedor">
       <div class="bloque">
         <span class="etiqueta" data-lang="es">Bote · tabla · olas</span><span class="etiqueta" data-lang="en">Boat · board · waves</span>
@@ -272,8 +330,10 @@ footer a{text-underline-offset:3px}
       <span class="etiqueta">Surf camps</span>
       <h2 data-lang="es">Tú solo&nbsp;surfeas</h2>
       <h2 data-lang="en">You just&nbsp;surf</h2>
-      <p data-lang="es">Coaching diario, alojamiento, desayunos y casi todos los almuerzos, y sesiones de movilidad o yoga.</p>
-      <p data-lang="en">Daily coaching, accommodation, breakfasts and most lunches, plus mobility or yoga sessions.</p>
+      <p data-lang="es">No planeas nada: ellos arman todo.</p>
+      <p data-lang="en">You plan nothing: they handle it all.</p>
+      <ul class="incluye" data-lang="es"><li>Surf con coach todos los días (privado, semi o grupo)</li><li>Alojamiento en hoteles de Bocas, desayuno diario y almuerzo casi todos los días</li><li>Sesiones de movilidad o yoga para llegar al agua a punto</li><li>Sesión de fotos o análisis de video, opcional</li></ul>
+      <ul class="incluye" data-lang="en"><li>Daily surf with a coach (private, semi or group)</li><li>Hotel stay in Bocas, daily breakfast and lunch most days</li><li>Mobility or yoga sessions to get you ready for the water</li><li>Photo session or video analysis, optional</li></ul>
       <ul class="lista">
         <li><span><b data-lang="es">4 noches</b><b data-lang="en">4 nights</b></span><span class="precio" data-lang="es">desde US$445 pp</span><span class="precio" data-lang="en">from US$445 pp</span></li>
         <li><span><b data-lang="es">6 noches</b><b data-lang="en">6 nights</b></span><span class="precio" data-lang="es">desde US$495 pp</span><span class="precio" data-lang="en">from US$495 pp</span></li>
@@ -289,8 +349,8 @@ footer a{text-underline-offset:3px}
       <span class="etiqueta" data-lang="es">Fundada por Joshua Caraballo</span><span class="etiqueta" data-lang="en">Founded by Joshua Caraballo</span>
       <h2 data-lang="es">Surf de familia, <em>desde&nbsp;Bocas</em></h2>
       <h2 data-lang="en">A surf family, <em>from&nbsp;Bocas</em></h2>
-      <p data-lang="es">Surfista profesional local, con más de 14 años compitiendo, enseñando y surfeando estas olas.</p>
-      <p data-lang="en">A local pro surfer with over 14 years competing, teaching and free surfing these waves.</p>
+      <p data-lang="es">Surfista profesional local, con más de 14 años compitiendo, enseñando y surfeando estas olas. Creció entre tablas: su padre es uno de los mejores shapers de Panamá, y su padre y su hermano fueron campeones&nbsp;nacionales.</p>
+      <p data-lang="en">A local pro surfer with over 14 years competing, teaching and free surfing these waves. He grew up among boards: his father is one of Panama's best shapers, and his father and brother are national&nbsp;champions.</p>
       <p class="cita" data-lang="es">“Los niños aprendieron mucho y los instructores hicieron las clases muy&nbsp;divertidas.”</p>
       <p class="cita" data-lang="en">“The kids learned a lot and the instructors made the lessons really&nbsp;fun.”</p>
       <p class="firma" data-lang="es">Dario Muriel · Google</p>
@@ -359,11 +419,11 @@ footer a{text-underline-offset:3px}
     </div>
   </section>
 
-  <!-- A · cierre con video de Rama: orilla de Red Frog desde arriba -->
+  <!-- A · cierre con video de Rama: atardecer sobre Bocas (la orilla clara no dejaba leer el texto blanco) -->
   <section class="pleno sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-horizontal.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-vertical.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo fuerte"></div>
     <div class="contenedor">
       <div class="bloque">
         <h2 data-lang="es">Tu próxima ola empieza&nbsp;aquí</h2>

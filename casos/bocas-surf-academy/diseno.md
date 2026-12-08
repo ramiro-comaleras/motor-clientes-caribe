@@ -31,3 +31,10 @@
 
 ## Números
 Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · fotos estiradas 0 en 393/1440/2560 · títulos: hero 56 px, secciones 44 px.
+
+## Cambios 8 dic 2026 (revisión de Rama desde el celu)
+- **Logo original protagonista:** el sello circular "Bocas Surf Academy · BSA · Elevated surf experience" (PNG de 1254 px de su web, pasado a blanco sobre transparente) va grande en el hero, con un disco oscuro suave detrás para que se lea sobre la espuma, y en el encabezado.
+- **Más contenido de su web:** qué incluye el coaching (bote privado, tabla, teoría de 45 min, 1,5 a 2 h de agua, video, cooler con fruta y música), tabla de precios por sesiones (1, 3, 5 y 7; privado, semi y grupo), coaching exclusivo, surf guiding con 3 h y 6 h para privado, dúo y 3 a 6, qué incluye el camp y la historia de la familia (padre shaper, padre y hermano campeones nacionales). Todo de bocassurfacademy.com (/coaching, /guidings, /surf-camps, inicio), leído el 8 dic.
+- **Sección nueva "Progreso con propósito":** el método en 5 pasos de su posteo de IG del 4 dic 2026 ("The Method").
+- **Cierre legible:** atardecer en lugar de la orilla clara, velo dentro del estándar.
+- Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0.

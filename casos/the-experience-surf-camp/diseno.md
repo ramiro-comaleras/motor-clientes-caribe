@@ -32,3 +32,10 @@
 
 ## Números
 Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · fotos estiradas 0 en 393/1440/2560 · títulos: hero 56 px, secciones 44 px.
+
+## Cambios 8 dic 2026 (revisión de Rama desde el celu)
+- **Logo más grande:** su logo (sol, olas y "The Experience Surf Camp", PNG de su web pasado a fondo transparente) va grande arriba del título del hero (150 a 230 px) y a 46 px en el encabezado.
+- **Letras blancas sobre fondo claro:** el cierre usaba la orilla de Red Frog desde arriba (arena casi blanca). Ahora usa `bocas-atardecer-aerea-alta` (oscuro) y un velo un poco más firme (0,75 en el borde, 56 % de alto, dentro del estándar). El separador "Llegas, surfeas y disfrutas" también lleva ese velo.
+- **Fotos de las habitaciones:** galería nueva "Tu casa en la isla" con las 4 fotos de su página /accommodation: Front Beach Surf Houses, la galería de la casa, Island Villas (con piscina) y Doña Mara. Todas las habitaciones con baño privado (lo dice su página de packs). Packs con "qué incluye" (desayuno, sesiones con bote, cenas, traslados, anfitrión).
+- **Falta:** su web no tiene ninguna foto del interior de las habitaciones. Pedírselas al camp.
+- Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0 (Doña Mara es de 634 px y va en tarjeta chica).

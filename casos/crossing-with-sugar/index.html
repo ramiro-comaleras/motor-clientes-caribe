@@ -173,6 +173,28 @@ footer a{text-underline-offset:3px}
 .js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .revela.visto{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+/* feedback Rama 8 dic: marca protagonista y qué ofrece cada tour, con fotos */
+.marca{font-size:clamp(1.35rem,1.1rem + .8vw,1.85rem)}
+@media (max-width:420px){.marca{font-size:1.2rem}}
+.bloque h1.nombre{font-size:clamp(3rem,6vw,4.75rem);line-height:.98;letter-spacing:.005em;margin:12px 0 14px}
+.bloque .bajada-hero{font-family:var(--display);font-weight:400;font-size:clamp(1.35rem,1.15rem + .7vw,1.75rem);line-height:1.2;color:#fff;margin-bottom:8px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.tours{background:var(--crema);padding-block:clamp(64px,8vw,112px)}
+.tours .cabeza{max-width:1560px;margin:0 auto 36px;padding-inline:var(--margen)}
+.tours .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin-top:8px}
+.tours .cabeza p{color:#33444a;max-width:52ch;margin-top:6px}
+.tarjetas{display:grid;gap:22px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.tarjeta{background:#fff;border:1px solid #e6dac6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta .foto{height:260px;overflow:hidden;background:var(--mar)}
+.tarjeta .foto img{width:100%;height:100%;object-fit:cover}
+.tarjeta .cuerpo{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.tarjeta h3{font-size:1.6rem;color:var(--mar);margin-bottom:8px}
+.tarjeta p{color:#33444a;font-size:.98rem}
+.tarjeta dl{margin:16px 0 18px;display:grid;gap:8px;font-size:.92rem}
+.tarjeta dt{font:700 .66rem/1.2 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+.tarjeta dd{color:var(--tinta);margin:2px 0 0}
+.tarjeta .boton{margin-top:auto;align-self:flex-start}
+@media (min-width:760px){.tarjetas{grid-template-columns:repeat(2,1fr)}.tarjeta .foto{height:300px}}
+@media (min-width:1200px){.tarjetas{grid-template-columns:repeat(4,1fr)}.tarjeta .foto{height:280px}}
 </style>
 </head>
 <body>
@@ -199,9 +221,10 @@ footer a{text-underline-offset:3px}
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
-        <span class="etiqueta">Bocas del Toro · Panamá</span>
-        <h1 data-lang="es">Bocas, en bote con&nbsp;Sugar</h1>
-        <h1 data-lang="en">Bocas by boat, with&nbsp;Sugar</h1>
+        <span class="etiqueta">Tours en bote · Bocas del Toro</span>
+        <h1 class="nombre">Crossing with&nbsp;Sugar</h1>
+        <p class="bajada-hero" data-lang="es">Bocas, en bote con&nbsp;Sugar</p>
+        <p class="bajada-hero" data-lang="en">Bocas by boat, with&nbsp;Sugar</p>
         <p data-lang="es">Bioluminiscencia, Cayo Zapatilla, snorkel y perezosos con un guía local. 4,9 en Google.</p>
         <p data-lang="en">Bioluminescence, Zapatilla Cay, snorkeling and sloths with a local guide. Rated 4.9 on Google.</p>
         <a class="boton" href="#reserva"><span data-lang="es">Reserva tu salida</span><span data-lang="en">Book your trip</span></a>
@@ -226,6 +249,72 @@ footer a{text-underline-offset:3px}
     </div>
   </section>
 
+  <!-- D' · qué ofrece cada tour (fotos de su IG; datos de sus posteos y reseñas) -->
+  <section class="tours" id="tours">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Los tours</span><span class="etiqueta" data-lang="en">The tours</span>
+      <h2 data-lang="es">Qué ofrece cada&nbsp;tour</h2>
+      <h2 data-lang="en">What each tour&nbsp;offers</h2>
+      <p data-lang="es">Lo que ves en cada uno. Sugar te confirma horario y precio por WhatsApp.</p>
+      <p data-lang="en">What you'll see on each one. Sugar confirms time and price on WhatsApp.</p>
+    </div>
+    <div class="tarjetas">
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/noche-bahia.jpg" alt="Noche sobre la bahía de Bocas del Toro" width="1440" height="1440" loading="lazy" style="object-position:50% 60%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Bioluminiscencia</h3><h3 data-lang="en">Bioluminescence</h3>
+          <p data-lang="es">De noche, en bote, el agua se enciende al moverla. El tour del que más hablan sus reseñas.</p>
+          <p data-lang="en">At night, by boat, the water glows when you move it. The tour guests talk about most.</p>
+          <dl>
+            <div><dt data-lang="es">Duración</dt><dt data-lang="en">Length</dt><dd data-lang="es">1 h 30, de noche</dd><dd data-lang="en">1 h 30, at night</dd></div>
+            <div><dt data-lang="es">Fechas</dt><dt data-lang="en">Dates</dt><dd data-lang="es">Sugar las arma según la luna</dd><dd data-lang="en">Sugar sets them by the moon</dd></div>
+            <div><dt data-lang="es">Incluye</dt><dt data-lang="en">Includes</dt><dd data-lang="es">Bebidas, agua de coco y piña</dd><dd data-lang="en">Drinks, coconut water and pineapple</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="bio"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/playa-turquesa.jpg" alt="Playa de agua turquesa con botes en Bocas del Toro" width="1440" height="1440" loading="lazy" style="object-position:50% 60%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Bastimentos y Zapatilla</h3><h3 data-lang="en">Bastimentos &amp; Zapatilla</h3>
+          <p data-lang="es">Un día de islas: playas, agua turquesa y selva.</p>
+          <p data-lang="en">A day of islands: beaches, turquoise water and jungle.</p>
+          <dl>
+            <div><dt data-lang="es">Ves</dt><dt data-lang="en">You'll see</dt><dd data-lang="es">Isla Bastimentos y Cayo Zapatilla</dd><dd data-lang="en">Bastimentos Island and Zapatilla Cay</dd></div>
+            <div><dt data-lang="es">Horario y precio</dt><dt data-lang="en">Time and price</dt><dd data-lang="es">Te los confirma Sugar</dd><dd data-lang="en">Sugar confirms them</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="zapatilla"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/snorkel-arrecife.jpg" alt="Coral y esponjas en el arrecife de Bocas del Toro" width="640" height="500" loading="lazy" style="object-position:50% 40%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Snorkel en el arrecife</h3><h3 data-lang="en">Reef snorkeling</h3>
+          <p data-lang="es">Corales y vida marina bajo el agua de Bocas. Se mira sin tocar: Sugar cuida el arrecife y las estrellas de mar.</p>
+          <p data-lang="en">Corals and sea life under Bocas' water. Look, don't touch: Sugar looks after the reef and the starfish.</p>
+          <dl>
+            <div><dt data-lang="es">Ves</dt><dt data-lang="en">You'll see</dt><dd data-lang="es">Arrecife de coral y estrellas de mar</dd><dd data-lang="en">Coral reef and starfish</dd></div>
+            <div><dt data-lang="es">Horario y precio</dt><dt data-lang="en">Time and price</dt><dd data-lang="es">Te los confirma Sugar</dd><dd data-lang="en">Sugar confirms them</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="snorkel"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/perezoso-selva.jpg" alt="Perezoso colgado de una rama en la selva" width="1440" height="1440" loading="lazy" style="object-position:50% 45%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Perezosos y fauna</h3><h3 data-lang="en">Sloths &amp; wildlife</h3>
+          <p data-lang="es">En Bastimentos, buscando perezosos, ranas y aves, con un guía que conoce cada planta.</p>
+          <p data-lang="en">On Bastimentos, looking for sloths, frogs and birds, with a guide who knows every plant.</p>
+          <dl>
+            <div><dt data-lang="es">Ves</dt><dt data-lang="en">You'll see</dt><dd data-lang="es">Perezosos, ranas, aves y plantas</dd><dd data-lang="en">Sloths, frogs, birds and plants</dd></div>
+            <div><dt data-lang="es">Horario y precio</dt><dt data-lang="en">Time and price</dt><dd data-lang="es">Te los confirma Sugar</dd><dd data-lang="en">Sugar confirms them</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="fauna"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- E · respiro: la bioluminiscencia, sin foto (pedírsela a la marca) -->
   <section class="respiro" id="bioluminiscencia">
     <div class="contenedor revela">
@@ -244,14 +333,14 @@ footer a{text-underline-offset:3px}
   <section class="galeria">
     <div class="cabeza revela">
       <span class="etiqueta" data-lang="es">En el camino</span><span class="etiqueta" data-lang="en">Along the way</span>
-      <h2 data-lang="es">Selva, arrecife y&nbsp;fruta</h2>
-      <h2 data-lang="en">Jungle, reef and&nbsp;fruit</h2>
-      <p data-lang="es">Perezosos, ranas y estrellas de mar: lo que más aparece en sus reseñas.</p>
-      <p data-lang="en">Sloths, frogs and starfish: what guests mention most.</p>
+      <h2 data-lang="es">Selva, mar y&nbsp;fruta</h2>
+      <h2 data-lang="en">Jungle, sea and&nbsp;fruit</h2>
+      <p data-lang="es">Fotos de Sugar en sus salidas por Bocas.</p>
+      <p data-lang="en">Sugar's own photos from his trips around Bocas.</p>
     </div>
     <div class="fila">
       <figure><div class="marco"><img src="fotos/perezoso-rama.jpg" alt="Perezoso descansando en una rama" width="1080" height="1080" loading="lazy"></div><figcaption data-lang="es">Perezosos</figcaption><figcaption data-lang="en">Sloths</figcaption></figure>
-      <figure><div class="marco"><img src="fotos/agua-turquesa.jpg" alt="Playa de agua turquesa con botes al fondo" width="1080" height="1080" loading="lazy"></div><figcaption data-lang="es">Agua turquesa</figcaption><figcaption data-lang="en">Turquoise water</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/martin-pescador.jpg" alt="Martín pescador posado en una rama seca" width="1440" height="1440" loading="lazy"></div><figcaption data-lang="es">Aves</figcaption><figcaption data-lang="en">Birds</figcaption></figure>
       <figure><div class="marco"><img src="fotos/fruta.jpg" alt="Sandía, piña y banana sobre una hoja de palma" width="1080" height="1080" loading="lazy"></div><figcaption data-lang="es">Fruta fresca</figcaption><figcaption data-lang="en">Fresh fruit</figcaption></figure>
     </div>
   </section>

@@ -35,3 +35,11 @@ Medición: comentario en el `<head>` y evento `Contact` / `reserva_whatsapp` lis
 
 ## Números
 Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · fotos estiradas 0 en 393/1440/2560 · fotos repetidas 0 · títulos: hero 56 px, secciones 44 px, respiro 52 px.
+
+## Cambios 8 dic 2026 (revisión de Rama desde el celu)
+- **Marca protagonista:** h1 del hero = "Bocas Water Excursions" (más de 64 px en escritorio, a pedido de Rama); su logo en el encabezado (en el celu solo el logo, para que no se corte el nombre).
+- **Descripción de cada tour:** sección nueva con 3 tarjetas (Zapatilla y delfines, Cayo Coral y estrellas, water taxi) con lo que se ve según sus reseñas e IG, la parada para almorzar (11 reseñas lo mencionan) y el botón a WhatsApp.
+- **Precios: no se pudo verificar.** No están en Google, ni en su IG, ni en Expedia/Viator con su nombre (búsqueda del 8 dic). Cada tarjeta dice "te los confirmamos por WhatsApp". **Pedirle la lista de precios al cliente** antes de mostrarla como propia.
+- **Fotos de su Instagram** (posteos de feb y oct 2026, 1600 a 4032 px): estela de la lancha, banco de arena, cala con gente nadando, lancha en la cala, playa larga, lanchas sobre el arrecife, playa entre ramas. Las de la ficha de Google quedan solo en la reserva (manglar).
+- OJO: el IG sigue "sin confirmar" para los toques (toques/pausados.json). Las fotos se tomaron de @bocas_water_excursions porque su foto de perfil es el mismo logo que la ficha de Google; si Rama descarta esa cuenta, hay que volver a las fotos de Google.
+- Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0; corregidos dos cortes duros (video → galería → respiro).

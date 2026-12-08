@@ -122,7 +122,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .respiro{background:radial-gradient(ellipse 70% 60% at 50% 100%,#0f5a6b 0%,var(--mar) 72%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
 .respiro{position:relative}
 .respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
-.respiro::before{top:0;background:linear-gradient(180deg,var(--mar),rgba(13,45,69,0))}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--arena),rgba(238,229,210,0))}
 .respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(13,45,69,0))}
 .respiro .etiqueta{color:var(--amarillo)}
 .respiro h2{font-size:clamp(2.1rem,3.6vw,3.25rem);max-width:16ch;margin:14px auto 16px}
@@ -173,7 +173,28 @@ footer a{text-underline-offset:3px}
 .js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .revela.visto{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
-</style>
+/* feedback Rama 8 dic: marca protagonista, qué ofrece cada tour y fotos de su Instagram */
+.marca{font-size:clamp(1.3rem,1.1rem + .7vw,1.75rem)}
+.marca img{height:44px;width:44px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:10px}
+@media (max-width:560px){.marca-txt{display:none}.marca img{height:42px;width:42px}}
+.bloque h1.nombre{font-size:clamp(2.6rem,6vw,4.75rem);line-height:.98;margin:12px 0 14px}
+.bloque .bajada-hero{font-family:var(--display);font-size:clamp(1.35rem,1.15rem + .7vw,1.75rem);line-height:1.2;color:#fff;margin-bottom:8px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.tours{background:var(--crema);padding-block:clamp(64px,8vw,112px)}
+.tours .cabeza{max-width:1400px;margin:0 auto 36px;padding-inline:var(--margen)}
+.tours .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin-top:8px}
+.tours .cabeza p{color:#33444a;max-width:52ch;margin-top:6px}
+.tarjetas{display:grid;gap:22px;max-width:1400px;margin-inline:auto;padding-inline:var(--margen)}
+.tarjeta{background:#fff;border:1px solid #e3d8c3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta .foto{height:260px;overflow:hidden;background:var(--mar)}
+.tarjeta .foto img{width:100%;height:100%;object-fit:cover}
+.tarjeta .cuerpo{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.tarjeta h3{font-size:1.6rem;color:var(--mar);margin-bottom:8px}
+.tarjeta p{color:#33444a;font-size:.98rem}
+.tarjeta dl{margin:16px 0 18px;display:grid;gap:8px;font-size:.92rem}
+.tarjeta dt{font:700 .66rem/1.2 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+.tarjeta dd{color:var(--tinta);margin:2px 0 0}
+.tarjeta .boton{margin-top:auto;align-self:flex-start}
+@media (min-width:760px){.tarjetas{grid-template-columns:repeat(3,1fr)}.tarjeta .foto{height:280px}}
 </style>
 </head>
 <body>
@@ -181,7 +202,7 @@ footer a{text-underline-offset:3px}
 
 <header class="cabecera" id="cabecera">
   <div class="contenedor">
-    <a class="marca" href="#inicio">Bocas Water Excursions</a>
+    <a class="marca" href="#inicio" aria-label="Bocas Water Excursions"><img src="fotos/ig/logo-perfil.jpg" alt="" width="44" height="44"><span class="marca-txt">Bocas Water Excursions</span></a>
     <div class="acciones">
       <div class="idioma" role="group" aria-label="Idioma">
         <button type="button" data-set="es" aria-pressed="true">ES</button>
@@ -200,9 +221,10 @@ footer a{text-underline-offset:3px}
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
-        <span class="etiqueta">Bocas del Toro · Panamá</span>
-        <h1 data-lang="es">Tu lancha a&nbsp;Zapatilla</h1>
-        <h1 data-lang="en">Your boat to&nbsp;Zapatilla</h1>
+        <span class="etiqueta">Water taxi &amp; tours · Bocas del Toro</span>
+        <h1 class="nombre">Bocas Water&nbsp;Excursions</h1>
+        <p class="bajada-hero" data-lang="es">Tu lancha a&nbsp;Zapatilla</p>
+        <p class="bajada-hero" data-lang="en">Your boat to&nbsp;Zapatilla</p>
         <p data-lang="es">Cayo Zapatilla, delfines, estrellas de mar y snorkel desde Bocas Town. 4,8 en Google.</p>
         <p data-lang="en">Zapatilla Cays, dolphins, starfish and snorkeling from Bocas Town. Rated 4.8 on Google.</p>
         <a class="boton" href="#reserva"><span data-lang="es">Reserva tu salida</span><span data-lang="en">Book your trip</span></a>
@@ -212,7 +234,7 @@ footer a{text-underline-offset:3px}
 
   <!-- C · la lancha -->
   <section class="mitad">
-    <figure class="foto-borde"><img src="fotos/web/estela.jpg" alt="Lancha avanzando sobre agua turquesa hacia una isla con palmeras" width="1400" height="1867" loading="lazy" style="object-position:50% 45%"></figure>
+    <figure class="foto-borde"><img src="fotos/ig/estela-lancha.jpg" alt="Estela de la lancha sobre agua turquesa rumbo a una isla" width="1200" height="1600" loading="lazy" style="object-position:50% 45%"></figure>
     <div class="texto revela">
       <span class="etiqueta" data-lang="es">A bordo</span><span class="etiqueta" data-lang="en">On board</span>
       <h2 data-lang="es">Capitanes que conocen el&nbsp;mar</h2>
@@ -227,24 +249,61 @@ footer a{text-underline-offset:3px}
     </div>
   </section>
 
-  <!-- D · galería: fotos de su ficha de Google -->
-  <section class="galeria">
+  <!-- D' · qué ofrece cada tour (sus posteos de IG y lo que cuentan 126 reseñas de Google) -->
+  <section class="tours" id="tours">
     <div class="cabeza revela">
-      <span class="etiqueta" data-lang="es">El día</span><span class="etiqueta" data-lang="en">The day</span>
-      <h2 data-lang="es">Muelle, arrecife y&nbsp;arena</h2>
-      <h2 data-lang="en">Dock, reef and&nbsp;sand</h2>
-      <p data-lang="es">Estrellas de mar, snorkel y Zapatilla: lo que más aparece en sus reseñas.</p>
-      <p data-lang="en">Starfish, snorkeling and Zapatilla: what guests mention most.</p>
+      <span class="etiqueta" data-lang="es">Los tours</span><span class="etiqueta" data-lang="en">The tours</span>
+      <h2 data-lang="es">Qué ofrece cada&nbsp;salida</h2>
+      <h2 data-lang="en">What each trip&nbsp;offers</h2>
+      <p data-lang="es">Lo que ves en cada una. Horario y precio te los confirmamos por WhatsApp.</p>
+      <p data-lang="en">What you'll see on each one. We confirm time and price on WhatsApp.</p>
     </div>
-    <div class="fila">
-      <figure><div class="marco"><img src="fotos/web/lancha-muelle.jpg" alt="Pasajeros subiendo a una lancha con techo verde desde un muelle" width="1028" height="1312" loading="lazy"></div><figcaption data-lang="es">Embarque</figcaption><figcaption data-lang="en">Boarding</figcaption></figure>
-      <figure><div class="marco"><img src="fotos/web/arrecife.jpg" alt="Coral bajo agua transparente junto a un muelle de madera" width="1400" height="1867" loading="lazy"></div><figcaption data-lang="es">Arrecife</figcaption><figcaption data-lang="en">Reef</figcaption></figure>
-      <figure><div class="marco"><img src="fotos/web/playa-palmeras.jpg" alt="Playa de arena blanca con palmeras y un islote" width="1400" height="1867" loading="lazy"></div><figcaption data-lang="es">Playa</figcaption><figcaption data-lang="en">Beach</figcaption></figure>
+    <div class="tarjetas">
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/ig/banco-arena.jpg" alt="Banco de arena blanca y agua turquesa en Bocas del Toro" width="1600" height="900" loading="lazy" style="object-position:40% 50%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Zapatilla y delfines</h3><h3 data-lang="en">Zapatilla &amp; dolphins</h3>
+          <p data-lang="es">El día de islas: delfines en el camino, snorkel y las playas de Cayo&nbsp;Zapatilla.</p>
+          <p data-lang="en">The island day: dolphins on the way, snorkeling and the beaches of Zapatilla&nbsp;Cays.</p>
+          <dl>
+            <div><dt data-lang="es">Ves</dt><dt data-lang="en">You'll see</dt><dd data-lang="es">Delfines, arrecife, Cayo Zapatilla y perezosos</dd><dd data-lang="en">Dolphins, reef, Zapatilla Cays and sloths</dd></div>
+            <div><dt data-lang="es">Comida</dt><dt data-lang="en">Food</dt><dd data-lang="es">Parada para almorzar, según las reseñas</dd><dd data-lang="en">A lunch stop, as guests describe it</dd></div>
+            <div><dt data-lang="es">Horario y precio</dt><dt data-lang="en">Time and price</dt><dd data-lang="es">Te los confirmamos por WhatsApp</dd><dd data-lang="en">We confirm them on WhatsApp</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="zapatilla"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/ig/nadando-cala.jpg" alt="Gente nadando en una cala de agua turquesa con una lancha al fondo" width="1600" height="900" loading="lazy" style="object-position:45% 60%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Cayo Coral y estrellas</h3><h3 data-lang="en">Coral Cay &amp; starfish</h3>
+          <p data-lang="es">Snorkel en agua transparente y las estrellas de mar, lo que más nombran quienes&nbsp;van.</p>
+          <p data-lang="en">Snorkeling in clear water and the starfish, what guests mention&nbsp;most.</p>
+          <dl>
+            <div><dt data-lang="es">Ves</dt><dt data-lang="en">You'll see</dt><dd data-lang="es">Arrecife y estrellas de mar</dd><dd data-lang="en">Reef and starfish</dd></div>
+            <div><dt data-lang="es">Horario y precio</dt><dt data-lang="en">Time and price</dt><dd data-lang="es">Te los confirmamos por WhatsApp</dd><dd data-lang="en">We confirm them on WhatsApp</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="coral"><span data-lang="es">Pedir fecha</span><span data-lang="en">Ask for a date</span></a>
+        </div>
+      </article>
+      <article class="tarjeta revela">
+        <div class="foto"><img src="fotos/ig/lancha-cala.jpg" alt="Lancha blanca en una cala entre rocas y selva" width="1600" height="900" loading="lazy" style="object-position:50% 55%"></div>
+        <div class="cuerpo">
+          <h3>Water taxi</h3>
+          <p data-lang="es">Traslados en lancha entre Bocas Town y las islas.</p>
+          <p data-lang="en">Boat transfers between Bocas Town and the islands.</p>
+          <dl>
+            <div><dt data-lang="es">Sale desde</dt><dt data-lang="en">Departs from</dt><dd>Calle 1ra · Bocas Town</dd></div>
+            <div><dt data-lang="es">Precio</dt><dt data-lang="en">Price</dt><dd data-lang="es">Según el destino: te lo confirmamos por WhatsApp</dd><dd data-lang="en">Depends on the destination: we confirm on WhatsApp</dd></div>
+          </dl>
+          <a class="boton fantasma tinta" href="#reserva" data-tour="taxi"><span data-lang="es">Pedir traslado</span><span data-lang="en">Ask for a ride</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
   <!-- B · separador con video de Rama: arrecife y manglar desde arriba (snorkel) -->
-  <section class="pleno b sobre-imagen" style="--arriba:var(--arena);--abajo:var(--mar)">
+  <section class="pleno b sobre-imagen" style="--arriba:var(--crema);--abajo:var(--arena)">
     <video class="h" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
     <div class="velo"></div>
@@ -254,6 +313,23 @@ footer a{text-underline-offset:3px}
         <h2 data-lang="es">Agua que se ve&nbsp;por&nbsp;dentro</h2>
         <h2 data-lang="en">Water you can see&nbsp;through</h2>
       </div>
+    </div>
+  </section>
+
+  <!-- D · galería: fotos de su Instagram -->
+
+  <section class="galeria">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">El día</span><span class="etiqueta" data-lang="en">The day</span>
+      <h2 data-lang="es">Así se ve un día con&nbsp;nosotros</h2>
+      <h2 data-lang="en">A day out with&nbsp;us</h2>
+      <p data-lang="es">Fotos de sus salidas, publicadas en su Instagram.</p>
+      <p data-lang="en">Photos from their trips, posted on their Instagram.</p>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="fotos/ig/playa-larga.jpg" alt="Playa larga de arena blanca y agua turquesa" width="1600" height="900" loading="lazy"></div><figcaption data-lang="es">Playas</figcaption><figcaption data-lang="en">Beaches</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/ig/lanchas-arrecife.jpg" alt="Dos lanchas sobre el arrecife frente a una isla de selva" width="1600" height="900" loading="lazy" style="object-position:40% 50%"></div><figcaption data-lang="es">Arrecife</figcaption><figcaption data-lang="en">Reef</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/ig/playa-sombra.jpg" alt="Playa de arena blanca vista entre ramas, con una lancha en el agua" width="1600" height="1200" loading="lazy"></div><figcaption data-lang="es">Playa</figcaption><figcaption data-lang="en">Beach</figcaption></figure>
     </div>
   </section>
 
@@ -349,8 +425,8 @@ footer a{text-underline-offset:3px}
   <div class="contenedor">
     <div><b style="font-family:var(--display);font-weight:400;font-size:1.25rem;color:#fff">Bocas Water Excursions</b><br>Water Taxi &amp; Tours · Calle 1ra, Bocas del Toro, Panamá</div>
     <div>WhatsApp <a href="#" data-wa="general">+507 6796-1233</a><br>Instagram <a href="https://www.instagram.com/bocas_water_excursions/" target="_blank" rel="noopener">@bocas_water_excursions</a></div>
-    <div data-lang="es">Propuesta de Rama Lab · fotos de su ficha de Google<br>y tomas aéreas de Rama Lab</div>
-    <div data-lang="en">Proposal by Rama Lab · photos from their Google listing<br>and aerial footage by Rama Lab</div>
+    <div data-lang="es">Propuesta de Rama Lab · fotos de su Instagram y su ficha de Google<br>y tomas aéreas de Rama Lab</div>
+    <div data-lang="en">Proposal by Rama Lab · photos from their Instagram and Google listing<br>and aerial footage by Rama Lab</div>
   </div>
 </footer>
 
