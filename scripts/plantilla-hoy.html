@@ -45,6 +45,9 @@ nav a{flex:none;text-decoration:none;font-size:14px;font-weight:700;padding:8px 
 .card .donde{color:var(--mute);font-size:14px;margin:4px 0 0}
 .card .tarde{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--warn) 22%,transparent);font-size:13px;font-weight:700}
 .card .nota{margin:12px 0 0;font-size:15px}
+.card.mini{padding:14px 16px;margin-top:10px}
+.card.mini h3{font-size:19px;margin:0}
+.card.mini .otra{margin-top:4px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .btn.ig{background:var(--sea2);color:#fff}
@@ -124,12 +127,18 @@ ${(a.mensajes||[]).map(([l,x])=>msg(l,x)).join('')}
 <input type="text" placeholder="Nota (qué dijo, qué quiere)" aria-label="Nota para ${e(a.marca)}"></details>
 </article>`;
 
+const mini=a=>`<article class="card mini" data-slug="${e(a.slug)}">
+<h3>${e(a.marca)}</h3><p class="donde">${e(a.estado||'')}</p>
+<details class="otra"><summary>Ver los pasos</summary>${a.ig?`<div class="links"><a class="btn ig" href="https://www.instagram.com/${e(a.ig)}/" target="_blank" rel="noopener">Abrir @${e(a.ig)}</a></div>`:''}
+${a.pasos&&a.pasos.length?`<ul class="pasos">${a.pasos.map(p=>`<li>${p.dia?`<span class="dia">${e(p.dia)}</span>`:''}${conLinks(p.texto)}</li>`).join('')}</ul>`:''}
+<div class="hecho"><button class="tog" type="button" aria-pressed="false" data-ev="t1">Lo hice yo</button></div></details>
+</article>`;
+
 let h='';
-h+=`<section class="band" id="hoy"><div class="wrap"><p class="who">Lo que te toca</p><h2>${D.hoy.length?'Para hoy':'Hoy no hay toques'}</h2>
-${D.hoy.length?D.hoy.map(tarjeta).join(''):`<div class="vacio">Nada vence hoy. Mirá «Lo que viene» y, si alguien te contestó, anotalo en el reporte.</div>`}
-${D.chicos&&D.chicos.length?`<h3 style="margin-top:30px">Me gusta de hoy</h3><p class="donde" style="color:var(--mute);font-size:14px;margin:4px 0 0">Dos toques y listo. No hace falta reportarlos.</p><ul class="pasos">${D.chicos.map(c=>`<li><span class="dia">${e(c.marca)}</span>${conLinks(c.texto)}</li>`).join('')}</ul>`:''}
-${D.cola&&D.cola.length?`<p class="aviso">Quedan en la fila para no abrir más de ${D.tope} cuentas nuevas por día: ${D.cola.map(c=>e(c.marca)).join(', ')}.</p>`:''}
+h+=`<section class="band" id="hoy"><div class="wrap"><p class="who">Lo que te toca</p><h2>${D.hoy.length?'Para hoy':'Hoy no te toca nada'}</h2>
+${D.hoy.length?D.hoy.map(tarjeta).join(''):`<div class="vacio">Lo tuyo arranca cuando una marca ya está seguida: responder una historia, conversar y mandar la demo. Si alguien te escribió, anotalo en el reporte.</div>`}
 ${(D.avisos||[]).map(a=>`<p class="aviso">${e(a)}</p>`).join('')}
+${D.tiempo1&&D.tiempo1.length?`<h3 style="margin-top:34px">Tiempo 1 · no es tuyo</h3><p style="color:var(--mute);font-size:14.5px;margin:6px 0 0">Seguir, dar me gusta y mirar historias lo hace la tarea de toques desde tu Chrome. Acá ves en qué anda. Si alguno lo hiciste vos, marcalo.</p>${D.tiempo1.map(mini).join('')}`:''}
 </div></section>`;
 
 h+=`<section class="band soft rep" id="reporte"><div class="wrap"><p class="who">Un toque y queda anotado</p><h2>Reporte</h2>

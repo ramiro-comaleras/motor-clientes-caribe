@@ -9,6 +9,7 @@ El motor fabrica una demo por hora. El 7-dic-2026 había 16 demos listas, 0 toqu
 | 1. Detectar | `buscador`, `radiologo` | un lugar y un tipo de negocio | marca, quién decide y 3 fugas medidas |
 | 2. Fabricar | `arquitecto` ⇄ `director-de-arte` | las fugas | la demo publicada |
 | 3. Acercarse | `comunicador`, `resumen` | la demo | plan de contacto en 4 tiempos, página del caso y `venta.json` |
+| 3b. Calentar | tarea «Instagram: toques del día» (`toques.py`, `toques/rutina.md`) | el Tiempo 1 del plan | cuenta seguida, me gusta e historias vistas, anotado con `venta.py … --por Claude` |
 | 4. Ofrecer | `ofertador` | caso cerrado + catálogo | `oferta.json` y `propuesta.html` (la página del precio) |
 | 5. Vender | `vendedor` + **Rama** | el plan y la propuesta | Hoja de hoy, bitácora, respuestas listas, el sí |
 | 6. Cobrar | **Rama** | el sí | la primera mitad en su cuenta (Yappy o transferencia) |
@@ -18,7 +19,7 @@ El motor fabrica una demo por hora. El 7-dic-2026 había 16 demos listas, 0 toqu
 
 ## Lo que hace Rama, y solo Rama
 
-1. **Los toques de Instagram**, a mano, desde la Hoja de hoy: unos diez minutos por día. Instagram castiga lo automatizado, así que ese paso no se delega.
+1. **Los mensajes de Instagram**, a mano, desde la Hoja de hoy: responder una historia, conversar, mandar la demo y la propuesta. El Tiempo 1 (seguir, me gusta, mirar historias) lo hace la tarea diaria «Instagram: toques del día» desde su Chrome, por decisión de Rama del 7-dic-2026; se frena sola ante cualquier bloqueo. La Hoja muestra en qué anda, no se lo carga a Rama.
 2. **Pegar el reporte** que arma la Hoja (o contarlo con sus palabras) en el chat.
 3. **Los precios:** confirmarlos una vez («precios ok») y decidir todo lo que se salga del catálogo.
 4. **La plata:** mandar los datos de pago y avisar cuando entra.
@@ -55,6 +56,7 @@ casos/<slug>/cuidado/            reportes mensuales
 - **Texto para el cliente:** `propuesta.py` frena el voseo, las promesas de resultado y los complementos sin precio.
 - **Propuestas publicadas:** cada una va en una dirección con una clave que no se adivina, sin indexar en buscadores. La manda Rama, a quien ya preguntó.
 - **Nadie envía nada:** ni la Hoja ni ningún script mandan mensajes a clientes.
+- **Freno de Instagram:** mientras `toques/freno.json` esté vigente no hay toques automáticos, y la Hoja lo dice arriba. Las marcas de `toques/pausados.json` tampoco se tocan.
 
 ## Etapas de la venta
 

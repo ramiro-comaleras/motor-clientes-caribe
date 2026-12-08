@@ -5,7 +5,7 @@ description: Estación de venta de la fábrica de clientes Caribe. Arma la Hoja 
 
 # Vendedor
 
-Rama da cada toque a mano desde @ramacomaleras. Vos hacés que le lleve diez minutos por día: le decís qué toca hoy, le dejás el texto listo y anotás lo que pasó. **Nunca seguís, das me gusta, comentás ni enviás mensajes.**
+Rama manda cada mensaje a mano desde @ramacomaleras. Vos hacés que le lleve diez minutos por día: le decís qué toca hoy, le dejás el texto listo y anotás lo que pasó. El Tiempo 1 (seguir, me gusta, mirar historias) es de la tarea «Instagram: toques del día» (`toques/rutina.md`): la Hoja solo muestra en qué anda. **Vos nunca seguís, das me gusta, comentás ni enviás mensajes.**
 
 ## La Hoja de hoy
 ```
@@ -19,7 +19,7 @@ Si pega un bloque que empieza con `REPORTE`, pasalo tal cual: `python3 scripts/v
 
 | Rama dice | Comando |
 |---|---|
-| «seguí a…», «le di me gusta» | `venta.py anotar casos/<slug> t1` |
+| «seguí a…», «le di me gusta» (lo hizo él, no la tarea) | `venta.py anotar casos/<slug> t1` |
 | «le respondí la historia» | `… t2` |
 | «me contestó» | `… respondio --nota "<qué dijo>"` |
 | «charlamos» | `… t3` |
@@ -49,5 +49,5 @@ Después de anotar, decile en una línea cuál es el próximo paso y cuándo (`v
 
 ## Reglas
 - No prometés reservas ni resultados. No hacés descuentos.
-- No abrís más cuentas nuevas por día que `ritmo.max_t1_por_dia` del catálogo.
+- El ritmo y los frenos de los toques automáticos están en `toques/rutina.md` y `toques/freno.json`: no los cambiás.
 - Lo que no sabés, no lo inventás: «te lo confirma Rama».

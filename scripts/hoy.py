@@ -8,7 +8,11 @@ Uso:
 Lee casos/*/venta.json (lo que pasó), casos/*/resumen.json (los mensajes del comunicador),
 casos/*/oferta.json y fabrica/catalogo.json (la propuesta y los mensajes de cobro).
 Deja fabrica/hoy.html (un solo archivo, para publicar como artifact privado) y fabrica/hoy.json.
-Nadie envía nada: es una hoja para que Rama haga cada toque a mano.
+
+El Tiempo 1 (seguir, me gusta, mirar historias) no es tarea de Rama: lo hace la tarea diaria
+"Instagram: toques del día" (toques/rutina.md). Acá solo se muestra en qué anda: si está frenado
+(toques/freno.json), pausado para esa marca (toques/pausados.json) o le toca hoy. Lo de Rama
+empieza en el Tiempo 2. Esta hoja no envía nada.
 """
 import json
 import re
@@ -17,10 +21,11 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import venta
-from _fabrica import (DIAS_LARGOS, FABRICA, MESES, PANAMA, cargar_catalogo, casos_cerrados, escribir_json,
+from _fabrica import (DIAS_LARGOS, FABRICA, MESES, PANAMA, RAIZ, cargar_catalogo, casos_cerrados, escribir_json,
                       fecha_corta, hoy_panama, leer_json, miles, precio, salir, sin_tildes)
 
 PLANTILLA = Path(__file__).resolve().parent / "plantilla-hoy.html"
+TOQUES = RAIZ / "toques"  # freno.json y pausados.json los escribe la tarea de toques de Instagram
 PREFIJO_FECHA = re.compile(r"^\s*(lun|mar|mi[ée]|jue|vie|s[áa]b|dom)[a-zé]*\.?\s+\d{1,2}(\s+de\s+[a-z]+)?(\s*\([^)]*\))?\s*:\s*", re.I)
 MINUTOS = {"t1": 2, "t2": 3, "t3": 5, "responder": 5, "t4": 4, "seguimiento": 2, "propuesta": 3,
            "seguimiento-propuesta": 2, "llamada": 20, "cierre": 1, "cobrar-sena": 3, "arranque": 5,
@@ -94,7 +99,7 @@ def tarjeta(caso, v, cat, hoy, base_propuestas):
                 dia = fecha_corta(hoy + (date.fromisoformat(x["fecha"]) - primero))
                 dia = "Hoy" if date.fromisoformat(x["fecha"]) == primero else dia
             t["pasos"].append({"dia": dia, "texto": limpio(x["texto"])})
-        t["evento"], t["hecho"] = "t1", "Listo: seguí y di me gusta"
+        t["evento"], t["hecho"] = "t1", "Lo hice yo"
     elif acc == "t2":
         t["pasos"] = [{"dia": None, "texto": x} for x in tiempos[1].get("pasos", [])]
         t["mensajes"] = tiempos[1].get("mensajes", [])
@@ -168,9 +173,11 @@ def tarjeta(caso, v, cat, hoy, base_propuestas):
 
 def armar(hoy):
     cat = cargar_catalogo()
-    tope = (cat.get("ritmo") or {}).get("max_t1_por_dia", 2)
     base = (FABRICA / "sitio-url.txt").read_text(encoding="utf-8").strip() if (FABRICA / "sitio-url.txt").exists() else None
-    para_hoy, chicos, cola, esperando, casos, sin_ficha = [], [], [], [], [], []
+    freno = leer_json(TOQUES / "freno.json", {}) or {}
+    frenado = freno if freno.get("hasta") and hoy.isoformat() <= freno["hasta"] else None
+    pausados = leer_json(TOQUES / "pausados.json", {}) or {}
+    para_hoy, tiempo1, esperando, casos, sin_ficha = [], [], [], [], []
     cuenta = {e: 0 for e in venta.ETAPAS}
     plata = {"cobrado": 0, "por_cobrar": 0, "mrr": 0}
     abiertas, hay_ofertas = 0, False
@@ -204,34 +211,39 @@ def armar(hoy):
         casos.append(fila)
         if not f:
             continue
-        if f <= hoy:
-            para_hoy.append(tarjeta(caso, v, cat, hoy, base))
-        else:
-            esperando.append({"marca": fila["marca"], "accion": venta.ACCIONES.get(prox["accion"], prox["accion"]),
+        if f > hoy:
+            accion = venta.ACCIONES.get(prox["accion"], prox["accion"])
+            if prox["accion"] == "t1":
+                accion = "Tiempo 1 · lo hace la tarea de toques" + (" (en pausa)" if caso.name in pausados else "")
+            esperando.append({"marca": fila["marca"], "accion": accion,
                               "fecha_txt": fecha_corta(f), "en": cuando(f, hoy), "_f": f.isoformat()})
-        # los me gusta de los días 2 y 3 del Tiempo 1, corridos según el día en que Rama lo empezó de verdad
-        hechos = v.get("hechos", [])
-        t1 = next((date.fromisoformat(h["fecha"]) for h in hechos if h["evento"] == "t1"), None)
-        if t1 and v["etapa"] == "calentando" and not any(h["evento"] == "t2" for h in hechos):
-            pasos = [x for x in v["plan"]["t1"].get("pasos", []) if x.get("fecha")]
-            if pasos:
-                corrimiento = t1 - date.fromisoformat(pasos[0]["fecha"])
-                for x in pasos[1:]:
-                    if date.fromisoformat(x["fecha"]) + corrimiento == hoy:
-                        chicos.append({"marca": fila["marca"], "texto": limpio(x["texto"])})
+        elif prox["accion"] == "t1":
+            # el Tiempo 1 lo hace la tarea "Instagram: toques del día"; acá se ve en qué anda
+            t = tarjeta(caso, v, cat, hoy, base)
+            if caso.name in pausados:
+                t["estado"] = "En pausa para esta marca: " + pausados[caso.name]
+            elif frenado:
+                t["estado"] = "Frenado: Instagram limitó la cuenta. Se retoma cuando lo digas."
+            elif t["atraso"]:
+                t["estado"] = f"Le tocaba el {fecha_corta(f)}: la tarea de toques lo recupera."
+            else:
+                t["estado"] = "Le toca hoy a la tarea de toques."
+            tiempo1.append(t)
+        else:
+            para_hoy.append(tarjeta(caso, v, cat, hoy, base))
 
     para_hoy.sort(key=lambda t: (ORDEN.index(t["accion"]) if t["accion"] in ORDEN else 99, -t["atraso"], t["marca"]))
-    nuevos = [t for t in para_hoy if t["accion"] == "t1"]
-    nuevos.sort(key=lambda t: -t["atraso"])
-    for t in nuevos[tope:]:
-        para_hoy.remove(t)
-        cola.append({"marca": t["marca"], "slug": t["slug"]})
+    tiempo1.sort(key=lambda t: (-t["atraso"], t["marca"]))
     esperando.sort(key=lambda x: x["_f"])
     casos.sort(key=lambda x: x["_f"])
     for x in esperando + casos:
         x.pop("_f", None)
 
     avisos = []
+    if frenado:
+        avisos.append("Los toques automáticos de Instagram (Tiempo 1) están frenados por un límite o un bloqueo de Instagram "
+                      "(el detalle está en toques/freno.json). Se retoman cuando le digas al coordinador que la cuenta ya "
+                      "te deja seguir. Lo tuyo, del Tiempo 2 en adelante, sigue igual.")
     if hay_ofertas and not cat.get("confirmado"):
         avisos.append("Los precios del catálogo están sin confirmar: las propuestas con números siguen en borrador y no se mandan. Decile «precios ok» al coordinador (o qué cambiar).")
     elif cat.get("confirmado") and hay_ofertas and not base:
@@ -245,8 +257,8 @@ def armar(hoy):
         "fecha": hoy.isoformat(),
         "fecha_txt": f"{DIAS_LARGOS[hoy.weekday()]} {hoy.day} de {MESES[hoy.month - 1]}",
         "generado": datetime.now(PANAMA).strftime("%d/%m %H:%M") + " de Panamá",
-        "hoy": para_hoy, "chicos": chicos, "cola": cola, "tope": tope, "esperando": esperando,
-        "minutos": sum(MINUTOS.get(t["accion"], 3) for t in para_hoy) + len(chicos),
+        "hoy": para_hoy, "tiempo1": tiempo1, "frenado": bool(frenado), "esperando": esperando,
+        "minutos": sum(MINUTOS.get(t["accion"], 3) for t in para_hoy),
         "numeros": {"demos": len(casos), "tocadas": tocadas, "charlas": charlas, "ventas": ventas},
         "embudo": [[nombre, sum(cuenta[e] for e in etapas)] for nombre, etapas in EMBUDO],
         "plata": {**plata, "abiertas": abiertas if cat.get("confirmado") else None},
@@ -269,7 +281,8 @@ def main():
     escribir_json(FABRICA / "hoy.json", datos)
     salir({"ok": True, "fecha": datos["fecha"], "salida": "fabrica/hoy.html",
            "para_hoy": [{"marca": t["marca"], "que": t["titulo"], "atraso_dias": t["atraso"]} for t in datos["hoy"]],
-           "me_gusta_de_hoy": len(datos["chicos"]), "en_fila": [c["marca"] for c in datos["cola"]],
+           "tiempo1": [{"marca": t["marca"], "estado": t["estado"], "atraso_dias": t["atraso"]} for t in datos["tiempo1"]],
+           "frenado": datos["frenado"],
            "minutos": datos["minutos"], "numeros": datos["numeros"], "plata": datos["plata"],
            "manana": [x["marca"] + ": " + x["accion"] for x in datos["esperando"] if x["en"] == "mañana"],
            "avisos": datos["avisos"]})

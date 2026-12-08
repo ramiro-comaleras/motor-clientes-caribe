@@ -239,9 +239,5 @@
       "es": "Te paso la mensualidad de este mes: USD {mensual}. Cualquier cambio que necesites en la web, me dices.",
       "en": "Here's this month's fee: USD {mensual}. If you need any change on the site, just tell me."
     }
-  },
-  "ritmo": {
-    "max_t1_por_dia": 2,
-    "nota": "Cuántas cuentas nuevas se empiezan a seguir por día como mucho (para cuidar la cuenta de Instagram y los 10 minutos diarios de Rama)."
   }
 }

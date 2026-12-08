@@ -1,8 +1,9 @@
 {
   "fecha": "2026-12-07",
   "fecha_txt": "lunes 7 de diciembre",
-  "generado": "07/12 19:47 de Panamá",
-  "hoy": [
+  "generado": "07/12 19:55 de Panamá",
+  "hoy": [],
+  "tiempo1": [
     {
       "slug": "divers-paradise-bocas",
       "marca": "Divers Paradise Boutique Hotel",
@@ -12,7 +13,7 @@
       "titulo": "Tiempo 1 · seguir y dar me gusta",
       "atraso": 0,
       "evento": "t1",
-      "hecho": "Listo: seguí y di me gusta",
+      "hecho": "Lo hice yo",
       "nota": null,
       "pasos": [
         {
@@ -35,111 +36,110 @@
       "mensajes": [],
       "demo": "https://divers-paradise-bocas-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/Bq72aifYsqpVLcZ8W5nkD1",
-      "propuesta": null
+      "propuesta": null,
+      "estado": "Frenado: Instagram limitó la cuenta. Se retoma cuando lo digas."
     }
   ],
-  "chicos": [],
-  "cola": [],
-  "tope": 2,
+  "frenado": true,
   "esperando": [
     {
       "marca": "Hotel Tierra Verde",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mar 8 dic",
       "en": "mañana"
     },
     {
       "marca": "Bocas Real Estate Group",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mié 9 dic",
       "en": "en 2 días"
     },
     {
       "marca": "AYANUKA",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "jue 10 dic",
       "en": "en 3 días"
     },
     {
       "marca": "Crossing With Sugar",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "vie 11 dic",
       "en": "en 4 días"
     },
     {
       "marca": "Tours Bocas del Toro",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "lun 14 dic",
       "en": "en 7 días"
     },
     {
       "marca": "Coral Bay Bungalows",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mar 15 dic",
       "en": "en 8 días"
     },
     {
       "marca": "Bocas Water Excursions",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques (en pausa)",
       "fecha_txt": "mié 16 dic",
       "en": "en 9 días"
     },
     {
       "marca": "Bocas Surf Academy",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "jue 17 dic",
       "en": "en 10 días"
     },
     {
       "marca": "Bocas Surf Sessions",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques (en pausa)",
       "fecha_txt": "vie 18 dic",
       "en": "en 11 días"
     },
     {
       "marca": "The Experience Surf Camp",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "lun 21 dic",
       "en": "en 14 días"
     },
     {
       "marca": "Villas Inara Puerto Viejo",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mar 22 dic",
       "en": "en 15 días"
     },
     {
       "marca": "Olinca Boutique Hotel",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mié 23 dic",
       "en": "en 16 días"
     },
     {
       "marca": "3 Bamboo Ecolodge",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "lun 28 dic",
       "en": "en 21 días"
     },
     {
       "marca": "Black Bamboo",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mar 29 dic",
       "en": "en 22 días"
     },
     {
       "marca": "Wildlife Lodge Cahuita",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "mié 30 dic",
       "en": "en 23 días"
     },
     {
       "marca": "Umami Hotel Garden Spa",
-      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "lun 4 ene",
       "en": "en 28 días"
     }
   ],
-  "minutos": 2,
+  "minutos": 0,
   "numeros": {
     "demos": 17,
     "tocadas": 0,
@@ -414,6 +414,7 @@
     }
   ],
   "avisos": [
+    "Los toques automáticos de Instagram (Tiempo 1) están frenados por un límite o un bloqueo de Instagram (el detalle está en toques/freno.json). Se retoman cuando le digas al coordinador que la cuenta ya te deja seguir. Lo tuyo, del Tiempo 2 en adelante, sigue igual.",
     "Los precios del catálogo están sin confirmar: las propuestas con números siguen en borrador y no se mandan. Decile «precios ok» al coordinador (o qué cambiar)."
   ],
   "confirmado": false

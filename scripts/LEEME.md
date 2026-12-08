@@ -28,6 +28,7 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 
 `_fabrica.py` tiene lo compartido (catálogo, precio, fechas escritas a mano, casos cerrados). La fecha de «hoy» es la de Panamá; para probar otro día: `FABRICA_HOY=AAAA-MM-DD`.
 
+- **hoy.py y los toques:** el Tiempo 1 no es tarea de Rama (lo hace la tarea de `toques.py`). La Hoja lo muestra aparte y lee `toques/freno.json` y `toques/pausados.json` para decir si está frenado o en pausa.
 - **El precio** es siempre `sistema + complementos incluidos` del catálogo; `propuesta.py` frena el voseo, las promesas de resultado y los complementos sin precio.
 - **venta.py** no guarda un estado suelto: la etapa, el próximo paso y la plata se recalculan cada vez a partir del plan y de los hechos anotados (`derivar`). Eventos: `t1 t2 respondio t3 t4 seguimiento interes llamada propuesta gano cobro arranque entregado pausa retomar perdio nota`.
 - **Fechas del plan:** `venta.py abrir` las lee de `resumen.json` («Lun 14 a mié 16 de diciembre», «o el lun 21 si nunca contestaron»). Si un día de la semana no coincide con la fecha, lo avisa en `plan_revisar`.

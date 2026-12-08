@@ -43,7 +43,7 @@ Los precios todavía no están confirmados por Rama. **No digas ningún número.
 
 **¿Qué cubre la mensualidad y cuándo empieza?** Hosting, dominio, los cambios que necesites, el asistente de WhatsApp al día, una revisión por mes y soporte. Empieza un mes después de publicar.
 
-**¿Hay permanencia?** No. Si quieres cortar, me avisas con 30 días.
+**¿Hay permanencia?** No. Si quieres cancelar, me avisas con 30 días.
 
 **¿Me garantizas reservas?** No prometo un número de reservas: depende de tu temporada, tus precios y tu oferta. Lo que sí queda medido es de dónde llega cada consulta, para decidir con datos.
 

@@ -145,19 +145,32 @@ def main():
 
         r = correr(tmp, "hoy.py", hoy="2026-12-06")
         ok(r["ok"] and r["para_hoy"] == [] and r["manana"], "el día anterior no hay toques", r)
+        # el Tiempo 1 lo hace la tarea de toques de Instagram: la hoja no se lo carga a Rama
         r = correr(tmp, "hoy.py", hoy="2026-12-08")
-        ok(len(r["para_hoy"]) == 1 and r["para_hoy"][0]["atraso_dias"] == 1, "el Tiempo 1 sin hacer aparece atrasado", r)
+        ok(r["para_hoy"] == [] and len(r["tiempo1"]) == 1 and r["tiempo1"][0]["atraso_dias"] == 1 and not r["frenado"],
+           "el Tiempo 1 va aparte, no como tarea de Rama", r)
         d = json.loads((tmp / "fabrica" / "hoy.json").read_text(encoding="utf-8"))
-        ok(d["hoy"][0]["pasos"][0] == {"dia": "Hoy", "texto": "Seguí @hoteldeprueba y me gusta al posteo del muelle: https://www.instagram.com/p/AAA/"},
-           "el primer paso queda para hoy y sin la fecha vieja", d["hoy"][0]["pasos"])
+        ok(d["tiempo1"][0]["pasos"][0] == {"dia": "Hoy", "texto": "Seguí @hoteldeprueba y me gusta al posteo del muelle: https://www.instagram.com/p/AAA/"},
+           "el primer paso queda para hoy y sin la fecha vieja", d["tiempo1"][0]["pasos"])
         ok("__DATOS__" not in (tmp / "fabrica" / "hoy.html").read_text(encoding="utf-8"), "la hoja incrusta los datos")
+        (tmp / "toques").mkdir()
+        (tmp / "toques" / "freno.json").write_text(json.dumps({"hasta": "2026-12-31", "motivo": "Instagram limitó los follows."}), encoding="utf-8")
+        r = correr(tmp, "hoy.py", hoy="2026-12-08")
+        ok(r["frenado"] and r["tiempo1"][0]["estado"].startswith("Frenado") and "frenados" in r["avisos"][0], "con freno.json la hoja avisa que los toques están frenados", r)
+        (tmp / "toques" / "freno.json").unlink()
+        (tmp / "toques" / "pausados.json").write_text(json.dumps({"hotel-de-prueba": "Instagram sin confirmar"}), encoding="utf-8")
+        r = correr(tmp, "hoy.py", hoy="2026-12-08")
+        ok(not r["frenado"] and r["tiempo1"][0]["estado"] == "En pausa para esta marca: Instagram sin confirmar", "pausados.json se ve en la hoja", r)
+        (tmp / "toques" / "pausados.json").unlink()
 
-        r = correr(tmp, "venta.py", "reporte", entrada="REPORTE 2026-12-08\nhotel-de-prueba: t1\n", hoy="2026-12-08")
-        ok(r["ok"] and r["anotados"][0]["etapa"] == "calentando" and r["anotados"][0]["proxima"] == {"accion": "t2", "fecha": "2026-12-10"},
+        r = correr(tmp, "venta.py", "anotar", C, "t1", "--por", "Claude", "--nota", "seguí @hoteldeprueba y me gusta al posteo 1", hoy="2026-12-08")
+        ok(r["ok"] and r["etapa"] == "calentando" and r["proxima"] == {"accion": "t2", "fecha": "2026-12-10"},
            "t1 hecho un día tarde corre el Tiempo 2", r)
-        ok("seguí y di me gusta (Rama)" in (caso / "bitacora.md").read_text(encoding="utf-8"), "la bitácora queda escrita")
+        ok("(Claude)" in (caso / "bitacora.md").read_text(encoding="utf-8"), "la bitácora dice quién dio el toque")
         r = correr(tmp, "hoy.py", hoy="2026-12-09")
-        ok(r["me_gusta_de_hoy"] == 1 and r["para_hoy"] == [], "el me gusta del día 2 se corre con el arranque real", r)
+        ok(r["para_hoy"] == [] and r["tiempo1"] == [] and r["manana"], "con el Tiempo 1 hecho, a Rama le toca recién el Tiempo 2", r)
+        r = correr(tmp, "hoy.py", hoy="2026-12-10")
+        ok(len(r["para_hoy"]) == 1 and r["para_hoy"][0]["que"].startswith("Tiempo 2"), "el Tiempo 2 sí es tarea de Rama", r)
 
         r = correr(tmp, "venta.py", "reporte", entrada="hotel-de-prueba: t2\nno-existe: t1\nhotel-de-prueba: cobro\n", hoy="2026-12-10")
         ok(not r["ok"] and len(r["anotados"]) == 1 and len(r["errores"]) == 2, "el reporte anota lo bueno y devuelve los errores", r)
