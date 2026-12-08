@@ -1,0 +1,47 @@
+{
+  "slug": "playa-506",
+  "creado": "2026-12-08T01:05:43+00:00",
+  "actualizado": "2026-12-08T01:06:03+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": "arquitecto",
+  "rondas": 0,
+  "nota": "radiografía lista; demo en tú; fuga: cero medición + web solo en inglés + portada apagada",
+  "historial": [
+    {
+      "fecha": "2026-12-08T01:05:43+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-08T01:05:43+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-08T01:05:43+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "ficha lista",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-08T01:05:43+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-08T01:06:03+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "radiografía lista; demo en tú; fuga: cero medición + web solo en inglés + portada apagada",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-08T01:06:03+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "playa506.com",
+  "organizacion": "Playa 506",
+  "patron_correo": null,
+  "correos_genericos": [
+    "info@playa506.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "support",
+      "correo": "info@playa506.com",
+      "tipo_correo": "generic",
+      "confianza": 82,
+      "verificacion": null,
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://natureincostarica.com/accommodations-in-costa-rica/hostels",
+        "https://natureincostarica.com/provinces-in-costa-rica/limon-province",
+        "https://natureincostarica.com/nature-areas-costa-rica/what-to-do-puerto-viejo-de-talamanca-area"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}

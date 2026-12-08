@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "url": "https://playa506.com",
+  "url_final": "https://playa506.com/",
+  "estado_http": 200,
+  "nombre": "Playa 506",
+  "titulo": "Beachfront Hostel & Ecolodge in Puerto Viejo | Playa 506",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "CHECK AVAILABILITY",
+      "href": "https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c",
+      "destino": "externo:new-booking.frontdeskmaster.com",
+      "primera_pantalla": true,
+      "y_px": 344
+    },
+    {
+      "texto": "Contact us for more information",
+      "href": "https://playa506.com/contactus/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 5056
+    },
+    {
+      "texto": "+(506)-8593-7485",
+      "href": "https://wa.me/50685937485?text=Hi%20there!%20I%27m%20interested%20in%20staying%20at%20Playa%20506%20Beachfront%20Hostel%20and%20would%20like%20more%20info%20about%20availability.",
+      "destino": "whatsapp",
+      "primera_pantalla": false,
+      "y_px": 6504
+    },
+    {
+      "texto": "CONTACT US",
+      "href": "https://playa506.com/contactus/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 7336
+    },
+    {
+      "texto": "Facebook",
+      "href": "https://www.facebook.com/playa506",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 8011
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "CHECK AVAILABILITY"
+    ]
+  },
+  "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+      {
+        "href": "https://wa.me/50685937485?text=Hi%20there!%20I%27m%20interested%20in%20staying%20at%20Playa%20506%20Beachfront%20Hostel%20and%20would%20like%20more%20info%20about%20availability.",
+        "numero": "50685937485",
+        "con_texto": true,
+        "texto": "Hi there! I'm interested in staying at Playa 506 Beachfront Hostel and would like more info about availability.",
+        "texto_boton": "+(506)-8593-7485"
+      }
+    ]
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/playa506",
+    "instagram": "https://www.instagram.com/playa506/",
+    "youtube": "https://www.youtube.com/channel/UCxXmTEfNGA4M3vTD3eYr3Og"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Playa+506&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=playa506.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
