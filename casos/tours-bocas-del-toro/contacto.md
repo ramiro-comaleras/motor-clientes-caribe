@@ -1,7 +1,7 @@
 CONTACTO — Tours Bocas del Toro · @tours.islacolon · quién decide: la cuenta de la marca (no aparece el nombre del dueño; las reseñas nombran al capitán Jorge y a los guías Manuel y Carlos)
 
 Idioma: español, de tú (Panamá). Es una agencia con equipo: escribile a la cuenta en plural ("ustedes") hasta saber quién contesta.
-Demo: https://tours-bocas-del-toro-ramalab.vercel.app (abre en el móvil el 7 dic 2026, scroll horizontal 0). Hero con Cayo Zapatilla desde el dron, los 3 más vendidos con precio y botón, el itinerario real de Zapatilla, reseñas de Google y un formulario (tour, fecha, personas) que arma el WhatsApp. Lista para el píxel de Meta.
+Ángulo (8 dic): video con dron, sin web. CASO EN PAUSA: no hay Tiempo 1 hasta que Rama lo retome; las fechas de abajo quedan como referencia.
 
 ## Su Instagram (embed público, 7 dic 2026)
 25.082 seguidores · 603 publicaciones · reels de destino, 2 o 3 por semana. Los 6 que se ven:
@@ -31,34 +31,34 @@ Una sola respuesta, según lo que suban:
 - "¿Quién arma los videos de la cuenta? Están muy bien." (sirve para saber quién decide)
 Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.
 
-## Tiempo 4 · El ofrecimiento
-Antes de mandarlo: buscá "Tours Bocas del Toro" en la Biblioteca de anuncios de Meta (facebook.com/ads/library, Panamá) y fijate que sigan los anuncios activos. Si ya no hay anuncios, usá el DM B.
+## Tiempo 4 · El ofrecimiento: video con dron (plan nuevo, 8 dic)
+La web de ellos anda bien: no se ofrece web ni se habla de la web. El ángulo es el video de sus anuncios: hoy el hero de su web es un video de surf y los anuncios del paquete a Bocas usan reels con texto encima.
+Antes de mandarlo: buscá "Tours Bocas del Toro" en la Biblioteca de anuncios de Meta (Panamá). Si siguen los anuncios, DM A; si no, DM B. Adjuntá un reel corto tuyo de Zapatilla o del bote al atardecer (de biblioteca-web/).
 
-DM A, con anuncios activos (55 palabras):
-"Vi que tienen anuncios corriendo con el paquete a Bocas, y la web no tiene el píxel de Meta: los anuncios no saben quién terminó reservando. Además en el celular se corre de costado. Les armé cómo podría verse, con los tours más vendidos arriba: https://tours-bocas-del-toro-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+DM A, con anuncios activos (52 palabras):
+"Vi sus anuncios del paquete a Bocas, ¡muy buena idea! Yo vivo acá y filmo con dron para tours y hoteles. Les dejo un reel de Zapatilla para que vean cómo se verían sus tours desde arriba en los anuncios. ¿Lo vemos en una llamada de 15 minutos?"
 
-DM B, sin anuncios (48 palabras):
-"Tienen 25 mil seguidores y 180 reseñas de 5 estrellas, pero en el celular la web se corre de costado y el tour más vendido aparece muy abajo. Les armé cómo podría verse: https://tours-bocas-del-toro-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+DM B, sin anuncios (45 palabras):
+"Tienen 25 mil seguidores y unos reels de destino buenísimos. Yo vivo en Bocas y filmo con dron: les dejo un reel de Zapatilla para que vean cómo se verían sus tours desde arriba. ¿Lo vemos en una llamada de 15 minutos?"
 
 ## Si no contestan nunca
-- Si para el viernes 18 no contestaron la historia ni el comentario: mandá igual el DM el lunes 21, sin conversación previa.
-- Seguimiento, 4 días después sin respuesta (viernes 25 si mandaste el lunes 21; si preferís no escribir en Navidad, el sábado 26):
-"Se los dejo de nuevo por si se perdió: https://tours-bocas-del-toro-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Saludos desde Bocas!"
-- Si tampoco contestan: no insistas más por Instagram. Queda a tu criterio escribir al +507 6554-0072 desde tu teléfono o a info@toursbocasdeltoro.com.
+- Si no contestaron la historia ni el comentario en 3 días: mandá igual el DM, sin conversación previa.
+- Seguimiento, 4 días después sin respuesta: "Se los dejo de nuevo por si se perdió. Si no es el momento, me dicen y no insisto. ¡Saludos desde Bocas!"
+- Si tampoco contestan: no insistas más por Instagram.
 
 ## Si contestan el ofrecimiento
 - "Sí, hablemos": "¡Buenísimo! ¿Les va mañana o el jueves? 15 minutos, por llamada o paso por la oficina."
-- "¿Cuánto cuesta?": "Depende de lo que necesiten (la web con reservas y el píxel, que el WhatsApp conteste solo, o video con dron para los anuncios). En 15 minutos lo vemos y les mando una propuesta con números." No des precio por chat.
-- "Ya tenemos web" / "Ya tenemos quien la hace": "¡Perfecto! Quédense con la propuesta como idea. Y si quieren tomas de dron de sus tours para los anuncios, estoy acá."
-- "¿Quién eres?": "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y tours de la zona."
+- "¿Cuánto cuesta?": "Depende de cuántos tours filmemos y para qué (anuncios, web, Instagram). En 15 minutos lo vemos y les mando una propuesta con números." No des precio por chat (el catálogo tiene "Producción con dron de tu lugar").
+- "Ya tenemos quien filme": "¡Perfecto! Si algún día necesitan tomas aéreas de un tour puntual, estoy acá."
+- "¿Quién eres?": "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, webs y reservas por WhatsApp para hoteles y tours de la zona."
 
 ## Notas para Rama
-- No se pudo comprobar, no lo digas: quién es el dueño o quién decide; si venden en TripAdvisor, Viator o GetYourGuide; el link de la bio y las destacadas (miralas desde tu celu); el formulario de fecha del carrito de su web (Cloudflare frenó la revisión); el precio de B/199 del paquete fuera del anuncio; cuánto venden por la web.
-- La web tiene GA4 y GTM: no digas "no miden nada", decí "no tiene el píxel de Meta".
-- Ojo: la web dice que las reservas pagadas online son 100 % no reembolsables. No lo menciones en el primer contacto.
-- Pendiente en la demo: fotos propias de los tours (bote, guías, snorkel). Hoy usa fotos de su web y tus tomas. Ofrecé filmar un tour.
+- **Caso en pausa desde el 8 dic** (toques/pausados.json y venta.py): su web anda bien en el celu y vende tours y suites; el diagnóstico anterior fue un falso positivo (detalle en revision-rama-8dic.md). Para retomarlo con este plan, pedilo y se arman fechas nuevas de Tiempo 1.
+- La demo web (tours-bocas-del-toro-ramalab.vercel.app) NO se manda.
+- No se pudo comprobar, no lo digas: quién es el dueño; si venden en TripAdvisor, Viator o GetYourGuide; cuánto venden por los anuncios.
+- La web tiene GA4 y GTM, pero no el píxel de Meta: sirve para la llamada si pagan anuncios, no para el primer mensaje.
 - 3 preguntas para la llamada:
-  1. ¿Cuántas reservas les entran por la web y cuántas por WhatsApp en un mes de temporada?
-  2. ¿Los anuncios del paquete a B/199 traen ventas? ¿Cómo saben cuáles vienen de ahí?
-  3. ¿Cuáles son sus 3 tours que más salen, y quién contesta el WhatsApp?
-- Qué ofrecer primero: web ordenada con reserva directa y píxel para sus anuncios (ya está la demo). De segundo, video con dron de Zapatilla y Playa Estrella para el hero y los anuncios (hoy usan reels con texto encima). Después, agente de WhatsApp.
+  1. ¿Qué tours les gustaría mostrar mejor en los anuncios y en Instagram?
+  2. ¿Los anuncios del paquete a B/199 traen ventas? ¿Quién les hace los videos?
+  3. ¿Venden las suites aparte o solo en paquete con los tours?
+- Qué ofrecer primero: producción con dron de Zapatilla, Playa Estrella y el bote (para anuncios, reels y el hero de su web). De segundo, el píxel de Meta si siguen con anuncios.

@@ -1,7 +1,7 @@
 CONTACTO — Coral Bay Bungalows · @coralbaybungalows · quién decide: la cuenta de la marca (no aparece el nombre del dueño; las reseñas nombran a Alfred y Sonia y una dice "la calidad humana de sus dueños")
 
 Idioma: su Instagram y su web son en inglés y los dueños parecen europeos (aviso legal tipo alemán, chat que saluda en alemán), pero contestan reseñas en español y en inglés. Abrí en inglés (va la versión en español al lado, de tú). Si contestan en español, seguí en español.
-Demo: https://coral-bay-bungalows-ramalab.vercel.app (abre en el móvil el 7 dic 2026, scroll horizontal 0). Hero con sus bungalows y la raya bajo su muelle + tu toma aérea, la reserva directa con los 6 bungalows y su precio, ES/EN, WhatsApp con texto, reseñas de Google.
+Ángulo (8 dic): video con dron, sin web. CASO EN PAUSA: no hay Tiempo 1 hasta que Rama lo retome; las fechas de abajo quedan como referencia.
 
 ## Su Instagram (embed público, 7 dic 2026)
 232 seguidores · 68 publicaciones · videos de celular, en inglés, sin precio ni llamado a reservar. Los 6 que se ven:
@@ -30,36 +30,31 @@ Una sola respuesta, según lo que suban:
 - "Who makes your videos? Have you ever filmed the bungalows from above?" / "¿Quién hace sus videos? ¿Alguna vez filmaron los bungalows desde arriba?" (sirve para saber quién decide y abre el tema dron)
 Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.
 
-## Tiempo 4 · El ofrecimiento
-Antes de mandarlo: buscá "Coral Bay Bungalows" en Google Maps desde tu celu y fijate que el botón de precios siga mostrando Hotels.com y Expedia (y no su web). Si ya aparece su web, usá el DM B.
+## Tiempo 4 · El ofrecimiento: video con dron (plan nuevo, 8 dic)
+Su web anda y tiene reserva directa: no se ofrece web ni se habla de la web. El ángulo es el contenido: 232 seguidores, posteos de celular y su mejor foto aérea mide 1280 px, en un lugar de US$479 a US$699 la noche. Adjuntá un reel corto tuyo sobre agua (bocas-atardecer-muelles o arrecife-manglar de biblioteca-web/).
 
-DM A, Google sigue mandando a las agencias (EN, 58 palabras):
-"Your place looks amazing, 5 stars with 85 reviews. One thing I noticed: on Google Maps the price button sends people to Expedia and Hotels.com, not to your own booking page. I put together how your site could look, with direct booking up front and video: https://coral-bay-bungalows-ramalab.vercel.app Want to see it on a 15-minute call?"
-(ES) "Tu lugar se ve increíble, 5 estrellas con 85 reseñas. Algo que vi: en Google Maps el botón de precio manda a Expedia y Hotels.com, no a tu página de reservas. Te armé cómo podría verse tu web, con la reserva directa al frente y video: https://coral-bay-bungalows-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
-
-DM B, si Google ya muestra su web (EN, 45 palabras):
-"Your bungalows deserve to be seen from above. I put together how your site could look, with video, direct booking up front and WhatsApp: https://coral-bay-bungalows-ramalab.vercel.app Want to see it on a 15-minute call?"
-(ES) "Tus bungalows merecen verse desde arriba. Te armé cómo podría verse tu web, con video, la reserva directa al frente y WhatsApp: https://coral-bay-bungalows-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+DM (EN, 50 palabras):
+"Your bungalows over the reef deserve to be seen from above. I live in Bocas and film hotels with a drone; here's a short reel of mine so you can picture yours. Footage like this works for Instagram, Google and your site. Want to talk for 15 minutes?"
+(ES) "Tus bungalows sobre el arrecife merecen verse desde arriba. Vivo en Bocas y filmo hoteles con dron; te dejo un reel mío para que te imagines el tuyo. Ese material sirve para Instagram, Google y tu web. ¿Lo hablamos 15 minutos?"
 
 ## Si no contestan nunca
-- Si para el sábado 19 no contestaron la historia ni el comentario: mandá igual el DM el martes 22, sin conversación previa.
-- Seguimiento, 4 días después sin respuesta (sábado 26; si preferís no escribir en Navidad, lunes 28):
-"Sharing it again in case it got lost: https://coral-bay-bungalows-ramalab.vercel.app If it's not the right time, just tell me and I won't insist. Greetings from Bocas!" / "Te lo dejo de nuevo por si se perdió: https://coral-bay-bungalows-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
-- Si tampoco contestan: no insistas más por Instagram. Queda a tu criterio escribir a info@coralbaybungalows.com o al +507 6606 8116 desde tu teléfono.
+- Si no contestaron la historia ni el comentario en 3 días: mandá igual el DM, sin conversación previa.
+- Seguimiento, 4 días después sin respuesta: "Sharing it again in case it got lost. If it's not the right time, just tell me and I won't insist. Greetings from Bocas!" / "Te lo dejo de nuevo por si se perdió. Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
+- Si tampoco contestan: no insistas más por Instagram.
 
 ## Si contestan el ofrecimiento
 - "Sí, hablemos": "Great! Tomorrow or Thursday? 15 minutes by call, or I can come over to Solarte." / "¡Buenísimo! ¿Mañana o el jueves? 15 minutos por llamada, o paso por Solarte."
-- "¿Cuánto cuesta?": "Depends on what you need (drone video, the site with direct booking, or WhatsApp that answers on its own). Let's see it in 15 minutes and I'll send you a proposal with numbers." No des precio por chat.
-- "Ya tenemos web": "Perfect! Keep the proposal as an idea. And if you want drone footage of the bungalows over the reef, I'm right here." / "¡Perfecto! Quédate con la propuesta como idea. Y si quieres tomas de dron de los bungalows sobre el arrecife, estoy acá."
+- "¿Cuánto cuesta?": "It depends on what you want to show (bungalows, reef, bar, sunset). Let's talk for 15 minutes and I'll send you a proposal with numbers." / "Depende de qué quieras mostrar (bungalows, arrecife, bar, atardecer). Lo hablamos 15 minutos y te mando una propuesta con números." No des precio por chat (catálogo: "Producción con dron de tu lugar").
+- "Ya tenemos video": "Perfect! If you ever want aerial shots of the bungalows over the reef, I'm right here." / "¡Perfecto! Si algún día quieres tomas aéreas de los bungalows sobre el arrecife, estoy acá."
 - "¿Quién eres?": "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and WhatsApp booking for hotels and tours in the area." / "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, webs y reservas por WhatsApp para hoteles y tours de la zona."
 
 ## Notas para Rama
-- No se pudo comprobar, no lo digas: quién es el dueño (Alfred y Sonia salen en una reseña, sin cargo); cuánto les cobra Expedia de comisión; si el precio directo es más barato que el de las agencias para las mismas fechas (directo "desde US$479"; Google mostró 509 US$ en Expedia para 17-18 dic, pero no es la misma comparación); cuál de sus dos teléfonos tiene WhatsApp (web +507 6606 8116, Google +507 6671-1544); el link de la bio y las destacadas (miralos desde tu celu).
-- Ojo: el ícono de Instagram de su web lleva a @coralbaysolarte, que Instagram muestra como roto. Sirve para la llamada ("la web manda a un Instagram que no existe"), no para el primer mensaje.
-- Tienen motor de reservas propio (Wix Hotels): no digas "no tienen reserva directa"; decí "Google no la muestra".
-- La demo usa el WhatsApp del teléfono de la web: confirmalo con ellos antes de mostrar el botón en vivo.
+- **Caso en pausa desde el 8 dic** (toques/pausados.json y venta.py): tienen reserva directa que funciona; el diagnóstico anterior fue un falso positivo (detalle en revision-rama-8dic.md). Para retomarlo con este plan, pedilo y se arman fechas nuevas de Tiempo 1.
+- La demo web (coral-bay-bungalows-ramalab.vercel.app) NO se manda.
+- Para la llamada, no para el primer mensaje: el ícono de Instagram de su web lleva a @coralbaysolarte, que no existe; y en Google Maps el botón de precio muestra Expedia y Hotels.com.
+- No se pudo comprobar, no lo digas: quién es el dueño (Alfred y Sonia salen en una reseña, sin cargo); cuánto les cobra Expedia; cuál de sus dos teléfonos tiene WhatsApp.
 - 3 preguntas para la llamada:
-  1. ¿Qué parte de sus reservas les llega por Expedia y Hotels.com, y cuánto les pagan de comisión?
-  2. ¿Tienen WhatsApp para huéspedes? ¿Cuál de los dos teléfonos contestan?
-  3. ¿Tienen video con dron de los bungalows? ¿Lo usarían en Instagram, en la web y en Google?
-- Qué ofrecer primero: video con dron de los bungalows sobre el arrecife (su mejor foto aérea mide 1280 px y es el ticket más alto de la cola, US$479 a US$699 la noche). De segundo, la web con la reserva directa al frente y conectar su motor a Google para que el botón de precio muestre su web. Después, agente de WhatsApp.
+  1. ¿Tienen video con dron de los bungalows? ¿Dónde lo usarían (Instagram, Google, web)?
+  2. ¿Quién les maneja el Instagram?
+  3. ¿Qué parte de sus reservas les llega por Expedia y Hotels.com?
+- Qué ofrecer primero: producción con dron de los bungalows sobre el arrecife, el bar y el atardecer. De segundo, contenido mensual para Instagram si les interesa crecer ahí.
