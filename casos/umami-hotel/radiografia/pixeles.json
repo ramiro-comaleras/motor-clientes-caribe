@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "url": "https://www.umamihotel.com/",
+  "url_final": "https://www.umamihotel.com/",
+  "estado_http": 200,
+  "nombre": "Umami Hotel",
+  "titulo": "Umami Hotel Garden Spa - Puerto Viejo",
+  "idioma_html": "en",
+  "medicion": {
+    "pixel_meta": true,
+    "pixel_meta_ids": [
+      "2217605118434977"
+    ],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "RESERVACIONES",
+      "href": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=5637",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": true,
+      "y_px": 51
+    },
+    {
+      "texto": "reservations@umamihotel.com",
+      "href": "mailto:reservations@umamihotel.com?Subject=Info%20request",
+      "destino": "correo",
+      "primera_pantalla": true,
+      "y_px": 120
+    },
+    {
+      "texto": "CONTACT US",
+      "href": "https://www.umamihotel.com/#modal1",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 380
+    },
+    {
+      "texto": "",
+      "href": "https://wa.me/50687354617?text=Hello%20UMAMI",
+      "destino": "whatsapp",
+      "primera_pantalla": true,
+      "y_px": 764
+    },
+    {
+      "texto": "Contacto",
+      "href": "https://www.umamihotel.com/#!",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 5385
+    },
+    {
+      "texto": "Reservas",
+      "href": "https://www.umamihotel.com/#!",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 5406
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "RESERVACIONES",
+      "reservations@umamihotel.com",
+      "CONTACT US",
+      ""
+    ]
+  },
+  "whatsapp": {
+    "hay": true,
+    "alguno_con_texto": true,
+    "links": [
+      {
+        "href": "https://wa.me/50687354617?text=Hello%20UMAMI",
+        "numero": "50687354617",
+        "con_texto": true,
+        "texto": "Hello UMAMI",
+        "texto_boton": ""
+      }
+    ]
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/umamihotel"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Umami+Hotel&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=umamihotel.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

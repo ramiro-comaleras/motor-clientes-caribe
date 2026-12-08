@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "umamihotel.com",
+  "organizacion": "Umami Hotel Garden Spa",
+  "patron_correo": null,
+  "correos_genericos": [
+    "reservations@umamihotel.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "communication",
+      "correo": "reservations@umamihotel.com",
+      "tipo_correo": "generic",
+      "confianza": 67,
+      "verificacion": "unknown",
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://umamihotel.com",
+        "https://holidaycheck.ch/hi/umami-hotel-adults-only/e27bfba7-f133-4d90-aa12-95d999e4bb97",
+        "https://pasaportelocal.com/product-page/umami-variados-descuentos-hasta-50"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}
