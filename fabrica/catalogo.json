@@ -1,8 +1,8 @@
 {
   "version": 1,
   "actualizado": "2026-12-07",
-  "confirmado": false,
-  "confirmado_el": null,
+  "confirmado": true,
+  "confirmado_el": "2026-12-07 · Rama",
   "nota_confirmacion": "Los precios son los de la lista que Rama cerró el 25-ago-2026 (doc clientes/bocas-del-toro-travel.md del proyecto Agencia IA). Mientras 'confirmado' sea false, las propuestas salen con la franja BORRADOR y no se publican. Lo pasa a true el coordinador cuando Rama dice 'precios ok'.",
   "moneda": "USD",
   "marca": {
@@ -139,16 +139,16 @@
       }
     },
     "video-dron": {
-      "instalacion": null,
+      "instalacion": 250,
       "mensual": 0,
-      "fuente": "SIN PRECIO: no está en la lista del 25-ago. Hasta que Rama lo cargue, sale como 'se cotiza aparte'.",
+      "fuente": "Rama, 7-dic-2026: «alrededor de 250 dólares la producción completa» (videos en alta calidad, imágenes, subirlos a la web, videos para Instagram y redes)",
       "nombre": {
-        "es": "Video con dron de tu lugar",
-        "en": "Drone video of your place"
+        "es": "Producción con dron de tu lugar",
+        "en": "Drone production of your place"
       },
       "detalle": {
-        "es": "Rodaje y edición con dron, para la portada de la web y tus redes.",
-        "en": "Drone shoot and edit, for the top of your website and your social media."
+        "es": "Rodaje y edición completos: videos en alta calidad y fotos, subidos a tu web, y versiones listas para Instagram y tus redes.",
+        "en": "Full shoot and edit: high-quality videos and photos, uploaded to your website, plus versions ready for Instagram and your social media."
       }
     }
   },

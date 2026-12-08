@@ -29,7 +29,7 @@ Todo lo demás lo hacen los agentes.
 
 ## El día a día
 
-- La corrida diaria sigue `fabrica/corrida-diaria.md`: abre fichas de casos nuevos, arma las propuestas que falten, genera la Hoja de hoy y la republica siempre en el mismo link (`fabrica/hoja-url.txt`). No manda correos. Hoy corre cuando Rama pide «la hoja»; queda automática cada mañana cuando él apruebe la tarea programada.
+- La corrida diaria sigue `fabrica/corrida-diaria.md`: abre fichas de casos nuevos, arma las propuestas que falten, genera la Hoja de hoy y la republica siempre en el mismo link (`fabrica/hoja-url.txt`). No manda correos. Rama aprobó la tarea programada de cada mañana el 7-dic-2026; mientras no esté creada (ver `fabrica/pendientes.md`), corre cuando pide «la hoja».
 - Rama abre la Hoja, hace los toques, marca «Hecho» y pega el reporte en el chat.
 - El coordinador corre `venta.py reporte`: queda la bitácora y se calcula el próximo paso.
 - Si alguien contesta, el `vendedor` deja la respuesta lista en la Hoja. Si pregunta el precio, la respuesta es el link de la propuesta.
@@ -42,6 +42,7 @@ fabrica/conocimiento-ventas.md   lo que sabe quien contesta por Rama (sale del c
 fabrica/hoy.html · hoy.json      la Hoja de hoy (hoja-url.txt = el artifact donde se publica)
 fabrica/sitio/                   las propuestas publicables, una carpeta por caso (sitio-url.txt = dónde quedaron)
 fabrica/corrida-diaria.md        lo que hace la tarea programada de cada mañana
+fabrica/pendientes.md            dónde quedó la fábrica y qué sigue (lo mantiene el coordinador)
 casos/<slug>/oferta.json         qué se le ofrece a esa marca y con qué palabras
 casos/<slug>/propuesta.html      la página del precio
 casos/<slug>/venta.json          plan de toques con fechas, lo que pasó, el trato y la plata
@@ -52,7 +53,7 @@ casos/<slug>/cuidado/            reportes mensuales
 
 ## Las compuertas
 
-- **Precios sin confirmar** (`"confirmado": false`): las propuestas llevan la franja BORRADOR, no se copian a `fabrica/sitio/` y `publicar_propuestas.py` se niega a publicar.
+- **Precios sin confirmar** (`"confirmado": false`): las propuestas llevan la franja BORRADOR, no se copian a `fabrica/sitio/` y `publicar_propuestas.py` se niega a publicar. Rama confirmó el catálogo el 7-dic-2026.
 - **Texto para el cliente:** `propuesta.py` frena el voseo, las promesas de resultado y los complementos sin precio.
 - **Propuestas publicadas:** cada una va en una dirección con una clave que no se adivina, sin indexar en buscadores. La manda Rama, a quien ya preguntó.
 - **Nadie envía nada:** ni la Hoja ni ningún script mandan mensajes a clientes.
@@ -67,3 +68,4 @@ casos/<slug>/cuidado/            reportes mensuales
 - **Entrada sola.** Hoy cada venta empieza con un toque de Rama. El paso siguiente es una página pública («pedí tu demo») para que la marca llegue sola y la fábrica le arme demo y propuesta.
 - **Cobro con link.** Con un link de cobro de Yappy Comercial en `pagos.yappy_link`, la propuesta puede llevar el botón de pago.
 - **Asistente de ventas en WhatsApp Business** de Rama, alimentado con `fabrica/conocimiento-ventas.md`.
+- **Plan B del asistente.** El asistente que se entrega es el agente de IA de Meta dentro de WhatsApp Business. Si Meta no se lo habilitó a la cuenta del cliente, no hay otro camino armado; sería un asistente propio sobre la plataforma de WhatsApp.

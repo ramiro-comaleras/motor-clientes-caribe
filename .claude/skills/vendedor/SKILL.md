@@ -44,6 +44,8 @@ Después de anotar, decile en una línea cuál es el próximo paso y cuándo (`v
 ## Cuando dice que sí
 `gano` deja el trato fijado (instalación, mensualidad, seña y saldo) y la Hoja muestra el mensaje de la primera mitad. **Los datos de pago los manda Rama** (Yappy o transferencia a su cuenta): nunca escribas un número de cuenta. Cuando entra la seña, abrí un hilo con la skill `entregador`.
 
+**Antes de cobrar, la captura.** El asistente de la propuesta es el agente de IA que Meta trae dentro de WhatsApp Business, y Meta lo habilita por país y por cuenta. Dejale a Rama este pedido para el cliente (en su idioma, de tú): una captura de la pestaña Herramientas de su WhatsApp Business. Si el agente no aparece, avisale a Rama antes de que pase los datos de pago: a esa cuenta todavía no se le puede prometer el asistente.
+
 ## Estado
 `python3 scripts/venta.py lista` → caso · etapa · próximo paso · fecha. Primero lo atrasado.
 

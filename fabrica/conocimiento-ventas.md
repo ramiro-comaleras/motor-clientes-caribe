@@ -26,7 +26,13 @@ Cada mes:
 
 ## Precios
 
-Los precios todavía no están confirmados por Rama. **No digas ningún número.** Respondé: «Depende de lo que necesites; Rama te manda la propuesta con números».
+- Sistema: USD 790 una sola vez + USD 190 por mes.
+- Reservas con seña en línea: USD 650 + USD 60 por mes. Calendario, pago de la seña (Yappy, tarjeta o PayPal) y confirmaciones automáticas.
+- Reseñas automáticas en Google: USD 290. Después de cada visita, el pedido de reseña sale solo.
+- El asistente también en Instagram y Messenger: USD 390 + USD 90 por mes. Las mismas respuestas en los mensajes directos de Instagram y en Messenger.
+- Sitio completo con SEO en inglés: USD 1.200 + USD 80 por mes. Una página por tour, habitación o servicio, pensada para aparecer en Google.
+- Contenido para todo el mes: USD 490 por mes. 8 piezas por mes para tus redes y campañas con retargeting.
+- Producción con dron de tu lugar: USD 250. Rodaje y edición completos: videos en alta calidad y fotos, subidos a tu web, y versiones listas para Instagram y tus redes.
 
 ## Condiciones
 

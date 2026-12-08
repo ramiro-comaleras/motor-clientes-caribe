@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-07",
   "fecha_txt": "lunes 7 de diciembre",
-  "generado": "07/12 19:55 de Panamá",
+  "generado": "07/12 20:31 de Panamá",
   "hoy": [],
   "tiempo1": [
     {
@@ -137,11 +137,17 @@
       "accion": "Tiempo 1 · lo hace la tarea de toques",
       "fecha_txt": "lun 4 ene",
       "en": "en 28 días"
+    },
+    {
+      "marca": "Playa 506 Beachfront Hostel & Ecolodge",
+      "accion": "Tiempo 1 · lo hace la tarea de toques",
+      "fecha_txt": "mar 5 ene",
+      "en": "en 29 días"
     }
   ],
   "minutos": 0,
   "numeros": {
-    "demos": 17,
+    "demos": 18,
     "tocadas": 0,
     "charlas": 0,
     "ventas": 0
@@ -149,7 +155,7 @@
   "embudo": [
     [
       "Demos sin tocar",
-      17
+      18
     ],
     [
       "Calentando",
@@ -188,7 +194,7 @@
     "cobrado": 0,
     "por_cobrar": 0,
     "mrr": 0,
-    "abiertas": null
+    "abiertas": 0
   },
   "casos": [
     {
@@ -254,7 +260,7 @@
       "demo": "https://crossing-with-sugar-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/SJ6eduZ7HkM1VEhfuvGp88",
       "propuesta": null,
-      "precio": "USD 790 + 190/mes (borrador)"
+      "precio": "USD 790 + 190/mes"
     },
     {
       "slug": "tours-bocas-del-toro",
@@ -280,7 +286,7 @@
       "demo": "https://coral-bay-bungalows-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/1XKSSwrwYGRZXEwUmsJKoT",
       "propuesta": null,
-      "precio": "USD 790 + 190/mes (borrador)"
+      "precio": "USD 790 + 190/mes"
     },
     {
       "slug": "bocas-water-excursions",
@@ -384,7 +390,7 @@
       "demo": "https://black-bamboo-ramalab.vercel.app",
       "pagina": "https://claude.ai/artifact/KSoB6E16BkZfzKN7eM3WbM",
       "propuesta": null,
-      "precio": "USD 790 + 190/mes (borrador)"
+      "precio": "USD 790 + 190/mes"
     },
     {
       "slug": "wildlife-lodge-cahuita",
@@ -411,11 +417,24 @@
       "pagina": "https://claude.ai/artifact/3uGV2ArB1KPVDUj2zAKv7V",
       "propuesta": null,
       "precio": null
+    },
+    {
+      "slug": "playa-506",
+      "marca": "Playa 506 Beachfront Hostel & Ecolodge",
+      "ig": "playa506",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mar 5 ene",
+      "demo": "https://playa-506-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/8QcczLpVy5zVWMsPgmQFfq",
+      "propuesta": null,
+      "precio": "USD 790 + 190/mes"
     }
   ],
   "avisos": [
     "Los toques automáticos de Instagram (Tiempo 1) están frenados por un límite o un bloqueo de Instagram (el detalle está en toques/freno.json). Se retoman cuando le digas al coordinador que la cuenta ya te deja seguir. Lo tuyo, del Tiempo 2 en adelante, sigue igual.",
-    "Los precios del catálogo están sin confirmar: las propuestas con números siguen en borrador y no se mandan. Decile «precios ok» al coordinador (o qué cambiar)."
+    "Las propuestas están listas pero todavía no se publicaron: falta correr scripts/publicar_propuestas.py en el proyecto del motor."
   ],
-  "confirmado": false
+  "confirmado": true
 }

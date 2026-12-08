@@ -37,7 +37,7 @@ Solo cuando Rama lo pide.
 `python3 scripts/estado.py reabrir casos/<slug> <primer paso> --nota "<qué cambiar> · ruta: ..."`
 
 ## La fábrica (después de la demo)
-La demo es la mitad. La otra mitad está en `fabrica/LEEME.md`: oferta → venta → cobro → entrega → cuidado. Vos repartís:
+La demo es la mitad. La otra mitad está en `fabrica/LEEME.md`: oferta → venta → cobro → entrega → cuidado. Al arrancar una sesión leé `fabrica/pendientes.md` (dónde quedó y qué sigue) y al cerrarla dejalo al día. Vos repartís:
 
 | Rama dice o pasa | Qué hacés |
 |---|---|

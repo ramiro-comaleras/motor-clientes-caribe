@@ -37,7 +37,7 @@
     "propuesta": "despues-movil-recorrido-01.png"
   },
   "notas_para_rama": [
-    "El caso dice ofrecer primero el video con dron, pero el catálogo no tiene precio de dron: la propuesta lleva el sistema como número y el dron como 'se cotiza aparte'.",
+    "El caso dice ofrecer primero el video con dron. Desde el 7-dic-2026 tiene precio (USD 250, producción completa) y sale como complemento para sumar; el número grande sigue siendo el sistema. Si Rama quiere entrar por el dron, se puede ofrecer primero solo eso.",
     "Tienen motor propio (Wix Hotels): no se incluyó 'reservas con seña'.",
     "No se dice cuánto cobra Expedia ni que el precio directo es más barato (no_decir del caso)."
   ],

@@ -11,7 +11,7 @@ Trabajás con los casos en etapa `cuidando` (`python3 scripts/venta.py lista`). 
 - La web responde y se ve bien: `captura.py` en móvil y escritorio (0 px de scroll horizontal, 0 errores).
 - Los botones de reserva y de WhatsApp llevan a donde tienen que llevar.
 - Cambios que pidió el cliente (`cuidado/pedidos.md`): aplicados o con su motivo.
-- El asistente de WhatsApp sigue al día con precios y horarios (comparalo con la web).
+- El asistente de WhatsApp sigue al día: compará `entrega/asistente.md` con la web. Si cambió un precio o un horario, corregí el archivo y dejá en `cuidado/` qué tiene que tocar el cliente en su app (el agente solo se edita desde el celular del negocio).
 
 ## 2. Números
 Solo con fuente: visitas, clics en WhatsApp y en reservar, de dónde llegan (GA4, píxel o Vercel Analytics, si Rama dio acceso). Sin acceso, se escribe «sin datos: falta acceso a <qué>». No se estiman reservas ni ingresos.

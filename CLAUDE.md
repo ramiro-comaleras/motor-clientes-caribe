@@ -7,7 +7,7 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 ## La cadena
 
 **Motor (la demo):** buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → resumen
-**Fábrica (la venta):** ofertador → vendedor (Rama da los toques; el Tiempo 1 lo hace la tarea de toques, regla 3) → entregador → cuidador · detalle en `fabrica/LEEME.md`
+**Fábrica (la venta):** ofertador → vendedor (Rama da los toques; el Tiempo 1 lo hace la tarea de toques, regla 3) → entregador → cuidador · detalle en `fabrica/LEEME.md`; dónde quedó y qué sigue, en `fabrica/pendientes.md`
 
 | Paso | Skill | Qué deja en `casos/<slug>/` |
 |---|---|---|

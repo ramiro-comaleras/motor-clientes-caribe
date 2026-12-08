@@ -93,6 +93,9 @@ def sembrar(raiz):
     shutil.copy(AQUI.parent / "fabrica" / "catalogo.json", raiz / "fabrica" / "catalogo.json")
     cat = json.loads((raiz / "fabrica" / "catalogo.json").read_text(encoding="utf-8"))
     cat["confirmado"] = False
+    # La prueba no depende del catálogo real: arranca sin confirmar y con un complemento sin precio.
+    cat["confirmado_el"] = None
+    cat["complementos"]["video-dron"]["instalacion"] = None
     (raiz / "fabrica" / "catalogo.json").write_text(json.dumps(cat, ensure_ascii=False, indent=2), encoding="utf-8")
     caso = raiz / "casos" / "hotel-de-prueba"
     caso.mkdir(parents=True)

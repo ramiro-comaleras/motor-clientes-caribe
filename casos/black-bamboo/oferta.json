@@ -39,7 +39,7 @@
   },
   "notas_para_rama": [
     "Ya tienen motor (Octorate): no se incluyó 'reservas con seña'.",
-    "Pedido de Rama para Costa Rica: web + contenido 2027. El contenido va como complemento con precio (USD 490 por mes); el dron, sin precio en el catálogo.",
+    "Pedido de Rama para Costa Rica: web + contenido 2027. El contenido va como complemento con precio (USD 490 por mes). El dron va a USD 250 (precio de Rama del 7-dic-2026); esta marca está en Costa Rica: confirmá con Rama si se suma el traslado antes de mandar la propuesta.",
     "El enlace a su Octorate de la demo no se probó (no se completan formularios): probarlo con el hotel."
   ],
   "demo": "https://black-bamboo-ramalab.vercel.app",

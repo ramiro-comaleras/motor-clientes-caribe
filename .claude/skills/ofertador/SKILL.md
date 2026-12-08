@@ -14,7 +14,8 @@ La demo muestra cómo podría verse. Vos dejás lista la página que contesta «
 - **Siempre el sistema completo** (web + asistente de WhatsApp + ficha de Google + Instagram + medición), con un solo número. El asistente nunca se cotiza aparte.
 - `incluidos` (suman al número): `reservas` solo si hoy la marca **no** tiene un motor de reservas o un cobro en línea que funcione y lo necesita. Si ya tiene uno (Octorate, Lodgify, Wix Hotels, FareHarbor…), no va.
 - `opcionales` (3 como mucho, salen como «para sumar cuando quieras»): lo que el caso dejó «de segundo» o «después». Para los hoteles de Costa Rica va `contenido` (pedido de Rama: web + contenido 2027).
-- Un complemento **sin precio** en el catálogo (hoy `video-dron`) solo puede ir en `opcionales`: sale «se cotiza aparte». Anotalo en `notas_para_rama`.
+- `video-dron` (USD 250, producción completa; precio de Rama del 7-dic-2026) va en `opcionales`. Fuera de Bocas del Toro, Rama todavía no dijo si se suma el traslado: anotalo en `notas_para_rama` para que lo confirme antes de mandar la propuesta.
+- Un complemento **sin precio** en el catálogo solo puede ir en `opcionales`: sale «se cotiza aparte». Anotalo en `notas_para_rama`.
 - No inventás productos, precios ni descuentos. Si el caso pide algo que no está en el catálogo, va a `notas_para_rama`.
 
 ## 3. Escribí `casos/<slug>/oferta.json`
@@ -37,7 +38,7 @@ El script frena el voseo, las promesas de resultado y los complementos sin preci
 
 ## 5. Publicar
 - Catálogo **sin confirmar**: la página queda con la franja BORRADOR y no se publica.
-- Catálogo **confirmado**: `python3 scripts/publicar_propuestas.py` (necesita `VERCEL_TOKEN`). La dirección base queda en `fabrica/sitio-url.txt` y la Hoja de hoy arma el link de cada propuesta.
+- Catálogo **confirmado** (lo está desde el 7-dic-2026): `python3 scripts/publicar_propuestas.py` (necesita `VERCEL_TOKEN`). La dirección base queda en `fabrica/sitio-url.txt` y la Hoja de hoy arma el link de cada propuesta.
 
 ## 6. Al terminar
 Commit de `oferta.json` y `propuesta.html` (y `fabrica/sitio/` si se publicó). Primera línea: `Propuesta <slug> lista: casos/<slug>/propuesta.html`, y debajo el precio, si quedó en borrador o publicada, y las notas para Rama.

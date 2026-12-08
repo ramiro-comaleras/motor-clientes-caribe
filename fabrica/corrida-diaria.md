@@ -1,6 +1,6 @@
 # Corrida diaria de la fábrica
 
-Instrucciones de la corrida de cada mañana. La corre el coordinador cuando Rama pide «la hoja», o una tarea programada («Fábrica: hoja de hoy») **cuando Rama la apruebe: al 7-dic-2026 todavía no existe**. Cada corrida puede ser una sesión nueva. No le hables a nadie más que a Rama, y solo con el mensaje final.
+Instrucciones de la corrida de cada mañana. La corre el coordinador cuando Rama pide «la hoja», o la tarea programada «Fábrica: hoja de hoy» (todos los días a las 7:43 de Panamá), que Rama aprobó el 7-dic-2026 y crea el coordinador de este proyecto (`fabrica/pendientes.md`). Cada corrida puede ser una sesión nueva. No le hables a nadie más que a Rama, y solo con el mensaje final.
 
 1. **Repo.** Si no estás ya en el repo, sumá `ramiro-comaleras/motor-clientes-caribe` con permiso para empujar (add_repo) y clonalo; si ya estás, traé `origin/main` y trabajá sobre `origin/main` (empujá con `git push origin HEAD:main`; si hay cambios nuevos, `git pull --rebase origin main` y de nuevo). `pip install -r scripts/requirements.txt` si falta Pillow. Leé `CLAUDE.md` y `fabrica/LEEME.md`.
 2. **Fichas.** `python3 scripts/venta.py abrir-todos`. Si un caso da aviso de fechas, anotalo para el mensaje final.
