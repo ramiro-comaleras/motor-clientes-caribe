@@ -1,11 +1,11 @@
 {
   "slug": "playa-506",
   "creado": "2026-12-08T01:05:43+00:00",
-  "actualizado": "2026-12-08T01:06:03+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
+  "actualizado": "2026-12-08T01:12:00+00:00",
+  "siguiente": "comunicador",
+  "en_curso": null,
   "rondas": 0,
-  "nota": "radiografía lista; demo en tú; fuga: cero medición + web solo en inglés + portada apagada",
+  "nota": "demo aprobada (ronda 2) y publicada",
   "historial": [
     {
       "fecha": "2026-12-08T01:05:43+00:00",
@@ -42,6 +42,14 @@
       "fecha": "2026-12-08T01:06:03+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-08T01:12:00+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "demo aprobada (ronda 2) y publicada",
+      "rondas": 0
     }
   ]
 }

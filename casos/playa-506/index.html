@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Playa 506 · Ecolodge &amp; Hostel frente al mar en Playa Cocles</title>
+<meta name="description" content="Ecolodge y hostel frente al mar en Playa Cocles, Puerto Viejo, Caribe sur de Costa Rica. Habitaciones, dormitorios, SAGE Restaurant y yoga. Reserva directo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3a2b">
+<!-- Medición: su web no tiene píxel de Meta, ni GA4, ni GTM (pixeles.py, 8 dic 2026). GA4 y el píxel van acá. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --mar:#1f3a2b; --mar-2:#2a4a37; --noche:#132219; --glow:#f3c48a;
+  --sol:#d2652d; --sol-osc:#a84c1d; --crema:#f7f2e8; --arena:#eee5d4; --tinta:#1f1d1a; --gris:#5f5a52;
+  --margen:clamp(20px,5vw,64px); --ancho:1280px;
+  --display:"Young Serif",Georgia,serif; --texto:"Outfit",system-ui,sans-serif;
+  --trans:clamp(48px,5vw,72px);
+  --velo:linear-gradient(0deg,rgba(31,58,43,.74) 0%,rgba(31,58,43,.54) 12%,rgba(31,58,43,.33) 24%,rgba(31,58,43,.16) 36%,rgba(31,58,43,.05) 46%,rgba(31,58,43,0) 54%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--crema);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--sol-osc)}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+
+.franja{background:var(--noche);color:#e6ecec;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(31,58,43,.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
+.marca{display:block;font-family:var(--display);font-size:clamp(1.25rem,1.1rem + .5vw,1.6rem);letter-spacing:.04em;text-decoration:none;line-height:1;text-shadow:0 1px 10px rgba(0,0,0,.35)}.marca small{display:block;font:500 .625rem/1 var(--texto);letter-spacing:.32em;text-transform:uppercase;margin-top:6px;opacity:.9}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(247,241,230,.6);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--mar)}
+@media (max-width:420px){.marca{font-size:1.15rem}.marca small{letter-spacing:.22em;white-space:nowrap}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 28px;min-height:50px;border-radius:99px;border:1px solid var(--sol);cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.boton:hover{background:var(--sol-osc);border-color:var(--sol-osc)}
+.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(247,241,230,.85)}
+.fantasma:hover{background:var(--crema);color:var(--mar);border-color:var(--crema)}
+.fantasma.tinta{color:var(--mar);border-color:var(--mar)}
+.fantasma.tinta:hover{background:var(--mar);color:var(--crema)}
+
+/* A y B: pantalla completa */
+.pleno{--arriba:transparent;--abajo:var(--mar);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--mar)}
+.pleno video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno .v{display:none}
+@media (max-width:759px){.pleno .h{display:none}.pleno .v{display:block}}
+.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
+.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(31,58,43,0));z-index:1;pointer-events:none}
+.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(40px,5vw,72px)}
+.bloque{max-width:min(40vw,560px)}
+@media (max-width:759px){.pleno .contenedor{padding-bottom:92px}}
+@media (max-width:899px){.bloque{max-width:none}}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);margin:10px 0 8px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
+.bloque .boton{margin-top:22px}
+.hero{min-height:calc(100svh - 28px)}
+.hero::before{height:140px}
+.pleno.b{text-align:center}
+.pleno.b .bloque{margin-inline:auto}
+.pleno.derecha .contenedor{display:flex;justify-content:flex-end}
+@media (max-width:899px){.pleno.derecha .contenedor{display:block}}
+
+/* C: mitad y mitad */
+.mitad{display:grid;background:var(--crema);padding-block:clamp(24px,4vw,64px)}
+.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
+.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--mar)}
+.mitad p{max-width:42ch;color:#33444a}
+@media (min-width:900px){
+  .mitad{grid-template-columns:min(58vw,1080px) minmax(0,1fr)}
+  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,1080px)}
+  .mitad.invertida>.foto-borde{order:2}
+  .mitad>.foto-borde{height:min(72vh,700px);max-height:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+  .mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:660px;width:100%}
+  .mitad.invertida>.texto{justify-self:end}
+}
+@media (min-width:1900px){
+  .mitad{max-width:1860px;margin-inline:auto}
+  .mitad>.foto-borde,.mitad.invertida>.foto-borde{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
+}
+.lista{list-style:none;margin-top:24px;border-top:1px solid #d9cfbf}
+.lista li{padding:12px 0;border-bottom:1px solid #d9cfbf;display:grid;grid-template-columns:64px 1fr;gap:4px 14px;align-items:baseline}.lista li>i{font:700 .8125rem/1.3 var(--texto);font-style:normal;color:var(--sol);letter-spacing:.04em}.lista li>span{display:block}
+.lista b{display:block;font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--mar)}
+.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
+.mitad .fantasma{margin-top:32px;align-self:flex-start}
+
+/* formulario de reserva */
+.form{display:grid;gap:14px;margin-top:24px;max-width:460px}
+.campo{display:flex;flex-direction:column;gap:6px}
+.campo label{font:700 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:1px solid #d9cfbf;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .boton{width:100%;margin-top:4px}
+.form .nota{font-size:.875rem;color:var(--gris)}
+
+/* E: respiro, bioluminiscencia */
+.respiro{background:radial-gradient(ellipse 70% 60% at 50% 100%,#2c3d3a 0%,var(--noche) 70%);color:var(--crema);text-align:center;padding-block:clamp(104px,14vw,188px)}
+.respiro{position:relative}
+.respiro::before,.respiro::after{content:"";position:absolute;left:0;right:0;height:var(--trans);pointer-events:none}
+.respiro::before{top:0;background:linear-gradient(180deg,var(--crema),rgba(8,22,29,0))}
+.respiro::after{bottom:0;background:linear-gradient(0deg,var(--crema),rgba(8,22,29,0))}
+.respiro .etiqueta{color:var(--glow)}
+.respiro h2{font-size:clamp(1.6rem,2.6vw,2.4rem);max-width:24ch;margin:14px auto 16px;font-weight:500}
+.respiro h2 em{font-style:normal;color:var(--glow);text-shadow:0 0 22px rgba(242,168,111,.45)}
+.respiro p{max-width:46ch;margin:0 auto;color:rgba(247,241,230,.86)}
+.respiro .cita{font-family:var(--texto);font-weight:500;font-size:clamp(1.25rem,1.1rem + .5vw,1.5rem);color:#fff;margin-top:36px}
+.respiro .firma{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,241,230,.6);margin-top:8px}
+.respiro .fantasma{margin-top:32px}
+
+/* D: galería */
+.galeria{background:var(--arena);padding-block:clamp(56px,7vw,96px) clamp(56px,7vw,104px)}
+.galeria .cabeza{max-width:1560px;margin:0 auto 32px;padding-inline:var(--margen)}
+.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px;color:var(--mar)}
+.galeria .cabeza p{color:#33444a;max-width:48ch;margin-top:6px}
+.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
+.galeria figure{margin:0}
+.galeria .marco{overflow:hidden;background:#e0d8ca;height:58svh;max-height:540px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{font:700 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
+
+/* F: datos + reseñas */
+.datos{background:var(--crema);padding-block:clamp(72px,9vw,128px)}
+.datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--mar);margin:8px 0 40px}
+.cifras{display:grid;gap:40px 32px;grid-template-columns:1fr}
+.cifras div{border-top:1px solid var(--mar);padding-top:24px}
+.cifras b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--mar)}
+.cifras span{display:block;font:700 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
+.resenas{display:grid;gap:28px;margin-top:64px}
+.resenas blockquote{border-left:2px solid var(--sol);padding-left:20px}
+.resenas p{font-family:var(--texto);font-weight:500;font-size:clamp(1.15rem,1.05rem + .35vw,1.35rem);line-height:1.35;color:var(--tinta)}
+.resenas cite{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-style:normal;margin-top:10px}
+.fuente{font-size:.875rem;color:var(--gris);margin-top:32px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}.resenas{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+footer{background:var(--noche);color:#c9d2d3;font-size:.875rem;padding:48px 0 calc(48px + 84px)}
+footer .contenedor{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}
+footer a{text-underline-offset:3px}
+@media (min-width:760px){footer{padding-bottom:48px}}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,230,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c3}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--mar);border:1px solid var(--mar)}
+.barra .res{background:var(--sol);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+/* tarjetas de los más vendidos */
+.galeria .marco{border-radius:0}
+@media (max-width:759px){.galeria .marco{height:auto;max-height:none;aspect-ratio:4/3}}
+@media (min-width:760px){.galeria .marco{aspect-ratio:4/3}}
+.tarjeta h3{font-size:clamp(1.25rem,1.1rem + .5vw,1.55rem);color:var(--mar);margin-top:16px}
+.tarjeta .precio{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px;border-top:1px solid #c9d8d1;padding-top:12px}
+.tarjeta .precio b{font:600 1.0625rem/1.2 var(--texto);color:var(--tinta)}
+.tarjeta .precio small{font-size:.8125rem;color:var(--gris)}
+.tarjeta p{font-size:.95rem;color:#33444a;margin-top:6px}
+.enlace{font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--sol);text-decoration:none;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:3px}
+@media (min-width:1900px){.galeria .cabeza,.galeria .fila{max-width:1860px}}
+.respiro{--trans:56px}
+.galeria .pie{max-width:1560px;margin:28px auto 0;padding-inline:var(--margen);font-size:.875rem;color:var(--gris)}
+
+.mitad .lista li{grid-template-columns:1fr auto}
+.mitad .lista li>i{order:2;text-align:right;white-space:nowrap}
+.lista.simple li{grid-template-columns:1fr}
+.form .enlace{justify-self:start;margin-top:6px}
+.respiro.tras-oscuro::before{display:none}
+@media (max-width:899px){.mitad{grid-template-columns:minmax(0,1fr)}}
+.dos>*{min-width:0}.campo input{min-width:0}
+.tarjeta h3{margin-top:14px}
+.marca img{height:clamp(30px,2.6vw,38px);width:auto;filter:brightness(0) invert(1) drop-shadow(0 1px 8px rgba(0,0,0,.35))}
+.hero .velo{background:linear-gradient(0deg,rgba(19,34,25,.75) 0%,rgba(19,34,25,.6) 14%,rgba(19,34,25,.42) 28%,rgba(19,34,25,.22) 40%,rgba(19,34,25,.08) 50%,rgba(19,34,25,0) 58%)}
+.hero .etiqueta{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.tarifa{font-size:.8125rem;color:var(--gris);margin-top:10px}
+.mitad.alta>.foto-borde{height:72svh;max-height:720px}
+@media (min-width:900px){.mitad.alta>.foto-borde{height:min(82vh,820px)}}
+
+.marca img{height:clamp(40px,3.4vw,52px)}
+.cabecera.solida .marca img{height:clamp(34px,2.8vw,44px)}
+.lista li{grid-template-columns:1fr}
+.resenas{grid-template-columns:1fr !important;max-width:760px}
+@media (max-width:759px){.marca img{height:48px}.cabecera.solida .marca img{height:40px}}
+@media (min-width:900px){#reserva>.foto-borde{height:min(72vh,600px)}}
+
+h1,h2,h3{letter-spacing:.03em;font-weight:400}
+.bloque h1{font-size:clamp(2.25rem,4vw,3.4rem);line-height:1.05}
+.marca{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:clamp(1.3rem,1.1rem + .6vw,1.7rem)}
+.marca small{letter-spacing:.42em}
+.respiro h2{font-family:var(--display);font-weight:400;letter-spacing:.02em}
+.lista li>span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lista li>span>i{font:600 .9rem/1.3 var(--texto);font-style:normal;color:var(--sol-osc);white-space:nowrap}
+.lista li>span>.nom{flex:1 1 60%}
+.anfitriones .foto-borde img{filter:none}
+
+h1,h2,h3{letter-spacing:.01em}
+.marca{text-transform:none;letter-spacing:.02em}
+.marca small{letter-spacing:.32em}
+.cabecera.solida{background:rgba(31,58,43,.84)}
+.mitad p,.galeria .cabeza p{color:#3d3a34}
+.normas li{font-size:.98rem}
+.respiro.a-oscuro::after{display:none}
+
+.mitad p,.galeria .cabeza p{color:#36403a}
+.cita-es{font-size:.8125rem;color:rgba(244,241,232,.6);margin-top:10px}
+
+.motor{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.motor .boton{flex:0 1 auto;white-space:nowrap}
+.trat{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;max-width:760px;margin:32px auto 0}
+.trat li{border:1px solid rgba(246,242,234,.35);border-radius:99px;padding:9px 16px;font-size:.9375rem;color:#fff}
+.marca{font-family:var(--display);letter-spacing:.01em;font-size:clamp(1.35rem,1.15rem + .6vw,1.75rem)}
+.marca small{font-family:var(--texto);font-weight:500;letter-spacing:.3em;font-size:.625rem}
+.respiro h2{font-weight:400}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para Playa 506 · Rama Lab</span><span data-lang="en">Proposal for Playa 506 · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="#inicio" aria-label="Playa 506 Beachfront Ecolodge &amp; Hostel">Playa 506<small>Ecolodge &amp; Hostel</small></a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c" data-motor target="_blank" rel="noopener"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: su foto del cartel frente al mar (zoom lento) + toma de Rama de costa con palmeras -->
+  <section class="pleno hero sobre-imagen" style="--arriba:rgba(19,34,25,.5);--abajo:var(--crema)">
+    <video class="h" data-auto autoplay muted loop playsinline preload="metadata" poster="hero-horizontal.jpg" aria-hidden="true"><source src="hero-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto autoplay muted loop playsinline preload="metadata" poster="hero-vertical.jpg" aria-hidden="true"><source src="hero-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta">Playa Cocles · Puerto Viejo</span>
+        <h1 data-lang="es">Frente al mar en Playa&nbsp;Cocles</h1><h1 data-lang="en">Beachfront in Playa&nbsp;Cocles</h1>
+        <p data-lang="es">Ecolodge y hostel en el Caribe sur de Costa Rica: habitaciones, dormitorios, restaurante y yoga a pasos del&nbsp;mar.</p><p data-lang="en">Ecolodge and hostel on Costa Rica’s South Caribbean coast: rooms, dorms, a restaurant and yoga steps from the&nbsp;sea.</p>
+        <a class="boton" href="https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c" data-motor target="_blank" rel="noopener"><span data-lang="es">Ver disponibilidad</span><span data-lang="en">Check availability</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · elige cómo quedarte (su web: Rooms y Hostel) -->
+  <section class="mitad alta" id="habitaciones">
+    <figure class="foto-borde"><img src="fotos/habitacion-privada.jpg" alt="Habitación privada con cama doble, piso de madera y aire acondicionado" width="2000" height="1333" loading="lazy" style="object-position:50% 55%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Habitaciones y dormitorios</span><span class="etiqueta" data-lang="en">Rooms and dorms</span>
+      <h2 data-lang="es">Elige cómo&nbsp;quedarte</h2><h2 data-lang="en">Choose your&nbsp;stay</h2>
+      <p data-lang="es">Tu propio espacio o una cama para conocer gente. Todo a pasos del Caribe.</p><p data-lang="en">Your own space or a bed to meet fellow travelers. All steps from the Caribbean.</p>
+      <ul class="lista">
+        <li><span><span class="nom"><b data-lang="es">Habitaciones privadas</b><b data-lang="en">Private rooms</b><small data-lang="es">Dobles, triples y cuádruples, con aire acondicionado y baño privado o compartido</small><small data-lang="en">Double, triple and quadruple, with A/C and private or shared bathroom</small></span></span></li>
+        <li><span><span class="nom"><b data-lang="es">Dormitorios compartidos</b><b data-lang="en">Shared dorms</b><small data-lang="es">De 3 a 8 camas, con ventilador, cortina, luz de lectura, enchufe y locker</small><small data-lang="en">3 to 8 beds, with fans, privacy curtains, reading light, outlet and locker</small></span></span></li>
+        <li><span><span class="nom"><b data-lang="es">Para todos</b><b data-lang="en">For everyone</b><small data-lang="es">Cocina de huéspedes, coworking y wifi de fibra óptica. Se aceptan mascotas.</small><small data-lang="en">Guest kitchen, co-working and fiber-optic wifi. Pet friendly.</small></span></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- B · toma de Rama: orilla desde arriba, con la frase de su cartel -->
+  <section class="pleno b sobre-imagen" style="--arriba:var(--crema);--abajo:var(--arena)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-horizontal.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-vertical.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta" data-lang="es">Mar Caribe</span><span class="etiqueta" data-lang="en">Caribbean Sea</span>
+        <h2 data-lang="es">Deja tus problemas&nbsp;atrás</h2><h2 data-lang="en">Leave your problems&nbsp;behind</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- D · la vida en Playa 506 (fotos de su web) -->
+  <section class="galeria">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">La vida en Playa 506</span><span class="etiqueta" data-lang="en">Life at Playa 506</span>
+      <h2 data-lang="es">Arena, bici y&nbsp;hamaca</h2><h2 data-lang="en">Sand, bikes and&nbsp;hammocks</h2>
+    </div>
+    <div class="fila">
+      <figure><div class="marco"><img src="fotos/playa-cocles.jpg" alt="Playa Cocles con cielo azul y la costa al fondo" width="1250" height="833" loading="lazy" style="object-position:50% 90%"></div><figcaption data-lang="es">Playa Cocles</figcaption><figcaption data-lang="en">Playa Cocles</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/dormitorio.jpg" alt="Dormitorio compartido con camas con cortinas y lockers" width="2000" height="1333" loading="lazy"></div><figcaption data-lang="es">Dormitorios con cortina</figcaption><figcaption data-lang="en">Dorms with curtains</figcaption></figure>
+      <figure><div class="marco"><img src="fotos/bicis.jpg" alt="Bicicletas rojas de alquiler en fila bajo el techo" width="2000" height="1333" loading="lazy"></div><figcaption data-lang="es">Bicis para recorrer la costa</figcaption><figcaption data-lang="en">Bikes to ride the coast</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- C invertida · KONA Wellness Shala (su web, página Wellness) -->
+  <section class="mitad invertida" id="yoga">
+    <figure class="foto-borde"><img src="fotos/yoga-playa.jpg" alt="Cuatro personas de espaldas haciendo yoga sentadas frente al mar" width="1250" height="833" loading="lazy" style="object-position:50% 45%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta">KONA Wellness Shala</span>
+      <h2 data-lang="es">Yoga junto al&nbsp;mar</h2><h2 data-lang="en">Yoga by the&nbsp;sea</h2>
+      <p data-lang="es">Clases y talleres para todos los niveles, de la primera vez a la práctica de años, a pasos de la&nbsp;orilla.</p><p data-lang="en">Classes and workshops for every level, from first-timers to seasoned yogis, steps from the&nbsp;shore.</p>
+      <a class="boton fantasma tinta" href="#" data-wa="yoga" data-tel="50686865662"><span data-lang="es">Consultar clases</span><span data-lang="en">Ask about classes</span></a>
+    </div>
+  </section>
+
+  <!-- E · respiro: retiros de grupo (su web, home) -->
+  <section class="respiro">
+    <div class="contenedor revela">
+      <span class="etiqueta" data-lang="es">Retiros de grupo</span><span class="etiqueta" data-lang="en">Group retreats</span>
+      <h2 data-lang="es">Tu retiro, <em>frente al&nbsp;Caribe</em></h2><h2 data-lang="en">Your retreat, <em>on the&nbsp;Caribbean</em></h2>
+      <p data-lang="es">Una plataforma de madera de 85&nbsp;m² con vista a la playa. Nos encargamos del transporte, el alojamiento, los menús especiales y los&nbsp;tours.</p><p data-lang="en">An 85&nbsp;m² all-wood platform with a beach view. We handle transport, lodging, special menus and&nbsp;tours.</p>
+      <a class="boton fantasma" href="#" data-wa="retiro"><span data-lang="es">Planear un retiro</span><span data-lang="en">Plan a retreat</span></a>
+    </div>
+  </section>
+
+  <!-- C · SAGE Restaurant & Beer Garden (su web) -->
+  <section class="mitad" id="restaurante">
+    <figure class="foto-borde"><img src="fotos/beer-garden.jpg" alt="El restaurante bajo un techo de palma, con mesas de madera y la barra iluminada" width="1250" height="833" loading="lazy"></figure>
+    <div class="texto revela">
+      <span class="etiqueta">SAGE Restaurant &amp; Beer Garden</span>
+      <h2 data-lang="es">Descalzo en la&nbsp;arena</h2><h2 data-lang="en">Barefoot in the&nbsp;sand</h2>
+      <p data-lang="es">Cocina caribeña, italiana y mediterránea, cervezas artesanales y DJ al atardecer. Abierto todos los días de 7 a 22&nbsp;h.</p><p data-lang="en">Caribbean, Italian and Mediterranean food, craft beer and sunset DJ sets. Open daily, 7 a.m. to 10&nbsp;p.m.</p>
+      <a class="boton fantasma tinta" href="#" data-wa="mesa"><span data-lang="es">Consultar por WhatsApp</span><span data-lang="en">Ask on WhatsApp</span></a>
+    </div>
+  </section>
+
+  <!-- F · datos verificados (Google Maps 7 dic 2026; su web) -->
+  <section class="datos">
+    <div class="contenedor">
+      <span class="etiqueta" data-lang="es">Lo que dicen</span><span class="etiqueta" data-lang="en">What guests say</span>
+      <h2 data-lang="es">Casa frente al mar desde&nbsp;2014</h2><h2 data-lang="en">A beach home since&nbsp;2014</h2>
+      <div class="cifras revela">
+        <div><b>4,4</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+        <div><b>913</b><span data-lang="es">Reseñas en Google</span><span data-lang="en">Google reviews</span></div>
+        <div><b>2014</b><span data-lang="es">Abierto por dos amigos</span><span data-lang="en">Opened by two friends</span></div>
+      </div>
+      <p class="fuente" data-lang="es">Google Maps, diciembre de 2026, y su historia en playa506.com.</p><p class="fuente" data-lang="en">Google Maps, December 2026, and their story on playa506.com.</p>
+    </div>
+  </section>
+
+  <!-- C invertida · reserva directa: el motor que ya tienen -->
+  <section class="mitad invertida" id="reserva">
+    <figure class="foto-borde"><img src="fotos/playa-palmeras.jpg" alt="Palmeras, mesas y hamacas sobre la arena frente al mar" width="1250" height="833" loading="lazy"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Reserva directa</span><span class="etiqueta" data-lang="en">Book direct</span>
+      <h2 data-lang="es">Elige tus&nbsp;fechas</h2><h2 data-lang="en">Pick your&nbsp;dates</h2>
+      <p data-lang="es">Mira disponibilidad al momento y reserva directo con&nbsp;nosotros.</p><p data-lang="en">See live availability and book directly with&nbsp;us.</p>
+      <ul class="lista simple">
+        <li><span><span class="nom"><b data-lang="es">Horas de silencio de 23 a 6&nbsp;h</b><b data-lang="en">Quiet hours 11 p.m. to 6&nbsp;a.m.</b></span></span></li>
+        <li><span><span class="nom"><b data-lang="es">Libre de humo</b><b data-lang="en">Smoke-free property</b></span></span></li>
+        <li><span><span class="nom"><b data-lang="es">Depósito reembolsable de USD&nbsp;20 al llegar</b><b data-lang="en">Refundable USD&nbsp;20 deposit at check-in</b></span></span></li>
+      </ul>
+      <div class="motor">
+        <a class="boton" href="https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c" data-motor target="_blank" rel="noopener"><span data-lang="es">Ver disponibilidad</span><span data-lang="en">Check availability</span></a>
+        <a class="boton fantasma tinta" href="#" data-wa="general">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- B · cierre con video de Rama -->
+  <section class="pleno b sobre-imagen" style="--arriba:var(--crema);--abajo:var(--noche)">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" aria-hidden="true"><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="contenedor">
+      <div class="bloque">
+        <span class="etiqueta">Playa 506</span>
+        <h2 data-lang="es">Te esperamos en la&nbsp;playa</h2><h2 data-lang="en">See you on the&nbsp;beach</h2>
+        <p data-lang="es">Reserva directo o escríbenos por WhatsApp.</p><p data-lang="en">Book direct or message us on WhatsApp.</p>
+        <a class="boton" href="https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c" data-motor target="_blank" rel="noopener"><span data-lang="es">Reservar directo</span><span data-lang="en">Book direct</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div><b style="font-family:var(--display);font-weight:400;font-size:1.25rem;color:#fff">Playa 506 Ecolodge &amp; Hostel</b><br>Playa Cocles, Puerto Viejo de Talamanca<br>Limón, Costa Rica</div>
+    <div>WhatsApp <a href="tel:+50685937485">+506 8593 7485</a> · <span data-lang="es">Teléfono</span><span data-lang="en">Phone</span> <a href="tel:+50627503158">+506 2750 3158</a><br>KONA Shala <a href="tel:+50686865662">+506 8686 5662</a> · Instagram <a href="https://www.instagram.com/playa506/" target="_blank" rel="noopener">@playa506</a></div>
+    <div data-lang="es">Propuesta de Rama Lab · fotos de su web,<br>tomas aéreas de Rama Lab</div>
+    <div data-lang="en">Proposal by Rama Lab · photos from their website,<br>aerial footage by Rama Lab</div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Acciones">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="https://new-booking.frontdeskmaster.com/?hostelId=HfWuB%2B53WSkadN%2FE%2FBxNsQ7xavX9924c" data-motor target="_blank" rel="noopener"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+</nav>
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50685937485';
+  function lang(){return d.lang==='en'?'en':'es'}
+  // Medición: su web no tiene píxel de Meta, ni GA4, ni GTM (pixeles.py, 8 dic 2026). Acá van GA4 y el píxel; cada clic al motor o a WhatsApp cuenta.
+  function medir(t){try{if(window.fbq)fbq('track',t==='motor'?'InitiateCheckout':'Contact',{content_name:t});if(window.gtag)gtag('event',t==='motor'?'ir_al_motor':'consulta_whatsapp',{tipo:t})}catch(e){}}
+  function abrir(txt,t,tel){medir(t);window.open('https://wa.me/'+(tel||TEL)+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var msj={general:{es:'¡Hola! Vi su página y quiero consultar disponibilidad en Playa 506.',en:'Hi! I saw your website and I\'d like to check availability at Playa 506.'},
+           yoga:{es:'¡Hola! Quiero consultar por las clases de KONA Wellness Shala.',en:'Hi! I\'d like to ask about classes at KONA Wellness Shala.'},
+           retiro:{es:'¡Hola! Quiero organizar un retiro de grupo en Playa 506.',en:'Hi! I\'d like to plan a group retreat at Playa 506.'},
+           mesa:{es:'¡Hola! Quiero consultar por SAGE Restaurant & Beer Garden.',en:'Hi! I\'d like to ask about SAGE Restaurant & Beer Garden.'}};
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.dataset.wa;abrir(msj[k][lang()],k,a.dataset.tel)})});
+  document.querySelectorAll('[data-motor]').forEach(function(a){a.addEventListener('click',function(){medir('motor')})});
+
+  function poner(l){
+    d.lang=l;
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+        try{localStorage.setItem('playa506-idioma',l)}catch(e){}
+  }
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var guardado=null;try{guardado=localStorage.getItem('playa506-idioma')}catch(e){}
+  if(guardado){poner(guardado)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var cab=document.getElementById('cabecera');
+  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',fondo,{passive:true}); fondo();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.revela');
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(!rm&&'IntersectionObserver' in window){
+    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.15});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>
