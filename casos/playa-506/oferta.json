@@ -1,0 +1,48 @@
+{
+  "slug": "playa-506",
+  "marca": "Playa 506",
+  "idioma": "es",
+  "medido": "2026-12-08",
+  "titular": "Que se vea la playa apenas entran",
+  "bajada": "Una web nueva para Playa 506: tu cartel frente al mar en video arriba, tus mejores fotos al frente, en español y en inglés, con la reserva directa en tu motor y cada visita medida.",
+  "vimos": [
+    {
+      "titulo": "No queda registro de quién visita la web",
+      "dato": "No encontré Google Analytics, ni Google Tag Manager, ni píxel de Meta. Con 913 reseñas en Google, hoy no se puede saber cuánta gente entra, de dónde viene ni cuántos tocan «Check availability».",
+      "fuente": "playa506.com"
+    },
+    {
+      "titulo": "La web está solo en inglés",
+      "dato": "No tiene versión en español ni selector de idioma, mientras tu Instagram ya publica en los dos idiomas.",
+      "fuente": "playa506.com e Instagram @playa506"
+    },
+    {
+      "titulo": "La primera pantalla muestra una foto chica y oscura",
+      "dato": "La foto de arriba mide 1.024 px, se estira a todo el ancho y lleva un velo oscuro; en el celular el menú queda debajo. Tus fotos profesionales de 2.000 px aparecen recién al bajar.",
+      "fuente": "playa506.com en un celular"
+    }
+  ],
+  "propuesta": [
+    "Video de tu cartel «Leave your problems behind this point» en la primera pantalla y un botón «Ver disponibilidad» que lleva a tu motor de reservas.",
+    "Español e inglés con selector, y WhatsApp con el mensaje armado en el idioma de quien escribe.",
+    "Habitaciones, dormitorios, KONA Shala, retiros de grupo y SAGE con tus fotos, cada uno con su botón.",
+    "Lista para medir: cada toque en reservar y en WhatsApp queda registrado."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "contenido",
+    "video-dron"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "Ya tienen motor (frontdeskmaster): no se incluyó 'reservas con seña'. Desde la nube no carga (Cloudflare): probalo desde tu celu antes de mandar la propuesta.",
+    "Pedido de Rama para Costa Rica: web + contenido 2027. El contenido va como complemento con precio; el dron, sin precio en el catálogo.",
+    "Los retiros de grupo y de yoga no tienen producto en el catálogo: si les interesa, se cotiza aparte."
+  ],
+  "demo": "https://playa-506-ramalab.vercel.app",
+  "fecha": "2026-12-07",
+  "clave": "3071d3"
+}
