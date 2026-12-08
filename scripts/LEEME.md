@@ -10,6 +10,7 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 | `publicar.py` | `casos/<slug>` → proyecto de Vercel `<slug>-ramalab`, URL en `url.txt`, `"publica": true` | `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si va en un equipo) |
 | `cazar.py` | `"<tipo>" "<lugar>" [--pagina N] [--salida archivo.json]` (Google Maps, cualquier país, 1 crédito por llamada) | `SERPAPI_KEY` |
 | `resumen.py` | `casos/<slug>` → `casos/<slug>/resumen.html` desde `resumen.json` (plantilla `plantilla-resumen.html`; capturas achicadas adentro) | Pillow |
+| `toques.py` | `hoy [--fecha AAAA-MM-DD]` · `calendario` · `anotar casos/<slug> "<texto>"` (lee el Tiempo 1 de cada `contacto.md`; pausas en `toques/pausados.json`, cuentas corregidas en `toques/cuentas.json`; rutina en `toques/rutina.md`) | nada |
 | `decisor.py` | `"<dominio>" [--nombre "Nombre Apellido"] [--salida archivo.json]` | `HUNTER_API_KEY` |
 
 `_comun.py` tiene lo compartido (perfiles de móvil y escritorio, arranque de Chromium).

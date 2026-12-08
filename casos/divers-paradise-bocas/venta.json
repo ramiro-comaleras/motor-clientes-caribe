@@ -1,6 +1,13 @@
 {
   "slug": "divers-paradise-bocas",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-07",
+      "evento": "nota",
+      "nota": "intenté seguir @diversparadiseboutiquehotel desde Chrome y Instagram respondió 'Vuelve a intentarlo más tarde' (límite de follows). No quedó seguida. Toques frenados hasta el 9 dic.",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Divers Paradise Boutique Hotel",

@@ -5,7 +5,9 @@ description: Último paso del Motor de clientes Caribe. Prepara el plan de conta
 
 # Comunicador
 
-Con la demo publicada, preparás cómo Rama se acerca a la marca por Instagram desde @ramacomaleras, de persona a persona. Rama hace cada toque a mano; vos dejás todo listo en `contacto.md`. **Nunca seguís, das me gusta ni enviás mensajes.**
+Con la demo publicada, preparás cómo Rama se acerca a la marca por Instagram desde @ramacomaleras, de persona a persona. Rama manda cada mensaje a mano; el Tiempo 1 (seguir, me gusta, mirar historias) lo hace la tarea diaria "Instagram: toques del día" leyendo tu `contacto.md` con `scripts/toques.py`. Vos dejás todo listo en `contacto.md`. **Nunca seguís, das me gusta ni enviás mensajes vos.**
+
+**Formato que lee `scripts/toques.py` (no lo cambies):** primera línea `CONTACTO — <marca> · @<usuario> · ...`; posteos en lista numerada `1. <fecha> · <descripción> · https://www.instagram.com/p/<código>/` antes del Tiempo 1; encabezado `## Tiempo 1 · <Día> <n> a <día> <n> de <mes> · Calentar` y una línea por día `- <Día> <n>[ de <mes>]: seguir @x y me gusta al posteo N ...`; después `## Tiempo 2 · <Día> <n> ...`. Probalo con `python3 scripts/toques.py calendario` antes de pasar el caso.
 
 ## Antes de escribir
 1. `python3 scripts/estado.py tomar casos/<slug> comunicador`. Leé `ficha.md`, `radiografia/radiografia.md`, `revision.md` y `url.txt`.
@@ -23,7 +25,7 @@ Con la demo publicada, preparás cómo Rama se acerca a la marca por Instagram d
 ```
 CONTACTO — [marca] · @cuenta · quién decide: ... (o "la cuenta de la marca")
 
-Tiempo 1 · Días 1 a 3 · Calentar (lo hace Rama)
+Tiempo 1 · Días 1 a 3 · Calentar (lo hace la tarea diaria de Claude)
 - Seguir @cuenta.
 - Me gusta en estos posteos: [link 1] [link 2] [link 3] (los mejores y más recientes, no seguidos).
 - Ver sus historias esos días.
@@ -52,4 +54,4 @@ Primera línea de tu mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y deb
 Después va la skill `resumen` (la página para el celu, que también abre la ficha de venta) y la skill `ofertador` (la propuesta con números). A «¿cuánto cuesta?» Rama contesta con el link de esa propuesta cuando está publicada; mientras tanto vale la respuesta de la llamada de 15 minutos. El precio nunca va escrito en el chat.
 
 ## Lo que no hacés
-Nunca enviás, seguís, das me gusta ni comentás. No inventás nombres ni contactos. No tocás la demo.
+Nunca enviás, seguís, das me gusta ni comentás (el Tiempo 1 lo hace la tarea diaria, no vos). No inventás nombres ni contactos. No tocás la demo.

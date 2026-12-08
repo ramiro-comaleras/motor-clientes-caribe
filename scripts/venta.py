@@ -8,7 +8,7 @@ Todo queda en casos/<slug>/venta.json y, legible, en casos/<slug>/bitacora.md.
 Uso:
   venta.py abrir casos/<slug> [--t1 AAAA-MM-DD] [--replan]
   venta.py abrir-todos
-  venta.py anotar casos/<slug> <evento> [--fecha AAAA-MM-DD] [--nota "..."]
+  venta.py anotar casos/<slug> <evento> [--fecha AAAA-MM-DD] [--nota "..."] [--por Claude]
                   [--monto N] [--medio yappy|transferencia|efectivo|paypal|otro]
                   [--instalacion N --mensual N] [--para AAAA-MM-DD] [--hasta AAAA-MM-DD]
   venta.py reporte [archivo]            (sin archivo, lee lo pegado por stdin)
@@ -245,7 +245,7 @@ def abrir(caso, t1=None, replan=False):
 # ---------------------------------------------------------------- anotar
 
 def anotar(caso, evento, fecha=None, nota="", monto=None, medio=None, instalacion=None, mensual=None,
-           para=None, hasta=None):
+           para=None, hasta=None, por="Rama"):
     if evento not in EVENTOS:
         return {"ok": False, "caso": caso.name, "error": f"evento desconocido '{evento}'. Valen: " + ", ".join(EVENTOS)}
     ruta = caso / "venta.json"
@@ -293,6 +293,8 @@ def anotar(caso, evento, fecha=None, nota="", monto=None, medio=None, instalacio
         frase = f"en pausa hasta el {fecha_corta(hasta)}"
     if nota:
         hecho["nota"] = nota
+    if por != "Rama":
+        hecho["por"] = por
     v.setdefault("hechos", []).append(hecho)
     v["hechos"].sort(key=lambda h: h["fecha"])  # estable: respeta el orden de carga dentro del mismo día
     if evento in ("respondio", "t4", "propuesta", "gano", "perdio", "pausa"):
@@ -301,7 +303,7 @@ def anotar(caso, evento, fecha=None, nota="", monto=None, medio=None, instalacio
     v["actualizado"] = hoy_panama().isoformat()
     escribir_json(ruta, v)
 
-    linea = f"- {f.isoformat()} · {frase}" + (f": {nota}" if nota and evento != "nota" else (f" {nota}" if nota else "")) + " (Rama)\n"
+    linea = f"- {f.isoformat()} · {frase}" + (f": {nota}" if nota and evento != "nota" else (f" {nota}" if nota else "")) + f" ({por})\n"
     bit = caso / "bitacora.md"
     previo = bit.read_text(encoding="utf-8") if bit.exists() else f"# Bitácora de contacto · {v.get('marca') or caso.name}\n\n"
     bit.write_text(previo + ("" if previo.endswith("\n") else "\n") + linea, encoding="utf-8")
@@ -395,6 +397,7 @@ def main():
     a = sub.add_parser("abrir"); a.add_argument("caso"); a.add_argument("--t1"); a.add_argument("--replan", action="store_true")
     sub.add_parser("abrir-todos")
     n = sub.add_parser("anotar"); n.add_argument("caso"); n.add_argument("evento")
+    n.add_argument("--por", default="Rama", help="quién lo hizo: Rama (por defecto) o Claude (tarea de toques de Instagram)")
     for flag in ("--fecha", "--nota", "--medio", "--para", "--hasta"):
         n.add_argument(flag)
     for flag in ("--monto", "--instalacion", "--mensual"):
@@ -425,7 +428,7 @@ def main():
     if args.cmd == "anotar":
         salir(anotar(carpeta_caso(args.caso), args.evento.lower(), fecha(args.fecha, "--fecha"), args.nota or "",
                      args.monto, args.medio, args.instalacion, args.mensual, fecha(args.para, "--para"),
-                     fecha(args.hasta, "--hasta")))
+                     fecha(args.hasta, "--hasta"), args.por))
     if args.cmd == "reporte":
         texto = Path(args.archivo).read_text(encoding="utf-8") if args.archivo else sys.stdin.read()
         salir(reporte(texto))

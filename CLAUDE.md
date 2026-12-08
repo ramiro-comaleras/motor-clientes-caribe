@@ -7,7 +7,7 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 ## La cadena
 
 **Motor (la demo):** buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → resumen
-**Fábrica (la venta):** ofertador → vendedor (Rama da los toques) → entregador → cuidador · detalle en `fabrica/LEEME.md`
+**Fábrica (la venta):** ofertador → vendedor (Rama da los toques; el Tiempo 1 lo hace la tarea de toques, regla 3) → entregador → cuidador · detalle en `fabrica/LEEME.md`
 
 | Paso | Skill | Qué deja en `casos/<slug>/` |
 |---|---|---|
@@ -33,7 +33,7 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 
 1. **La carpeta del caso es la fuente de verdad.** El estado vive en `estado.json` y solo se cambia con `scripts/estado.py` (tomar, pasar, ver, lista, reabrir). `"siguiente": "humano"` = caso cerrado: nadie lo toca salvo el coordinador.
 2. **No inventes nada:** datos, precios, reseñas, cifras ni nombres. Lo que no aparece es "no aparece"; lo que no pudiste ver es "no se pudo verificar".
-3. **Nadie envía nada.** Ni DM, ni WhatsApp, ni correo, ni me gusta, ni follows. Los agentes preparan; Rama da cada toque desde su cuenta. Instagram castiga lo automatizado.
+3. **Nadie envía nada.** Ni DM, ni WhatsApp, ni correo, ni comentarios. Los agentes preparan; Rama manda cada mensaje desde su cuenta. Única excepción (pedida por Rama el 7 dic 2026): el Tiempo 1 (seguir, me gusta y mirar historias) lo hace la tarea diaria "Instagram: toques del día" desde Chrome en la Mac de Rama (donde está su sesión de Instagram), siguiendo `toques/rutina.md`, con ritmo humano y frenando ante cualquier bloqueo o captcha.
 4. **No hagas clic en anuncios**, no inicies sesión en cuentas de terceros y no completes reservas ni formularios.
 5. **Cada demo es una propuesta, no la web oficial:** franja fina arriba que diga "Propuesta para <marca> · Rama Lab".
 6. **Material de Rama:** solo las tomas de `biblioteca-web/` o del Context del proyecto. Nunca uses tomas de la carpeta "mita gami".
@@ -45,5 +45,5 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 
 ## Scripts (`scripts/`)
 
-Motor: `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`. Fábrica: `catalogo.py`, `propuesta.py`, `publicar_propuestas.py`, `venta.py`, `hoy.py`, `probar_fabrica.py`. Uso e instalación en `scripts/LEEME.md`.
+Motor: `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`, `toques.py`. Fábrica: `catalogo.py`, `propuesta.py`, `publicar_propuestas.py`, `venta.py`, `hoy.py`, `probar_fabrica.py`. Uso e instalación en `scripts/LEEME.md`.
 Claves como variables del entorno en la nube, nunca en el repo: `SERPAPI_KEY`, `HUNTER_API_KEY`, `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si la demo va en un equipo de Vercel).
