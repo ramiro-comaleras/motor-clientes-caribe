@@ -1,0 +1,54 @@
+{
+  "slug": "olinca",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Olinca Boutique Hotel",
+  "instagram": "olincaboutiquehotel",
+  "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-23",
+      "hasta": "2026-12-28",
+      "pasos": [
+        {
+          "fecha": "2026-12-23",
+          "texto": "Mié 23: seguí @olincaboutiquehotel y me gusta al posteo 1: https://www.instagram.com/p/DgamzxaAIPh/"
+        },
+        {
+          "fecha": "2026-12-26",
+          "texto": "Sáb 26 (24 y 25 no): me gusta al posteo 4: https://www.instagram.com/p/DgY_YxGRkRn/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-28",
+          "texto": "Lun 28: me gusta a un posteo nuevo si subieron algo; si no, al posteo 6: https://www.instagram.com/p/DgY_SbmxlEp/ Mirá sus historias."
+        },
+        {
+          "fecha": null,
+          "texto": "Los 6 videos que se ven son del 1 dic y el embed no trae los textos: mirá de qué es cada uno antes del me gusta."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-28",
+      "hasta": "2026-12-30"
+    },
+    "t4": {
+      "tope": "2027-01-02"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-23"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

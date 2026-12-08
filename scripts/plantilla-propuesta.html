@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESC__">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0C0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Rama Lab · cine oscuro. Paleta y tipografías de marca/rama-lab.md:
+   Noche, Carbón, Hueso, Niebla y un solo acento (Caribe), que acá se usa solo para la acción.
+   Idea de la página: la hoja de rodaje de su lugar. Una columna, filas con línea fina, un número grande. */
+:root{--noche:#0A0C0B;--carbon:#141816;--carbon2:#101312;--linea:#262d2a;--hueso:#EFEDE6;--niebla:#9BA39E;--caribe:#46D3BF;
+--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:Geist,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--noche);color:var(--hueso);font:400 17px/1.6 var(--sans);overflow-x:clip;padding-bottom:84px}
+@media(min-width:900px){body{padding-bottom:0}}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h1{font-size:clamp(42px,10.5vw,64px);line-height:1.04;letter-spacing:-.012em}
+h2{font-size:clamp(32px,7vw,46px);line-height:1.07;letter-spacing:-.008em}
+h3{font-size:25px;line-height:1.14}
+p,li,td,summary{text-wrap:pretty}
+.w{max-width:1120px;margin:0 auto;padding:0 max(6vw,22px)}
+.band{padding:clamp(72px,12vw,128px) 0;border-top:1px solid var(--linea)}
+.band.c{background:var(--carbon2)}
+.band .b{max-width:680px}
+@media(min-width:1000px){
+  .band .w{display:grid;grid-template-columns:minmax(0,330px) minmax(0,680px);gap:0 76px;align-items:start}
+  .band .t{position:sticky;top:44px}
+  .band .b>:first-child{margin-top:6px}
+}
+.sub{color:var(--niebla);margin-top:14px;max-width:34em}
+.mono{font:400 12.5px/1.4 var(--mono);color:var(--niebla);letter-spacing:.02em}
+
+/* borrador */
+.borrador{position:sticky;top:0;z-index:20;background:#f4c542;color:#1b1500;font:600 14px/1.35 var(--sans);padding:10px max(6vw,22px);text-align:center}
+
+/* cabecera */
+.cab{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:26px}
+.logo{font:500 13px/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.logo i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--caribe);margin:0 .5em 0 .1em;vertical-align:middle;transform:translateY(-1px)}
+.cab .mono{text-align:right}
+@media(max-width:520px){.cab{flex-direction:column;gap:14px}.cab .mono{text-align:left}}
+
+/* portada */
+.hero{padding:clamp(40px,9vw,84px) 0 clamp(52px,10vw,92px)}
+.hero .w{display:grid;gap:44px}
+.para{font:400 italic clamp(21px,5vw,26px)/1.2 var(--serif);color:var(--niebla);margin-bottom:14px}
+.lead{font-size:clamp(18px,4.4vw,20.5px);line-height:1.5;color:#d9d7cf;margin-top:22px;max-width:30em}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+@media(max-width:520px){.acc{display:grid}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:3px;font:500 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn.p{background:var(--caribe);color:#04201b}
+.btn.s{border-color:#46514c;color:var(--hueso)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--caribe);outline-offset:3px}
+.btn.p:hover{background:#5fe0cd}.btn.s:hover{border-color:var(--hueso)}
+.tel{display:grid;grid-template-columns:.8fr 1fr;gap:16px;align-items:end;max-width:460px}
+.tel figure{margin:0}
+.tel .p{border-radius:20px;overflow:hidden;border:1px solid #2f3733;background:var(--carbon);aspect-ratio:390/760}
+.tel img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.tel figcaption{margin-top:10px}
+.tel .prop figcaption{color:var(--hueso)}
+@media(min-width:900px){.hero .w{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;gap:56px}.tel{margin-left:auto}}
+@media(min-width:1000px){.hero h1{max-width:13em}.hero .lead{max-width:27em}}
+
+/* la demo a lo ancho */
+.ancho{margin-bottom:clamp(40px,7vw,72px)}
+.ancha{display:block;border-radius:6px;overflow:hidden;border:1px solid #2f3733;background:var(--carbon);aspect-ratio:16/10}
+.ancha img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.ancho .mono{margin-top:12px}
+@media(max-width:700px){.ancho{padding:0}.ancha{border-radius:0;border-left:0;border-right:0}.ancho .mono{padding:0 max(6vw,22px)}}
+@media(min-width:1000px){.band .w.ancho{display:block}}
+
+/* filas */
+.filas{margin-top:34px;border-bottom:1px solid var(--linea)}
+.quien .b p:first-child{margin-top:18px}
+.fila{padding:24px 0;border-top:1px solid var(--linea)}
+.fila p{color:#cfcdc5;margin-top:8px;max-width:36em}
+.fila .mono{display:block;margin-top:10px}
+ul.l{list-style:none;margin:30px 0 0;padding:0;border-bottom:1px solid var(--linea)}
+ul.l li{padding:16px 0 16px 28px;border-top:1px solid var(--linea);position:relative;max-width:40em}
+ul.l li::before{content:"";position:absolute;left:2px;top:27px;width:12px;height:1px;background:var(--caribe)}
+.cols{display:grid;gap:8px}
+.cols h3{margin-top:30px}
+.cols ul.l{margin-top:16px}
+@media(min-width:1000px){.cols>div:first-child h3{margin-top:0}}
+
+/* inversión */
+.precio{display:grid;gap:26px;margin-top:34px}
+.num{font:400 clamp(60px,17vw,112px)/.9 var(--serif);letter-spacing:-.02em;white-space:nowrap}
+.num small{font:500 15px/1 var(--mono);color:var(--niebla);letter-spacing:.06em;margin-right:.6em;vertical-align:.95em}
+.num.m{font-size:clamp(42px,11vw,68px)}
+.precio .mono{margin-top:10px;font-size:13.5px}
+@media(min-width:760px){.precio{grid-template-columns:auto auto;justify-content:start;gap:72px;align-items:end}}
+.cond{margin-top:34px;padding-top:24px;border-top:1px solid var(--linea);color:#cfcdc5;max-width:38em}
+.cond p+p{margin-top:10px}
+.extra{margin-top:40px}
+.extra h3{font-size:22px}
+.extra table{width:100%;border-collapse:collapse;margin-top:14px}
+.extra td{padding:14px 0;border-top:1px solid var(--linea);vertical-align:top}
+.extra tr:last-child td{border-bottom:1px solid var(--linea)}
+.extra td:last-child{text-align:right;white-space:nowrap;padding-left:18px;font:400 14px/1.6 var(--mono);color:var(--hueso)}
+.extra td span{display:block;color:var(--niebla);font-size:15px}
+
+/* pasos */
+ol.pasos{list-style:none;margin:34px 0 0;padding:0;counter-reset:p;border-bottom:1px solid var(--linea)}
+ol.pasos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:6px;padding:20px 0;border-top:1px solid var(--linea)}
+ol.pasos li::before{content:counter(p);font:400 30px/1 var(--serif);color:var(--caribe)}
+ol.pasos b{font-weight:500;display:block}
+ol.pasos span{color:var(--niebla);font-size:15.5px}
+
+/* quién */
+.quien p{max-width:36em;color:#d9d7cf;margin-top:18px}
+.precio{margin-top:34px}
+.quien a{text-decoration-color:var(--caribe);text-underline-offset:4px}
+
+/* preguntas */
+details{border-top:1px solid var(--linea)}
+details:last-of-type{border-bottom:1px solid var(--linea)}
+.faq{margin-top:30px}
+summary{cursor:pointer;list-style:none;padding:20px 34px 20px 0;font-weight:500;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font:400 24px/1 var(--serif);color:var(--caribe)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 22px;color:#cfcdc5;max-width:36em}
+
+/* cierre */
+.cierre h2{font-size:clamp(40px,10vw,64px)}
+.cierre .acc{margin-top:28px}
+@media(min-width:1000px){.cierre .acc{margin-top:10px}}
+footer{padding:34px 0 46px;border-top:1px solid var(--linea)}
+footer p{color:var(--niebla);font-size:13.5px;line-height:1.55;max-width:44em}
+footer p+p{margin-top:10px}
+
+/* barra fija en el celular */
+.barra{transform:translateY(110%);transition:transform .25s ease;position:fixed;left:0;right:0;bottom:0;z-index:15;background:rgba(10,12,11,.94);backdrop-filter:blur(10px);border-top:1px solid var(--linea);padding:12px max(5vw,18px) calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px}
+.barra .mono{font-size:12.5px;color:var(--hueso);line-height:1.35}
+.barra .btn{min-height:46px;padding:0 20px;flex:none}
+.barra.ver{transform:none}
+@media(prefers-reduced-motion:reduce){.barra{transition:none}}
+@media(min-width:900px){.barra{display:none}}
+</style>
+</head>
+<body>
+__BORRADOR__
+<header class="w cab">
+  <a class="logo" href="__WEB__" target="_blank" rel="noopener" aria-label="Rama Lab">Rama<i></i>Lab</a>
+  <p class="mono">__FECHA__</p>
+</header>
+
+<main>
+<section class="hero">
+  <div class="w">
+    <div>
+      <p class="para">__PARA__</p>
+      <h1>__TITULAR__</h1>
+      <p class="lead">__BAJADA__</p>
+      <div class="acc">
+        <a class="btn p" href="__DEMO__" target="_blank" rel="noopener">__T_ABRIR_DEMO__</a>
+        <a class="btn s" href="#inversion">__T_VER_INVERSION__</a>
+      </div>
+    </div>
+    __TELEFONOS__
+  </div>
+</section>
+
+<section class="band c">
+  <div class="w">
+    <div class="t"><h2>__T_VIMOS__</h2><p class="sub">__T_VIMOS_SUB__</p></div>
+    <div class="b"><div class="filas">__VIMOS__</div></div>
+  </div>
+</section>
+
+<section class="band">
+  __DEMO_ANCHA__
+  <div class="w">
+    <div class="t"><h2>__T_CAMBIA__</h2><p class="sub">__T_CAMBIA_SUB__</p></div>
+    <div class="b"><ul class="l">__PROPUESTA__</ul></div>
+  </div>
+</section>
+
+<section class="band c">
+  <div class="w">
+    <div class="t"><h2>__T_INCLUYE__</h2></div>
+    <div class="b cols">
+      <div><h3>__T_UNA_VEZ__</h3><ul class="l">__INCLUYE__</ul></div>
+      <div><h3>__T_CADA_MES__</h3><ul class="l">__MENSUAL__</ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="inversion">
+  <div class="w">
+    <div class="t"><h2>__T_INVERSION__</h2></div>
+    <div class="b">
+      <div class="precio">
+        <div><div class="num"><small>__MONEDA__</small>__INSTALACION__</div><p class="mono">__T_NUM_UNA_VEZ__</p></div>
+        <div><div class="num m"><small>__MONEDA__</small>__MENSUALIDAD__</div><p class="mono">__T_NUM_MES__</p></div>
+      </div>
+      <div class="cond">__CONDICIONES__</div>
+      __EXTRAS__
+    </div>
+  </div>
+</section>
+
+<section class="band c">
+  <div class="w">
+    <div class="t"><h2>__T_PASOS__</h2></div>
+    <div class="b"><ol class="pasos">__PASOS__</ol></div>
+  </div>
+</section>
+
+<section class="band quien">
+  <div class="w">
+    <div class="t"><h2>__T_QUIEN__</h2></div>
+    <div class="b">__QUIEN__</div>
+  </div>
+</section>
+
+<section class="band c">
+  <div class="w">
+    <div class="t"><h2>__T_PREGUNTAS__</h2></div>
+    <div class="b"><div class="faq">__PREGUNTAS__</div></div>
+  </div>
+</section>
+
+<section class="band cierre" id="empezar">
+  <div class="w">
+    <div class="t"><h2>__T_CIERRE__</h2><p class="sub">__T_CIERRE_SUB__</p></div>
+    <div class="b"><div class="acc">__BOTONES_CIERRE__</div></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w">__PIE__</div></footer>
+
+<div class="barra">
+  <p class="mono">__BARRA__</p>
+  <a class="btn p" href="#empezar">__T_EMPEZAR__</a>
+</div>
+<script>
+(function(){var b=document.querySelector('.barra'),i=document.getElementById('inversion');if(!b)return;
+if(!i||!('IntersectionObserver' in window)){b.classList.add('ver');return}
+new IntersectionObserver(function(x){if(x[0].isIntersecting||x[0].boundingClientRect.top<0)b.classList.add('ver');else b.classList.remove('ver')}).observe(i)})();
+</script>
+</body>
+</html>

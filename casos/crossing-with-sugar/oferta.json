@@ -1,0 +1,42 @@
+{
+  "slug": "crossing-with-sugar",
+  "marca": "Crossing With Sugar",
+  "idioma": "es",
+  "medido": "2026-12-07",
+  "sin_web": true,
+  "titular": "Tus tours, con reserva a un toque",
+  "bajada": "Una página con tus tours, tus reseñas de Google y un botón que abre WhatsApp con el tour, la fecha y las personas ya escritos.",
+  "vimos": [
+    {
+      "titulo": "Quien te busca en Google no encuentra dónde reservar",
+      "dato": "Tienes 4,9 con 175 reseñas en Google Maps, pero la ficha no tiene sitio web: muestra un teléfono y nada sobre qué tours haces ni qué incluyen. Otros operadores de Bocas ofrecen la bioluminiscencia con reserva en línea.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "El WhatsApp no está a mano",
+      "dato": "No hay botón de WhatsApp en Google ni un enlace con el mensaje armado, y en Instagram el número aparece en uno de los seis posteos que se ven. Cada consulta empieza de cero.",
+      "fuente": "Google Maps e Instagram"
+    }
+  ],
+  "propuesta": [
+    "Un formulario con tour, fecha y personas que abre tu WhatsApp con el mensaje ya armado: reservar pasa a ser un toque.",
+    "Todos los botones abren WhatsApp con el texto escrito, y en el celular queda una barra fija para reservar.",
+    "La bioluminiscencia al frente, con tus reseñas de Google, en español e inglés."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "reservas",
+    "video-dron"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No tiene web: la portada lleva solo el celular de la propuesta.",
+    "La tercera fuga de la radiografía está [a verificar]: no entró.",
+    "Falta foto o video de la bioluminiscencia (pendiente del caso): pedírsela o filmarla."
+  ],
+  "demo": "https://crossing-with-sugar-ramalab.vercel.app",
+  "fecha": "2026-12-07",
+  "clave": "14a2cf"
+}

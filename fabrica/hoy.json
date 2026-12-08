@@ -1,0 +1,401 @@
+{
+  "fecha": "2026-12-07",
+  "fecha_txt": "lunes 7 de diciembre",
+  "generado": "07/12 19:35 de Panamá",
+  "hoy": [
+    {
+      "slug": "divers-paradise-bocas",
+      "marca": "Divers Paradise Boutique Hotel",
+      "lugar": "Isla Colón, Bocas del Toro, Panamá",
+      "ig": "diversparadiseboutiquehotel",
+      "accion": "t1",
+      "titulo": "Tiempo 1 · seguir y dar me gusta",
+      "atraso": 0,
+      "evento": "t1",
+      "hecho": "Listo: seguí y di me gusta",
+      "nota": null,
+      "pasos": [
+        {
+          "dia": "Hoy",
+          "texto": "Seguí @diversparadiseboutiquehotel y dale me gusta al posteo del barco del dive center."
+        },
+        {
+          "dia": "mar 8 dic",
+          "texto": "Me gusta al posteo de Pier 19 (eventos). Mirá sus historias."
+        },
+        {
+          "dia": "mié 9 dic",
+          "texto": "Me gusta al reel del atardecer. Mirá sus historias."
+        },
+        {
+          "dia": null,
+          "texto": "Nada más: sin comentar ni escribir todavía."
+        }
+      ],
+      "mensajes": [],
+      "demo": "https://divers-paradise-bocas-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/Bq72aifYsqpVLcZ8W5nkD1",
+      "propuesta": null
+    }
+  ],
+  "chicos": [],
+  "cola": [],
+  "tope": 2,
+  "esperando": [
+    {
+      "marca": "Hotel Tierra Verde",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mar 8 dic",
+      "en": "mañana"
+    },
+    {
+      "marca": "Bocas Real Estate Group",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mié 9 dic",
+      "en": "en 2 días"
+    },
+    {
+      "marca": "AYANUKA",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "jue 10 dic",
+      "en": "en 3 días"
+    },
+    {
+      "marca": "Crossing With Sugar",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "vie 11 dic",
+      "en": "en 4 días"
+    },
+    {
+      "marca": "Tours Bocas del Toro",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "lun 14 dic",
+      "en": "en 7 días"
+    },
+    {
+      "marca": "Coral Bay Bungalows",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mar 15 dic",
+      "en": "en 8 días"
+    },
+    {
+      "marca": "Bocas Water Excursions",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mié 16 dic",
+      "en": "en 9 días"
+    },
+    {
+      "marca": "Bocas Surf Academy",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "jue 17 dic",
+      "en": "en 10 días"
+    },
+    {
+      "marca": "Bocas Surf Sessions",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "vie 18 dic",
+      "en": "en 11 días"
+    },
+    {
+      "marca": "The Experience Surf Camp",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "lun 21 dic",
+      "en": "en 14 días"
+    },
+    {
+      "marca": "Villas Inara Puerto Viejo",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mar 22 dic",
+      "en": "en 15 días"
+    },
+    {
+      "marca": "Olinca Boutique Hotel",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mié 23 dic",
+      "en": "en 16 días"
+    },
+    {
+      "marca": "3 Bamboo Ecolodge",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "lun 28 dic",
+      "en": "en 21 días"
+    },
+    {
+      "marca": "Black Bamboo",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mar 29 dic",
+      "en": "en 22 días"
+    },
+    {
+      "marca": "Wildlife Lodge Cahuita",
+      "accion": "Tiempo 1 · seguir y dar me gusta",
+      "fecha_txt": "mié 30 dic",
+      "en": "en 23 días"
+    }
+  ],
+  "minutos": 2,
+  "numeros": {
+    "demos": 16,
+    "tocadas": 0,
+    "charlas": 0,
+    "ventas": 0
+  },
+  "embudo": [
+    [
+      "Demos sin tocar",
+      16
+    ],
+    [
+      "Calentando",
+      0
+    ],
+    [
+      "Conversando",
+      0
+    ],
+    [
+      "Demo enviada",
+      0
+    ],
+    [
+      "Propuesta enviada",
+      0
+    ],
+    [
+      "Ganadas",
+      0
+    ],
+    [
+      "Con mensualidad",
+      0
+    ],
+    [
+      "En pausa",
+      0
+    ],
+    [
+      "Descartadas",
+      0
+    ]
+  ],
+  "plata": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "mrr": 0,
+    "abiertas": null
+  },
+  "casos": [
+    {
+      "slug": "divers-paradise-bocas",
+      "marca": "Divers Paradise Boutique Hotel",
+      "ig": "diversparadiseboutiquehotel",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "lun 7 dic",
+      "demo": "https://divers-paradise-bocas-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/Bq72aifYsqpVLcZ8W5nkD1",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "hotel-tierra-verde",
+      "marca": "Hotel Tierra Verde",
+      "ig": "hoteltierraverdebocas",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mar 8 dic",
+      "demo": "https://hotel-tierra-verde-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/QTPUkwffMcDbkduUkREUFu",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "bocas-real-estate-group",
+      "marca": "Bocas Real Estate Group",
+      "ig": "bocasrealestate",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mié 9 dic",
+      "demo": "https://bocas-real-estate-group-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/CD1kVWpEE9aTXH7Z1qzixa",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "ayanuka",
+      "marca": "AYANUKA",
+      "ig": "ayanuka.panama",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "jue 10 dic",
+      "demo": "https://ayanuka-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/7z6rRAAsJM32HFshHf2Hgq",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "crossing-with-sugar",
+      "marca": "Crossing With Sugar",
+      "ig": "crossingwithsugar",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "vie 11 dic",
+      "demo": "https://crossing-with-sugar-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/SJ6eduZ7HkM1VEhfuvGp88",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "tours-bocas-del-toro",
+      "marca": "Tours Bocas del Toro",
+      "ig": "tours.islacolon",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "lun 14 dic",
+      "demo": "https://tours-bocas-del-toro-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/7hPMh1gUJMxewKd3nGUgrh",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "coral-bay-bungalows",
+      "marca": "Coral Bay Bungalows",
+      "ig": "coralbaybungalows",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mar 15 dic",
+      "demo": "https://coral-bay-bungalows-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/1XKSSwrwYGRZXEwUmsJKoT",
+      "propuesta": null,
+      "precio": "USD 790 + 190/mes (borrador)"
+    },
+    {
+      "slug": "bocas-water-excursions",
+      "marca": "Bocas Water Excursions",
+      "ig": "bocas_water_excursions",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mié 16 dic",
+      "demo": "https://bocas-water-excursions-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/RSV9inYQJUebaAKqTS1uSq",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "bocas-surf-academy",
+      "marca": "Bocas Surf Academy",
+      "ig": "bocassurfacademy_",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "jue 17 dic",
+      "demo": "https://bocas-surf-academy-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/DZBbGQwcVZaVvXapBC1ZYr",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "bocas-surf-sessions",
+      "marca": "Bocas Surf Sessions",
+      "ig": "bocassurfsessions",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "vie 18 dic",
+      "demo": "https://bocas-surf-sessions-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/4EbWwyiRbgpjw9v7VCyjQM",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "the-experience-surf-camp",
+      "marca": "The Experience Surf Camp",
+      "ig": "theexperiencesurfcamp",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "lun 21 dic",
+      "demo": "https://the-experience-surf-camp-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/Cb5CHU5dzzbrszftLxrVyn",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "villas-inara",
+      "marca": "Villas Inara Puerto Viejo",
+      "ig": "inara_pv",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mar 22 dic",
+      "demo": "https://villas-inara-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/TzVBkwQaSUEz4bFP4sK3DA",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "olinca",
+      "marca": "Olinca Boutique Hotel",
+      "ig": "olincaboutiquehotel",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mié 23 dic",
+      "demo": "https://olinca-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/6W7YzvZvj1HRpEnRcnoi3B",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "3-bamboo",
+      "marca": "3 Bamboo Ecolodge",
+      "ig": "3_bamboo",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "lun 28 dic",
+      "demo": "https://3-bamboo-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/32Wr2EtRYeeCPuRr711mAS",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "black-bamboo",
+      "marca": "Black Bamboo",
+      "ig": "blackbamboo.cr",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mar 29 dic",
+      "demo": "https://black-bamboo-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/KSoB6E16BkZfzKN7eM3WbM",
+      "propuesta": null,
+      "precio": null
+    },
+    {
+      "slug": "wildlife-lodge-cahuita",
+      "marca": "Wildlife Lodge Cahuita",
+      "ig": "wildlife_lodge_cahuita",
+      "etapa": "lista",
+      "etapa_txt": "Demo lista, sin tocar",
+      "proxima": "Tiempo 1",
+      "fecha_txt": "mié 30 dic",
+      "demo": "https://wildlife-lodge-cahuita-ramalab.vercel.app",
+      "pagina": "https://claude.ai/artifact/ExBDhmm4UZNVRayE2trv6G",
+      "propuesta": null,
+      "precio": null
+    }
+  ],
+  "avisos": [
+    "Los precios del catálogo están sin confirmar: las propuestas con números siguen en borrador y no se mandan. Decile «precios ok» al coordinador (o qué cambiar)."
+  ],
+  "confirmado": false
+}

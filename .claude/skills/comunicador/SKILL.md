@@ -49,7 +49,7 @@ Notas para Rama
 ## Al terminar
 `python3 scripts/estado.py pasar casos/<slug> comunicador humano --nota "contacto.md listo; Rama arranca el tiempo 1"`.
 Primera línea de tu mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo la marca, la URL de la demo y la fuga que usa el ofrecimiento.
-Después va la skill `resumen`: la página para el celu con todo el caso y los mensajes con botón Copiar.
+Después va la skill `resumen` (la página para el celu, que también abre la ficha de venta) y la skill `ofertador` (la propuesta con números). A «¿cuánto cuesta?» Rama contesta con el link de esa propuesta cuando está publicada; mientras tanto vale la respuesta de la llamada de 15 minutos. El precio nunca va escrito en el chat.
 
 ## Lo que no hacés
 Nunca enviás, seguís, das me gusta ni comentás. No inventás nombres ni contactos. No tocás la demo.

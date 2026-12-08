@@ -1,0 +1,50 @@
+{
+  "slug": "bocas-water-excursions",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Bocas Water Excursions",
+  "instagram": "bocas_water_excursions",
+  "lugar": "Calle 1ra, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-16",
+      "hasta": "2026-12-18",
+      "pasos": [
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: seguí @bocas_water_excursions y me gusta a la aérea del arrecife (12 oct): https://www.instagram.com/p/DeYAgrHt6Lb/"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta a la lancha junto al acantilado (7 oct): https://www.instagram.com/p/DeMx1DMyq05/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-18",
+          "texto": "Vie 18: me gusta a Zapatilla entre árboles (4 oct): https://www.instagram.com/p/DeE3tiwy1sQ/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-18",
+      "hasta": "2026-12-21"
+    },
+    "t4": {
+      "tope": "2026-12-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-16"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

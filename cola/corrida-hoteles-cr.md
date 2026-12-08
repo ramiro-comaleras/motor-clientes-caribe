@@ -15,6 +15,7 @@ Instrucciones para cada corrida de la tarea programada "Motor: hoteles CR, uno p
 9. **Página del caso** (skill `resumen`): `resumen.json` → `scripts/resumen.py` → artifact privado; link en `resumen-url.txt`. Después `informe.md` como dice la skill `coordinador`.
 10. Marcá la fila `listo (<slug>)` con la fecha del Tiempo 1, agregá una línea en la bitácora de la cola (demo, página, Tiempo 1), commit y push a main.
 11. **Si esa fue la última** (no queda ninguna `pendiente` ni `en curso`): apagá la tarea programada ya (update_trigger enabled=false), anotalo en la bitácora y empujá.
+12. **Fábrica** (después de todo lo anterior, con el caso ya empujado): `python3 scripts/venta.py abrir casos/<slug>` y la skill `ofertador` para dejar su propuesta con números (`oferta.json` y `propuesta.html`; si el catálogo no está confirmado queda en borrador y no se publica). Commit y push. Si algo de este paso falla, anotalo en la bitácora de la cola y terminá igual: el caso ya está listo.
 
 Reglas: nadie envía, sigue, da me gusta ni comenta nada. No inventes datos ("no se pudo verificar"). No hagas clic en anuncios ni completes formularios. Si falta una clave, un acceso o un script, anotalo en la bitácora de la cola, dejá la fila `en curso` con el motivo y frená.
 

@@ -1,0 +1,50 @@
+{
+  "slug": "tours-bocas-del-toro",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Tours Bocas del Toro",
+  "instagram": "tours.islacolon",
+  "lugar": "Bocas del Toro, Isla Colón, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-14",
+      "hasta": "2026-12-16",
+      "pasos": [
+        {
+          "fecha": "2026-12-14",
+          "texto": "Lun 14: seguí @tours.islacolon y me gusta a la aérea de los cayos (20 nov): https://www.instagram.com/p/Df-GssIpI1G/"
+        },
+        {
+          "fecha": "2026-12-15",
+          "texto": "Mar 15: me gusta al atardecer en el muelle (8 nov): https://www.instagram.com/p/DffB48OsFUH/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: me gusta al más nuevo (24 nov, o uno más nuevo si subieron): https://www.instagram.com/p/DgIOhhThCZx/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-16",
+      "hasta": "2026-12-18"
+    },
+    "t4": {
+      "tope": "2026-12-21"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-14"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

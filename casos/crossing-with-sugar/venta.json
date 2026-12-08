@@ -1,0 +1,50 @@
+{
+  "slug": "crossing-with-sugar",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Crossing With Sugar",
+  "instagram": "crossingwithsugar",
+  "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-11",
+      "hasta": "2026-12-13",
+      "pasos": [
+        {
+          "fecha": "2026-12-11",
+          "texto": "Vie 11: seguí @crossingwithsugar y me gusta al carrusel «One day in Bocas» (14 oct): https://www.instagram.com/p/DefKsJrjzUc/"
+        },
+        {
+          "fecha": "2026-12-12",
+          "texto": "Sáb 12: me gusta al video «Relax en Bocas» (15 oct): https://www.instagram.com/p/DehWIOkDjoc/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-13",
+          "texto": "Dom 13: me gusta a la foto de Sugar en el bote (18 nov): https://www.instagram.com/p/Df5SS8LP6TS/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-16"
+    },
+    "t4": {
+      "tope": "2026-12-18"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-11"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

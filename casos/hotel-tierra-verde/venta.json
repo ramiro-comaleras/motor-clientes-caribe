@@ -1,0 +1,54 @@
+{
+  "slug": "hotel-tierra-verde",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Hotel Tierra Verde",
+  "instagram": "hoteltierraverdebocas",
+  "lugar": "Isla Carenero, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
+      "pasos": [
+        {
+          "fecha": "2026-12-08",
+          "texto": "Mar 8: seguí @hoteltierraverdebocas y dale me gusta al posteo del hotel entre palmeras."
+        },
+        {
+          "fecha": "2026-12-09",
+          "texto": "Mié 9: me gusta al del perezoso. Mirá sus historias si hay."
+        },
+        {
+          "fecha": "2026-12-10",
+          "texto": "Jue 10: me gusta al del muelle. Mirá sus historias si hay."
+        },
+        {
+          "fecha": null,
+          "texto": "Nada más: sin comentar ni escribir todavía."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
+    },
+    "t4": {
+      "tope": "2026-12-15"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-08"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

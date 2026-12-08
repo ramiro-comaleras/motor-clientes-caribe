@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoja de hoy · Rama Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+li,p,dd,td{overflow-wrap:anywhere}
+/* Misma familia que la página de cada caso (plantilla-resumen.html): azul de bahía, blanco y coral
+   solo para la acción. Esta hoja se abre todas las mañanas desde el celu: primero lo que hay que
+   hacer hoy, después el reporte de un toque, y al final el embudo y la plata. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08181e);--soft:light-dark(#eef4f5,#0f252d);--ink:light-dark(#0c2129,#e7f0f2);--mute:light-dark(#4d6670,#9db4bb);
+--line:light-dark(#d5e2e5,#1f3b45);--sea:#0c2f3a;--sea2:#12495a;--coral:#e8573d;--coralk:#ffffff;--ok:light-dark(#0d7a5f,#4fd1a5);--warn:light-dark(#8a5a00,#f1c75b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,10vw,56px)}h2{font-size:clamp(27px,7vw,36px)}h3{font-size:22px}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:36px 0}.band.soft{background:var(--soft)}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top{background:var(--sea);color:#f2f7f8;padding:26px 0 30px}
+.kicker{font-size:13px;color:#a9c7cf;margin:0 0 12px}
+.top .sub{color:#cfe1e5;margin:10px 0 0;font-size:17px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 0}
+.nums div{background:#12404d;border-radius:12px;padding:10px 10px 9px}
+.nums b{display:block;font:400 26px/1 "DM Serif Display",Georgia,serif}
+.nums span{font-size:12px;color:#b9d3d9;line-height:1.25;display:block;margin-top:4px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,18px);max-width:680px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:14px;font-weight:700;padding:8px 13px;border-radius:99px;background:var(--soft);color:var(--ink)}
+.who{font-size:13px;font-weight:700;color:var(--mute);margin:0 0 8px}
+.aviso{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--soft);border-left:4px solid var(--warn);font-size:15px}
+.vacio{margin-top:14px;padding:18px;border-radius:14px;background:var(--soft)}
+/* tarjeta de acción */
+.card{margin-top:18px;padding:18px;border-radius:18px;background:var(--soft)}
+.band.soft .card{background:var(--bg)}
+.card .n{font-size:13px;font-weight:700;color:var(--coral)}
+.card h3{margin-top:3px}
+.card .donde{color:var(--mute);font-size:14px;margin:4px 0 0}
+.card .tarde{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--warn) 22%,transparent);font-size:13px;font-weight:700}
+.card .nota{margin:12px 0 0;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.ig{background:var(--sea2);color:#fff}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+ul.pasos{list-style:none;margin:14px 0 0;padding:0}
+ul.pasos li{padding:10px 0;border-top:1px solid var(--line);font-size:15.5px}
+ul.pasos .dia{display:inline-block;font-size:12.5px;font-weight:700;color:var(--mute);margin-right:6px}
+ul.pasos a{font-weight:700}
+.msg{margin-top:12px;padding:14px;border-radius:14px;background:var(--bg)}
+.band.soft .msg{background:var(--soft)}
+.msg .lab{font-size:13px;font-weight:700;color:var(--mute)}
+.msg p{margin:6px 0 10px;font-size:16px}
+.copy{min-height:44px;padding:0 18px;border-radius:99px;border:0;background:var(--coral);color:var(--coralk);font:700 15px Manrope,sans-serif;cursor:pointer}
+.copy.done{background:var(--ok)}
+.hecho{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.tog{min-height:44px;padding:0 16px;border-radius:99px;border:0;font:700 15px Manrope,sans-serif;cursor:pointer;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.tog[aria-pressed=true]{background:var(--ok);color:light-dark(#fff,#062019);box-shadow:none}
+.otra{margin-top:10px}
+.otra summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--mute);padding:8px 0}
+.otra .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.otra input{width:100%;margin-top:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:16px Manrope,sans-serif}
+.copy:focus-visible,.btn:focus-visible,.tog:focus-visible,nav a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #7fd3e6;outline-offset:2px}
+/* listas */
+.fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.fila b{display:block}.fila span{color:var(--mute);font-size:14px}
+.fila .der{text-align:right;font-size:14px;font-weight:700;white-space:nowrap}
+.fila .der span{display:block;font-weight:500}
+.fila a{font-weight:700;font-size:14px;margin-right:10px}
+/* reporte */
+textarea{width:100%;min-height:120px;margin-top:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace}
+.rep p{margin:10px 0 0}
+/* embudo */
+.emb{margin-top:16px;display:grid;gap:6px}
+.emb div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:15px}
+.emb i{display:block;height:10px;border-radius:99px;background:var(--sea2);min-width:2px}
+.emb b{text-align:right}
+dl.d{margin:18px 0 0;border-top:1px solid var(--line)}
+dl.d div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+dl.d dt{color:var(--mute);font-size:15px}dl.d dd{margin:0;font-weight:700}
+footer{padding:28px 0 44px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap" id="portada"><p class="kicker">Rama Lab · Fábrica de clientes Caribe</p></div></header>
+<nav><div class="scroll" id="nav"></div></nav>
+<main id="main"></main>
+<footer><div class="wrap" id="pie"></div></footer>
+<script type="application/json" id="datos">__DATOS__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('datos').textContent);
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* los enlaces de un paso se vuelven tocables */
+const conLinks=t=>e(t).replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">abrir el posteo</a>`);
+const msgs=[];
+const msg=(lab,txt)=>{msgs.push(txt);return `<div class="msg"><div class="lab">${e(lab)}</div><p>${e(txt)}</p><button class="copy" type="button" data-i="${msgs.length-1}">Copiar</button></div>`};
+const OTRAS=[['respondio','Contestó'],['interes','Pidió precio'],['gano','Dijo que sí'],['perdio','Dijo que no'],['pausa','Pausar']];
+
+/* portada */
+const N=D.numeros;
+document.getElementById('portada').insertAdjacentHTML('beforeend',
+`<h1>Hoja de hoy</h1><p class="sub">${e(D.fecha_txt)} · ${D.hoy.length?`${D.hoy.length} ${D.hoy.length===1?'cosa':'cosas'} para hacer, unos ${D.minutos} minutos`:'nada urgente'}</p>
+<div class="nums"><div><b>${N.demos}</b><span>demos listas</span></div><div><b>${N.tocadas}</b><span>marcas tocadas</span></div><div><b>${N.charlas}</b><span>en charla o con propuesta</span></div><div><b>${N.ventas}</b><span>ventas</span></div></div>`);
+
+const secs=[['hoy','Hoy'],['reporte','Reporte'],['espera','Lo que viene'],['embudo','Embudo y plata'],['casos','Casos']];
+document.getElementById('nav').innerHTML=secs.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');
+
+const tarjeta=(a,i)=>`<article class="card" data-slug="${e(a.slug)}">
+<div class="n">${e(a.titulo)}</div><h3>${e(a.marca)}</h3><p class="donde">${e(a.lugar||'')}</p>
+${a.atraso>0?`<span class="tarde">${a.atraso===1?'Era para ayer':`Era para hace ${a.atraso} días`}</span>`:''}
+${a.nota?`<p class="nota">${e(a.nota)}</p>`:''}
+<div class="links">${a.ig?`<a class="btn ig" href="https://www.instagram.com/${e(a.ig)}/" target="_blank" rel="noopener">Abrir @${e(a.ig)}</a>`:''}${a.demo?`<a class="btn line" href="${e(a.demo)}" target="_blank" rel="noopener">Demo</a>`:''}${a.propuesta?`<a class="btn line" href="${e(a.propuesta)}" target="_blank" rel="noopener">Propuesta</a>`:''}${a.pagina?`<a class="btn line" href="${e(a.pagina)}" target="_blank" rel="noopener">Página del caso</a>`:''}</div>
+${a.pasos&&a.pasos.length?`<ul class="pasos">${a.pasos.map(p=>`<li>${p.dia?`<span class="dia">${e(p.dia)}</span>`:''}${conLinks(p.texto)}</li>`).join('')}</ul>`:''}
+${(a.mensajes||[]).map(([l,x])=>msg(l,x)).join('')}
+<div class="hecho">${a.evento?`<button class="tog" type="button" aria-pressed="false" data-ev="${e(a.evento)}">${e(a.hecho||'Hecho')}</button>`:''}</div>
+<details class="otra"><summary>¿Pasó otra cosa?</summary><div class="ops">${OTRAS.map(([ev,r])=>`<button class="tog" type="button" aria-pressed="false" data-ev="${ev}">${r}</button>`).join('')}</div>
+<input type="text" placeholder="Nota (qué dijo, qué quiere)" aria-label="Nota para ${e(a.marca)}"></details>
+</article>`;
+
+let h='';
+h+=`<section class="band" id="hoy"><div class="wrap"><p class="who">Lo que te toca</p><h2>${D.hoy.length?'Para hoy':'Hoy no hay toques'}</h2>
+${D.hoy.length?D.hoy.map(tarjeta).join(''):`<div class="vacio">Nada vence hoy. Mirá «Lo que viene» y, si alguien te contestó, anotalo en el reporte.</div>`}
+${D.chicos&&D.chicos.length?`<h3 style="margin-top:30px">Me gusta de hoy</h3><p class="donde" style="color:var(--mute);font-size:14px;margin:4px 0 0">Dos toques y listo. No hace falta reportarlos.</p><ul class="pasos">${D.chicos.map(c=>`<li><span class="dia">${e(c.marca)}</span>${conLinks(c.texto)}</li>`).join('')}</ul>`:''}
+${D.cola&&D.cola.length?`<p class="aviso">Quedan en la fila para no abrir más de ${D.tope} cuentas nuevas por día: ${D.cola.map(c=>e(c.marca)).join(', ')}.</p>`:''}
+${(D.avisos||[]).map(a=>`<p class="aviso">${e(a)}</p>`).join('')}
+</div></section>`;
+
+h+=`<section class="band soft rep" id="reporte"><div class="wrap"><p class="who">Un toque y queda anotado</p><h2>Reporte</h2>
+<p>Marcá «Hecho» en cada tarjeta. Acá se arma solo el reporte: copialo y pegalo en el chat del Motor de clientes (o en Agencia IA). Con eso se actualiza la bitácora y se calcula el próximo paso.</p>
+<textarea id="rep" readonly aria-label="Reporte del día"></textarea>
+<p><button class="copy" type="button" id="copiarrep">Copiar reporte</button></p>
+<p style="font-size:14px;color:var(--mute)">¿Te contestó alguien que no está en la lista de hoy? Escribilo así en el chat: «coral-bay-bungalows: respondio | le gustó la demo».</p></div></section>`;
+
+h+=`<section class="band" id="espera"><div class="wrap"><p class="who">Sin hacer nada todavía</p><h2>Lo que viene</h2>
+${D.esperando.length?D.esperando.map(x=>`<div class="fila"><div><b>${e(x.marca)}</b><span>${e(x.accion)}</span></div><div class="der">${e(x.fecha_txt)}<span>${e(x.en)}</span></div></div>`).join(''):'<div class="vacio">No hay nada programado.</div>'}</div></section>`;
+
+const P=D.plata, max=Math.max(1,...D.embudo.map(x=>x[1]));
+h+=`<section class="band soft" id="embudo"><div class="wrap"><p class="who">Dónde está cada marca</p><h2>Embudo y plata</h2>
+<div class="emb">${D.embudo.map(([t,n])=>`<div><span>${e(t)}</span><i style="width:${Math.round(n/max*100)}%"></i><b>${n}</b></div>`).join('')}</div>
+<dl class="d"><div><dt>Cobrado</dt><dd>USD ${P.cobrado}</dd></div><div><dt>Por cobrar ahora</dt><dd>USD ${P.por_cobrar}</dd></div><div><dt>Mensualidades activas</dt><dd>USD ${P.mrr} por mes</dd></div>${P.abiertas!=null?`<div><dt>Propuestas enviadas sin respuesta</dt><dd>USD ${P.abiertas}</dd></div>`:''}</dl></div></section>`;
+
+h+=`<section class="band" id="casos"><div class="wrap"><p class="who">Todo el inventario</p><h2>Casos</h2>
+${D.casos.map(c=>`<div class="fila"><div><b>${e(c.marca)}</b><span>${e(c.etapa_txt)}${c.precio?` · ${e(c.precio)}`:''}</span><div style="margin-top:4px">${c.demo?`<a href="${e(c.demo)}" target="_blank" rel="noopener">Demo</a>`:''}${c.pagina?`<a href="${e(c.pagina)}" target="_blank" rel="noopener">Caso</a>`:''}${c.propuesta?`<a href="${e(c.propuesta)}" target="_blank" rel="noopener">Propuesta</a>`:''}${c.ig?`<a href="https://www.instagram.com/${e(c.ig)}/" target="_blank" rel="noopener">@${e(c.ig)}</a>`:''}</div></div><div class="der">${e(c.proxima||'')}<span>${e(c.fecha_txt||'')}</span></div></div>`).join('')}</div></section>`;
+document.getElementById('main').innerHTML=h;
+document.getElementById('pie').innerHTML=`Armada con <code>scripts/hoy.py</code> · ${e(D.generado)}. Nada se envió: cada toque lo das vos desde tu cuenta.`;
+
+/* copiar */
+const copy=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(_){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}};
+const aviso=(b,ok,txt)=>{b.textContent=ok?'Copiado ✓':'Mantené apretado el texto para copiar';b.classList.toggle('done',ok);setTimeout(()=>{b.textContent=txt;b.classList.remove('done')},2200)};
+
+/* reporte: se arma con lo marcado y se guarda en este navegador por día */
+const K='hoja-'+D.fecha;let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(_){}
+const guardar=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(_){}};
+const armar=()=>{const l=[];for(const slug of Object.keys(st)){const s=st[slug];for(const ev of (s.ev||[]))l.push(`${slug}: ${ev}${s.nota?` | ${s.nota}`:''}`)}
+ document.getElementById('rep').value=l.length?`REPORTE ${D.fecha}\n`+l.join('\n'):'Todavía no marcaste nada.'};
+document.querySelectorAll('.card').forEach(card=>{const slug=card.dataset.slug;const s=st[slug]||(st[slug]={ev:[],nota:''});
+ card.querySelectorAll('.tog').forEach(b=>{b.setAttribute('aria-pressed',s.ev.includes(b.dataset.ev)?'true':'false')});
+ const inp=card.querySelector('input');if(inp){inp.value=s.nota||'';inp.addEventListener('input',()=>{s.nota=inp.value.trim();guardar();armar()})}});
+armar();
+document.addEventListener('click',async ev=>{
+ const t=ev.target.closest('.tog');
+ if(t){const card=t.closest('.card'),s=st[card.dataset.slug],k=t.dataset.ev,i=s.ev.indexOf(k);if(i>=0)s.ev.splice(i,1);else s.ev.push(k);t.setAttribute('aria-pressed',i>=0?'false':'true');guardar();armar();return}
+ const b=ev.target.closest('.copy');
+ if(b&&b.id==='copiarrep'){aviso(b,await copy(document.getElementById('rep').value),'Copiar reporte');return}
+ if(b){aviso(b,await copy(msgs[+b.dataset.i]),'Copiar')}
+});
+}
+</script>
+</body>
+</html>

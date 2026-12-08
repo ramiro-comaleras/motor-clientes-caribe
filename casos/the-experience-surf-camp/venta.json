@@ -1,0 +1,50 @@
+{
+  "slug": "the-experience-surf-camp",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "The Experience Surf Camp",
+  "instagram": "theexperiencesurfcamp",
+  "lugar": "Isla Carenero, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-21",
+      "hasta": "2026-12-23",
+      "pasos": [
+        {
+          "fecha": "2026-12-21",
+          "texto": "Lun 21: seguí @theexperiencesurfcamp y me gusta al reel de los coaches (30 nov): https://www.instagram.com/p/DgYKRSlBQWo/"
+        },
+        {
+          "fecha": "2026-12-22",
+          "texto": "Mar 22: me gusta al reel de testimonios (4 dic): https://www.instagram.com/p/DgiDyzfh9aN/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "Mié 23: me gusta al carrusel «Just show up» (21 nov): https://www.instagram.com/p/DgBNHDlmDTV/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-23",
+      "hasta": "2026-12-26"
+    },
+    "t4": {
+      "tope": "2026-12-28"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-21"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "divers-paradise-bocas",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Divers Paradise Boutique Hotel",
+  "instagram": "diversparadiseboutiquehotel",
+  "lugar": "Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-07",
+      "hasta": "2026-12-09",
+      "pasos": [
+        {
+          "fecha": "2026-12-07",
+          "texto": "Lun 7: seguí @diversparadiseboutiquehotel y dale me gusta al posteo del barco del dive center."
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "Mar 8: me gusta al posteo de Pier 19 (eventos). Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-09",
+          "texto": "Mié 9: me gusta al reel del atardecer. Mirá sus historias."
+        },
+        {
+          "fecha": null,
+          "texto": "Nada más: sin comentar ni escribir todavía."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-09",
+      "hasta": "2026-12-12"
+    },
+    "t4": {
+      "tope": "2026-12-15"
+    }
+  },
+  "plan_revisar": [
+    "Tiempo 4 sin fecha tope escrita: quedó 3 días después del Tiempo 2"
+  ],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-07"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

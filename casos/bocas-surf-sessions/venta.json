@@ -1,0 +1,50 @@
+{
+  "slug": "bocas-surf-sessions",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Bocas Surf Sessions",
+  "instagram": "bocassurfsessions",
+  "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá (base en Klika Hostel, Calle 1)",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-18",
+      "hasta": "2026-12-20",
+      "pasos": [
+        {
+          "fecha": "2026-12-18",
+          "texto": "Vie 18: seguí @bocassurfsessions y me gusta al «Born in Bocas» (5 oct): https://www.instagram.com/p/DeHjmrVPaqI/"
+        },
+        {
+          "fecha": "2026-12-19",
+          "texto": "Sáb 19: me gusta a «Rooted in Bocas» (2 sep): https://www.instagram.com/p/Dcyn0u4FnBY/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-20",
+          "texto": "Dom 20: me gusta a las olas de Paunch (14 sep): https://www.instagram.com/p/DdSPAgUFmjv/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-23"
+    },
+    "t4": {
+      "tope": "2026-12-24"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-18"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

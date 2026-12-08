@@ -1,0 +1,54 @@
+{
+  "slug": "bocas-real-estate-group",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Bocas Real Estate Group",
+  "instagram": "bocasrealestate",
+  "lugar": "Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-09",
+      "hasta": "2026-12-11",
+      "pasos": [
+        {
+          "fecha": "2026-12-09",
+          "texto": "Mié 9: seguí la cuenta y dale me gusta al posteo de Solarte off-grid (US$225.000)."
+        },
+        {
+          "fecha": "2026-12-10",
+          "texto": "Jue 10: me gusta a «Who we are?». Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "Vie 11: me gusta al reel de las olas. Mirá sus historias."
+        },
+        {
+          "fecha": null,
+          "texto": "Nada más: sin comentar ni escribir todavía."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-11",
+      "hasta": "2026-12-14"
+    },
+    "t4": {
+      "tope": "2026-12-16"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-09"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

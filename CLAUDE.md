@@ -1,12 +1,13 @@
 # Motor de clientes Caribe · Rama Lab
 
-Este repo es el motor que consigue clientes para Rama Lab en el Caribe. Antes era la sala "Motor de clientes" de Hermes; ahora corre como un proyecto de Claude Code: un coordinador y un hilo por cada paso.
+Este repo es el motor que consigue clientes para Rama Lab en el Caribe. Antes era la sala "Motor de clientes" de Hermes; ahora corre como un proyecto de Claude Code: un coordinador y un hilo por cada paso. Desde el 7-dic-2026 tiene dos mitades: **el motor** fabrica la demo de cada marca y **la fábrica** la lleva hasta la venta, el cobro, la entrega y la mensualidad.
 
 Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva directa, agentes de IA en WhatsApp, y eventos y retiros wellness. Hablale en español rioplatense con voseo, directo, como un socio.
 
 ## La cadena
 
-buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → resumen → Rama
+**Motor (la demo):** buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho) → comunicador → resumen
+**Fábrica (la venta):** ofertador → vendedor (Rama da los toques) → entregador → cuidador · detalle en `fabrica/LEEME.md`
 
 | Paso | Skill | Qué deja en `casos/<slug>/` |
 |---|---|---|
@@ -15,8 +16,12 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 | La demo web (hero de video) | `arquitecto` | `index.html`, `diseno.md`, `despues-*.png`, `url.txt` |
 | Revisión visual | `director-de-arte` (skill del repo) | `revision.md` |
 | Plan de contacto por Instagram | `comunicador` | `contacto.md` |
-| Página resumen para el celu (artifact) | `resumen` | `resumen.json`, `resumen.html`, `resumen-url.txt` |
-| Estado, informes y seguimientos | `coordinador` | `informe.md`, `bitacora.md` |
+| Página resumen para el celu (artifact) | `resumen` | `resumen.json`, `resumen.html`, `resumen-url.txt`, `venta.json` |
+| Propuesta con números | `ofertador` | `oferta.json`, `propuesta.html` (la página del precio; `propuesta-movil.png` es una captura de la demo) |
+| Hoja de hoy, reportes de Rama y respuestas | `vendedor` | `venta.json`, `bitacora.md`; `fabrica/hoy.html` |
+| La web real del cliente que pagó | `entregador` | `entrega/` |
+| Reporte mensual y próximo complemento | `cuidador` | `cuidado/` |
+| Estado, informes y reparto de todo lo anterior | `coordinador` | `informe.md` |
 
 ## Mercado
 
@@ -34,8 +39,11 @@ buscador → radiologo → arquitecto ⇄ director-de-arte (2 rondas como mucho)
 6. **Material de Rama:** solo las tomas de `biblioteca-web/` o del Context del proyecto. Nunca uses tomas de la carpeta "mita gami".
 7. **Al pasar el turno:** primera línea del mensaje final `Caso <slug> listo para <siguiente>: casos/<slug>`, y debajo 5 líneas como mucho. El detalle queda en el archivo.
 8. Correos y reportes: ramacomaleras@hotmail.com.
+9. **Los precios salen solo de `fabrica/catalogo.json` y solo los cambia Rama.** Nadie escribe un número a mano, hace un descuento ni promete reservas o ingresos. Mientras el catálogo diga `"confirmado": false`, las propuestas son borradores y no se publican.
+10. **La plata la maneja Rama.** Cobra por Yappy o transferencia a su cuenta; ningún agente pide, guarda ni escribe datos de pago ni números de cuenta. Los cobros se anotan con `venta.py` cuando Rama avisa.
+11. **La venta se anota con `scripts/venta.py`** (`anotar`, `reporte`): eso escribe `bitacora.md` y calcula el próximo paso. No se edita a mano.
 
 ## Scripts (`scripts/`)
 
-`estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`: uso e instalación en `scripts/LEEME.md`.
+Motor: `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`. Fábrica: `catalogo.py`, `propuesta.py`, `publicar_propuestas.py`, `venta.py`, `hoy.py`, `probar_fabrica.py`. Uso e instalación en `scripts/LEEME.md`.
 Claves como variables del entorno en la nube, nunca en el repo: `SERPAPI_KEY`, `HUNTER_API_KEY`, `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si la demo va en un equipo de Vercel).

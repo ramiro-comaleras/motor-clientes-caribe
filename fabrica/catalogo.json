@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-07",
+  "confirmado": false,
+  "confirmado_el": null,
+  "nota_confirmacion": "Los precios son los de la lista que Rama cerró el 25-ago-2026 (doc clientes/bocas-del-toro-travel.md del proyecto Agencia IA). Mientras 'confirmado' sea false, las propuestas salen con la franja BORRADOR y no se publican. Lo pasa a true el coordinador cuando Rama dice 'precios ok'.",
+  "moneda": "USD",
+  "marca": {
+    "nombre": "Rama Lab",
+    "firma": "Rama",
+    "web": "https://ramalab.app",
+    "instagram": "ramacomaleras",
+    "whatsapp": "5493433031111",
+    "fuente_contacto": "ramalab.app (botón 'Escríbeme por WhatsApp' y pie), leído el 7-dic-2026"
+  },
+  "condiciones": {
+    "sena_pct": 50,
+    "entrega_semanas": 3,
+    "mensual_arranca_dias": 30,
+    "aviso_dias": 30,
+    "validez_dias": 30,
+    "fuente": "clientes/bocas-del-toro-travel.md: 3 semanas de entrega; pago 50/50 (mitad al empezar, mitad al publicar); la mensualidad arranca al mes de publicado; sin permanencia, se avisa con 30 días; sin garantía de resultado ni proyecciones de ingreso. La validez de 30 días es una propuesta del armado de la fábrica: confirmala o cambiala."
+  },
+  "pagos": {
+    "panama": [
+      "yappy",
+      "transferencia"
+    ],
+    "exterior": [
+      "transferencia-internacional"
+    ],
+    "yappy_link": "",
+    "nota": "Rama cobra en su cuenta de Banco General o por Yappy (dato de Rama, 7-dic-2026). Acá nunca van números de cuenta: los datos de pago los manda Rama desde su celu. 'yappy_link' es opcional: un link de cobro de Yappy Comercial, si Rama lo crea. PayPal o tarjeta para clientes de afuera: a confirmar por Rama."
+  },
+  "sistema": {
+    "id": "sistema",
+    "instalacion": 790,
+    "mensual": 190,
+    "fuente": "Precio cerrado por Rama el 25-ago-2026: 'Sistema base: $790 instalación + $190/mes' (clientes/bocas-del-toro-travel.md)",
+    "nombre": {
+      "es": "Tu web con reserva directa y WhatsApp que responde",
+      "en": "Your direct-booking website, with WhatsApp that answers"
+    },
+    "incluye": {
+      "es": [
+        "Web de una página en español e inglés, con la reserva o la consulta directa en la primera pantalla.",
+        "Un asistente con IA en tu WhatsApp Business: contesta al momento las preguntas de siempre y te deja la reserva lista para confirmar.",
+        "Tu ficha de Google al día, para que quien te busca llegue a tu web y no a un intermediario.",
+        "Instagram ordenado: la bio con tu enlace directo y 6 historias destacadas.",
+        "Medición desde el primer día: de dónde llega cada consulta."
+      ],
+      "en": [
+        "A one-page website in English and Spanish, with direct booking (or enquiries) on the first screen.",
+        "An AI assistant on your WhatsApp Business: it answers the usual questions right away and hands you the booking ready to confirm.",
+        "Your Google listing brought up to date, so people who search for you land on your site and not on a middleman.",
+        "Instagram tidied up: a bio with your direct link and 6 story highlights.",
+        "Tracking from day one: where every enquiry comes from."
+      ]
+    },
+    "mensual_incluye": {
+      "es": [
+        "Hosting y dominio.",
+        "Cambios de precios, fechas, tours o habitaciones cuando los necesites.",
+        "El asistente de WhatsApp se vuelve a entrenar cuando cambia tu oferta.",
+        "Una revisión por mes y soporte directo conmigo."
+      ],
+      "en": [
+        "Hosting and domain.",
+        "Changes to prices, dates, tours or rooms whenever you need them.",
+        "The WhatsApp assistant is retrained whenever your offer changes.",
+        "A monthly review and direct support from me."
+      ]
+    }
+  },
+  "complementos": {
+    "reservas": {
+      "instalacion": 650,
+      "mensual": 60,
+      "fuente": "Escalera de complementos del 25-ago-2026",
+      "nombre": {
+        "es": "Reservas con seña en línea",
+        "en": "Online bookings with a deposit"
+      },
+      "detalle": {
+        "es": "Calendario, pago de la seña (Yappy, tarjeta o PayPal) y confirmaciones automáticas.",
+        "en": "Calendar, deposit payment (Yappy, card or PayPal) and automatic confirmations."
+      }
+    },
+    "resenas": {
+      "instalacion": 290,
+      "mensual": 0,
+      "fuente": "Escalera de complementos del 25-ago-2026",
+      "nombre": {
+        "es": "Reseñas automáticas en Google",
+        "en": "Automatic Google reviews"
+      },
+      "detalle": {
+        "es": "Después de cada visita, el pedido de reseña sale solo.",
+        "en": "After every visit, the review request goes out on its own."
+      }
+    },
+    "agente-instagram": {
+      "instalacion": 390,
+      "mensual": 90,
+      "fuente": "Escalera de complementos del 25-ago-2026",
+      "nombre": {
+        "es": "El asistente también en Instagram y Messenger",
+        "en": "The assistant on Instagram and Messenger too"
+      },
+      "detalle": {
+        "es": "Las mismas respuestas en los mensajes directos de Instagram y en Messenger.",
+        "en": "The same answers in Instagram DMs and Messenger."
+      }
+    },
+    "sitio-seo": {
+      "instalacion": 1200,
+      "mensual": 80,
+      "fuente": "Escalera de complementos del 25-ago-2026",
+      "nombre": {
+        "es": "Sitio completo con SEO en inglés",
+        "en": "Full site with English SEO"
+      },
+      "detalle": {
+        "es": "Una página por tour, habitación o servicio, pensada para aparecer en Google.",
+        "en": "One page per tour, room or service, built to show up on Google."
+      }
+    },
+    "contenido": {
+      "instalacion": 0,
+      "mensual": 490,
+      "fuente": "Escalera de complementos del 25-ago-2026",
+      "nombre": {
+        "es": "Contenido para todo el mes",
+        "en": "Content for the whole month"
+      },
+      "detalle": {
+        "es": "8 piezas por mes para tus redes y campañas con retargeting.",
+        "en": "8 pieces a month for your social media, plus retargeting campaigns."
+      }
+    },
+    "video-dron": {
+      "instalacion": null,
+      "mensual": 0,
+      "fuente": "SIN PRECIO: no está en la lista del 25-ago. Hasta que Rama lo cargue, sale como 'se cotiza aparte'.",
+      "nombre": {
+        "es": "Video con dron de tu lugar",
+        "en": "Drone video of your place"
+      },
+      "detalle": {
+        "es": "Rodaje y edición con dron, para la portada de la web y tus redes.",
+        "en": "Drone shoot and edit, for the top of your website and your social media."
+      }
+    }
+  },
+  "prueba": {
+    "nombre": "Six Pillars Resort",
+    "url": "https://www.sixpillarsresort.com",
+    "fuente": "clientes/six-pillars.md (Robert dio permiso para mostrarlo como caso). No usar 'infinity pool' ni cifras de reservas.",
+    "es": "Hice desde cero la web de Six Pillars Resort, en Isla Bastimentos: 30 páginas en español e inglés, con reserva directa y video con dron.",
+    "en": "I built the Six Pillars Resort website from scratch, on Isla Bastimentos: 30 pages in English and Spanish, with direct booking and drone video."
+  },
+  "preguntas": {
+    "es": [
+      [
+        "¿Cuánto tarda?",
+        "Tres semanas desde que tengo tus datos reales: fotos, precios y horarios."
+      ],
+      [
+        "¿Cómo se paga?",
+        "La mitad para empezar y la otra mitad cuando la web está publicada. En Panamá, por Yappy o transferencia; desde otro país, por transferencia bancaria internacional."
+      ],
+      [
+        "¿Qué cubre la mensualidad y cuándo empieza?",
+        "Hosting, dominio, los cambios que necesites, el asistente de WhatsApp al día, una revisión por mes y soporte. Empieza un mes después de publicar."
+      ],
+      [
+        "¿Hay permanencia?",
+        "No. Si quieres cancelar, me avisas con 30 días."
+      ],
+      [
+        "¿Me garantizas reservas?",
+        "No prometo un número de reservas: depende de tu temporada, tus precios y tu oferta. Lo que sí queda medido es de dónde llega cada consulta, para decidir con datos."
+      ],
+      [
+        "¿La demo es la web final?",
+        "No. Es una propuesta armada con lo que tu marca tiene público. Antes de publicar se cambia lo que haga falta: fotos, textos y precios."
+      ]
+    ],
+    "en": [
+      [
+        "How long does it take?",
+        "Three weeks from the day I have your real details: photos, prices and schedules."
+      ],
+      [
+        "How do I pay?",
+        "Half to start and half when the site is live. In Panama, by Yappy or bank transfer; from abroad, by international bank transfer."
+      ],
+      [
+        "What does the monthly fee cover, and when does it start?",
+        "Hosting, domain, the changes you need, keeping the WhatsApp assistant up to date, a monthly review and support. It starts one month after the site goes live."
+      ],
+      [
+        "Is there a minimum term?",
+        "No. If you want to stop, you give me 30 days' notice."
+      ],
+      [
+        "Do you guarantee bookings?",
+        "I don't promise a number of bookings: that depends on your season, your prices and your offer. What you do get is tracking of where every enquiry comes from, so you can decide with data."
+      ],
+      [
+        "Is the demo the final website?",
+        "No. It's a proposal built from what your brand has in public. Before going live we change whatever is needed: photos, copy and prices."
+      ]
+    ]
+  },
+  "mensajes": {
+    "propuesta": {
+      "cuando": "Pidió precio o mostró interés",
+      "es": "Te dejo todo en una página: qué incluye, los tiempos y el precio. Son dos minutos: {url} Si te sirve, empezamos esta semana.",
+      "en": "Here's everything on one page: what's included, the timeline and the price. It's a two-minute read: {url} If it works for you, we can start this week."
+    },
+    "seguimiento-propuesta": {
+      "cuando": "3 días después de mandar la propuesta, sin respuesta",
+      "es": "¿Pudiste ver la propuesta? Si quieres cambiamos algo, o lo vemos en 15 minutos.",
+      "en": "Did you get a chance to look at the proposal? Happy to adjust anything, or walk you through it in 15 minutes."
+    },
+    "cobrar-sena": {
+      "cuando": "Dijo que sí",
+      "es": "¡Genial! Para empezar va la primera mitad: USD {sena}. ¿Te queda mejor Yappy o transferencia? En cuanto entre, coordinamos una llamada de 20 minutos para cargar tus datos.",
+      "en": "Great! To get started it's the first half: USD {sena}. Is Yappy or a bank transfer easier for you? As soon as it's in, we'll set up a 20-minute call to go through your details."
+    },
+    "cobrar-saldo": {
+      "cuando": "La web quedó publicada",
+      "es": "Ya está publicada. Queda la segunda mitad: USD {saldo}. La mensualidad (USD {mensual}) empieza en un mes.",
+      "en": "It's live. The second half is now due: USD {saldo}. The monthly fee (USD {mensual}) starts in one month."
+    },
+    "cobro-mensual": {
+      "cuando": "Toca la mensualidad",
+      "es": "Te paso la mensualidad de este mes: USD {mensual}. Cualquier cambio que necesites en la web, me dices.",
+      "en": "Here's this month's fee: USD {mensual}. If you need any change on the site, just tell me."
+    }
+  },
+  "ritmo": {
+    "max_t1_por_dia": 2,
+    "nota": "Cuántas cuentas nuevas se empiezan a seguir por día como mucho (para cuidar la cuenta de Instagram y los 10 minutos diarios de Rama)."
+  }
+}

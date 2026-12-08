@@ -14,6 +14,23 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 
 `_comun.py` tiene lo compartido (perfiles de móvil y escritorio, arranque de Chromium).
 
+## Fábrica (de la demo a la venta)
+
+| Script | Uso | Necesita |
+|---|---|---|
+| `catalogo.py` | `ver` · `validar` · `confirmar --por "Rama"` · `precio <item> --instalacion N --mensual N --fuente "…"` · `conocimiento` | nada |
+| `propuesta.py` | `casos/<slug>` o `--todas` → `casos/<slug>/propuesta.html` desde `oferta.json` y el catálogo (plantilla `plantilla-propuesta.html`). Con el catálogo confirmado, copia a `fabrica/sitio/<slug>-<clave>/` | Pillow |
+| `publicar_propuestas.py` | publica `fabrica/sitio/` en el proyecto de Vercel `ramalab-propuestas` (`--simular` para ver qué subiría). Dirección en `fabrica/sitio-url.txt` | `VERCEL_TOKEN` |
+| `venta.py` | `abrir casos/<slug> [--t1 AAAA-MM-DD]` · `abrir-todos` · `anotar casos/<slug> <evento> …` · `reporte` · `borrador` · `ver` · `lista` | nada |
+| `hoy.py` | `[--fecha AAAA-MM-DD]` → `fabrica/hoy.html` (Hoja de hoy) y `fabrica/hoy.json` | nada |
+| `probar_fabrica.py` | prueba de punta a punta con un caso inventado, en una carpeta temporal. Corréla antes y después de tocar estos scripts | Pillow, requests |
+
+`_fabrica.py` tiene lo compartido (catálogo, precio, fechas escritas a mano, casos cerrados). La fecha de «hoy» es la de Panamá; para probar otro día: `FABRICA_HOY=AAAA-MM-DD`.
+
+- **El precio** es siempre `sistema + complementos incluidos` del catálogo; `propuesta.py` frena el voseo, las promesas de resultado y los complementos sin precio.
+- **venta.py** no guarda un estado suelto: la etapa, el próximo paso y la plata se recalculan cada vez a partir del plan y de los hechos anotados (`derivar`). Eventos: `t1 t2 respondio t3 t4 seguimiento interes llamada propuesta gano cobro arranque entregado pausa retomar perdio nota`.
+- **Fechas del plan:** `venta.py abrir` las lee de `resumen.json` («Lun 14 a mié 16 de diciembre», «o el lun 21 si nunca contestaron»). Si un día de la semana no coincide con la fecha, lo avisa en `plan_revisar`.
+
 ## Instalar
 
 ```

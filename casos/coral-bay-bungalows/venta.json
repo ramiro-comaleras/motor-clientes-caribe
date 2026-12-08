@@ -1,0 +1,50 @@
+{
+  "slug": "coral-bay-bungalows",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Coral Bay Bungalows",
+  "instagram": "coralbaybungalows",
+  "lugar": "Isla Solarte, Bastimentos, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-15",
+      "hasta": "2026-12-17",
+      "pasos": [
+        {
+          "fecha": "2026-12-15",
+          "texto": "Mar 15: seguí @coralbaybungalows y me gusta a las rayas bajo el muelle (30 sep): https://www.instagram.com/p/Dd61pA2pykF/"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: me gusta a los bungalows (9 oct): https://www.instagram.com/p/DeSi6trJa4V/ Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta al bar nuevo (3 dic, o uno más nuevo si subieron): https://www.instagram.com/p/DggK88jOxtY/ Mirá sus historias."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-17",
+      "hasta": "2026-12-19"
+    },
+    "t4": {
+      "tope": "2026-12-22"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-15"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

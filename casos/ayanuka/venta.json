@@ -1,0 +1,54 @@
+{
+  "slug": "ayanuka",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "AYANUKA",
+  "instagram": "ayanuka.panama",
+  "lugar": "Calle 5a, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-10",
+      "hasta": "2026-12-12",
+      "pasos": [
+        {
+          "fecha": "2026-12-10",
+          "texto": "Jue 10: seguí @ayanuka.panama y dale me gusta al reel de la flauta en la selva."
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "Vie 11: me gusta al reel de los cuencos de cristal. Mirá sus historias."
+        },
+        {
+          "fecha": "2026-12-12",
+          "texto": "Sáb 12: me gusta al reel de yoga en el estudio. Mirá sus historias."
+        },
+        {
+          "fecha": null,
+          "texto": "Opcional: andá a una sesión (Sunset Sound Healing vie 17:00, US$20 o US$16 residentes). La reservás vos por WhatsApp."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-15"
+    },
+    "t4": {
+      "tope": "2026-12-17"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-10"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-07"
+}

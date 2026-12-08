@@ -1,0 +1,47 @@
+{
+  "slug": "coral-bay-bungalows",
+  "marca": "Coral Bay Bungalows",
+  "idioma": "en",
+  "medido": "2026-12-07",
+  "titular": "Direct booking first, on every screen",
+  "bajada": "A new website for Coral Bay Bungalows built around your own booking engine, with video of the bungalows, English and Spanish, and WhatsApp for your guests.",
+  "vimos": [
+    {
+      "titulo": "Google sends guests to Hotels.com and Expedia",
+      "dato": "On Google Maps, the price button for 17–18 December showed Hotels.com and Expedia. Your own booking page was not among the options.",
+      "fuente": "Google Maps, public view"
+    },
+    {
+      "titulo": "Guests have no quick way to write to you",
+      "dato": "The Instagram icon on your site leads to a profile that no longer opens, there is no WhatsApp link anywhere, and the phone number on Google is different from the one on your website.",
+      "fuente": "coralbaybungalows.com and Google Maps"
+    },
+    {
+      "titulo": "On a phone, the booking page hides its own button",
+      "dato": "The booking page opens under a “Join us on the App” banner and its last “Direct booking” button is invisible. I also found no Meta Pixel or Google Analytics on the site, so there is no record of where bookings come from.",
+      "fuente": "coralbaybungalows.com/booking on a phone"
+    }
+  ],
+  "propuesta": [
+    "Direct booking up front: your six bungalows with their prices and a book button in the header, on the opening video and in a fixed bar, all pointing to your own booking engine.",
+    "WhatsApp on every button, with the bungalow and the dates already written, and the footer linking your real Instagram.",
+    "Video of your bungalows at the top, the whole page in English and Spanish, and ready for Meta Pixel and Google Analytics."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "El caso dice ofrecer primero el video con dron, pero el catálogo no tiene precio de dron: la propuesta lleva el sistema como número y el dron como 'se cotiza aparte'.",
+    "Tienen motor propio (Wix Hotels): no se incluyó 'reservas con seña'.",
+    "No se dice cuánto cobra Expedia ni que el precio directo es más barato (no_decir del caso)."
+  ],
+  "demo": "https://coral-bay-bungalows-ramalab.vercel.app",
+  "fecha": "2026-12-07",
+  "clave": "acf3b8"
+}

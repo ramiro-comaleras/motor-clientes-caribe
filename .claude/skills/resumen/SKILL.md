@@ -35,5 +35,11 @@ Deja `casos/<slug>/resumen.html` (un solo archivo, capturas achicadas adentro). 
 ## 4. Publicá
 Con la herramienta de artifacts (`publish_files`): `index.html` = `casos/<slug>/resumen.html`, título `Caso <marca>`, queda privado. Si ya existe `resumen-url.txt`, republicá sobre el mismo artifact (slug y versión con `get_artifact`). Guardá el link en `casos/<slug>/resumen-url.txt`.
 
-## 5. Al terminar
-Commit de `resumen.json`, `resumen.html` y `resumen-url.txt`. Primera línea del mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo el link de la página.
+## 5. Abrí la ficha de venta
+```
+python3 scripts/venta.py abrir casos/<slug>
+```
+Lee las fechas de los tiempos que escribiste en `contacto.tiempos[].cuando` y deja `casos/<slug>/venta.json`: con eso el caso entra en la Hoja de hoy el día que le toca. Escribí las fechas siempre con día y número («Lun 14 a mié 16 de diciembre») y cada paso del tiempo 1 empezando por su día («Lun 14: seguí…»). Si el script avisa que no entendió una fecha: `python3 scripts/venta.py abrir casos/<slug> --t1 AAAA-MM-DD`.
+
+## 6. Al terminar
+Commit de `resumen.json`, `resumen.html`, `resumen-url.txt` y `venta.json`. Primera línea del mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo el link de la página.
