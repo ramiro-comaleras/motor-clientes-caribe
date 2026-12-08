@@ -23,3 +23,16 @@ A tener en cuenta: en 2560 las secciones con fotos del hotel se ven más chicas 
 Rama pidió volver al hero con la foto del hotel y el barco, que las letras se lean mejor y que los difuminados sean más chicos.
 Comprobado en 393, 1440 y 2560: el hero es la foto del hotel al anochecer con zoom lento en loop (apagado con reduced-motion) · títulos en DM Serif Display (más firme que Bodoni, se lee bien sobre imagen); super-etiquetas en blanco 700 y bajadas en blanco 500, con sombra sutil · transiciones de 48 a 72 px (antes 80 a 112) y bordes fundidos de las fotos mitad y mitad al 14 % (antes 30 %) · en el móvil, el texto sobre imagen sube para que la barra fija no tape el botón · scroll horizontal 0, errores 0, invisibles 0.
 Excepción, por pedido de Rama: la foto del hero es de 1000 px y se estira (×1,56 en 1440 y ×2,76 en 2560). Es la única foto estirada.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Título del hero más grande y legible: "Divers Paradise" con velo más firme y degradado lateral; foto del hero sin cambios (la eligió Rama).
+- Buceo: video + galería de 4 fotos reales (avión Mayday, nocturno, caverna, equipo en el barco) y precios, horarios, grupos, requisitos y políticas tomados de bocasdivecenter.com (8 dic 2026).
+- Habitaciones: 5 categorías con carrusel de fotos, m², camas y vista, de su página de habitaciones. Precio: "Tarifa según fecha" (su motor SimpleBooking cotiza por fecha; no se extrajo un precio fijo).
+- Pier 19: formulario "Reserva una mesa" (fecha, hora, personas, a WhatsApp del restaurante) + link al menú digital (cluvi) e Instagram, galería de platos.
+- Experiencias: noches de Pier 19 (lunes salsa, martes velitas, viernes menú degustación con música en vivo), tours a Cayo Zapatilla y Bastimentos, limpieza de arrecife mensual, kayak/paddle/snorkel/bicis, vuelos Divers Air, eventos privados.
+- No se pudo verificar: sunset cruise (no aparece en su web ni en su IG) — no se incluyó.
+
+Revisión director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

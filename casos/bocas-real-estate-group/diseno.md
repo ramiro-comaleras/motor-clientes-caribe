@@ -32,3 +32,13 @@ Tipografía (estándar, fila "Inmobiliaria de lujo"): **Cormorant Garamond** 500
 ## Falta
 - Video real de cada propiedad: es lo que vende Rama (el dron de la isla de Solarte o del frente de playa de Carenero sería la muestra ideal).
 - La isla de Solarte es ROP con titulación en curso: lo dejé dicho tal cual.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Botón EN/ES en el encabezado; todo traducido con tú (Panamá), también los textos de WhatsApp.
+- Carenero, Solarte y Big Creek ahora tienen carrusel de fotos con flechas y contador; galería de Paunch con 6 fotos.
+- Nueva sección "Más casas y negocios" con 5 fichas y precios publicados en su web (Solarte overwater $795.000, Casa Santa Rita $1.200.000, casa jardín botánico $850.000, Villa Inti $320.000, 3 habitaciones cerca del pueblo $300.000) + tarjeta al catálogo.
+
+Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

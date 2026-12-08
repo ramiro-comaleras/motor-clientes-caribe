@@ -15,3 +15,15 @@ Mirada:
 - Celu: barra fija WhatsApp + Reservar, carruseles con scroll-snap, el hero muestra el edificio.
 
 Veredicto: APROBADA. Única excepción: el hero en 2560 se ve blando (foto de 1536 px de su web, la pidió Rama); anotado en diseno.md.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- "Consultar" pasó a "Ver habitaciones y casas" y lleva a una sección nueva con 4 tarjetas (suites del edificio, suite del último piso, casitas, Garden House), cada una con carrusel de fotos, descripción de su web y botón "Ver precio".
+- Precio: "Desde US$110 la noche" (tarifa más baja publicada en Booking para 2 adultos, enero 2027). Por habitación: "Tarifa según fecha".
+- Servicios (piscina, playa privada y alquiler de equipo, desayuno opcional, Wi-Fi, traslado del aeropuerto, excursiones, cocina compartida y bar, jardines/hamacas, juegos y cuna gratis 0–4) + check-in 14:00–18:00, check-out 8:00–11:00, silencio 21:00–8:00, sin mascotas. Fuente: hoteltierraverde.com y Booking.com, 8 dic 2026.
+- Puntos cercanos con distancias + botón a Google Maps.
+- No se pudo verificar: lavandería y atención 24 h (Rama las mencionó; no aparecen en su web ni en Booking) — no se incluyeron. La asignación de fotos a cada tipo de habitación se infirió de Booking: confirmar con el hotel.
+
+Revisión director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

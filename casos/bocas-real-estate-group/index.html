@@ -178,6 +178,37 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 .estado{display:inline-block;font:700 .625rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:var(--arena);color:var(--selva);margin-left:8px;vertical-align:middle}
 .campos.busqueda{grid-template-columns:1fr 1fr}
 @media (min-width:960px){.campos.busqueda{grid-template-columns:repeat(3,1fr) auto}}
+
+/* sexta vuelta (8 dic): español, más fotos y más propiedades */
+.idioma{margin-right:2px}
+.mitad>.foto-borde .pista{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.mitad>.foto-borde .pista::-webkit-scrollbar{display:none}
+.mitad>.foto-borde .pista img{position:static;flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.flechas{position:absolute;bottom:14%;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:3}
+.flechas button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.85);background:rgba(15,46,53,.45);color:#fff;font-size:1.1rem;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.flechas .cuenta{align-self:center;font:600 .75rem/1 var(--texto);letter-spacing:.14em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5);min-width:44px;text-align:center}
+.galeria.seis .marco{aspect-ratio:4/3}
+@media (min-width:760px){.galeria.seis .fila{grid-template-columns:repeat(3,1fr)}}
+.mas{background:var(--cal);padding-block:clamp(64px,8vw,120px)}
+.mas .cab{max-width:720px;margin-bottom:clamp(32px,4vw,56px)}
+.mas .cab h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:8px 0 10px;color:var(--selva)}
+.mas .cab p{color:#3b443f}
+.fichas{display:grid;gap:clamp(20px,2.4vw,32px)}
+@media (min-width:760px){.fichas{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1180px){.fichas{grid-template-columns:repeat(3,1fr)}}
+.ficha{background:#fff;display:flex;flex-direction:column;box-shadow:0 1px 0 #e2d9c8}
+.ficha .fotos{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;background:var(--arena)}
+.ficha .fotos::-webkit-scrollbar{display:none}
+.ficha .fotos img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.ficha .marca-fotos{position:relative;margin-top:-34px;height:34px;display:flex;justify-content:flex-end;padding:0 12px;pointer-events:none}
+.ficha .marca-fotos span{align-self:center;font:600 .6875rem/1 var(--texto);letter-spacing:.12em;color:#fff;background:rgba(15,46,53,.6);padding:6px 9px;border-radius:99px}
+.ficha .cuerpo{padding:22px 22px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ficha .lugar{font:600 .6875rem/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja)}
+.ficha h3{font-size:clamp(1.4rem,1.2rem + .6vw,1.75rem);color:var(--selva)}
+.ficha .precio{font-size:1.9rem;margin:0}
+.ficha p{font-size:.9375rem;color:#3b443f}
+.ficha .datos-f{font:600 .75rem/1.4 var(--texto);letter-spacing:.06em;color:var(--gris)}
+.ficha .boton{margin-top:auto;align-self:flex-start}
 </style>
 </head>
 <body>
@@ -188,126 +219,231 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <div class="contenedor">
     <a class="marca" href="#inicio" aria-label="Bocas Real Estate Group">Bocas Real Estate</a>
     <div class="acciones">
+      <div class="idioma" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
       <a class="boton chico" href="#" data-wa="general">WhatsApp</a>
     </div>
   </div>
 </header>
 
 <main id="inicio">
-  <!-- A · hero: toma aérea de Rama sobre Bocas al atardecer, texto abajo a la izquierda -->
+  <!-- A · hero: toma aérea de Rama sobre Bocas al atardecer -->
   <section class="pleno hero con-v sobre-imagen">
     <video class="h" autoplay muted loop playsinline poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
     <video class="v" autoplay muted loop playsinline poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
-        <p class="etiqueta">Family-run · Isla&nbsp;Colón</p>
-        <h1>Property in Bocas del&nbsp;Toro</h1>
-        <p>Homes, titled land, over-the-water properties and private islands across the&nbsp;archipelago.</p>
-        <a class="boton" href="#" data-wa="general">Message us on WhatsApp</a>
+        <p class="etiqueta"><span data-lang="en">Family-run · Isla&nbsp;Colón</span><span data-lang="es">Agencia familiar · Isla&nbsp;Colón</span></p>
+        <h1><span data-lang="en">Property in Bocas del&nbsp;Toro</span><span data-lang="es">Propiedades en Bocas del&nbsp;Toro</span></h1>
+        <p><span data-lang="en">Homes, titled land, over-the-water properties and private islands across the&nbsp;archipelago.</span><span data-lang="es">Casas, terrenos titulados, propiedades sobre el agua e islas privadas en todo el&nbsp;archipiélago.</span></p>
+        <a class="boton" href="#" data-wa="general"><span data-lang="en">Message us on WhatsApp</span><span data-lang="es">Escríbenos por WhatsApp</span></a>
       </div>
     </div>
   </section>
 
-  <!-- búsqueda: lo que busca el comprador llega armado al WhatsApp -->
+  <!-- búsqueda -->
   <section class="reserva" id="buscar" aria-labelledby="t-buscar">
     <div class="contenedor reserva-caja">
       <div>
-        <h2 id="t-buscar">Tell us what you're looking&nbsp;for</h2>
-        <p class="nota">We'll send you listings that match, including ones that aren't online&nbsp;yet.</p>
+        <h2 id="t-buscar"><span data-lang="en">Tell us what you're looking&nbsp;for</span><span data-lang="es">Cuéntanos qué&nbsp;buscas</span></h2>
+        <p class="nota"><span data-lang="en">We'll send you listings that match, including ones that aren't online&nbsp;yet.</span><span data-lang="es">Te mandamos las propiedades que coinciden, incluso las que todavía no están&nbsp;publicadas.</span></p>
       </div>
       <form class="campos busqueda" id="form-busqueda" novalidate>
-        <div class="campo"><label for="tipo">Type</label>
-          <select id="tipo"><option value="">Any</option><option>House</option><option>Land / lot</option><option>Commercial / income</option><option>Over-the-sea</option><option>Private island</option></select></div>
-        <div class="campo"><label for="isla">Island</label>
-          <select id="isla"><option value="">Any</option><option>Isla Colón</option><option>Isla Carenero</option><option>Isla Bastimentos</option><option>Isla Solarte</option><option>Popa, Cristóbal &amp; outer islands</option></select></div>
-        <div class="campo"><label for="presupuesto">Budget</label>
-          <select id="presupuesto"><option value="">Open</option><option>Under $250,000</option><option>$250,000 – $500,000</option><option>$500,000 – $1,000,000</option><option>Over $1,000,000</option></select></div>
-        <button class="boton" type="submit">Send on WhatsApp</button>
+        <div class="campo"><label for="tipo"><span data-lang="en">Type</span><span data-lang="es">Tipo</span></label>
+          <select id="tipo"><option value="" data-en="Any" data-es="Cualquiera">Any</option><option data-en="House" data-es="Casa">House</option><option data-en="Land / lot" data-es="Terreno / lote">Land / lot</option><option data-en="Commercial / income" data-es="Comercial / renta">Commercial / income</option><option data-en="Over-the-sea" data-es="Sobre el mar">Over-the-sea</option><option data-en="Private island" data-es="Isla privada">Private island</option></select></div>
+        <div class="campo"><label for="isla"><span data-lang="en">Island</span><span data-lang="es">Isla</span></label>
+          <select id="isla"><option value="" data-en="Any" data-es="Cualquiera">Any</option><option>Isla Colón</option><option>Isla Carenero</option><option>Isla Bastimentos</option><option>Isla Solarte</option><option data-en="Popa, Cristóbal &amp; outer islands" data-es="Popa, Cristóbal y otras islas">Popa, Cristóbal &amp; outer islands</option></select></div>
+        <div class="campo"><label for="presupuesto"><span data-lang="en">Budget</span><span data-lang="es">Presupuesto</span></label>
+          <select id="presupuesto"><option value="" data-en="Open" data-es="Abierto">Open</option><option data-en="Under $250,000" data-es="Hasta $250.000">Under $250,000</option><option>$250,000 – $500,000</option><option>$500,000 – $1,000,000</option><option data-en="Over $1,000,000" data-es="Más de $1.000.000">Over $1,000,000</option></select></div>
+        <button class="boton" type="submit"><span data-lang="en">Send on WhatsApp</span><span data-lang="es">Enviar por WhatsApp</span></button>
       </form>
     </div>
   </section>
 
-  <!-- C · propiedad estrella: hotel frente a la playa en Carenero -->
+  <!-- C · Carenero, con carrusel de fotos -->
   <section class="mitad" id="carenero" aria-labelledby="t-carenero">
-    <figure class="foto-borde"><img src="carenero-playa-muelle.jpg" alt="The property's beachfront on Isla Carenero, with a wooden dock running into clear water and palms along the sand" width="2048" height="1536" loading="lazy" style="object-position:35% 55%"></figure>
+    <figure class="foto-borde carrusel"><div class="pista">
+      <img src="carenero-playa-muelle.jpg" alt="Beachfront on Isla Carenero with a wooden dock into clear water" width="2048" height="1536" loading="lazy" style="object-position:35% 55%">
+      <img src="m-carenero-1.jpg" alt="Sandy beach with palms and the dock" width="1600" height="1200" loading="lazy">
+      <img src="m-carenero-3.jpg" alt="The dock running out to the bay" width="1600" height="1200" loading="lazy">
+      <img src="m-carenero-4.jpg" alt="Shoreline with palms and calm water" width="1600" height="1200" loading="lazy">
+      <img src="carenero-playa.jpg" alt="The beach of the property" loading="lazy">
+    </div></figure>
     <div class="texto">
-      <p class="etiqueta revela">Isla Carenero · titled</p>
-      <h2 id="t-carenero" class="revela d1">70 metres of&nbsp;beachfront</h2>
+      <p class="etiqueta revela">Isla Carenero · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+      <h2 id="t-carenero" class="revela d1"><span data-lang="en">70 metres of&nbsp;beachfront</span><span data-lang="es">70 metros frente a la&nbsp;playa</span></h2>
       <p class="precio revela d1">$4,000,000</p>
-      <p class="revela d2">A hectare of land beside Hotel Doña Mara, with concrete structures, a restaurant ready to operate and open-air ranchos. A two-minute boat ride from Bocas&nbsp;Town.</p>
+      <p class="revela d2"><span data-lang="en">A hectare of land beside Hotel Doña Mara, with concrete structures, a restaurant ready to operate and open-air ranchos. A two-minute boat ride from Bocas&nbsp;Town.</span><span data-lang="es">Una hectárea junto al Hotel Doña Mara, con estructuras de concreto, un restaurante listo para operar y ranchos al aire libre. A dos minutos en bote de Bocas&nbsp;Town.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>11,111 m² · 9 bedrooms · 10 baths</b><small>Hotel, resort or hospitality project</small></div></li>
+        <li><div><b><span data-lang="en">11,111 m² · 9 bedrooms · 10 baths</span><span data-lang="es">11.111 m² · 9 habitaciones · 10 baños</span></b><small><span data-lang="en">Hotel, resort or hospitality project</span><span data-lang="es">Para hotel, resort o proyecto turístico</span></small></div></li>
       </ul>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="carenero">Ask about this property</a>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="carenero"><span data-lang="en">Ask about this property</span><span data-lang="es">Consultar por esta propiedad</span></a>
     </div>
   </section>
 
-  <!-- B · separador: toma de Rama, el argumento del video con dron -->
+  <!-- B · separador: toma de Rama -->
   <section class="pleno b con-v sobre-imagen" style="--arriba:var(--cal);--abajo:var(--selva)" aria-labelledby="t-aire">
     <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque revela">
-        <p class="etiqueta">Video walk-throughs &amp; drone footage</p>
-        <h2 id="t-aire">See it before you&nbsp;fly</h2>
+        <p class="etiqueta"><span data-lang="en">Video walk-throughs &amp; drone footage</span><span data-lang="es">Recorridos en video y tomas con dron</span></p>
+        <h2 id="t-aire"><span data-lang="en">See it before you&nbsp;fly</span><span data-lang="es">Conócela antes de&nbsp;viajar</span></h2>
       </div>
     </div>
   </section>
 
-  <!-- D · galería: casa en Paunch -->
-  <section class="galeria" id="paunch" aria-labelledby="t-paunch">
+  <!-- D · galería: casa en Paunch (6 fotos) -->
+  <section class="galeria seis" id="paunch" aria-labelledby="t-paunch">
     <div class="cabeza">
-      <p class="etiqueta revela">Paunch Beach · Isla Colón · titled</p>
-      <h2 id="t-paunch" class="revela d1">Ocean-view home by the&nbsp;surf</h2>
+      <p class="etiqueta revela">Paunch Beach · Isla Colón · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+      <h2 id="t-paunch" class="revela d1"><span data-lang="en">Ocean-view home by the&nbsp;surf</span><span data-lang="es">Casa con vista al mar, junto a la&nbsp;ola</span></h2>
       <p class="precio revela d1">$750,000</p>
-      <p class="revela d2">Architect-designed, finished and fully furnished: 2 bedrooms, 2.5 baths, 230 m² built on a 741 m² lot, steps from the Paunch&nbsp;break.</p>
-      <a class="boton fantasma revela d3" href="#" data-wa="paunch">Ask about this home</a>
+      <p class="revela d2"><span data-lang="en">Architect-designed, finished and fully furnished: 2 bedrooms, 2.5 baths, 230 m² built on a 741 m² lot, steps from the Paunch&nbsp;break.</span><span data-lang="es">Diseñada por arquitecto, terminada y amueblada: 2 habitaciones, 2,5 baños, 230 m² construidos en un lote de 741 m², a pasos de la ola de&nbsp;Paunch.</span></p>
+      <a class="boton fantasma revela d3" href="#" data-wa="paunch"><span data-lang="en">Ask about this home</span><span data-lang="es">Consultar por esta casa</span></a>
     </div>
     <div class="fila">
-      <figure><div class="marco"><img src="paunch-casa-piscina.jpg" alt="The house with its glass walls and wooden deck around the pool" width="2048" height="1536" loading="lazy" style="object-position:50% 50%"></div><figcaption>Pool &amp; deck</figcaption></figure>
-      <figure><div class="marco"><img src="paunch-terraza.jpg" alt="Covered terrace with a long dining table and an outdoor kitchen" width="2048" height="1536" loading="lazy" style="object-position:40% 50%"></div><figcaption>Covered terrace</figcaption></figure>
-      <figure><div class="marco"><img src="paunch-casa-noche.jpg" alt="The house lit up at dusk among the palms" width="1600" height="1200" loading="lazy" style="object-position:45% 50%"></div><figcaption>At dusk</figcaption></figure>
+      <figure><div class="marco"><img src="paunch-casa-piscina.jpg" alt="The house with glass walls and a wooden deck around the pool" width="2048" height="1536" loading="lazy"></div><figcaption><span data-lang="en">Pool &amp; deck</span><span data-lang="es">Piscina y deck</span></figcaption></figure>
+      <figure><div class="marco"><img src="paunch-terraza.jpg" alt="Covered terrace with a long dining table and outdoor kitchen" width="2048" height="1536" loading="lazy" style="object-position:40% 50%"></div><figcaption><span data-lang="en">Covered terrace</span><span data-lang="es">Terraza techada</span></figcaption></figure>
+      <figure><div class="marco"><img src="paunch-casa-noche.jpg" alt="The house lit up at dusk among the palms" width="1600" height="1200" loading="lazy"></div><figcaption><span data-lang="en">At dusk</span><span data-lang="es">Al anochecer</span></figcaption></figure>
+      <figure><div class="marco"><img src="m-paunch-0.jpg" alt="Entrance of the house lit at night" width="1600" height="1200" loading="lazy"></div><figcaption><span data-lang="en">Entrance</span><span data-lang="es">Entrada</span></figcaption></figure>
+      <figure><div class="marco"><img src="m-paunch-2.jpg" alt="Bathroom with concrete vanity and skylight" width="1200" height="1600" loading="lazy" style="object-position:50% 60%"></div><figcaption><span data-lang="en">Bathroom</span><span data-lang="es">Baño</span></figcaption></figure>
+      <figure><div class="marco"><img src="m-paunch-5.jpg" alt="Glass walkway with wooden deck and screens" width="1200" height="1600" loading="lazy"></div><figcaption><span data-lang="en">Details</span><span data-lang="es">Detalles</span></figcaption></figure>
     </div>
   </section>
 
-  <!-- C invertida · isla privada en Solarte -->
+  <!-- C invertida · isla privada en Solarte, con carrusel -->
   <section class="mitad invertida" id="solarte" aria-labelledby="t-solarte">
-    <figure class="foto-borde"><img src="solarte-isla-casa.jpg" alt="The two-storey house on the private island, among the trees" width="1536" height="2048" loading="lazy" style="object-position:50% 62%"></figure>
+    <figure class="foto-borde carrusel"><div class="pista">
+      <img src="solarte-isla-casa.jpg" alt="The two-storey house on the private island, among the trees" width="1536" height="2048" loading="lazy" style="object-position:50% 62%">
+      <img src="solarte-isla-muelle.jpg" alt="The island's dock" loading="lazy">
+      <img src="m-solarte-0.jpg" alt="Wooden walkway through the mangroves" width="1200" height="1600" loading="lazy">
+      <img src="m-solarte-4.jpg" alt="View from the island towards the water" width="1600" height="1200" loading="lazy">
+    </div></figure>
     <div class="texto">
-      <p class="etiqueta revela">Isla Solarte · ROP, titling underway</p>
-      <h2 id="t-solarte" class="revela d1">Your own Caribbean&nbsp;island</h2>
+      <p class="etiqueta revela">Isla Solarte · <span data-lang="en">ROP, titling underway</span><span data-lang="es">derecho posesorio, titulación en curso</span></p>
+      <h2 id="t-solarte" class="revela d1"><span data-lang="en">Your own Caribbean&nbsp;island</span><span data-lang="es">Tu propia isla en el&nbsp;Caribe</span></h2>
       <p class="precio revela d1">$269,000</p>
-      <p class="revela d2">1,706 m² near the Discovery Bay marina, with a two-bedroom house that needs some care and room to&nbsp;grow.</p>
+      <p class="revela d2"><span data-lang="en">1,706 m² near the Discovery Bay marina, with a two-bedroom house that needs some care and room to&nbsp;grow.</span><span data-lang="es">1.706 m² cerca de la marina de Discovery Bay, con una casa de dos habitaciones que necesita arreglos y lugar para&nbsp;crecer.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>2 bedrooms · 2 baths</b><small>Storage bodega below, plus a second unfinished structure</small></div></li>
+        <li><div><b><span data-lang="en">2 bedrooms · 2 baths</span><span data-lang="es">2 habitaciones · 2 baños</span></b><small><span data-lang="en">Storage bodega below, plus a second unfinished structure</span><span data-lang="es">Bodega abajo y una segunda estructura sin terminar</span></small></div></li>
       </ul>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="solarte">Ask to see it by boat</a>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="solarte"><span data-lang="en">Ask to see it by boat</span><span data-lang="es">Pedir visita en bote</span></a>
     </div>
   </section>
 
-  <!-- E · respiro: titulado o ROP -->
+  <!-- E · respiro -->
   <section class="respiro" aria-labelledby="t-rop">
     <div class="contenedor">
-      <p class="etiqueta revela">Before you buy</p>
-      <h2 id="t-rop" class="revela d1">Titled or rights of&nbsp;possession?</h2>
-      <p class="revela d2">Many properties in Bocas are ROP. We'll explain what applies to each one and connect you with local attorneys, surveyors and&nbsp;builders.</p>
+      <p class="etiqueta revela"><span data-lang="en">Before you buy</span><span data-lang="es">Antes de comprar</span></p>
+      <h2 id="t-rop" class="revela d1"><span data-lang="en">Titled or rights of&nbsp;possession?</span><span data-lang="es">¿Titulado o derecho&nbsp;posesorio?</span></h2>
+      <p class="revela d2"><span data-lang="en">Many properties in Bocas are ROP. We'll explain what applies to each one and connect you with local attorneys, surveyors and&nbsp;builders.</span><span data-lang="es">Muchas propiedades en Bocas son de derecho posesorio (ROP). Te explicamos qué aplica a cada una y te conectamos con abogados, agrimensores y constructores de la&nbsp;zona.</span></p>
     </div>
   </section>
 
-  <!-- C · bungalows en Big Creek -->
+  <!-- C · bungalows en Big Creek, con carrusel -->
   <section class="mitad" id="big-creek" aria-labelledby="t-creek">
-    <figure class="foto-borde"><img src="big-creek-piscina.jpg" alt="The pool and lawn with two of the new wooden bungalows behind" width="1536" height="2048" loading="lazy" style="object-position:50% 60%"></figure>
+    <figure class="foto-borde carrusel"><div class="pista">
+      <img src="big-creek-piscina.jpg" alt="The pool and lawn with two of the new wooden bungalows behind" width="1536" height="2048" loading="lazy" style="object-position:50% 60%">
+      <img src="m-bigcreek-2.jpg" alt="Gravel path between the bungalows and palms" width="1200" height="1600" loading="lazy">
+      <img src="m-bigcreek-6.jpg" alt="Bungalow bedroom opening onto the garden" width="1600" height="900" loading="lazy">
+      <img src="big-creek-dormitorio.jpg" alt="Bungalow bedroom" loading="lazy">
+      <img src="big-creek-bungalows.jpg" alt="The bungalows" loading="lazy">
+    </div></figure>
     <div class="texto">
-      <p class="etiqueta revela">Big Creek · Isla Colón · titled</p>
-      <h2 id="t-creek" class="revela d1">Five bungalows, already&nbsp;running</h2>
+      <p class="etiqueta revela">Big Creek · Isla Colón · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+      <h2 id="t-creek" class="revela d1"><span data-lang="en">Five bungalows, already&nbsp;running</span><span data-lang="es">Cinco bungalows, ya&nbsp;funcionando</span></h2>
       <p class="precio revela d1">$695,000</p>
-      <p class="revela d2">Five brand-new bungalows and a pool on 1,106 m², ten minutes from Bocas Town and steps from the&nbsp;beach.</p>
+      <p class="revela d2"><span data-lang="en">Five brand-new bungalows and a pool on 1,106 m², ten minutes from Bocas Town and steps from the&nbsp;beach.</span><span data-lang="es">Cinco bungalows nuevos y piscina en 1.106 m², a diez minutos de Bocas Town y a pasos de la&nbsp;playa.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>Turnkey income property</b><small>Operating as a hospitality business</small></div></li>
+        <li><div><b><span data-lang="en">Turnkey income property</span><span data-lang="es">Negocio de renta llave en mano</span></b><small><span data-lang="en">Operating as a hospitality business</span><span data-lang="es">Hoy funciona como alojamiento turístico</span></small></div></li>
       </ul>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="creek">Ask for income figures</a>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="creek"><span data-lang="en">Ask for income figures</span><span data-lang="es">Pedir números de ingresos</span></a>
+    </div>
+  </section>
+
+  <!-- D · más propiedades en venta, cada una con sus fotos -->
+  <section class="mas" id="mas" aria-labelledby="t-mas">
+    <div class="contenedor">
+      <div class="cab">
+        <p class="etiqueta revela"><span data-lang="en">For sale now</span><span data-lang="es">En venta hoy</span></p>
+        <h2 id="t-mas" class="revela d1"><span data-lang="en">More homes and&nbsp;businesses</span><span data-lang="es">Más casas y&nbsp;negocios</span></h2>
+        <p class="revela d2"><span data-lang="en">Swipe each card for more photos.</span><span data-lang="es">Desliza cada ficha para ver más fotos.</span></p>
+      </div>
+      <div class="fichas">
+        <article class="ficha revela">
+          <div class="fotos"><img src="m-resort-1.jpg" alt="Overwater resort with its main building and docks" loading="lazy" width="1600" height="1200"><img src="m-resort-3.jpg" alt="Overwater suites and loungers" loading="lazy" width="1600" height="1200"><img src="m-resort-5.jpg" alt="Dock with boats and open water" loading="lazy" width="1600" height="1200"></div>
+          <div class="marca-fotos"><span>1/3</span></div>
+          <div class="cuerpo">
+            <p class="lugar">Isla Solarte · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+            <h3><span data-lang="en">Overwater resort, 7 suites</span><span data-lang="es">Resort sobre el agua, 7 suites</span></h3>
+            <p class="precio">$795,000</p>
+            <p class="datos-f"><span data-lang="en">7 bedrooms · 7 en-suite · 500 m² overwater · built 2017</span><span data-lang="es">7 habitaciones · 7 baños · 500 m² sobre el agua · de 2017</span></p>
+            <p><span data-lang="en">Restaurant, bar, garden and terrace. Five minutes by boat from Bocas Town.</span><span data-lang="es">Restaurante, bar, jardín y terraza. A cinco minutos en bote de Bocas Town.</span></p>
+            <a class="boton fantasma tinta" href="#" data-wa="resort"><span data-lang="en">Ask for financials</span><span data-lang="es">Pedir números</span></a>
+          </div>
+        </article>
+        <article class="ficha revela d1">
+          <div class="fotos"><img src="m-santarita-0.jpg" alt="Open living area with a ship model and garden views" loading="lazy" width="1600" height="1200"><img src="m-santarita-1.jpg" alt="Dining table and kitchen" loading="lazy" width="1600" height="1200"><img src="m-santarita-5.jpg" alt="Bedroom with garden doors" loading="lazy" width="1600" height="1200"></div>
+          <div class="marca-fotos"><span>1/3</span></div>
+          <div class="cuerpo">
+            <p class="lugar">Big Creek · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+            <h3>Casa Santa Rita</h3>
+            <p class="precio">$1,200,000</p>
+            <p class="datos-f"><span data-lang="en">6 bedrooms · 6 baths · 600+ m² · 2,800 m² land · pool</span><span data-lang="es">6 habitaciones · 6 baños · más de 600 m² · terreno de 2.800 m² · piscina</span></p>
+            <p><span data-lang="en">Two rooms and a separate cabin already rented on Airbnb. 3 km from Bocas Town.</span><span data-lang="es">Dos habitaciones y una cabaña aparte ya se alquilan en Airbnb. A 3 km de Bocas Town.</span></p>
+            <a class="boton fantasma tinta" href="#" data-wa="santarita"><span data-lang="en">Ask about this home</span><span data-lang="es">Consultar por esta casa</span></a>
+          </div>
+        </article>
+        <article class="ficha revela d2">
+          <div class="fotos"><img src="m-botanico-0.jpg" alt="Single-storey house in a mature tropical garden" loading="lazy" width="1600" height="1200"><img src="m-botanico-2.jpg" alt="Open-plan living and kitchen" loading="lazy" width="1600" height="1200"><img src="m-botanico-4.jpg" alt="Kitchen island with quartz bench" loading="lazy" width="1600" height="1200"></div>
+          <div class="marca-fotos"><span>1/3</span></div>
+          <div class="cuerpo">
+            <p class="lugar">Finca Los Monos · Isla Colón · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+            <h3><span data-lang="en">Home in the botanical garden</span><span data-lang="es">Casa en el jardín botánico</span></h3>
+            <p class="precio">$850,000</p>
+            <p class="datos-f"><span data-lang="en">2 bedrooms, both en-suite · 3,506 m² land</span><span data-lang="es">2 habitaciones con baño · terreno de 3.506 m²</span></p>
+            <p><span data-lang="en">New house among old-growth trees, palms and fruit trees. Fenced, 10 minutes from town.</span><span data-lang="es">Casa nueva entre árboles centenarios, palmeras y frutales. Cercada, a 10 minutos del pueblo.</span></p>
+            <a class="boton fantasma tinta" href="#" data-wa="botanico"><span data-lang="en">Walk the gardens</span><span data-lang="es">Visitar el jardín</span></a>
+          </div>
+        </article>
+        <article class="ficha revela">
+          <div class="fotos"><img src="m-inti-0.jpg" alt="Living room with exposed blue beams" loading="lazy" width="1600" height="1200"><img src="m-inti-5.jpg" alt="Bedroom with wooden ceiling" loading="lazy" width="1600" height="1200"><img src="m-inti-1.jpg" alt="Living and dining area" loading="lazy" width="1600" height="1200"></div>
+          <div class="marca-fotos"><span>1/3</span></div>
+          <div class="cuerpo">
+            <p class="lugar">Big Creek · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+            <h3>Villa Inti</h3>
+            <p class="precio">$320,000</p>
+            <p class="datos-f"><span data-lang="en">3 bedrooms · 120 m² on two floors · 540 m² lot · rooftop patio</span><span data-lang="es">3 habitaciones · 120 m² en dos plantas · lote de 540 m² · terraza en la azotea</span></p>
+            <p><span data-lang="en">Steps from the beach and five minutes from town. Ready to move in or rent.</span><span data-lang="es">A pasos de la playa y a cinco minutos del pueblo. Lista para vivir o alquilar.</span></p>
+            <a class="boton fantasma tinta" href="#" data-wa="inti"><span data-lang="en">Ask about Villa Inti</span><span data-lang="es">Consultar por Villa Inti</span></a>
+          </div>
+        </article>
+        <article class="ficha revela d1">
+          <div class="fotos"><img src="m-pueblo-5.jpg" alt="Two-storey house on a street near Bocas Town" loading="lazy" width="1599" height="1200"><img src="m-pueblo-0.jpg" alt="Bedroom with bunk beds" loading="lazy" width="1599" height="1200"><img src="m-pueblo-7.jpg" alt="Dining room" loading="lazy" width="1200" height="1599"></div>
+          <div class="marca-fotos"><span>1/3</span></div>
+          <div class="cuerpo">
+            <p class="lugar">Isla Colón · <span data-lang="en">titled</span><span data-lang="es">titulado</span></p>
+            <h3><span data-lang="en">3-bedroom home near town</span><span data-lang="es">Casa de 3 habitaciones cerca del pueblo</span></h3>
+            <p class="precio">$300,000</p>
+            <p class="datos-f"><span data-lang="en">3 bedrooms · two storeys · 324 m² lot</span><span data-lang="es">3 habitaciones · dos plantas · lote de 324 m²</span></p>
+            <p><span data-lang="en">Needs some work, priced for it. Walk to shops and restaurants; good for rentals.</span><span data-lang="es">Necesita arreglos y el precio lo refleja. Caminando a tiendas y restaurantes; buena para alquiler.</span></p>
+            <a class="boton fantasma tinta" href="#" data-wa="pueblo"><span data-lang="en">Ask about this home</span><span data-lang="es">Consultar por esta casa</span></a>
+          </div>
+        </article>
+        <article class="ficha revela d2" style="background:var(--selva);color:var(--crema)">
+          <div class="cuerpo" style="justify-content:center">
+            <p class="lugar" style="color:#e8a785"><span data-lang="en">All listings</span><span data-lang="es">Todo el catálogo</span></p>
+            <h3 style="color:var(--crema)"><span data-lang="en">22 lots, 11 houses, 7 commercial</span><span data-lang="es">22 lotes, 11 casas, 7 comerciales</span></h3>
+            <p style="color:rgba(244,237,224,.85)"><span data-lang="en">Tell us what you need and we'll send what matches, with video.</span><span data-lang="es">Cuéntanos qué necesitas y te mandamos lo que coincide, con video.</span></p>
+            <a class="boton" href="#buscar"><span data-lang="en">Start a search</span><span data-lang="es">Empezar a buscar</span></a>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -315,20 +451,20 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <section class="datos" aria-label="Listings">
     <div class="contenedor">
       <div class="cifras">
-        <div class="revela"><b>22</b><span>lots &amp; land listed</span></div>
-        <div class="revela d1"><b>11</b><span>houses listed</span></div>
-        <div class="revela d2"><b>7</b><span>commercial properties</span></div>
+        <div class="revela"><b>22</b><span data-lang="en">lots &amp; land listed</span><span data-lang="es">lotes y terrenos</span></div>
+        <div class="revela d1"><b>11</b><span data-lang="en">houses listed</span><span data-lang="es">casas</span></div>
+        <div class="revela d2"><b>7</b><span data-lang="en">commercial properties</span><span data-lang="es">propiedades comerciales</span></div>
       </div>
       <div class="detalle revela">
-        <span>Licence PJ-1424-2022 · Isla Colón, Bocas del Toro</span>
+        <span><span data-lang="en">Licence</span><span data-lang="es">Licencia</span> PJ-1424-2022 · Isla Colón, Bocas del Toro</span>
         <a href="#" data-wa="general">Maria · WhatsApp +507 6949-6463</a>
         <a href="tel:+50763795715">Juan · +507 6379-5715</a>
-        <a href="https://www.bocasrealestategroup.com/properties/" target="_blank" rel="noopener">All properties</a>
+        <a href="https://www.bocasrealestategroup.com/properties/" target="_blank" rel="noopener"><span data-lang="en">All properties</span><span data-lang="es">Todas las propiedades</span></a>
       </div>
     </div>
   </section>
 
-  <!-- A · cierre: toma de Rama del bote al atardecer -->
+  <!-- A · cierre -->
   <section class="pleno con-v sobre-imagen" style="--arriba:var(--arena);--abajo:var(--tinta)" aria-labelledby="t-cierre">
     <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
@@ -336,9 +472,9 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <div class="contenedor">
       <div class="bloque revela">
         <p class="etiqueta">Maria &amp; Juan</p>
-        <h2 id="t-cierre">Start with a&nbsp;message</h2>
-        <p>Tell us the island, the budget and the kind of place. We'll answer on&nbsp;WhatsApp.</p>
-        <a class="boton" href="#" data-wa="general">Message us on WhatsApp</a>
+        <h2 id="t-cierre"><span data-lang="en">Start with a&nbsp;message</span><span data-lang="es">Empieza con un&nbsp;mensaje</span></h2>
+        <p><span data-lang="en">Tell us the island, the budget and the kind of place. We'll answer on&nbsp;WhatsApp.</span><span data-lang="es">Cuéntanos la isla, el presupuesto y el tipo de lugar. Te respondemos por&nbsp;WhatsApp.</span></p>
+        <a class="boton" href="#" data-wa="general"><span data-lang="en">Message us on WhatsApp</span><span data-lang="es">Escríbenos por WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -352,7 +488,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 </footer>
 
 <nav class="barra" aria-label="Quick actions">
-  <a class="wa" href="#buscar">Search</a>
+  <a class="wa" href="#buscar"><span data-lang="en">Search</span><span data-lang="es">Buscar</span></a>
   <a class="res" href="#" data-wa="general">WhatsApp</a>
 </nav>
 
@@ -360,25 +496,59 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 (function(){
   var d=document.documentElement; d.classList.add('js');
   var TEL='50769496463', PAGINA='bocasrealestategroup.com';
+  function lang(){return d.lang==='es'?'es':'en'}
+  function setLang(l){
+    d.lang=l;
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.setLang===l?'true':'false')});
+    document.querySelectorAll('option[data-'+l+']').forEach(function(o){o.textContent=o.getAttribute('data-'+l)});
+    try{localStorage.setItem('breg-lang',l)}catch(e){}
+  }
+  var guard=null; try{guard=localStorage.getItem('breg-lang')}catch(e){}
+  setLang(guard||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'));
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.setLang)})});
+
   // medición: GA4 ya está en su web; falta el píxel de Meta. Cada toque dispara un evento con la propiedad.
   function medir(nombre){try{if(window.fbq)fbq('track','Contact',{propiedad:nombre});if(window.gtag)gtag('event','whatsapp',{propiedad:nombre})}catch(e){}}
   function abrir(txt,nombre){medir(nombre);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
-  var hola='Hi Maria & Juan! I found you on '+PAGINA;
-  var textos={
-    general:hola+' and I\'m looking for property in Bocas del Toro.',
-    carenero:hola+'. I\'m interested in the Beachfront Hotel Property on Isla Carenero ($4,000,000). Could you send me more details and drone footage?',
-    paunch:hola+'. I\'m interested in the Ocean-View Home at Paunch Beach ($750,000). Could we do a video walk-through?',
-    solarte:hola+'. I\'m interested in the Private Island on Isla Solarte ($269,000). Could I see it by boat or on video?',
-    creek:hola+'. I\'m interested in the Five Bungalows & Pool in Big Creek ($695,000). Could you send me the income figures?'
-  };
+  var P={carenero:['the Beachfront Hotel Property on Isla Carenero','la propiedad frente a la playa en Isla Carenero','$4,000,000'],
+    paunch:['the Ocean-View Home at Paunch Beach','la casa con vista al mar en Paunch','$750,000'],
+    solarte:['the Private Island on Isla Solarte','la isla privada en Isla Solarte','$269,000'],
+    creek:['the Five Bungalows & Pool in Big Creek','los cinco bungalows con piscina en Big Creek','$695,000'],
+    resort:['the Overwater Resort on Isla Solarte','el resort sobre el agua en Isla Solarte','$795,000'],
+    santarita:['Casa Santa Rita in Big Creek','Casa Santa Rita en Big Creek','$1,200,000'],
+    botanico:['the Home in the Botanical Garden (Finca Los Monos)','la casa en el jardín botánico (Finca Los Monos)','$850,000'],
+    inti:['Villa Inti in Big Creek','Villa Inti en Big Creek','$320,000'],
+    pueblo:['the 3-Bedroom Home near Bocas Town','la casa de 3 habitaciones cerca de Bocas Town','$300,000']};
+  function texto(k){
+    var es=lang()==='es';
+    var hola=es?'¡Hola Maria y Juan! Los encontré en '+PAGINA:'Hi Maria & Juan! I found you on '+PAGINA;
+    if(k==='general')return hola+(es?' y busco una propiedad en Bocas del Toro.':' and I\'m looking for property in Bocas del Toro.');
+    var p=P[k]; return hola+(es?'. Me interesa '+p[1]+' ('+p[2]+'). ¿Me mandan más información y un video?':'. I\'m interested in '+p[0]+' ('+p[2]+'). Could you send me more details and a video?');
+  }
   document.querySelectorAll('[data-wa]').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[a.dataset.wa],a.dataset.wa)});
+    a.addEventListener('click',function(e){e.preventDefault();abrir(texto(a.dataset.wa),a.dataset.wa)});
   });
   document.getElementById('form-busqueda').addEventListener('submit',function(e){
-    e.preventDefault();
-    var v=function(id){return document.getElementById(id).value};
-    var t=hola+' and I\'m looking for property in Bocas del Toro.\nType: '+(v('tipo')||'any')+'\nIsland: '+(v('isla')||'any')+'\nBudget: '+(v('presupuesto')||'open');
+    e.preventDefault(); var es=lang()==='es';
+    var v=function(id){var s=document.getElementById(id);return s.value?s.options[s.selectedIndex].textContent:''};
+    var t=texto('general')+(es?'\nTipo: '+(v('tipo')||'cualquiera')+'\nIsla: '+(v('isla')||'cualquiera')+'\nPresupuesto: '+(v('presupuesto')||'abierto'):'\nType: '+(v('tipo')||'any')+'\nIsland: '+(v('isla')||'any')+'\nBudget: '+(v('presupuesto')||'open'));
     abrir(t,'busqueda');
+  });
+
+  // carruseles: flechas y contador en las fotos mitad y mitad; contador en las fichas
+  document.querySelectorAll('.carrusel').forEach(function(f){
+    var p=f.querySelector('.pista'), n=p.children.length, c=document.createElement('div'); c.className='flechas';
+    c.innerHTML='<button type="button" aria-label="Anterior">‹</button><span class="cuenta">1/'+n+'</span><button type="button" aria-label="Siguiente">›</button>';
+    f.appendChild(c); var cu=c.querySelector('.cuenta'), bs=c.querySelectorAll('button');
+    function k(){return Math.round(p.scrollLeft/p.clientWidth)}
+    bs[0].addEventListener('click',function(){p.scrollTo({left:Math.max(0,k()-1)*p.clientWidth,behavior:'smooth'})});
+    bs[1].addEventListener('click',function(){p.scrollTo({left:((k()+1)%n)*p.clientWidth,behavior:'smooth'})});
+    p.addEventListener('scroll',function(){cu.textContent=(k()+1)+'/'+n},{passive:true});
+  });
+  document.querySelectorAll('.ficha .fotos').forEach(function(p){
+    var s=p.nextElementSibling&&p.nextElementSibling.querySelector('span'), n=p.children.length; if(!s)return;
+    p.addEventListener('scroll',function(){s.textContent=(Math.round(p.scrollLeft/p.clientWidth)+1)+'/'+n},{passive:true});
+    p.addEventListener('click',function(){var k=Math.round(p.scrollLeft/p.clientWidth);p.scrollTo({left:((k+1)%n)*p.clientWidth,behavior:'smooth'})});
   });
 
   var cab=document.getElementById('cabecera');

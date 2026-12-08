@@ -166,6 +166,69 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 .js .revela.visto{opacity:1;transform:none}
 .js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+/* ===== sexta vuelta (8 dic): más información concreta ===== */
+.hero .bloque{max-width:min(46vw,640px)}
+.hero h1.nombre{font-size:clamp(2.9rem,7.4vw,5.4rem);line-height:.98;margin:10px 0 6px;letter-spacing:.01em;text-shadow:0 2px 22px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.35)}
+.hero .sub-nombre{font:600 clamp(.78rem,.7rem + .3vw,.95rem)/1.3 var(--texto);letter-spacing:.32em;text-transform:uppercase;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5);margin-bottom:14px}
+.hero .velo{background:linear-gradient(0deg,rgba(15,42,51,.82) 0%,rgba(15,42,51,.6) 14%,rgba(15,42,51,.36) 28%,rgba(15,42,51,.16) 40%,rgba(15,42,51,.04) 52%,rgba(15,42,51,0) 60%),linear-gradient(90deg,rgba(15,42,51,.38) 0%,rgba(15,42,51,0) 55%)}
+@media (max-width:899px){.hero .bloque{max-width:none}}
+.seccion{padding-block:clamp(64px,8vw,120px)}
+.seccion.clara{background:var(--cal)}.seccion.arena{background:var(--arena)}.seccion.azul{background:var(--mar);color:var(--crema)}
+.cab-seccion{max-width:720px;margin-bottom:clamp(32px,4vw,56px)}
+.cab-seccion h2{font-size:clamp(1.75rem,3vw,2.75rem);margin:12px 0 12px}
+.cab-seccion p{color:#3a4043;max-width:60ch}
+.azul .cab-seccion p{color:rgba(244,236,223,.85)}.azul .etiqueta{color:#f0a9ad}
+.tarjetas{display:grid;gap:clamp(20px,2.4vw,32px);grid-template-columns:1fr}
+@media (min-width:760px){.tarjetas{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1180px){.tarjetas.tres{grid-template-columns:repeat(3,1fr)}}
+.tarjeta{background:#fff;display:flex;flex-direction:column;border-radius:4px;overflow:hidden;box-shadow:0 1px 0 #e3dacb}
+.azul .tarjeta{background:var(--mar-2);box-shadow:none}
+.fotos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:3/2;background:#ddd}
+.fotos::-webkit-scrollbar{display:none}
+.fotos img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.puntos{display:flex;gap:6px;justify-content:center;margin-top:-22px;position:relative;z-index:2;height:22px;align-items:center;pointer-events:none}
+.puntos i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.65);box-shadow:0 0 4px rgba(0,0,0,.4)}
+.tarjeta .cuerpo{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tarjeta h3{font-size:clamp(1.3rem,1.1rem + .6vw,1.6rem)}
+.tarjeta p{font-size:.9688rem;color:#3a4043}
+.azul .tarjeta p{color:rgba(244,236,223,.85)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
+.chips li{font:600 .6875rem/1 var(--texto);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border:1px solid #d9d0bf;border-radius:99px;color:#3a4043}
+.azul .chips li{border-color:rgba(244,236,223,.35);color:var(--crema)}
+.tarjeta .pie{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.tarjeta .precio{font-size:.8125rem;color:var(--gris)}
+.tarjeta .precio b{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--mar);margin-right:4px}
+.azul .tarjeta .precio{color:rgba(244,236,223,.7)}.azul .tarjeta .precio b{color:var(--crema)}
+.boton.borde{background:transparent;color:var(--mar);border-color:var(--mar);padding:12px 18px;min-height:42px;font-size:.6875rem}
+.boton.borde:hover{background:var(--mar);color:var(--cal)}
+.azul .boton.borde{color:var(--crema);border-color:rgba(244,236,223,.85)}
+.precios{display:grid;gap:0;border-top:1px solid #cfc5b2}
+.precios .fila-p{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:18px 0;border-bottom:1px solid #cfc5b2;align-items:baseline}
+.precios h3{font-size:clamp(1.15rem,1rem + .5vw,1.4rem)}
+.precios .monto{font-family:var(--display);font-size:clamp(1.3rem,1.1rem + .6vw,1.7rem);color:var(--mar);white-space:nowrap}
+.precios .monto small{font-family:var(--texto);font-size:.75rem;color:var(--gris);margin-right:4px}
+.precios p{grid-column:1/-1;font-size:.9375rem;color:#3a4043;max-width:70ch}
+.dos-col{display:grid;gap:clamp(40px,5vw,80px)}
+@media (min-width:1000px){.dos-col{grid-template-columns:1.25fr 1fr}}
+.reglas{list-style:none;display:grid;gap:14px}
+.reglas li{padding-left:22px;position:relative;font-size:.9688rem;color:#3a4043}
+.reglas li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--rojo)}
+.reglas b{color:var(--tinta)}
+.caja-info{background:#fff;padding:clamp(24px,3vw,36px);border-radius:4px}
+.caja-info h3{font-size:1.35rem;margin-bottom:16px}
+.fuente{font-size:.8125rem;color:var(--gris);margin-top:28px}
+.azul .fuente{color:rgba(244,236,223,.6)}
+.botones-fila{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
+.semana{list-style:none;display:grid;gap:0;border-top:1px solid rgba(244,236,223,.25);margin-top:8px}
+.semana li{display:grid;grid-template-columns:7.5em 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(244,236,223,.25);font-size:.9688rem}
+.semana b{font-family:var(--display);font-weight:400;font-size:1.15rem}
+.galeria.cuatro .fila{max-width:1640px}
+@media (min-width:760px){.galeria.cuatro .fila{grid-template-columns:repeat(4,1fr)}}
+.mesa{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.mesa .campo label{color:rgba(244,236,223,.72)}
+.mesa .boton{grid-column:1/-1}
+@media (min-width:960px){.campos{grid-template-columns:1fr 1fr .7fr 1.7fr auto}}
 </style>
 </head>
 <body>
@@ -186,15 +249,15 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 </header>
 
 <main id="inicio">
-  <!-- A · hero: toma de Rama al atardecer sobre Bocas, texto abajo a la izquierda -->
+  <!-- A · hero: la foto del hotel al anochecer (pedido de Rama), nombre de la marca protagonista -->
   <section class="pleno hero sobre-imagen" style="--abajo:var(--mar)">
     <img src="https://content.r9cdn.net/himg/3a/d2/33/expedia_group-3370359-17830043-665740.jpg" alt="Divers Paradise Boutique Hotel and its dock lit up at dusk, with a boat moored alongside" width="1000" height="666" fetchpriority="high">
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
-        <p class="etiqueta"><span data-lang="en">Dive hotel · Bocas&nbsp;del&nbsp;Toro</span><span data-lang="es">Hotel de buceo · Bocas&nbsp;del&nbsp;Toro</span></p>
-        <h1><span data-lang="en">Over the&nbsp;water</span><span data-lang="es">Sobre el&nbsp;agua</span></h1>
-        <p><span data-lang="en">Balcony rooms, our own dive center and Pier&nbsp;19, on the dock of Isla&nbsp;Colón.</span><span data-lang="es">Habitaciones con balcón, centro de buceo propio y Pier&nbsp;19, sobre el muelle de Isla&nbsp;Colón.</span></p>
+        <h1 class="nombre">Divers Paradise</h1>
+        <p class="sub-nombre"><span data-lang="en">Hotel · Dive center · Pier&nbsp;19</span><span data-lang="es">Hotel · Buceo · Pier&nbsp;19</span></p>
+        <p><span data-lang="en">A boutique hotel built over the Caribbean, in Bocas&nbsp;Town, with its own PADI dive&nbsp;center.</span><span data-lang="es">Un hotel boutique construido sobre el Caribe, en Bocas Town, con su propio centro de buceo&nbsp;PADI.</span></p>
         <a class="boton" href="#reservar"><span data-lang="en">Book direct</span><span data-lang="es">Reserva directo</span></a>
       </div>
     </div>
@@ -204,7 +267,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <div class="contenedor reserva-caja">
       <div>
         <h2 id="t-reserva"><span data-lang="en">Check your&nbsp;dates</span><span data-lang="es">Consulta tus&nbsp;fechas</span></h2>
-        <p class="nota"><span data-lang="en">Your request goes straight to the front desk on WhatsApp. No&nbsp;middlemen.</span><span data-lang="es">Tu consulta llega directo a la recepción por WhatsApp. Sin&nbsp;intermediarios.</span></p>
+        <p class="nota"><span data-lang="en">Your request goes straight to the front desk on WhatsApp. Rates change by date: they reply with the price for&nbsp;yours.</span><span data-lang="es">Tu consulta llega directo a la recepción por WhatsApp. La tarifa cambia según la fecha: te responden con el precio para las&nbsp;tuyas.</span></p>
       </div>
       <form class="campos" id="form-reserva" novalidate>
         <div class="campo"><label for="llegada"><span data-lang="en">Check-in</span><span data-lang="es">Llegada</span></label><input type="date" id="llegada" name="llegada"></div>
@@ -212,63 +275,159 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
         <div class="campo"><label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
           <select id="huespedes" name="huespedes"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
         <div class="campo"><label for="habitacion"><span data-lang="en">Room</span><span data-lang="es">Habitación</span></label>
-          <select id="habitacion" name="habitacion"><option value="">—</option><option>King Balcony Town View</option><option>Twin Balcony Limited View</option><option>Twin Balcony Caribbean Sea View</option><option>King Suite Balcony Oceanfront</option></select></div>
+          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite King balcón frente al mar</option><option>Doble 2 camas balcón vista al mar</option><option>King balcón vista a la ciudad</option><option>King balcón vista limitada</option><option>King planta baja accesible</option></select></div>
         <button class="boton" type="submit"><span data-lang="en">Ask on WhatsApp</span><span data-lang="es">Consultar por WhatsApp</span></button>
       </form>
     </div>
   </section>
 
-  <!-- C · el hotel: aérea del hotel al borde izquierdo -->
+  <!-- C · el hotel -->
   <section class="mitad" aria-labelledby="t-hotel">
     <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/12/06/e6/expedia_group-3370359-194779707-442895.jpg" alt="Aerial view of the hotel's red roofs over the bay of Isla Colón" width="1000" height="666" loading="lazy" style="object-position:30% 50%"></figure>
     <div class="texto">
       <p class="etiqueta revela">Isla Colón</p>
       <h2 id="t-hotel" class="revela d1"><span data-lang="en">Red roofs over the&nbsp;bay</span><span data-lang="es">Techos rojos sobre la&nbsp;bahía</span></h2>
-      <p class="revela d2"><span data-lang="en">A boutique hotel built over the water, right in Bocas&nbsp;Town.</span><span data-lang="es">Un hotel boutique construido sobre el agua, en pleno Bocas&nbsp;Town.</span></p>
+      <p class="revela d2"><span data-lang="en">Built over the Caribbean, a few steps from Bocas' main street, with 180° sea views from the terrace and, sometimes, dolphins.</span><span data-lang="es">Construido sobre el Caribe, a pocos pasos de la calle principal de Bocas, con vista de 180° al mar desde la terraza y, a veces, delfines.</span></p>
+      <ul class="lista revela d3">
+        <li><div><b><span data-lang="en">Included for guests</span><span data-lang="es">Incluido para huéspedes</span></b><small><span data-lang="en">Wi-Fi · coffee, tea &amp; water 7:00–18:00 · kayaks, paddleboards, snorkel gear &amp; bikes (subject to availability)</span><span data-lang="es">Wi-Fi · café, té y agua de 7:00 a 18:00 · kayak, paddle, equipo de snorkel y bicicletas (según disponibilidad)</span></small></div></li>
+        <li><div><b><span data-lang="en">Guest discounts</span><span data-lang="es">Descuentos para huéspedes</span></b><small><span data-lang="en">10% at Pier 19 (drinks with alcohol excluded) · 10% at Bocas Dive Center (restrictions apply)</span><span data-lang="es">10 % en Pier 19 (sin bebidas alcohólicas) · 10 % en Bocas Dive Center (con restricciones)</span></small></div></li>
+      </ul>
     </div>
   </section>
 
-  <!-- A · buceo: toma del arrecife a pantalla completa, texto abajo a la izquierda -->
+  <!-- A · buceo: toma de Rama del arrecife -->
   <section class="pleno con-v sobre-imagen" id="buceo" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-buceo">
     <video class="h" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" aria-hidden="true"><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque revela">
-        <p class="etiqueta"><span data-lang="en">Diving &amp; snorkeling</span><span data-lang="es">Buceo y snorkel</span></p>
-        <h2 id="t-buceo"><span data-lang="en">Our own dive&nbsp;center</span><span data-lang="es">Centro de buceo&nbsp;propio</span></h2>
-        <p><span data-lang="en">Explore the reefs of Bocas with the hotel's dive&nbsp;team.</span><span data-lang="es">Los arrecifes de Bocas, con el equipo de buceo del&nbsp;hotel.</span></p>
-        <a class="boton fantasma" href="#" data-wa="dive"><span data-lang="en">Ask about diving</span><span data-lang="es">Consulta por buceo</span></a>
+        <p class="etiqueta">Bocas Dive Center · PADI 5★ IDC</p>
+        <h2 id="t-buceo"><span data-lang="en">Dive from the&nbsp;hotel</span><span data-lang="es">Bucea desde el&nbsp;hotel</span></h2>
+        <p><span data-lang="en">The only PADI 5★ IDC center in Bocas, inside the hotel. 15+ dive sites 5 to 10 minutes away by&nbsp;boat.</span><span data-lang="es">El único centro PADI 5★ IDC de Bocas, dentro del hotel. Más de 15 sitios de buceo a 5 o 10 minutos en&nbsp;bote.</span></p>
       </div>
     </div>
   </section>
 
-  <!-- D · galería del centro de buceo -->
-  <section class="galeria" aria-label="Dive center">
+  <!-- D · galería: bajo el agua, en el barco y la gente -->
+  <section class="galeria cuatro" aria-label="Bocas Dive Center">
     <div class="fila">
-      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/77/34/5a/expedia_group-3370359-158841142-271866.jpg" alt="Dive boat at the dock with a sign pointing to Coral Heart" width="1000" height="666" loading="lazy" style="object-position:62% 50%"></div><figcaption><span data-lang="en">On the dock</span><span data-lang="es">En el muelle</span></figcaption></figure>
-      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/66/4f/69/expedia_group-3370359-59790816-487626.jpg" alt="Paddleboard seen from above on turquoise water" width="1000" height="666" loading="lazy" style="object-position:35% 50%"></div><figcaption><span data-lang="en">On the water</span><span data-lang="es">Sobre el agua</span></figcaption></figure>
-      <figure><div class="marco"><img src="https://content.r9cdn.net/himg/13/3f/39/expedia_group-3370359-209580364-553857.jpg" alt="Dive masks hanging in the dive shop" width="1000" height="666" loading="lazy"></div><figcaption><span data-lang="en">At the dive shop</span><span data-lang="es">En el centro de buceo</span></figcaption></figure>
+      <figure><div class="marco"><img src="buceo-mayday-avion.jpg" alt="Diver swimming through the sunken plane at the Mayday dive site" width="1158" height="735" loading="lazy"></div><figcaption><span data-lang="en">Mayday · the sunken plane</span><span data-lang="es">Mayday · el avión hundido</span></figcaption></figure>
+      <figure><div class="marco"><img src="buceo-nocturno.jpg" alt="Diver with a torch over the coral reef at night" width="1235" height="695" loading="lazy" style="object-position:40% 50%"></div><figcaption><span data-lang="en">Night dive</span><span data-lang="es">Buceo nocturno</span></figcaption></figure>
+      <figure><div class="marco"><img src="buceo-equipo-barco.jpg" alt="Divers getting ready on the deck of the dive boat" width="1248" height="809" loading="lazy"></div><figcaption><span data-lang="en">On the dive boat</span><span data-lang="es">En el barco de buceo</span></figcaption></figure>
+      <figure><div class="marco"><img src="buceo-caverna.jpg" alt="Diver inside an underwater cave lit from above" width="1350" height="1800" loading="lazy" style="object-position:50% 40%"></div><figcaption><span data-lang="en">Caves &amp; swim-throughs</span><span data-lang="es">Cavernas y pasadizos</span></figcaption></figure>
     </div>
   </section>
 
-  <!-- C · habitaciones: foto al borde derecho y la lista al lado -->
-  <section class="mitad invertida" id="habitaciones" aria-labelledby="t-hab">
-    <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/09/6d/54/expedia_group-3370359-e47abd-278239.jpg" alt="Twin room with a large window over the sea" width="2000" height="1333" loading="lazy" style="object-position:60% 50%"></figure>
-    <div class="texto">
-      <p class="etiqueta revela"><span data-lang="en">Rooms</span><span data-lang="es">Habitaciones</span></p>
-      <h2 id="t-hab" class="revela d1"><span data-lang="en">Balconies and sea&nbsp;air</span><span data-lang="es">Balcones y aire de&nbsp;mar</span></h2>
-      <p class="revela d2"><span data-lang="en">All with air conditioning and TV. Check-in 3:00&nbsp;PM, check-out 10:00&nbsp;AM.</span><span data-lang="es">Todas con aire acondicionado y TV. Entrada 15:00, salida&nbsp;10:00.</span></p>
-      <ul class="lista revela d3">
-        <li><div><b>King Suite Balcony Oceanfront</b><small><span data-lang="en">king · 26 m² · sea view</span><span data-lang="es">king · 26 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="King Suite Balcony Oceanfront"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>Twin Balcony Caribbean Sea&nbsp;View</b><small><span data-lang="en">2 twin · 25 m² · sea view</span><span data-lang="es">2 twin · 25 m² · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Caribbean Sea View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>King Balcony Town View</b><small><span data-lang="en">king · 25 m² · town view</span><span data-lang="es">king · 25 m² · vista al pueblo</span></small></div><a class="enlace" href="#reservar" data-hab="King Balcony Town View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>Twin Balcony Limited View</b><small><span data-lang="en">2 twin · balcony</span><span data-lang="es">2 twin · balcón</span></small></div><a class="enlace" href="#reservar" data-hab="Twin Balcony Limited View"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-      </ul>
+  <!-- Datos del buceo: precios, horarios, duración, requisitos -->
+  <section class="seccion arena" id="buceo-info" aria-labelledby="t-buceo-info">
+    <div class="contenedor">
+      <div class="cab-seccion">
+        <p class="etiqueta revela"><span data-lang="en">Dives &amp; courses</span><span data-lang="es">Inmersiones y cursos</span></p>
+        <h2 id="t-buceo-info" class="revela d1"><span data-lang="en">Prices and&nbsp;schedules</span><span data-lang="es">Precios y&nbsp;horarios</span></h2>
+        <p class="revela d2"><span data-lang="en">Boats leave at 9:00 and 14:00 every day (check-in 8:15 and 13:15 at reception). Night dives most nights, on request. Bilingual PADI guides.</span><span data-lang="es">Los barcos salen a las 9:00 y a las 14:00 todos los días (presentarse a las 8:15 y a las 13:15 en la recepción). Buceo nocturno la mayoría de las noches, a pedido. Guías PADI bilingües.</span></p>
+      </div>
+      <div class="dos-col">
+        <div class="precios revela">
+          <div class="fila-p"><h3><span data-lang="en">Fun dive (certified)</span><span data-lang="es">Inmersión recreativa (certificados)</span></h3><span class="monto"><small data-lang="en">from</small><small data-lang="es">desde</small>US$80,25</span><p><span data-lang="en">About 3 hours: briefing, gear, dive, hot shower and a drink afterwards. Wrecks, reefs, pinnacles and caves at 5–15 m.</span><span data-lang="es">Unas 3 horas: charla, equipo, inmersión, ducha caliente y una bebida al volver. Naufragios, arrecifes, pináculos y cavernas de 5 a 15 m.</span></p></div>
+          <div class="fila-p"><h3><span data-lang="en">6-dive package</span><span data-lang="es">Paquete de 6 inmersiones</span></h3><span class="monto">US$299,60</span><p><span data-lang="en">Personal, not shareable. You book the first dive; the rest at the center or on WhatsApp.</span><span data-lang="es">Es personal, no se comparte. Reservas la primera; las demás, en el centro o por WhatsApp.</span></p></div>
+          <div class="fila-p"><h3><span data-lang="en">10-dive package</span><span data-lang="es">Paquete de 10 inmersiones</span></h3><span class="monto">US$454,75</span><p><span data-lang="en">Single-tank shore dives at Mayday or double-tank boat trips.</span><span data-lang="es">Desde la orilla en Mayday (un tanque) o en bote (dos tanques).</span></p></div>
+          <div class="fila-p"><h3>Discover Scuba Diving</h3><span class="monto">US$101,65</span><p><span data-lang="en">First time underwater, no experience needed. About 3 hours, from age 10, down to 12 m with an instructor.</span><span data-lang="es">Tu primera vez bajo el agua, sin experiencia. Unas 3 horas, desde los 10 años, hasta 12 m con un instructor.</span></p></div>
+          <div class="fila-p"><h3>PADI Bubblemaker</h3><span class="monto">US$101,65</span><p><span data-lang="en">For kids from 8, in shallow water with an instructor. About 3 hours.</span><span data-lang="es">Para chicos desde los 8 años, en aguas poco profundas con instructor. Unas 3 horas.</span></p></div>
+          <div class="fila-p"><h3>PADI Open Water Diver</h3><span class="monto">US$428</span><p><span data-lang="en">3 days: 1 of e-learning before you arrive and 2 in the water. 6 dives, from age 10, international certification to 18 m.</span><span data-lang="es">3 días: 1 de estudio en línea antes de llegar y 2 en el agua. 6 inmersiones, desde los 10 años, certificación internacional hasta 18 m.</span></p></div>
+          <div class="fila-p"><h3>PADI Advanced Open Water</h3><span class="monto">US$385,20</span><p><span data-lang="en">2 days, 5 adventure dives, certified to 30 m.</span><span data-lang="es">2 días, 5 inmersiones de aventura, certificación hasta 30 m.</span></p></div>
+        </div>
+        <div class="revela d1">
+          <div class="caja-info">
+            <h3><span data-lang="en">Good to know</span><span data-lang="es">Antes de reservar</span></h3>
+            <ul class="reglas">
+              <li><b><span data-lang="en">Small groups:</span><span data-lang="es">Grupos chicos:</span></b> <span data-lang="en">max. 6 certified divers per guide, or 4 students per instructor. Private charters on request.</span><span data-lang="es">hasta 6 buceadores certificados por guía, o 4 alumnos por instructor. Salidas privadas a pedido.</span></li>
+              <li><b><span data-lang="en">Booking:</span><span data-lang="es">Reserva:</span></b> <span data-lang="en">dives until 19:30 the day before; PADI courses 36 hours ahead.</span><span data-lang="es">inmersiones hasta las 19:30 del día anterior; cursos PADI con 36 horas de anticipación.</span></li>
+              <li><b><span data-lang="en">Deposit:</span><span data-lang="es">Seña:</span></b> <span data-lang="en">US$20 per person, non-refundable. Cancel 24 h ahead; you can reschedule within 6 months.</span><span data-lang="es">US$20 por persona, no reembolsable. Avisa 24 h antes si cancelas; puedes reprogramar dentro de los 6 meses.</span></li>
+              <li><b><span data-lang="en">Out of practice?</span><span data-lang="es">¿Hace mucho que no buceas?</span></b> <span data-lang="en">2 to 5 years without diving: a refresher session first. 5 to 10 years: PADI ReActivate.</span><span data-lang="es">De 2 a 5 años sin bucear: primero una sesión de repaso. De 5 a 10 años: PADI ReActivate.</span></li>
+              <li><b><span data-lang="en">On board:</span><span data-lang="es">A bordo:</span></b> <span data-lang="en">oxygen, first aid kit, radio and life vests; towels, water, fruit and coffee.</span><span data-lang="es">oxígeno, botiquín, radio y chalecos; toallas, agua, fruta y café.</span></li>
+              <li><b><span data-lang="en">Hotel guests:</span><span data-lang="es">Huéspedes del hotel:</span></b> <span data-lang="en">10% off dives and courses (restrictions apply).</span><span data-lang="es">10 % de descuento en inmersiones y cursos (con restricciones).</span></li>
+            </ul>
+            <div class="botones-fila"><a class="boton" href="#" data-wa="dive"><span data-lang="en">Book a dive</span><span data-lang="es">Reservar buceo</span></a></div>
+          </div>
+          <p class="fuente"><span data-lang="en">Prices as published by Bocas Dive Center on bocasdivecenter.com (8 Dec 2026).</span><span data-lang="es">Precios publicados por Bocas Dive Center en bocasdivecenter.com (8 dic 2026).</span></p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- B · separador: toma de Rama sobre Bocas Town, título corto abajo al centro -->
+  <!-- Habitaciones: cada categoría con sus fotos, medidas y descripción -->
+  <section class="seccion clara" id="habitaciones" aria-labelledby="t-hab">
+    <div class="contenedor">
+      <div class="cab-seccion">
+        <p class="etiqueta revela"><span data-lang="en">Rooms</span><span data-lang="es">Habitaciones</span></p>
+        <h2 id="t-hab" class="revela d1"><span data-lang="en">Five ways to&nbsp;stay</span><span data-lang="es">Cinco formas de&nbsp;quedarse</span></h2>
+        <p class="revela d2"><span data-lang="en">All with air conditioning, private bathroom, flat-screen TV and Wi-Fi. Check-in 15:00 · check-out 10:00. Cot on request for babies up to 1 year. No pets.</span><span data-lang="es">Todas con aire acondicionado, baño privado, TV de pantalla plana y Wi-Fi. Entrada 15:00 · salida 10:00. Cuna a pedido para bebés de hasta 1 año. No se admiten mascotas.</span></p>
+      </div>
+      <div class="tarjetas tres">
+        <article class="tarjeta revela">
+          <div class="fotos"><img src="hab-suite-mar-1.jpg" alt="Suite with king bed, sofa and balcony facing the sea" loading="lazy" width="1800" height="1203"><img src="hab-suite-mar-2.jpg" alt="Suite with king bed and jellyfish painting" loading="lazy" width="1800" height="1201"><img src="hab-suite-mar-3.jpg" alt="Suite bathroom with walk-in shower" loading="lazy" width="1800" height="1204"></div>
+          <div class="puntos"><i></i><i></i><i></i></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">Oceanfront King Suite</span><span data-lang="es">Suite King frente al mar</span></h3>
+            <ul class="chips"><li>24 m²</li><li><span data-lang="en">Sea view</span><span data-lang="es">Vista al mar</span></li><li><span data-lang="en">Balcony</span><span data-lang="es">Balcón</span></li><li><span data-lang="en">2 adults + 2 kids</span><span data-lang="es">2 adultos + 2 niños</span></li></ul>
+            <p><span data-lang="en">King bed for two and two pouf beds for one or two children up to 12. Desk.</span><span data-lang="es">Cama king para dos y dos camas puf para uno o dos niños de hasta 12 años. Escritorio.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="Suite King balcón frente al mar"><span data-lang="en">Check price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="fotos"><img src="hab-doble-mar-1.jpg" alt="Twin room with balcony and the sea at sunset" loading="lazy" width="1800" height="1202"><img src="hab-doble-mar-2.jpg" alt="Twin room with two beds and desk" loading="lazy" width="1800" height="1202"><img src="hab-doble-mar-3.jpg" alt="Two beds facing the balcony and the bay" loading="lazy" width="1800" height="1205"></div>
+          <div class="puntos"><i></i><i></i><i></i></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">Twin, Caribbean Sea view</span><span data-lang="es">Doble 2 camas, vista al Caribe</span></h3>
+            <ul class="chips"><li>22 m²</li><li><span data-lang="en">Sea view</span><span data-lang="es">Vista al mar</span></li><li><span data-lang="en">Balcony</span><span data-lang="es">Balcón</span></li><li><span data-lang="en">Up to 2</span><span data-lang="es">Hasta 2</span></li></ul>
+            <p><span data-lang="en">Two single beds, balcony over the bay and desk.</span><span data-lang="es">Dos camas individuales, balcón sobre la bahía y escritorio.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="Doble 2 camas balcón vista al mar"><span data-lang="en">Check price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d2">
+          <div class="fotos"><img src="hab-king-ciudad-1.jpg" alt="King room with starfish painting and balcony door" loading="lazy" width="1800" height="1204"><img src="hab-king-ciudad-2.jpg" alt="King bed facing the balcony with palm trees" loading="lazy" width="1800" height="1204"><img src="hab-king-ciudad-3.jpg" alt="King bed and wooden wardrobe" loading="lazy" width="1800" height="1202"></div>
+          <div class="puntos"><i></i><i></i><i></i></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">King, town view</span><span data-lang="es">King, vista a la ciudad</span></h3>
+            <ul class="chips"><li>18 m²</li><li><span data-lang="en">Town view</span><span data-lang="es">Vista al pueblo</span></li><li><span data-lang="en">Balcony</span><span data-lang="es">Balcón</span></li><li><span data-lang="en">Up to 2</span><span data-lang="es">Hasta 2</span></li></ul>
+            <p><span data-lang="en">King bed, balcony over Bocas Town and desk. Up to one child included.</span><span data-lang="es">Cama king, balcón hacia Bocas Town y escritorio. Puede incluir un niño.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="King balcón vista a la ciudad"><span data-lang="en">Check price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela">
+          <div class="fotos"><img src="hab-king-limitada-1.jpg" alt="King room with white walls and a colourful painting" loading="lazy" width="1200" height="1200"><img src="hab-king-limitada-2.jpg" alt="King bed with a lamp and painting" loading="lazy" width="1200" height="1200"><img src="hab-king-limitada-3.jpg" alt="Wooden desk with a plant and water carafe" loading="lazy" width="1200" height="1200"></div>
+          <div class="puntos"><i></i><i></i><i></i></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">King, balcony</span><span data-lang="es">King con balcón</span></h3>
+            <ul class="chips"><li>20 m²</li><li><span data-lang="en">Limited view</span><span data-lang="es">Vista limitada</span></li><li><span data-lang="en">Balcony</span><span data-lang="es">Balcón</span></li><li><span data-lang="en">Up to 2</span><span data-lang="es">Hasta 2</span></li></ul>
+            <p><span data-lang="en">King bed, balcony and desk. Up to one child included.</span><span data-lang="es">Cama king, balcón y escritorio. Puede incluir un niño.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="King balcón vista limitada"><span data-lang="en">Check price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="fotos"><img src="hab-king-planta-baja-1.jpg" alt="Ground-floor king room" loading="lazy" width="1024" height="683"><img src="hab-king-planta-baja-2.jpg" alt="King bed with wooden frame" loading="lazy" width="1024" height="683"><img src="hab-king-planta-baja-3.jpg" alt="Accessible bathroom with grab bars and shower seat" loading="lazy" width="1024" height="683"></div>
+          <div class="puntos"><i></i><i></i><i></i></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">King, ground floor</span><span data-lang="es">King en planta baja</span></h3>
+            <ul class="chips"><li>22 m²</li><li><span data-lang="en">Accessible</span><span data-lang="es">Accesible</span></li><li><span data-lang="en">Fan + A/C</span><span data-lang="es">Ventilador + A/A</span></li><li><span data-lang="en">Up to 2</span><span data-lang="es">Hasta 2</span></li></ul>
+            <p><span data-lang="en">Designed for guests with reduced mobility, with an adapted bathroom.</span><span data-lang="es">Pensada para huéspedes con movilidad reducida, con baño adaptado.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="King planta baja accesible"><span data-lang="en">Check price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d2" style="background:var(--mar);color:var(--crema);justify-content:center">
+          <div class="cuerpo" style="justify-content:center">
+            <p class="etiqueta" style="color:#f0a9ad"><span data-lang="en">Stay &amp; dive</span><span data-lang="es">Quédate y bucea</span></p>
+            <h3 style="font-size:clamp(1.6rem,1.3rem + 1vw,2.2rem)"><span data-lang="en">24 rooms, three floors, one dive&nbsp;center</span><span data-lang="es">24 habitaciones, tres pisos, un centro de&nbsp;buceo</span></h3>
+            <p style="color:rgba(244,236,223,.85)"><span data-lang="en">Hotel guests get 10% off at Bocas Dive Center and Pier&nbsp;19.</span><span data-lang="es">Los huéspedes tienen 10 % de descuento en Bocas Dive Center y en Pier&nbsp;19.</span></p>
+            <div class="pie"><a class="boton" href="#reservar"><span data-lang="en">Check your dates</span><span data-lang="es">Consulta tus fechas</span></a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- B · separador: toma de Rama sobre Bocas Town -->
   <section class="pleno b sobre-imagen" id="ubicacion" style="--arriba:var(--cal);--abajo:var(--mar)" aria-labelledby="t-ubic">
     <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-town-pilotes-aerea-alta-horizontal.jpg" aria-hidden="true" style="object-position:70% 50%"><source src="bocas-town-pilotes-aerea-alta-horizontal.mp4" type="video/mp4"></video>
     <div class="velo"></div>
@@ -279,14 +438,98 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     </div>
   </section>
 
-  <!-- C · Pier 19: el restaurante al borde izquierdo -->
+  <!-- C · Pier 19 con reserva de mesa -->
   <section class="mitad oscuro" id="pier19" aria-labelledby="t-pier">
     <figure class="foto-borde"><img src="https://content.r9cdn.net/himg/06/55/3b/expedia_group-3370359-2bab13-629696.jpg" alt="Pier 19 restaurant at dusk, tables facing the bay and a boat at the dock" width="1000" height="666" loading="lazy"></figure>
     <div class="texto">
       <p class="etiqueta revela">Pier 19 · Restaurant &amp; Bar</p>
-      <h2 id="t-pier" class="revela d1"><span data-lang="en">Dinner over the&nbsp;water</span><span data-lang="es">La cena, sobre el&nbsp;agua</span></h2>
-      <p class="revela d2"><span data-lang="en">The hotel's restaurant and bar, on the dock, with loungers by the&nbsp;sea.</span><span data-lang="es">El restaurante y bar del hotel, en el muelle, con reposeras junto al&nbsp;mar.</span></p>
-      <a class="boton fantasma revela d3" href="#" data-wa="general"><span data-lang="en">Ask about a table</span><span data-lang="es">Consulta por una mesa</span></a>
+      <h2 id="t-pier" class="revela d1"><span data-lang="en">Your table over the&nbsp;water</span><span data-lang="es">Tu mesa sobre el&nbsp;agua</span></h2>
+      <p class="revela d2"><span data-lang="en">Caribbean and international cooking with fresh local produce. Breakfast, lunch and dinner, every day from 7:30 to 22:00. Vegetarian options and a kids' menu.</span><span data-lang="es">Cocina caribeña e internacional con productos locales y frescos. Desayuno, almuerzo y cena, todos los días de 7:30 a 22:00. Opciones vegetarianas y menú infantil.</span></p>
+      <form class="mesa revela d3" id="form-mesa" novalidate>
+        <div class="campo"><label for="m-fecha"><span data-lang="en">Date</span><span data-lang="es">Fecha</span></label><input type="date" id="m-fecha"></div>
+        <div class="campo"><label for="m-hora"><span data-lang="en">Time</span><span data-lang="es">Hora</span></label><select id="m-hora"><option>08:00</option><option>12:30</option><option>13:30</option><option>18:30</option><option selected>19:30</option><option>20:30</option></select></div>
+        <div class="campo"><label for="m-pers"><span data-lang="en">People</span><span data-lang="es">Personas</span></label><select id="m-pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8+</option></select></div>
+        <div class="campo" style="justify-content:flex-end"><a class="enlace" style="color:#f0a9ad;padding:14px 0" href="https://pier-19.cluvi.co/pier-19-divers-paradise-hotel/menu-digital/home" target="_blank" rel="noopener"><span data-lang="en">See the menu →</span><span data-lang="es">Ver el menú →</span></a></div>
+        <button class="boton" type="submit"><span data-lang="en">Book a table</span><span data-lang="es">Reservar mesa</span></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- D · galería de Pier 19: platos y salón -->
+  <section class="galeria cuatro" aria-label="Pier 19">
+    <div class="fila">
+      <figure><div class="marco"><img src="pier19-tartar.jpg" alt="Tuna tartare with avocado and toast" width="1800" height="1200" loading="lazy" style="object-position:62% 50%"></div><figcaption><span data-lang="en">Local &amp; fresh</span><span data-lang="es">Local y fresco</span></figcaption></figure>
+      <figure><div class="marco"><img src="pier19-pulpo.jpg" alt="Grilled octopus with mashed potato" width="1159" height="861" loading="lazy"></div><figcaption><span data-lang="en">From the Caribbean</span><span data-lang="es">Del Caribe</span></figcaption></figure>
+      <figure><div class="marco"><img src="pier19-coctel.jpg" alt="Cocktail and a plate on a table by the water" width="971" height="1245" loading="lazy"></div><figcaption><span data-lang="en">Signature cocktails</span><span data-lang="es">Cócteles de autor</span></figcaption></figure>
+      <figure><div class="marco"><img src="pier19-salon.jpg" alt="Pier 19 dining room open to the bay" width="1257" height="931" loading="lazy"></div><figcaption><span data-lang="en">Open to the bay</span><span data-lang="es">Abierto a la bahía</span></figcaption></figure>
+    </div>
+    <div class="contenedor" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px">
+      <a class="boton fantasma" href="https://pier-19.cluvi.co/pier-19-divers-paradise-hotel/menu-digital/home" target="_blank" rel="noopener"><span data-lang="en">Menu</span><span data-lang="es">Menú</span></a>
+      <a class="boton fantasma" href="https://www.instagram.com/pier19bocasdeltoro/" target="_blank" rel="noopener">Instagram @pier19bocasdeltoro</a>
+    </div>
+  </section>
+
+  <!-- Divers Paradise Experiences: noches, tours y actividades -->
+  <section class="seccion azul" id="experiencias" aria-labelledby="t-exp">
+    <div class="contenedor">
+      <div class="cab-seccion">
+        <p class="etiqueta revela">Divers Paradise Experiences</p>
+        <h2 id="t-exp" class="revela d1"><span data-lang="en">More than a&nbsp;hotel</span><span data-lang="es">Más que un&nbsp;hotel</span></h2>
+        <p class="revela d2"><span data-lang="en">Hotel, dive center, restaurant and air charter: everything for a trip to Bocas, in one place.</span><span data-lang="es">Hotel, centro de buceo, restaurante y vuelos chárter: todo para un viaje a Bocas, en un solo lugar.</span></p>
+      </div>
+      <div class="tarjetas tres">
+        <article class="tarjeta revela">
+          <div class="cuerpo">
+            <p class="etiqueta"><span data-lang="en">Weekly nights at Pier 19</span><span data-lang="es">Noches de Pier 19</span></p>
+            <ul class="semana">
+              <li><b><span data-lang="en">Monday</span><span data-lang="es">Lunes</span></b><span><span data-lang="en">Salsa night, with dance classes</span><span data-lang="es">Salsa, con clases de baile</span></span></li>
+              <li><b><span data-lang="en">Tuesday</span><span data-lang="es">Martes</span></b><span><span data-lang="en">Candlelight dinner</span><span data-lang="es">Noche de velitas: cena a la luz de las velas</span></span></li>
+              <li><b><span data-lang="en">Friday</span><span data-lang="es">Viernes</span></b><span><span data-lang="en">Tasting menu to share, with live music</span><span data-lang="es">Menú degustación para compartir, con música en vivo</span></span></li>
+            </ul>
+            <div class="pie"><a class="boton borde" href="#" data-wa="mesa"><span data-lang="en">Book a table</span><span data-lang="es">Reservar mesa</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="fotos" style="aspect-ratio:16/10"><img src="tour-playa-aerea.jpg" alt="Aerial view of a white-sand beach with jungle and turquoise water" loading="lazy" width="1800" height="940"><img src="tour-islas-aerea.jpg" alt="Aerial view of small mangrove islands on turquoise water" loading="lazy" width="958" height="1026"></div>
+          <div class="puntos"><i></i><i></i></div>
+          <div class="cuerpo">
+            <p class="etiqueta"><span data-lang="en">Boat tours</span><span data-lang="es">Tours en barco</span></p>
+            <h3>Cayo Zapatilla · Bastimentos</h3>
+            <p><span data-lang="en">White-sand beaches and reefs at Cayo Zapatilla; Red Frog beach and Bastimentos village.</span><span data-lang="es">Playas de arena blanca y arrecifes en Cayo Zapatilla; playa Red Frog y el pueblo de Bastimentos.</span></p>
+            <div class="pie"><a class="boton borde" href="#" data-wa="tour"><span data-lang="en">Ask about tours</span><span data-lang="es">Consultar tours</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d2">
+          <div class="fotos" style="aspect-ratio:16/10"><img src="buceo-limpieza.jpg" alt="Group of divers on the dock with the debris collected on a clean-up dive" loading="lazy" width="1800" height="1013"></div>
+          <div class="cuerpo">
+            <p class="etiqueta"><span data-lang="en">Last Sunday of the month</span><span data-lang="es">Último domingo del mes</span></p>
+            <h3><span data-lang="en">Clean-up dive at Mayday</span><span data-lang="es">Inmersión de limpieza en Mayday</span></h3>
+            <p><span data-lang="en">Bocas Dive Center's monthly Dive Against Debris on its own dive site.</span><span data-lang="es">La inmersión mensual contra los desechos de Bocas Dive Center, en su propio sitio de buceo.</span></p>
+          </div>
+        </article>
+        <article class="tarjeta revela">
+          <div class="cuerpo">
+            <p class="etiqueta"><span data-lang="en">At the hotel, free</span><span data-lang="es">En el hotel, sin costo</span></p>
+            <h3><span data-lang="en">Kayak, paddle, snorkel, bikes</span><span data-lang="es">Kayak, paddle, snorkel, bici</span></h3>
+            <p><span data-lang="en">Straight from the dock, with snorkel spots right below the terrace. Subject to availability.</span><span data-lang="es">Directo desde el muelle, con puntos de snorkel debajo de la terraza. Según disponibilidad.</span></p>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="cuerpo">
+            <p class="etiqueta">Divers Air</p>
+            <h3><span data-lang="en">Fly in from Panama City</span><span data-lang="es">Vuela desde Ciudad de Panamá</span></h3>
+            <p><span data-lang="en">Charter flights from Tocumen or Albrook, about one hour. From Bocas airport it's a 3-minute taxi or a 10-minute walk to the hotel.</span><span data-lang="es">Vuelos chárter desde Tocumen o Albrook, de alrededor de una hora. Del aeropuerto de Bocas son 3 minutos en taxi o 10 caminando hasta el hotel.</span></p>
+          </div>
+        </article>
+        <article class="tarjeta revela d2">
+          <div class="cuerpo">
+            <p class="etiqueta"><span data-lang="en">Events</span><span data-lang="es">Eventos</span></p>
+            <h3><span data-lang="en">Private events over the&nbsp;water</span><span data-lang="es">Eventos privados sobre el&nbsp;agua</span></h3>
+            <p><span data-lang="en">Pier 19 hosts events on its terrace facing the bay. Tell them the date and the number of guests.</span><span data-lang="es">Pier 19 recibe eventos en su terraza frente a la bahía. Cuéntales la fecha y la cantidad de invitados.</span></p>
+            <div class="pie"><a class="boton borde" href="#" data-wa="evento"><span data-lang="en">Ask about an event</span><span data-lang="es">Consultar un evento</span></a></div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -296,10 +539,10 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
       <div class="cifras">
         <div class="revela"><b>24</b><span data-lang="en">rooms on three floors</span><span data-lang="es">habitaciones en tres pisos</span></div>
         <div class="revela d1"><b>4,7</b><span data-lang="en">on Google · 336 reviews</span><span data-lang="es">en Google · 336 reseñas</span></div>
-        <div class="revela d2"><b>1,3 km</b><span data-lang="en">from Bocas airport</span><span data-lang="es">del aeropuerto de Bocas</span></div>
+        <div class="revela d2"><b>15+</b><span data-lang="en">dive sites 5–10 min away</span><span data-lang="es">sitios de buceo a 5–10 min</span></div>
       </div>
       <div class="detalle revela">
-        <span>Calle 4ta con Avenida Sur, Isla Colón</span>
+        <span>Avenida Sur con Calle 4a, Isla Colón</span>
         <a href="tel:+50766112760">+507 6611 2760</a>
         <span><span data-lang="en">Check-in 15:00 · check-out 10:00</span><span data-lang="es">Entrada 15:00 · salida 10:00</span></span>
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Divers+Paradise+Boutique+Hotel+Bocas+del+Toro" target="_blank" rel="noopener">Google Maps</a>
@@ -336,7 +579,8 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 <script>
 (function(){
   var d=document.documentElement; d.classList.add('js');
-  var TEL='50766112760', PAGINA='bocasdiversparadise.com';
+  // Números de su web oficial: hotel, Bocas Dive Center y Pier 19
+  var TEL={hotel:'50766112760',buceo:'50763489597',pier:'50764762744'}, PAGINA='bocasdiversparadise.com';
   function lang(){return d.lang==='es'?'es':'en'}
   function setLang(l){
     d.lang=l;
@@ -347,13 +591,13 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   setLang(guard||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'));
   document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.setLang)})});
 
-  function abrir(txt){window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  function abrir(tel,txt){window.open('https://wa.me/'+tel+'?text='+encodeURIComponent(txt),'_blank','noopener')}
   var textos={
-    en:{general:'Hi! I found you on '+PAGINA+' and I\'d like to ask about a stay.',dive:'Hi! I found you on '+PAGINA+' and I\'d like to ask about diving with you.'},
-    es:{general:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por una estadía.',dive:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por buceo con ustedes.'}
+    en:{general:['hotel','Hi! I found you on '+PAGINA+' and I\'d like to ask about a stay.'],dive:['buceo','Hi! I found you on '+PAGINA+' and I\'d like to book a dive. Date:  · Divers:  · Certified (yes/no): '],tour:['hotel','Hi! I found you on '+PAGINA+' and I\'d like to ask about boat tours.'],mesa:['pier','Hi! I\'d like to book a table at Pier 19. Date:  · Time:  · People: '],evento:['pier','Hi! I\'d like to ask about an event at Pier 19. Date:  · Guests: ']},
+    es:{general:['hotel','¡Hola! Los encontré en '+PAGINA+' y quiero consultar por una estadía.'],dive:['buceo','¡Hola! Los encontré en '+PAGINA+' y quiero reservar buceo. Fecha:  · Personas:  · ¿Certificados? (sí/no): '],tour:['hotel','¡Hola! Los encontré en '+PAGINA+' y quiero consultar por los tours en barco.'],mesa:['pier','¡Hola! Quiero reservar una mesa en Pier 19. Fecha:  · Hora:  · Personas: '],evento:['pier','¡Hola! Quiero consultar por un evento en Pier 19. Fecha:  · Invitados: ']}
   };
   document.querySelectorAll('[data-wa]').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[lang()][a.dataset.wa])});
+    a.addEventListener('click',function(e){e.preventDefault();var t=textos[lang()][a.dataset.wa];abrir(TEL[t[0]],t[1])});
   });
 
   var hoy=new Date(), f=function(x){return x.toISOString().slice(0,10)};
@@ -367,7 +611,14 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     var t=es?'¡Hola! Vengo de '+PAGINA+' y quiero reservar directo con el hotel.':'Hi! I\'m coming from '+PAGINA+' and I\'d like to book direct with the hotel.';
     t+=es?'\nLlegada: '+(ll.value||'a definir')+'\nSalida: '+(sa.value||'a definir')+'\nHuéspedes: '+h:'\nCheck-in: '+(ll.value||'TBD')+'\nCheck-out: '+(sa.value||'TBD')+'\nGuests: '+h;
     if(r)t+=(es?'\nHabitación: ':'\nRoom: ')+r;
-    abrir(t);
+    t+=es?'\n¿Me pasan la tarifa?':'\nCould you send me the rate?';
+    abrir(TEL.hotel,t);
+  });
+  var mf=document.getElementById('m-fecha'); mf.min=f(hoy);
+  document.getElementById('form-mesa').addEventListener('submit',function(e){
+    e.preventDefault(); var es=lang()==='es';
+    var t=(es?'¡Hola! Quiero reservar una mesa en Pier 19.\nFecha: ':'Hi! I\'d like to book a table at Pier 19.\nDate: ')+(mf.value||(es?'a definir':'TBD'))+(es?'\nHora: ':'\nTime: ')+document.getElementById('m-hora').value+(es?'\nPersonas: ':'\nPeople: ')+document.getElementById('m-pers').value;
+    abrir(TEL.pier,t);
   });
 
   var cab=document.getElementById('cabecera');
@@ -385,6 +636,12 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.15});
     document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
   }
+  // puntos de los carruseles de fotos
+  document.querySelectorAll('.fotos').forEach(function(c){
+    var p=c.nextElementSibling; if(!p||!p.classList.contains('puntos'))return; var is=p.querySelectorAll('i');
+    function marca(){var k=Math.round(c.scrollLeft/c.clientWidth);is.forEach(function(i,n){i.style.background=n===k?'#fff':'rgba(255,255,255,.55)'})}
+    c.addEventListener('scroll',marca,{passive:true}); marca();
+  });
 })();
 </script>
 </body>

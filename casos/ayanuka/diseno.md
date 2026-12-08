@@ -29,3 +29,15 @@ Tipografía: **Cormorant Garamond** 500/600 en títulos (la serif de sus placas 
 - Fotos: originales de su web (img1.wsimg.com, sin recorte): estudio-gongs (2560×1432), sound-healing-mandala (1440×2560), yoga-estudio (1122×1402), macrame (1206×2126).
 - **No usé** las fotos de baile, abrazo grupal y tai chi de su portada ni las de /schedule-1: varias son de bancos de imágenes (pexels, getty) y en las demás no se puede verificar que sean de AYANUKA. Por eso ecstatic dance va como respiro sin foto: **falta foto de ecstatic dance y de Lumina: pedírselas a Yalisa** (o filmarlas, que es lo que vende Rama).
 - WhatsApp +507 6933-4601 (el de su web y sus placas). Dirección: Calle 5a 46-12, Local 2, Isla Colón (de sus placas).
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Nombre protagonista: el logo real de AYANUKA (las tres lunas + nombre, SVG de su web) en grande en el hero, en crema sobre el marrón de la marca.
+- Portada nueva: su sound healing frente al mandala dorado (foto de su web, 1440×2560). En celu va arriba a pantalla completa y el logo abajo; en escritorio, mitad y mitad (foto sin estirar). La foto del estudio con gongs pasó a la sección de sound healing.
+- Dirección legible: el cierre sobre las olas ya no lleva la dirección; velo más firme y bajada en negrita. La dirección completa va en texto oscuro en la nueva sección "Cómo llegar".
+- Mapa: Google Maps con el pin de AYANUKA (Google lo ubica en Calle 5a 46-12, Local 2, cerca de Av. F) + botón "Abrir en Google Maps".
+- Botón EN/ES con todo traducido (tú), también los mensajes de WhatsApp y las fechas.
+
+Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

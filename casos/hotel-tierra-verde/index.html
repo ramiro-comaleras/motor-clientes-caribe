@@ -174,6 +174,52 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 .js .revela.visto{opacity:1;transform:none}
 .js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
+
+/* sexta vuelta (8 dic): habitaciones con fotos, precios, servicios y cercanía */
+.seccion{padding-block:clamp(64px,8vw,120px)}
+.seccion.clara{background:var(--cal)}.seccion.arena{background:var(--arena)}.seccion.verde{background:var(--selva);color:var(--crema)}
+.cab-seccion{max-width:720px;margin-bottom:clamp(32px,4vw,56px)}
+.cab-seccion h2{font-size:clamp(2.2rem,3.6vw,3.4rem);margin:8px 0 10px;color:var(--selva)}
+.verde .cab-seccion h2{color:var(--crema)}
+.cab-seccion p{color:#3b443f;max-width:60ch}.verde .cab-seccion p{color:rgba(244,237,224,.85)}
+.tarjetas{display:grid;gap:clamp(20px,2.4vw,32px)}
+@media (min-width:760px){.tarjetas{grid-template-columns:repeat(2,1fr)}}
+.tarjeta{background:#fff;display:flex;flex-direction:column;box-shadow:0 1px 0 #e0d7c4}
+.tarjeta .fotos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:3/2;background:var(--arena);cursor:pointer}
+.tarjeta .fotos::-webkit-scrollbar{display:none}
+.tarjeta .fotos img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.tarjeta .cuenta{position:relative;margin-top:-36px;height:36px;display:flex;justify-content:flex-end;align-items:center;padding:0 12px;pointer-events:none}
+.tarjeta .cuenta span{font:600 .75rem/1 var(--texto);letter-spacing:.1em;color:#fff;background:rgba(29,58,44,.65);padding:6px 10px;border-radius:99px}
+.tarjeta .cuerpo{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tarjeta h3{font-size:clamp(1.9rem,1.6rem + 1vw,2.4rem);color:var(--selva)}
+.tarjeta p{font-size:.9688rem;color:#3b443f}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
+.chips li{font:600 .6875rem/1 var(--texto);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border:1px solid #d6ccb7;border-radius:99px;color:#3b443f}
+.tarjeta .pie{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.tarjeta .precio{font-size:.8125rem;color:var(--gris)}
+.tarjeta .precio b{font:700 1.25rem/1 var(--texto);color:var(--teja)}
+.boton.borde{background:transparent;color:var(--selva);border:1px solid var(--selva);padding:12px 18px;min-height:42px;font-size:.6875rem}
+.boton.borde:hover{background:var(--selva);color:var(--cal)}
+.servicios{display:grid;gap:0;list-style:none;border-top:1px solid rgba(244,237,224,.25)}
+@media (min-width:760px){.servicios{grid-template-columns:repeat(2,1fr);column-gap:48px}}
+@media (min-width:1100px){.servicios{grid-template-columns:repeat(3,1fr)}}
+.servicios li{padding:16px 0;border-bottom:1px solid rgba(244,237,224,.25)}
+.servicios b{display:block;font:600 1.0625rem/1.3 var(--texto);color:var(--crema)}
+.servicios small{display:block;font-size:.875rem;color:rgba(244,237,224,.75);margin-top:3px}
+.horarios{display:grid;gap:16px;margin-top:clamp(32px,4vw,48px);grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.horarios div{border:1px solid rgba(244,237,224,.35);padding:18px 20px}
+.horarios b{display:block;font:700 1.5rem/1.1 var(--texto);color:#fff}
+.horarios span{display:block;font:600 .6875rem/1.4 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:rgba(244,237,224,.75);margin-top:8px}
+.cerca{display:grid;gap:clamp(32px,4vw,64px)}
+@media (min-width:960px){.cerca{grid-template-columns:1fr 1fr;align-items:start}}
+.cerca ul{list-style:none;border-top:1px solid #d6ccb7}
+.cerca li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #d6ccb7;font-size:.9688rem}
+.cerca li span:last-child{color:var(--gris);white-space:nowrap}
+.cerca h3{font-size:2rem;color:var(--selva);margin-bottom:10px}
+.cerca figure{margin:0}.cerca figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.cerca figcaption{font:600 .6875rem/1.4 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--gris);margin-top:10px}
+.fuente{font-size:.8125rem;color:var(--gris);margin-top:24px}
+.verde .fuente{color:rgba(244,237,224,.6)}
 </style>
 </head>
 <body>
@@ -220,7 +266,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
         <div class="campo"><label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
           <select id="huespedes" name="huespedes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
         <div class="campo"><label for="habitacion"><span data-lang="en">Stay</span><span data-lang="es">Alojamiento</span></label>
-          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite</option><option>Casita</option><option>The Garden House</option></select></div>
+          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite</option><option>Suite del último piso</option><option>Casita</option><option>The Garden House</option></select></div>
         <button class="boton" type="submit"><span data-lang="en">Ask on WhatsApp</span><span data-lang="es">Consultar por WhatsApp</span></button>
       </form>
     </div>
@@ -253,17 +299,67 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     </div>
   </section>
 
-  <!-- C · el hotel principal: balcón corrido al borde izquierdo -->
+  <!-- C · el hotel principal -->
   <section class="mitad" id="hotel" aria-labelledby="t-hotel">
     <figure class="foto-borde"><img src="balcon-corrido.jpg" alt="The wraparound wooden balcony of the main building, with tables and the palms behind" width="2048" height="1363" loading="lazy" style="object-position:45% 50%"></figure>
     <div class="texto">
       <p class="etiqueta revela"><span data-lang="en">The main building</span><span data-lang="es">El edificio principal</span></p>
       <h2 id="t-hotel" class="revela d1"><span data-lang="en">Eight suites among the&nbsp;palms</span><span data-lang="es">Ocho suites entre las&nbsp;palmeras</span></h2>
       <p class="revela d2"><span data-lang="en">Three levels with a shared kitchen, lobby and bar. The second floor wraps around in a balcony with ocean&nbsp;views.</span><span data-lang="es">Tres niveles con cocina compartida, lobby y bar. El segundo piso tiene un balcón corrido con vista al&nbsp;mar.</span></p>
-      <ul class="lista revela d3">
-        <li><div><b><span data-lang="en">Top-floor suite</span><span data-lang="es">Suite del último piso</span></b><small><span data-lang="en">2 bedrooms · private balcony</span><span data-lang="es">2 dormitorios · balcón privado</span></small></div><a class="enlace" href="#reservar" data-hab="Suite"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b><span data-lang="en">Suites</span><span data-lang="es">Suites</span></b><small><span data-lang="en">wraparound balcony · ocean views</span><span data-lang="es">balcón corrido · vista al mar</span></small></div><a class="enlace" href="#reservar" data-hab="Suite"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-      </ul>
+      <a class="boton fantasma tinta revela d3" href="#alojamiento"><span data-lang="en">See rooms &amp; houses</span><span data-lang="es">Ver habitaciones y casas</span></a>
+    </div>
+  </section>
+
+  <!-- Alojamiento: cada tipo con sus fotos, descripción y precio -->
+  <section class="seccion clara" id="alojamiento" aria-labelledby="t-aloj">
+    <div class="contenedor">
+      <div class="cab-seccion">
+        <p class="etiqueta revela"><span data-lang="en">Where you'll sleep</span><span data-lang="es">Dónde vas a dormir</span></p>
+        <h2 id="t-aloj" class="revela d1"><span data-lang="en">Rooms &amp;&nbsp;houses</span><span data-lang="es">Habitaciones y&nbsp;casas</span></h2>
+        <p class="revela d2"><span data-lang="en">From US$110 a night (lowest published rate for 2 adults, January 2027). Tap the photos to see more.</span><span data-lang="es">Desde US$110 la noche (tarifa más baja publicada para 2 adultos, enero de 2027). Toca las fotos para ver más.</span></p>
+      </div>
+      <div class="tarjetas">
+        <article class="tarjeta revela">
+          <div class="fotos"><img src="hab-suite-2.jpg" alt="Suite with wooden walls, blue bed and two windows with blue curtains" loading="lazy" width="1280" height="862"><img src="hab-suite-1.jpg" alt="Suite with two beds and wooden floor" loading="lazy" width="1280" height="617"><img src="hab-suite-3.jpg" alt="Suite with grey bedding and rustic wood" loading="lazy" width="1280" height="753"><img src="hab-suite-4.jpg" alt="Suite with wooden doors and an armchair" loading="lazy" width="1271" height="900"></div>
+          <div class="cuenta"><span>1/4</span></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">Main-building suites</span><span data-lang="es">Suites del edificio principal</span></h3>
+            <ul class="chips"><li><span data-lang="en">8 suites</span><span data-lang="es">8 suites</span></li><li><span data-lang="en">Private bathroom</span><span data-lang="es">Baño privado</span></li><li><span data-lang="en">Ocean-view balcony (2nd floor)</span><span data-lang="es">Balcón con vista al mar (2.º piso)</span></li></ul>
+            <p><span data-lang="en">Three levels around a shared kitchen, lobby and bar. First-floor suites open onto the kitchen and the covered breakfast area; second-floor suites share the wraparound balcony.</span><span data-lang="es">Tres niveles alrededor de la cocina compartida, el lobby y el bar. Las suites de la planta baja dan a la cocina y al área techada del desayuno; las del segundo piso comparten el balcón corrido.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="Suite"><span data-lang="en">See price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="fotos"><img src="hab-alta-1.jpg" alt="Private balcony with table and chairs among the palms" loading="lazy" width="1200" height="900"><img src="hab-alta-2.jpg" alt="Living room with sofa, ceiling fan and doors to the balcony" loading="lazy" width="1200" height="900"><img src="hab-alta-3.jpg" alt="Bedroom with a pink bedspread and ceiling fan" loading="lazy" width="1200" height="900"></div>
+          <div class="cuenta"><span>1/3</span></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">Top-floor suite</span><span data-lang="es">Suite del último piso</span></h3>
+            <ul class="chips"><li><span data-lang="en">2 bedrooms</span><span data-lang="es">2 dormitorios</span></li><li><span data-lang="en">Private balcony</span><span data-lang="es">Balcón privado</span></li><li><span data-lang="en">Water view</span><span data-lang="es">Vista al agua</span></li></ul>
+            <p><span data-lang="en">The largest suite in the hotel, at the top of the building, with its own balcony over the front yard and the water.</span><span data-lang="es">La suite más grande del hotel, arriba de todo, con balcón propio sobre el jardín del frente y el agua.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="Suite del último piso"><span data-lang="en">See price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela">
+          <div class="fotos"><img src="casita-1.jpg" alt="Yellow two-storey casita with its covered deck" loading="lazy" width="675" height="900" style="object-position:50% 40%"><img src="casita-porche.jpg" alt="Covered wooden deck of a yellow casita with lounge chairs" loading="lazy"><img src="casita-3.jpg" alt="Upstairs sleeping area with several beds" loading="lazy" width="1200" height="900"><img src="casita-4.jpg" alt="Casita kitchen with fridge and dining table" loading="lazy" width="1200" height="900"></div>
+          <div class="cuenta"><span>1/4</span></div>
+          <div class="cuerpo">
+            <h3><span data-lang="en">The casitas</span><span data-lang="es">Las casitas</span></h3>
+            <ul class="chips"><li><span data-lang="en">2 houses</span><span data-lang="es">2 casas</span></li><li><span data-lang="en">2 levels</span><span data-lang="es">2 niveles</span></li><li><span data-lang="en">Deck &amp; hammocks</span><span data-lang="es">Deck y hamacas</span></li><li><span data-lang="en">Families</span><span data-lang="es">Familias</span></li></ul>
+            <p><span data-lang="en">Master suite on the main floor and more beds upstairs, bathroom on the main floor, a covered deck below and a balcony with hammocks above.</span><span data-lang="es">Suite principal en la planta baja y más camas arriba, baño en la planta baja, deck techado abajo y balcón con hamacas arriba.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="Casita"><span data-lang="en">See price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+        <article class="tarjeta revela d1">
+          <div class="fotos"><img src="garden-2.jpg" alt="Suite with a double bed and single beds with red bedspreads" loading="lazy" width="1280" height="787"><img src="garden-1.jpg" alt="Covered patio with outdoor seating" loading="lazy" width="1068" height="900"><img src="garden-3.jpg" alt="Stairs and shared kitchen" loading="lazy" width="1280" height="701"><img src="garden-4.jpg" alt="Suite with several beds and turquoise curtains" loading="lazy" width="1280" height="714"></div>
+          <div class="cuenta"><span>1/4</span></div>
+          <div class="cuerpo">
+            <h3>The Garden House</h3>
+            <ul class="chips"><li><span data-lang="en">3 suites</span><span data-lang="es">3 suites</span></li><li><span data-lang="en">3 bathrooms</span><span data-lang="es">3 baños</span></li><li><span data-lang="en">Shared kitchen</span><span data-lang="es">Cocina compartida</span></li><li><span data-lang="en">Groups</span><span data-lang="es">Grupos</span></li></ul>
+            <p><span data-lang="en">Two upstairs suites with flexible beds (a queen and singles, arranged as you need) and a smaller ground-floor suite with a queen. Large social patio.</span><span data-lang="es">Dos suites arriba con camas a elección (una queen y varias individuales, como las necesites) y una suite más chica abajo con cama queen. Gran patio para compartir.</span></p>
+            <div class="pie"><span class="precio"><span data-lang="en">Rate by date</span><span data-lang="es">Tarifa según fecha</span></span><a class="boton borde" href="#reservar" data-hab="The Garden House"><span data-lang="en">See price</span><span data-lang="es">Ver precio</span></a></div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -282,26 +378,58 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     </div>
   </section>
 
-  <!-- C · casitas y Garden House: porche al borde derecho -->
-  <section class="mitad invertida" id="casitas" aria-labelledby="t-casitas">
-    <figure class="foto-borde"><img src="casita-porche.jpg" alt="Covered wooden deck of a yellow casita with lounge chairs, among tropical plants" width="1600" height="1348" loading="lazy" style="object-position:40% 55%"></figure>
-    <div class="texto">
-      <p class="etiqueta revela"><span data-lang="en">Casitas &amp; The Garden House</span><span data-lang="es">Casitas y The Garden House</span></p>
-      <h2 id="t-casitas" class="revela d1"><span data-lang="en">Room for the whole&nbsp;group</span><span data-lang="es">Lugar para todo el&nbsp;grupo</span></h2>
-      <p class="revela d2"><span data-lang="en">Two-level casitas with decks, balconies and hammocks, and a house with three suites for families, retreats and long&nbsp;stays.</span><span data-lang="es">Casitas de dos niveles con decks, balcones y hamacas, y una casa de tres suites para familias, retiros y estadías&nbsp;largas.</span></p>
-      <ul class="lista revela d3">
-        <li><div><b>Casitas</b><small><span data-lang="en">2 levels · master suite · decks &amp; hammocks</span><span data-lang="es">2 niveles · suite principal · decks y hamacas</span></small></div><a class="enlace" href="#reservar" data-hab="Casita"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
-        <li><div><b>The Garden House</b><small><span data-lang="en">3 suites · shared kitchen · social patio</span><span data-lang="es">3 suites · cocina compartida · patio social</span></small></div><a class="enlace" href="#reservar" data-hab="The Garden House"><span data-lang="en">Ask →</span><span data-lang="es">Consultar →</span></a></li>
+  <!-- Servicios y horarios -->
+  <section class="seccion verde" id="servicios" aria-labelledby="t-serv">
+    <div class="contenedor">
+      <div class="cab-seccion">
+        <p class="etiqueta revela" style="color:#f0b49a"><span data-lang="en">At the hotel</span><span data-lang="es">En el hotel</span></p>
+        <h2 id="t-serv" class="revela d1"><span data-lang="en">What's&nbsp;included</span><span data-lang="es">Qué te&nbsp;espera</span></h2>
+      </div>
+      <ul class="servicios revela d2">
+        <li><b><span data-lang="en">Waterfront pool &amp; sun deck</span><span data-lang="es">Piscina frente al mar y solárium</span></b></li>
+        <li><b><span data-lang="en">Private beach area</span><span data-lang="es">Zona de playa privada</span></b><small><span data-lang="en">Beach gear for rent</span><span data-lang="es">Alquiler de equipo de playa</span></small></li>
+        <li><b><span data-lang="en">Optional breakfast</span><span data-lang="es">Desayuno opcional</span></b><small><span data-lang="en">Fresh local ingredients</span><span data-lang="es">Con ingredientes locales y frescos</span></small></li>
+        <li><b><span data-lang="en">Free Wi-Fi</span><span data-lang="es">Wi-Fi gratis</span></b><small><span data-lang="en">Throughout the property</span><span data-lang="es">En todo el hotel</span></small></li>
+        <li><b><span data-lang="en">Airport transfer</span><span data-lang="es">Traslado al aeropuerto</span></b></li>
+        <li><b><span data-lang="en">Excursions with trusted guides</span><span data-lang="es">Excursiones con guías de confianza</span></b><small><span data-lang="en">We help you plan and book</span><span data-lang="es">Te ayudan a armarlas y reservarlas</span></small></li>
+        <li><b><span data-lang="en">Shared kitchen &amp; bar</span><span data-lang="es">Cocina compartida y bar</span></b></li>
+        <li><b><span data-lang="en">Tropical gardens &amp; hammocks</span><span data-lang="es">Jardines tropicales y hamacas</span></b></li>
+        <li><b><span data-lang="en">Kids' playground · free cot (0–4)</span><span data-lang="es">Juegos para chicos · cuna gratis (0–4 años)</span></b></li>
       </ul>
+      <div class="horarios revela d3">
+        <div><b>14:00–18:00</b><span>Check-in</span></div>
+        <div><b>8:00–11:00</b><span>Check-out</span></div>
+        <div><b><span data-lang="en">from US$110</span><span data-lang="es">desde US$110</span></b><span><span data-lang="en">per night</span><span data-lang="es">por noche</span></span></div>
+        <div><b>21:00–8:00</b><span><span data-lang="en">Quiet hours · no pets</span><span data-lang="es">Silencio · sin mascotas</span></span></div>
+      </div>
+      <p class="fuente"><span data-lang="en">Schedules, services and reference rate as published on hoteltierraverde.com and Booking.com (8 Dec 2026).</span><span data-lang="es">Horarios, servicios y tarifa de referencia publicados en hoteltierraverde.com y Booking.com (8 dic 2026).</span></p>
     </div>
   </section>
 
-  <!-- E · respiro: a minutos del pueblo -->
-  <section class="respiro" aria-labelledby="t-taxi">
+  <!-- Cerca del hotel -->
+  <section class="seccion arena" id="cerca" aria-labelledby="t-cerca">
     <div class="contenedor">
-      <p class="etiqueta revela">Isla Carenero</p>
-      <h2 id="t-taxi" class="revela d1"><span data-lang="en">Minutes from Bocas&nbsp;Town</span><span data-lang="es">A minutos de Bocas&nbsp;Town</span></h2>
-      <p class="revela d2"><span data-lang="en">Water taxis dock right in front of the hotel. Quiet island nights, the town a short ride&nbsp;away.</span><span data-lang="es">Los taxis acuáticos atracan frente al hotel. Noches tranquilas de isla y el pueblo a un viaje&nbsp;corto.</span></p>
+      <div class="cab-seccion">
+        <p class="etiqueta revela">Isla Carenero</p>
+        <h2 id="t-cerca" class="revela d1"><span data-lang="en">What's&nbsp;nearby</span><span data-lang="es">Qué hay&nbsp;cerca</span></h2>
+        <p class="revela d2"><span data-lang="en">Water taxis dock right in front of the hotel: Bocas Town is a few minutes away (about US$2 per person).</span><span data-lang="es">Los taxis acuáticos atracan frente al hotel: Bocas Town queda a pocos minutos (unos US$2 por persona).</span></p>
+      </div>
+      <div class="cerca">
+        <div class="revela">
+          <ul>
+            <li><span><span data-lang="en">Carenero beach</span><span data-lang="es">Playa Carenero</span></span><span><span data-lang="en">250 m · 6 min walk</span><span data-lang="es">250 m · 6 min a pie</span></span></li>
+            <li><span><span data-lang="en">Restaurants on the path: Leaf Eaters, Coquitos, Bibi's, Carnitas</span><span data-lang="es">Restaurantes del sendero: Leaf Eaters, Coquitos, Bibi's, Carnitas</span></span><span><span data-lang="en">walking</span><span data-lang="es">caminando</span></span></li>
+            <li><span><span data-lang="en">Carenero lookout trail</span><span data-lang="es">Sendero al mirador de Carenero</span></span><span><span data-lang="en">on the island</span><span data-lang="es">en la isla</span></span></li>
+            <li><span>Bocas Town</span><span><span data-lang="en">few minutes by water taxi</span><span data-lang="es">minutos en taxi acuático</span></span></li>
+            <li><span><span data-lang="en">Bocas del Toro airport</span><span data-lang="es">Aeropuerto de Bocas del Toro</span></span><span><span data-lang="en">1 km + boat</span><span data-lang="es">1 km + bote</span></span></li>
+            <li><span>Playa Istmito</span><span>1,6 km</span></li>
+            <li><span>Paunch</span><span>5 km</span></li>
+            <li><span><span data-lang="en">Isla Bastimentos National Park</span><span data-lang="es">Parque Nacional Isla Bastimentos</span></span><span>11 km</span></li>
+          </ul>
+          <a class="boton borde" style="margin-top:28px" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tierra+Verde+Isla+Carenero+Bocas+del+Toro" target="_blank" rel="noopener"><span data-lang="en">Open in Google Maps</span><span data-lang="es">Abrir en Google Maps</span></a>
+        </div>
+        <figure class="revela d1"><img src="cerca-muelle-playa.jpg" alt="Beach with a long dock and turquoise water on Isla Carenero" loading="lazy" width="1280" height="854"><figcaption><span data-lang="en">A few steps from the hotel</span><span data-lang="es">A pocos pasos del hotel</span></figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -323,7 +451,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <section class="datos" aria-label="Info">
     <div class="contenedor">
       <div class="cifras">
-        <div class="revela"><b>8,4</b><span data-lang="en">on Booking.com · 291 reviews</span><span data-lang="es">en Booking.com · 291 reseñas</span></div>
+        <div class="revela"><b>8,4</b><span data-lang="en">on Booking.com · 292 reviews</span><span data-lang="es">en Booking.com · 292 reseñas</span></div>
         <div class="revela d1"><b>4,5</b><span data-lang="en">on Google · 104 reviews</span><span data-lang="es">en Google · 104 reseñas</span></div>
         <div class="revela d2"><b>8</b><span data-lang="en">suites, 2 casitas and The Garden House</span><span data-lang="es">suites, 2 casitas y The Garden House</span></div>
       </div>
@@ -331,6 +459,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
         <span>Isla Carenero, Bocas del Toro, Panamá</span>
         <a href="#" data-wa="general">WhatsApp +507 6423 4929</a>
         <a href="mailto:hoteltierraverde507@gmail.com">hoteltierraverde507@gmail.com</a>
+        <span>Check-in 14:00–18:00 · check-out 8:00–11:00</span>
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tierra+Verde+Isla+Carenero+Bocas+del+Toro" target="_blank" rel="noopener">Google Maps</a>
       </div>
     </div>
@@ -404,6 +533,11 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     abrir(t,'reserva-whatsapp');
   });
 
+  document.querySelectorAll('.tarjeta .fotos').forEach(function(p){
+    var s=p.nextElementSibling&&p.nextElementSibling.querySelector('span'), n=p.children.length; if(!s)return;
+    p.addEventListener('scroll',function(){s.textContent=(Math.round(p.scrollLeft/p.clientWidth)+1)+'/'+n},{passive:true});
+    p.addEventListener('click',function(){var k=Math.round(p.scrollLeft/p.clientWidth);p.scrollTo({left:((k+1)%n)*p.clientWidth,behavior:'smooth'})});
+  });
   var cab=document.getElementById('cabecera');
   function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
   window.addEventListener('scroll',fondo,{passive:true}); fondo();

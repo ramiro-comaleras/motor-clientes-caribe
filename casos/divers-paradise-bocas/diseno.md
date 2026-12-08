@@ -72,3 +72,16 @@ Extra: bilingüe EN/ES (detecta el idioma del navegador y guarda la elección).
 - **WhatsApp:** se usa el +507 6611 2760 en wa.me. **No se pudo verificar** que ese número tenga WhatsApp: confirmarlo en la llamada.
 - **Precios:** no se muestran (cambian por fecha y proveedor). No hay reseñas citadas, premios ni años.
 - Textos de ambiente ("Cada tarde termina en el muelle", etc.) describen lo que se ve en sus fotos, no son datos.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Título del hero más grande y legible: "Divers Paradise" con velo más firme y degradado lateral; foto del hero sin cambios (la eligió Rama).
+- Buceo: video + galería de 4 fotos reales (avión Mayday, nocturno, caverna, equipo en el barco) y precios, horarios, grupos, requisitos y políticas tomados de bocasdivecenter.com (8 dic 2026).
+- Habitaciones: 5 categorías con carrusel de fotos, m², camas y vista, de su página de habitaciones. Precio: "Tarifa según fecha" (su motor SimpleBooking cotiza por fecha; no se extrajo un precio fijo).
+- Pier 19: formulario "Reserva una mesa" (fecha, hora, personas, a WhatsApp del restaurante) + link al menú digital (cluvi) e Instagram, galería de platos.
+- Experiencias: noches de Pier 19 (lunes salsa, martes velitas, viernes menú degustación con música en vivo), tours a Cayo Zapatilla y Bastimentos, limpieza de arrecife mensual, kayak/paddle/snorkel/bicis, vuelos Divers Air, eventos privados.
+- No se pudo verificar: sunset cruise (no aparece en su web ni en su IG) — no se incluyó.
+
+Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

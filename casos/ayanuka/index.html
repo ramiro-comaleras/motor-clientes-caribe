@@ -203,10 +203,46 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 @media (min-width:900px){.precios{grid-template-columns:repeat(3,1fr)}}
 .precios h3{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja);margin-bottom:10px}
 .precios ul{list-style:none;border-top:1px solid var(--selva)}
-.precios li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #d8c7a8;font-size:.9375rem}
-.precios li span:last-child{font-family:var(--display);font-weight:600;font-size:1.25rem;white-space:nowrap}
+.precios li>span:first-child{min-width:0}.precios li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #d8c7a8;font-size:.9375rem}
+.precios li>span:last-child{font-family:var(--display);font-weight:600;font-size:1.25rem;white-space:nowrap}
 .precios li small{display:block;color:var(--gris);font-size:.8125rem}
 .datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--selva);margin:8px 0 var(--s5)}
+/* ===== v2 (8 dic): nombre protagonista, portada nueva, idioma, mapa ===== */
+.idioma{margin-right:2px}
+.hero-ay{position:relative;min-height:calc(100svh - 28px);background:var(--selva);color:var(--crema);display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+.hero-ay .foto{position:relative;margin:0;min-height:40svh;overflow:hidden}
+.hero-ay .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.hero-ay .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(0deg,var(--selva) 0%,rgba(46,33,22,.6) 45%,rgba(46,33,22,0) 100%)}
+.hero-ay .panel{position:relative;padding:4px var(--margen) 96px;display:flex;flex-direction:column;align-items:flex-start}
+.hero-ay h1{margin:0;line-height:0}
+.hero-ay h1 img{width:min(78vw,380px);height:auto}
+.hero-ay .que{font:700 .8125rem/1.5 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--oro);margin-top:18px}
+.hero-ay .donde{color:#fff;font-weight:500;font-size:1.0625rem;line-height:1.5;margin-top:8px;max-width:36ch}
+.hero-ay .boton{margin-top:22px}
+@media (min-width:900px){
+  .hero-ay{grid-template-columns:minmax(0,1fr) min(50vw,1280px);grid-template-rows:1fr}
+  .hero-ay .foto{order:2;min-height:0}
+  .hero-ay .foto img{object-position:50% 62%}
+  .hero-ay .foto::after{top:0;bottom:0;left:0;right:auto;width:72px;height:auto;background:linear-gradient(90deg,var(--selva) 0%,rgba(46,33,22,.6) 45%,rgba(46,33,22,0) 100%)}
+  .hero-ay .panel{justify-content:center;padding:120px clamp(40px,6vw,120px) 64px}
+  .hero-ay h1 img{width:min(36vw,620px)}
+  .hero-ay .que{font-size:.875rem;margin-top:28px}
+  .hero-ay .donde{font-size:1.1875rem}
+}
+/* el cierre sobre las olas: velo más firme y bajada más gruesa para que se lea */
+.cierre .velo{background:linear-gradient(0deg,rgba(35,26,18,.86) 0%,rgba(35,26,18,.7) 14%,rgba(35,26,18,.46) 28%,rgba(35,26,18,.2) 42%,rgba(35,26,18,0) 56%) !important}
+.cierre .bloque p{font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.5)}
+.cierre .etiqueta{text-shadow:0 1px 3px rgba(0,0,0,.7)}
+/* ubicación con mapa */
+.ubicacion{background:var(--arena);padding-block:clamp(56px,7vw,104px)}
+.ubicacion .grilla{display:grid;gap:var(--s5);align-items:center}
+.ubicacion h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--selva);margin:8px 0 12px}
+.ubicacion address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--tinta);font-weight:700}
+.ubicacion p{color:#3b443f;max-width:42ch;margin-top:10px}
+.ubicacion .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
+.ubicacion .mapa{position:relative;border-radius:16px;overflow:hidden;background:#ddd;height:min(70svh,520px);border:1px solid #d3c19f}
+.ubicacion iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (min-width:900px){.ubicacion .grilla{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s6)}}
 </style>
 </head>
 <body>
@@ -217,23 +253,24 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <div class="contenedor">
     <a class="marca" href="#inicio" aria-label="AYANUKA">Ayanuka</a>
     <div class="acciones">
-      <a class="boton chico" href="#agenda">Book</a>
+      <div class="idioma" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set="en" aria-pressed="true">EN</button>
+        <button type="button" data-set="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="boton chico" href="#agenda"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
     </div>
   </div>
 </header>
 
 <main id="inicio">
-  <!-- A · hero: su estudio con los gongs (foto de su web, 2560 px), texto abajo a la izquierda -->
-  <section class="pleno hero sobre-imagen">
-    <img src="estudio-gongs.jpg" alt="The AYANUKA studio with gongs, singing bowls and mats laid out for a sound healing" width="2560" height="1432" fetchpriority="high" style="object-position:60% 50%">
-    <div class="velo"></div>
-    <div class="contenedor">
-      <div class="bloque">
-        <p class="etiqueta">Movement · sound · stillness</p>
-        <h1>Yoga, sound &amp; ecstatic&nbsp;dance</h1>
-        <p>A studio in Bocas Town, Isla Colón. Sessions in English, with Spanish if&nbsp;needed.</p>
-        <a class="boton" href="#agenda">Book a session</a>
-      </div>
+  <!-- hero: su sound healing frente al mandala dorado (foto de su web, 1440×2560) + el logo de AYANUKA como protagonista -->
+  <section class="hero-ay" aria-label="AYANUKA">
+    <figure class="foto"><img src="sound-healing-mandala.jpg" alt="Sound healer playing a native flute behind a crystal singing bowl, in front of the golden mandala at AYANUKA" width="1440" height="2560" fetchpriority="high"></figure>
+    <div class="panel">
+      <h1><img src="logo-ayanuka-claro.svg" alt="AYANUKA" width="1253" height="570"></h1>
+      <p class="que"><span data-lang="en">Yoga · Sound healing · Ecstatic dance</span><span data-lang="es">Yoga · Sound healing · Ecstatic dance</span></p>
+      <p class="donde"><span data-lang="en">A studio in Bocas Town, Isla Colón. Sessions in English, with Spanish if&nbsp;needed.</span><span data-lang="es">Un estudio en Bocas Town, Isla Colón. Sesiones en inglés y, si lo necesitas, en&nbsp;español.</span></p>
+      <a class="boton" href="#agenda"><span data-lang="en">Book a session</span><span data-lang="es">Reserva tu sesión</span></a>
     </div>
   </section>
 
@@ -242,54 +279,54 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <div class="contenedor">
       <div class="cabeza">
         <div>
-          <p class="etiqueta">Weekly flow · 23 November – 1 March</p>
-          <h2 id="t-agenda">This week at AYANUKA</h2>
-          <p>Pick a session and it arrives on WhatsApp with the date and the number of people, ready to&nbsp;confirm.</p>
+          <p class="etiqueta"><span data-lang="en">Weekly flow · 23 November – 1 March</span><span data-lang="es">Semana tipo · 23 de noviembre – 1 de marzo</span></p>
+          <h2 id="t-agenda"><span data-lang="en">This week at AYANUKA</span><span data-lang="es">Esta semana en AYANUKA</span></h2>
+          <p><span data-lang="en">Pick a session and it arrives on WhatsApp with the date and the number of people, ready to&nbsp;confirm.</span><span data-lang="es">Elige una sesión y llega por WhatsApp con la fecha y cuántas personas son, lista para&nbsp;confirmar.</span></p>
         </div>
-        <label class="personas">People
+        <label class="personas"><span data-lang="en">People</span><span data-lang="es">Personas</span>
           <select id="personas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
         </label>
       </div>
       <div class="dias">
-        <div class="dia"><h3>Tuesday</h3>
-          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="2" data-h="15:00">Book</button></div>
-          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="2" data-h="17:00">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Tuesday</span><span data-lang="es">Martes</span></h3>
+          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="2" data-h="15:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
+          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="2" data-h="17:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
-        <div class="dia"><h3>Wednesday</h3>
-          <div class="sesion"><div><b>Lumina · Light &amp; Sound Immersion</b><small>16:45 – 17:45 · $35 · max 4 people</small></div><button class="book" data-s="Lumina" data-d="3" data-h="16:45">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Wednesday</span><span data-lang="es">Miércoles</span></h3>
+          <div class="sesion"><div><b>Lumina · <span data-lang="en">Light &amp; Sound Immersion</span><span data-lang="es">inmersión de luz y sonido</span></b><small>16:45 – 17:45 · $35 · <span data-lang="en">max 4 people</span><span data-lang="es">máx. 4 personas</span></small></div><button class="book" data-s="Lumina" data-d="3" data-h="16:45"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
-        <div class="dia"><h3>Thursday</h3>
-          <div class="sesion"><div><b>Yin Yoga</b><small>16:45 – 17:45 · $20</small></div><button class="book" data-s="Yin Yoga" data-d="4" data-h="16:45">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Thursday</span><span data-lang="es">Jueves</span></h3>
+          <div class="sesion"><div><b>Yin Yoga</b><small>16:45 – 17:45 · $20</small></div><button class="book" data-s="Yin Yoga" data-d="4" data-h="16:45"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
-        <div class="dia"><h3>Friday</h3>
-          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="5" data-h="15:00">Book</button></div>
-          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="5" data-h="17:00">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Friday</span><span data-lang="es">Viernes</span></h3>
+          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="5" data-h="15:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
+          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="5" data-h="17:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
-        <div class="dia"><h3>Saturday</h3>
-          <div class="sesion"><div><b>Yin Yoga &amp; Sound Healing</b><small>12:00 – 13:00 · $20</small></div><button class="book" data-s="Yin Yoga & Sound Healing" data-d="6" data-h="12:00">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Saturday</span><span data-lang="es">Sábado</span></h3>
+          <div class="sesion"><div><b>Yin Yoga &amp; Sound Healing</b><small>12:00 – 13:00 · $20</small></div><button class="book" data-s="Yin Yoga & Sound Healing" data-d="6" data-h="12:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
-        <div class="dia"><h3>Sunday</h3>
-          <div class="sesion"><div><b>Embodied Movement</b><small>14:00 – 15:00 · $20</small></div><button class="book" data-s="Embodied Movement" data-d="0" data-h="14:00">Book</button></div>
-          <div class="sesion"><div><b>Ecstatic Dance</b><small>15:30 – 17:30 · $25 · every other Sunday</small></div><button class="book" data-s="Ecstatic Dance" data-d="0" data-h="15:30">Book</button></div>
-          <div class="sesion"><div><b>Sound Healing</b><small>16:00 – 17:00 · $20 · every other Sunday</small></div><button class="book" data-s="Sound Healing" data-d="0" data-h="16:00">Book</button></div>
+        <div class="dia"><h3><span data-lang="en">Sunday</span><span data-lang="es">Domingo</span></h3>
+          <div class="sesion"><div><b>Embodied Movement</b><small>14:00 – 15:00 · $20</small></div><button class="book" data-s="Embodied Movement" data-d="0" data-h="14:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
+          <div class="sesion"><div><b>Ecstatic Dance</b><small>15:30 – 17:30 · $25 · <span data-lang="en">every other Sunday</span><span data-lang="es">domingo por medio</span></small></div><button class="book" data-s="Ecstatic Dance" data-d="0" data-h="15:30"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
+          <div class="sesion"><div><b>Sound Healing</b><small>16:00 – 17:00 · $20 · <span data-lang="en">every other Sunday</span><span data-lang="es">domingo por medio</span></small></div><button class="book" data-s="Sound Healing" data-d="0" data-h="16:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
         </div>
       </div>
-      <p class="nota-pie">Monday closed · Full Moon Kirtan &amp; Sound Bath once a month · Times in Panama time (GMT−5) · 20% off for Isla Colón residents with local&nbsp;ID</p>
+      <p class="nota-pie"><span data-lang="en">Monday closed · Full Moon Kirtan &amp; Sound Bath once a month · Times in Panama time (GMT−5) · 20% off for Isla Colón residents with local&nbsp;ID</span><span data-lang="es">Lunes cerrado · Full Moon Kirtan &amp; Sound Bath una vez al mes · Horarios de Panamá (GMT−5) · 20% de descuento para residentes de Isla Colón con cédula&nbsp;local</span></p>
     </div>
   </section>
 
-  <!-- C · sound healing: foto de su web al borde izquierdo -->
+  <!-- C · sound healing: su estudio con los gongs (foto de su web, 2560 px) al borde izquierdo -->
   <section class="mitad" id="sound" aria-labelledby="t-sound">
-    <figure class="foto-borde"><img src="sound-healing-mandala.jpg" alt="Sound healer playing a native flute behind a crystal singing bowl, in front of a golden mandala" width="1440" height="2560" loading="lazy" style="object-position:50% 45%"></figure>
+    <figure class="foto-borde"><img src="estudio-gongs.jpg" alt="The AYANUKA studio with gongs, singing bowls and mats laid out for a sound healing" width="2560" height="1432" loading="lazy" style="object-position:62% 50%"></figure>
     <div class="texto">
       <p class="etiqueta revela">Sound healing</p>
-      <h2 id="t-sound" class="revela d1">A journey of&nbsp;sound</h2>
-      <p class="revela d2">Crystal bowls, gong, native flute, kalimba and voice, while you rest between wakefulness and&nbsp;sleep.</p>
+      <h2 id="t-sound" class="revela d1"><span data-lang="en">A journey of&nbsp;sound</span><span data-lang="es">Un viaje de&nbsp;sonido</span></h2>
+      <p class="revela d2"><span data-lang="en">Crystal bowls, gong, native flute, kalimba and voice, while you rest between wakefulness and&nbsp;sleep.</span><span data-lang="es">Cuencos de cuarzo, gong, flauta nativa, kalimba y voz, mientras descansas entre la vigilia y el&nbsp;sueño.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>Sunset Sound Healing</b><small>Tuesday &amp; Friday · 17:00 · $20</small></div></li>
-        <li><div><b>Yin Yoga &amp; Sound Healing</b><small>Saturday · 12:00 · $20</small></div></li>
+        <li><div><b>Sunset Sound Healing</b><small><span data-lang="en">Tuesday &amp; Friday</span><span data-lang="es">Martes y viernes</span> · 17:00 · $20</small></div></li>
+        <li><div><b>Yin Yoga &amp; Sound Healing</b><small><span data-lang="en">Saturday</span><span data-lang="es">Sábado</span> · 12:00 · $20</small></div></li>
       </ul>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="sound">Ask about sound healing</a>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="sound"><span data-lang="en">Ask about sound healing</span><span data-lang="es">Pregunta por el sound healing</span></a>
     </div>
   </section>
 
@@ -301,7 +338,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <div class="contenedor">
       <div class="bloque revela">
         <p class="etiqueta">Bocas del Toro</p>
-        <h2 id="t-bocas">Come back to&nbsp;yourself</h2>
+        <h2 id="t-bocas"><span data-lang="en">Come back to&nbsp;yourself</span><span data-lang="es">Vuelve a&nbsp;ti</span></h2>
       </div>
     </div>
   </section>
@@ -311,22 +348,22 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <figure class="foto-borde"><img src="yoga-estudio.jpg" alt="Yoga pose on a mat in the AYANUKA studio, with the AYANUKA sign and golden mandalas on the wall" width="1122" height="1402" loading="lazy" style="object-position:50% 40%"></figure>
     <div class="texto">
       <p class="etiqueta revela">Yin &amp; Yang yoga</p>
-      <h2 id="t-yoga" class="revela d1">Strength, then&nbsp;stillness</h2>
-      <p class="revela d2">Yang mixes Kundalini breathwork with Vinyasa and Hatha. Yin holds long postures close to the ground so the mind can&nbsp;settle.</p>
+      <h2 id="t-yoga" class="revela d1"><span data-lang="en">Strength, then&nbsp;stillness</span><span data-lang="es">Fuerza, después&nbsp;calma</span></h2>
+      <p class="revela d2"><span data-lang="en">Yang mixes Kundalini breathwork with Vinyasa and Hatha. Yin holds long postures close to the ground so the mind can&nbsp;settle.</span><span data-lang="es">Yang mezcla respiración de Kundalini con Vinyasa y Hatha. Yin sostiene posturas largas cerca del suelo para que la mente se&nbsp;aquiete.</span></p>
       <ul class="lista revela d3">
-        <li><div><b>Yang Yoga</b><small>Tuesday &amp; Friday · 15:00 · $20</small></div></li>
-        <li><div><b>Yin Yoga</b><small>Thursday · 16:45 · $20</small></div></li>
+        <li><div><b>Yang Yoga</b><small><span data-lang="en">Tuesday &amp; Friday</span><span data-lang="es">Martes y viernes</span> · 15:00 · $20</small></div></li>
+        <li><div><b>Yin Yoga</b><small><span data-lang="en">Thursday</span><span data-lang="es">Jueves</span> · 16:45 · $20</small></div></li>
       </ul>
-      <a class="boton fantasma tinta revela d3" href="#agenda">See the week</a>
+      <a class="boton fantasma tinta revela d3" href="#agenda"><span data-lang="en">See the week</span><span data-lang="es">Ver la semana</span></a>
     </div>
   </section>
 
   <!-- E · respiro: ecstatic dance, con sus palabras -->
   <section class="respiro" aria-labelledby="t-dance">
     <div class="contenedor">
-      <p class="etiqueta revela">Ecstatic dance · every other Sunday</p>
-      <h2 id="t-dance" class="revela d1">No choreography. No&nbsp;judgment.</h2>
-      <p class="revela d2">Just movement, energy and connection. A musical journey held by&nbsp;Yalisa.</p>
+      <p class="etiqueta revela"><span data-lang="en">Ecstatic dance · every other Sunday</span><span data-lang="es">Ecstatic dance · domingo por medio</span></p>
+      <h2 id="t-dance" class="revela d1"><span data-lang="en">No choreography. No&nbsp;judgment.</span><span data-lang="es">Sin coreografía. Sin&nbsp;juicio.</span></h2>
+      <p class="revela d2"><span data-lang="en">Just movement, energy and connection. A musical journey held by&nbsp;Yalisa.</span><span data-lang="es">Solo movimiento, energía y conexión. Un viaje musical guiado por&nbsp;Yalisa.</span></p>
     </div>
   </section>
 
@@ -337,10 +374,10 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque revela">
-        <p class="etiqueta">Once a month · on the full moon</p>
+        <p class="etiqueta"><span data-lang="en">Once a month · on the full moon</span><span data-lang="es">Una vez al mes · en luna llena</span></p>
         <h2 id="t-luna">Full Moon Kirtan &amp; Sound&nbsp;Bath</h2>
-        <p>A devotional journey with voice, instruments and rhythm, where sound becomes presence. $25.</p>
-        <a class="boton fantasma" href="#" data-wa="kirtan">Ask for the next date</a>
+        <p><span data-lang="en">A devotional journey with voice, instruments and rhythm, where sound becomes presence. $25.</span><span data-lang="es">Un viaje devocional con voz, instrumentos y ritmo, donde el sonido se vuelve presencia. $25.</span></p>
+        <a class="boton fantasma" href="#" data-wa="kirtan"><span data-lang="en">Ask for the next date</span><span data-lang="es">Pregunta la próxima fecha</span></a>
       </div>
     </div>
   </section>
@@ -348,27 +385,27 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <!-- F · precios en texto -->
   <section class="datos" id="precios" aria-labelledby="t-precios">
     <div class="contenedor">
-      <p class="etiqueta revela">Classes &amp; passes</p>
-      <h2 id="t-precios" class="revela d1">Pricing</h2>
+      <p class="etiqueta revela"><span data-lang="en">Classes &amp; passes</span><span data-lang="es">Clases y pases</span></p>
+      <h2 id="t-precios" class="revela d1"><span data-lang="en">Pricing</span><span data-lang="es">Precios</span></h2>
       <div class="precios revela d2">
-        <div><h3>Classes · price / residents*</h3><ul>
+        <div><h3><span data-lang="en">Classes · price / residents*</span><span data-lang="es">Clases · precio / residentes*</span></h3><ul>
           <li><span>Yang · Yin · Sound Healing · Yin &amp; Sound · Embodied Movement</span><span>$20 / $16</span></li>
           <li><span>Ecstatic Dance</span><span>$25 / $20</span></li>
           <li><span>Full Moon Kirtan &amp; Sound Bath</span><span>$25 / $20</span></li>
-          <li><span>Lumina <small>max 4 people</small></span><span>$35 / $28</span></li>
+          <li><span>Lumina <small><span data-lang="en">max 4 people</span><span data-lang="es">máx. 4 personas</span></small></span><span>$35 / $28</span></li>
         </ul></div>
-        <div><h3>Sunday combos</h3><ul>
+        <div><h3><span data-lang="en">Sunday combos</span><span data-lang="es">Combos del domingo</span></h3><ul>
           <li><span>Embodied Movement + Ecstatic Dance</span><span>$40 / $32</span></li>
           <li><span>Embodied Movement + Sound Healing</span><span>$35 / $28</span></li>
         </ul></div>
-        <div><h3>Passes</h3><ul>
-          <li><span>Week Pass · 7 days <small>All classes + 30% off Lumina &amp; Full Moon Kirtan</small></span><span>$70 / $56</span></li>
-          <li><span>Month Pass · 30 days <small>All classes + 1 Lumina &amp; 1 Full Moon Kirtan</small></span><span>$160 / $128</span></li>
+        <div><h3><span data-lang="en">Passes</span><span data-lang="es">Pases</span></h3><ul>
+          <li><span><span data-lang="en">Week Pass · 7 days</span><span data-lang="es">Pase semanal · 7 días</span> <small><span data-lang="en">All classes + 30% off Lumina &amp; Full Moon Kirtan</span><span data-lang="es">Todas las clases + 30% de descuento en Lumina y Full Moon Kirtan</span></small></span><span>$70 / $56</span></li>
+          <li><span><span data-lang="en">Month Pass · 30 days</span><span data-lang="es">Pase mensual · 30 días</span> <small><span data-lang="en">All classes + 1 Lumina &amp; 1 Full Moon Kirtan</span><span data-lang="es">Todas las clases + 1 Lumina y 1 Full Moon Kirtan</span></small></span><span>$160 / $128</span></li>
         </ul></div>
       </div>
       <div class="detalle revela">
-        <span>*Isla Colón residents, 20% off with local ID</span>
-        <a href="#" data-wa="pase">Ask about a pass</a>
+        <span><span data-lang="en">*Isla Colón residents, 20% off with local ID</span><span data-lang="es">*Residentes de Isla Colón, 20% de descuento con cédula local</span></span>
+        <a href="#" data-wa="pase"><span data-lang="en">Ask about a pass</span><span data-lang="es">Pregunta por un pase</span></a>
       </div>
     </div>
   </section>
@@ -377,24 +414,43 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   <section class="mitad" id="creations" aria-labelledby="t-macrame">
     <figure class="foto-borde"><img src="macrame.jpg" alt="Handmade macramé hood and top worn in warm light" width="1206" height="2126" loading="lazy" style="object-position:50% 30%"></figure>
     <div class="texto">
-      <p class="etiqueta revela">Creations</p>
-      <h2 id="t-macrame" class="revela d1">Handmade&nbsp;macramé</h2>
-      <p class="revela d2">Handmade pieces inspired by nature and feminine&nbsp;expression.</p>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="macrame">Ask for the catalogue</a>
+      <p class="etiqueta revela"><span data-lang="en">Creations</span><span data-lang="es">Creaciones</span></p>
+      <h2 id="t-macrame" class="revela d1"><span data-lang="en">Handmade&nbsp;macramé</span><span data-lang="es">Macramé hecho a&nbsp;mano</span></h2>
+      <p class="revela d2"><span data-lang="en">Handmade pieces inspired by nature and feminine&nbsp;expression.</span><span data-lang="es">Piezas hechas a mano, inspiradas en la naturaleza y en la expresión&nbsp;femenina.</span></p>
+      <a class="boton fantasma tinta revela d3" href="#" data-wa="macrame"><span data-lang="en">Ask for the catalogue</span><span data-lang="es">Pide el catálogo</span></a>
     </div>
   </section>
 
-  <!-- A · cierre: toma de Rama de la costa de Red Frog -->
-  <section class="pleno con-v sobre-imagen" style="--arriba:var(--cal);--abajo:var(--tinta)" aria-labelledby="t-cierre">
+  <!-- A · cierre: toma de Rama de la costa de Red Frog (velo más firme para que el texto blanco se lea) -->
+  <section class="pleno con-v sobre-imagen cierre" style="--arriba:var(--cal);--abajo:var(--arena)" aria-labelledby="t-cierre">
     <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
     <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque revela">
-        <p class="etiqueta">Calle 5a 46-12, Local 2 · Isla Colón</p>
-        <h2 id="t-cierre">Save your&nbsp;spot</h2>
-        <p>Spaces are limited to keep every session&nbsp;personal.</p>
-        <a class="boton" href="#agenda">Book a session</a>
+        <p class="etiqueta">Bocas Town · Isla Colón</p>
+        <h2 id="t-cierre"><span data-lang="en">Save your&nbsp;spot</span><span data-lang="es">Aparta tu&nbsp;lugar</span></h2>
+        <p><span data-lang="en">Spaces are limited to keep every session&nbsp;personal.</span><span data-lang="es">Los cupos son pocos para que cada sesión sea&nbsp;personal.</span></p>
+        <a class="boton" href="#agenda"><span data-lang="en">Book a session</span><span data-lang="es">Reserva tu sesión</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ubicación: dirección en texto oscuro + mapa de Google con el pin de AYANUKA -->
+  <section class="ubicacion" id="ubicacion" aria-labelledby="t-ubicacion">
+    <div class="contenedor grilla">
+      <div>
+        <p class="etiqueta revela"><span data-lang="en">Find us</span><span data-lang="es">Cómo llegar</span></p>
+        <h2 id="t-ubicacion" class="revela d1"><span data-lang="en">In the heart of Bocas&nbsp;Town</span><span data-lang="es">En el centro de Bocas&nbsp;Town</span></h2>
+        <address class="revela d2">AYANUKA<br>Calle 5a 46-12, Local 2<br>Isla Colón, Bocas del Toro, Panamá</address>
+        <p class="revela d2"><span data-lang="en">Near Avenida F, a few blocks from the airport. Open Tuesday to Sunday, by booking.</span><span data-lang="es">Cerca de la Avenida F, a pocas cuadras del aeropuerto. Abierto de martes a domingo, con reserva.</span></p>
+        <div class="botones revela d3">
+          <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=AYANUKA%2C%20Bocas%20del%20Toro%2C%20Panam%C3%A1" target="_blank" rel="noopener"><span data-lang="en">Open in Google Maps</span><span data-lang="es">Abrir en Google Maps</span></a>
+          <a class="boton fantasma tinta" href="#" data-wa="general">WhatsApp</a>
+        </div>
+      </div>
+      <div class="mapa revela d1">
+        <iframe src="https://www.google.com/maps?q=AYANUKA%2C%20Bocas%20del%20Toro%2C%20Panam%C3%A1&amp;z=17&amp;output=embed" title="AYANUKA on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </section>
@@ -409,38 +465,57 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 
 <nav class="barra" aria-label="Quick actions">
   <a class="wa" href="#" data-wa="general">WhatsApp</a>
-  <a class="res" href="#agenda">Book</a>
+  <a class="res" href="#agenda"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
 </nav>
 
 <script>
 (function(){
   var d=document.documentElement; d.classList.add('js');
   var TEL='50769334601', PAGINA='ayanuka.com';
+  // idioma: EN por defecto (su público son viajeros), ES con un toque; se recuerda
+  function lang(){return d.lang==='es'?'es':'en'}
+  function setLang(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem('ayanuka-idioma',l)}catch(e){}}
+  var guardado=null;try{guardado=localStorage.getItem('ayanuka-idioma')}catch(e){}
+  setLang(guardado==='es'?'es':'en');
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
   // medición: GA4 ya está en su web; falta el píxel de Meta. Cada reserva dispara un evento con la sesión.
   function medir(nombre){try{if(window.fbq)fbq('track','Contact',{sesion:nombre});if(window.gtag)gtag('event','reserva_whatsapp',{sesion:nombre})}catch(e){}}
   function abrir(txt,nombre){medir(nombre);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
   var textos={
-    general:'Hi! I found you on '+PAGINA+' and I\'d like to join a session.',
-    sound:'Hi! I found you on '+PAGINA+' and I\'d like to join a sound healing.',
-    kirtan:'Hi! I found you on '+PAGINA+'. When is the next Full Moon Kirtan & Sound Bath?',
-    pase:'Hi! I found you on '+PAGINA+' and I\'d like to ask about the Week / Month Pass.',
-    macrame:'Hi! I found you on '+PAGINA+'. Could you send me the macramé catalogue?'
+    en:{
+      general:'Hi! I found you on '+PAGINA+' and I\'d like to join a session.',
+      sound:'Hi! I found you on '+PAGINA+' and I\'d like to join a sound healing.',
+      kirtan:'Hi! I found you on '+PAGINA+'. When is the next Full Moon Kirtan & Sound Bath?',
+      pase:'Hi! I found you on '+PAGINA+' and I\'d like to ask about the Week / Month Pass.',
+      macrame:'Hi! I found you on '+PAGINA+'. Could you send me the macramé catalogue?'
+    },
+    es:{
+      general:'¡Hola! Los encontré en '+PAGINA+' y me gustaría sumarme a una sesión.',
+      sound:'¡Hola! Los encontré en '+PAGINA+' y me gustaría ir a un sound healing.',
+      kirtan:'¡Hola! Los encontré en '+PAGINA+'. ¿Cuándo es el próximo Full Moon Kirtan & Sound Bath?',
+      pase:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por el pase semanal o mensual.',
+      macrame:'¡Hola! Los encontré en '+PAGINA+'. ¿Me pueden mandar el catálogo de macramé?'
+    }
   };
   document.querySelectorAll('[data-wa]').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[a.dataset.wa],a.dataset.wa)});
+    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[lang()][a.dataset.wa],a.dataset.wa)});
   });
   // próxima fecha de ese día de la semana, en hora de Panamá
-  var DIAS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-  var MESES=['January','February','March','April','May','June','July','August','September','October','November','December'];
-  function proxima(dia,hora){
+  var DIAS={en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado']};
+  var MESES={en:['January','February','March','April','May','June','July','August','September','October','November','December'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']};
+  function proxima(dia,hora,l){
     var ahora=new Date(Date.now()-5*36e5), hoy=ahora.getUTCDay(), suma=(dia-hoy+7)%7;
     var h=hora.split(':'); if(suma===0&&(ahora.getUTCHours()*60+ahora.getUTCMinutes())>=(+h[0]*60+ +h[1]))suma=7;
-    var f=new Date(ahora.getTime()+suma*864e5); return DIAS[dia]+' '+f.getUTCDate()+' '+MESES[f.getUTCMonth()];
+    var f=new Date(ahora.getTime()+suma*864e5);
+    return l==='es'?DIAS.es[dia]+' '+f.getUTCDate()+' de '+MESES.es[f.getUTCMonth()]:DIAS.en[dia]+' '+f.getUTCDate()+' '+MESES.en[f.getUTCMonth()];
   }
   document.querySelectorAll('.book').forEach(function(b){
     b.addEventListener('click',function(){
-      var n=document.getElementById('personas').value, p=n==='1'?'1 person':n+' people';
-      abrir('Hi! I\'d like to book '+b.dataset.s+' on '+proxima(+b.dataset.d,b.dataset.h)+' at '+b.dataset.h+' for '+p+'. (from '+PAGINA+')',b.dataset.s);
+      var l=lang(), n=document.getElementById('personas').value, f=proxima(+b.dataset.d,b.dataset.h,l);
+      var txt=l==='es'
+        ?'¡Hola! Quiero reservar '+b.dataset.s+' el '+f+' a las '+b.dataset.h+' para '+(n==='1'?'1 persona':n+' personas')+'. (desde '+PAGINA+')'
+        :'Hi! I\'d like to book '+b.dataset.s+' on '+f+' at '+b.dataset.h+' for '+(n==='1'?'1 person':n+' people')+'. (from '+PAGINA+')';
+      abrir(txt,b.dataset.s);
     });
   });
 

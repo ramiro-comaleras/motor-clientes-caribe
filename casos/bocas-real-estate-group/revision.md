@@ -11,3 +11,13 @@ Cambios de esta ronda:
 Composiciones: A, búsqueda, C, B, D, C inv., E, C, F, A (6 distintas, ninguna seguida). Degradados escalonados solo abajo (tope 0,72), transiciones de 48–72 px.
 
 Veredicto: APROBADA.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Botón EN/ES en el encabezado; todo traducido con tú (Panamá), también los textos de WhatsApp.
+- Carenero, Solarte y Big Creek ahora tienen carrusel de fotos con flechas y contador; galería de Paunch con 6 fotos.
+- Nueva sección "Más casas y negocios" con 5 fichas y precios publicados en su web (Solarte overwater $795.000, Casa Santa Rita $1.200.000, casa jardín botánico $850.000, Villa Inti $320.000, 3 habitaciones cerca del pueblo $300.000) + tarjeta al catálogo.
+
+Revisión director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.

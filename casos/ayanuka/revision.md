@@ -11,3 +11,15 @@ Cambios de esta ronda:
 Composiciones: A, agenda, C, B, C inv., E, A, F, C, A (6 distintas, ninguna seguida). Transiciones de 48–72 px.
 
 Veredicto: APROBADA. Pendiente de la marca: fotos propias de ecstatic dance y de Lumina.
+
+
+## Ronda de ajustes de Rama · 8 dic 2026
+
+Pedido de Rama tras revisar desde el celu. Qué cambió:
+- Nombre protagonista: el logo real de AYANUKA (las tres lunas + nombre, SVG de su web) en grande en el hero, en crema sobre el marrón de la marca.
+- Portada nueva: su sound healing frente al mandala dorado (foto de su web, 1440×2560). En celu va arriba a pantalla completa y el logo abajo; en escritorio, mitad y mitad (foto sin estirar). La foto del estudio con gongs pasó a la sección de sound healing.
+- Dirección legible: el cierre sobre las olas ya no lleva la dirección; velo más firme y bajada en negrita. La dirección completa va en texto oscuro en la nueva sección "Cómo llegar".
+- Mapa: Google Maps con el pin de AYANUKA (Google lo ubica en Calle 5a 46-12, Local 2, cerca de Av. F) + botón "Abrir en Google Maps".
+- Botón EN/ES con todo traducido (tú), también los mensajes de WhatsApp y las fechas.
+
+Revisión director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
