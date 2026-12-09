@@ -14,7 +14,7 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 | `admin.py` | `casos/<slug> [--iniciar]` → `casos/<slug>/admin.html` (panel del dueño con métricas de muestra; ver abajo) | nada |
 | `animar.py` | `casos/<slug> [--acento "#hex"]` → inserta el movimiento de Rama Lab en `index.html` (plantilla `plantilla-movimiento.html`; se puede volver a correr) | nada |
 | `chequeo.py` | `casos/<slug> [--url https://…]` → abre la demo en celu y PC, en español e inglés, y falla con los errores que ya cometimos (tabla en `estandar-rama.md`, sección 9) | Playwright |
-| `fotos_ig.py` | `<cuenta> casos/<slug>` → fotos de los 6 posteos públicos más nuevos en `fotos-ig/` e `indice.json` ordenado por me gusta | requests, Pillow |
+| `fotos_ig.py` | `<cuenta> casos/<slug> [--posteos cod1,cod2,...]` → fotos de los 6 posteos públicos más nuevos en `fotos-ig/` e `indice.json` ordenado por me gusta. Con `--posteos` suma además esos posteos por código (los códigos se leen de la grilla del perfil en el navegador de la Mac; saltea los que son de otra cuenta) | requests, Pillow |
 | `decisor.py` | `"<dominio>" [--nombre "Nombre Apellido"] [--salida archivo.json]` | `HUNTER_API_KEY` |
 
 `_comun.py` tiene lo compartido (perfiles de móvil y escritorio, arranque de Chromium).

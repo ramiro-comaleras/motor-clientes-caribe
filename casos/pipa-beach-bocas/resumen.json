@@ -1,0 +1,285 @@
+{
+  "marca": "Pipa Beach Bocas",
+  "tipo": "Restaurante y bar de playa",
+  "lugar": "Big Creek, antes del puente, Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "pipabeachbocas",
+  "en_una_frase": "Tiene 4,8 con 454 reseñas en Google y no tiene web: Google le ofrece «Añadir sitio web» y el link de su Instagram lleva solo a un mapa. Le armamos la página con su playa, la carta, los eventos y la reserva por WhatsApp.",
+  "ofrecer_primero": "La página web (ya está la demo; no tienen ninguna). De segundo, video con dron de la playa y de un market. Después, el asistente de WhatsApp para reservas y preguntas de siempre.",
+  "portada": {
+    "antes": "antes-movil.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "454 reseñas de 4,8 y ninguna web",
+    "por_que": [
+      "En su ficha de Google aparece «Añadir sitio web» (9 dic 2026).",
+      "El único link de su Instagram lleva a Google Maps; no hay botón de WhatsApp ni de reserva.",
+      "La carta, el horario y los eventos viven sueltos en posteos, casi todo en español, en un pueblo lleno de turistas."
+    ],
+    "datos": [
+      [
+        "Instagram",
+        "1.464 seguidores · 161 publicaciones · último posteo 1 dic 2026"
+      ],
+      [
+        "Web",
+        "No tiene"
+      ],
+      [
+        "Google",
+        "4,8 · 454 reseñas · todos los días de 7:00 a 22:00 (9 dic 2026)"
+      ],
+      [
+        "Reserva hoy",
+        "No se ve ningún camino; teléfono +507 6507 9574 en la bio"
+      ],
+      [
+        "Quién decide",
+        "No aparece"
+      ],
+      [
+        "WhatsApp en ese número",
+        "No se pudo verificar"
+      ]
+    ],
+    "descartadas": [
+      [
+        "Sababa",
+        "Instagram parado desde sep 2024"
+      ],
+      [
+        "El Último Refugio",
+        "Sin web y 682 reseñas, pero último posteo del 1 nov (38 días). Primero en la lista para la próxima"
+      ],
+      [
+        "Bibi's, OCTO, Buena Vista, Ohana, Leaf Eaters",
+        "Ya tienen web que anda en el celu"
+      ],
+      [
+        "Merén",
+        "Es de Tropical Suites y reserva por Tableo"
+      ]
+    ],
+    "capturas": [
+      [
+        "antes-movil.png",
+        "Lo que encuentra hoy quien los busca desde el celu"
+      ],
+      [
+        "radiografia/instagram-sin-sesion-393.png",
+        "Su Instagram sin sesión"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "El que los busca no encuentra dónde mirar la carta ni reservar",
+    "fugas": [
+      [
+        "No tienen web",
+        "Con 4,8 y 454 reseñas, Google muestra «Añadir sitio web». El que los busca no ve carta, precios ni cómo reservar."
+      ],
+      [
+        "El link de Instagram va solo al mapa",
+        "No hay WhatsApp, reserva ni carta a un toque desde el perfil."
+      ],
+      [
+        "Carta, horario y eventos repartidos en posteos",
+        "Casi todo en español, y los horarios de los posteos no coinciden entre sí (8 a 21, 7 a 22, 7 a 22:30)."
+      ]
+    ],
+    "datos": [
+      [
+        "Toques hasta reservar",
+        "No hay camino: hay que copiar el teléfono de la bio"
+      ],
+      [
+        "Anuncios en Meta",
+        "A verificar (búsqueda por nombre: 0)"
+      ],
+      [
+        "TripAdvisor",
+        "No se pudo verificar"
+      ]
+    ],
+    "frase": "Con 454 opiniones de 4,8, el que los busca en Google no encuentra una página con la carta, el horario y cómo reservar.",
+    "capturas": [
+      [
+        "radiografia/instagram-sin-sesion-393.png",
+        "Su perfil en el celu, sin sesión"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "Su playa, su carta y la reserva a un toque",
+    "como_tapa_las_fugas": [
+      "La página es la web que no tienen: carta, horario, eventos, mapa y reserva en un solo lugar.",
+      "Botón Reservar arriba, barra fija WhatsApp · Reservar en el celu y formulario (día, hora, personas) que arma el mensaje.",
+      "Todo junto y con botón ES/EN para el turista."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero: su playa con tu toma aérea"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "La playa"
+      ],
+      [
+        "despues-movil-recorrido-04.png",
+        "La carta con platos de sus posteos"
+      ],
+      [
+        "despues-movil-recorrido-07.png",
+        "Las noches con guirnaldas"
+      ],
+      [
+        "despues-movil-recorrido-08.png",
+        "Eventos"
+      ],
+      [
+        "despues-movil-recorrido-10.png",
+        "Reserva por WhatsApp"
+      ],
+      [
+        "despues-escritorio.png",
+        "En la PC"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "El director de arte pidió dejar visible la foto del hero mientras entra el video, arreglar la cortina de las fotos, sacar dos textos que no salían de sus posteos y cambiar una foto de galería estirada."
+      ],
+      [
+        "Versión 2",
+        "APROBADA."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada ni repetida. chequeo.py ok en vivo."
+  },
+  "pendientes": [
+    "Probá que el +507 6507 9574 tenga WhatsApp antes de mostrar la demo.",
+    "Pedí la carta con precios: no están publicados en ningún lado.",
+    "Las tomas aéreas son de Red Frog e Isla Colón, no de Big Creek: ofrecé filmar su playa.",
+    "Pedí el logo en buena resolución (solo hay 150 px)."
+  ],
+  "no_decir": [
+    "Quién es el dueño (no aparece).",
+    "Que el +507 6507 9574 es su WhatsApp (no se pudo verificar).",
+    "Que no pagan anuncios o que no están en TripAdvisor (no se pudo verificar)."
+  ],
+  "contacto": {
+    "idioma": "español, de tú (Panamá). Ojo: sus posteos mezclan voseo (\"venite pa' Pipa\", \"podes pedirlos\"), tuteo e inglés; puede que los dueños sean argentinos (no se pudo verificar). Si te contestan de vos, seguí de vos.",
+    "antes": "Antes de mandarlo: buscá \"Pipa Beach Bocas\" en Google desde el celu y fijate que la ficha siga sin sitio web, y que el link de su bio siga yendo solo a Google Maps. Si ya pusieron una web, avisá y se reescribe el DM.",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Mié 16 a vie 18 de diciembre",
+        "pasos": [
+          "Mié 16: seguí @pipabeachbocas y me gusta al posteo 4 (Pipa es familia). https://www.instagram.com/p/Dfsd9TzFP1X/",
+          "Jue 17: me gusta al posteo 2 (este sol, estos colores). Mirar sus historias. https://www.instagram.com/p/DgFiBBSBQYE/",
+          "Vie 18: me gusta al posteo 1 (Kids Market). Mirar sus historias. https://www.instagram.com/p/Dga0bQspHi8/"
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Vie 18 a lun 21",
+        "pasos": [
+          "Una sola respuesta, según lo que suban."
+        ],
+        "mensajes": [
+          [
+            "Si suben la playa o el mar",
+            "Qué día en Big Creek. ¿Así de planchado está el mar todas las mañanas?"
+          ],
+          [
+            "Si suben un plato",
+            "Eso se ve brutal. ¿Es de la carta fija o especial de hoy?"
+          ],
+          [
+            "Si suben el Kids Market o un market",
+            "Qué lindo lo que arman con los chicos de la isla. ¿Lo hacen todos los meses?"
+          ],
+          [
+            "Si suben la noche con las luces",
+            "Esas luces de noche son otra cosa. ¿Hasta qué hora está la cocina?"
+          ],
+          [
+            "Si no suben historias hasta el lun 21: comentario en el posteo 4",
+            "Se nota el cariño que le ponen. Pipa ya es parte de la isla."
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contestan",
+        "pasos": [
+          "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Mensaje 1",
+            "Gracias por responder. Vivo aquí en Bocas y hago video con dron y páginas web para hoteles y restaurantes de la isla."
+          ],
+          [
+            "Mensaje 2",
+            "Vi que en Google tienen 454 opiniones con 4,8. Eso no lo tiene casi nadie en la isla. ¿La gente les reserva por Instagram o llega directo a la playa?"
+          ],
+          [
+            "Mensaje 3",
+            "¿Los markets les llenan el lugar? Desde arriba, con la playa llena, debe verse increíble."
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el mar 22 si no contestaron)",
+        "pasos": [
+          "Antes de mandarlo: buscá \"Pipa Beach Bocas\" en Google desde el celu y fijate que la ficha siga sin sitio web, y que el link de su bio siga yendo solo a Google Maps. Si ya pusieron una web, avisá y se reescribe el DM."
+        ],
+        "mensajes": [
+          [
+            "DM",
+            "Les cuento algo que vi: con 454 opiniones de 4,8 en Google, el que los busca no encuentra una página con la carta, el horario y cómo reservar; el link de su perfil lleva solo al mapa. Les armé cómo podría verse: https://pipa-beach-bocas-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos, o paso por la playa?"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Sí, hablemos»",
+        "¡Buenísimo! ¿Te va mañana o el jueves? 15 minutos, por llamada o paso por la playa a la hora que haya menos movimiento."
+      ],
+      [
+        "«¿Cuánto cuesta?» (no des precio por chat)",
+        "Depende de lo que necesites (la página, que el WhatsApp conteste solo, o video también). En 15 minutos lo vemos y te mando una propuesta con números."
+      ],
+      [
+        "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+        "¡Qué bueno! Quédate con la propuesta como idea. Y si algún día quieres video con dron de la playa o de un market, estoy aquí."
+      ],
+      [
+        "«¿Quién eres?»",
+        "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y restaurantes de la zona."
+      ]
+    ],
+    "si_no_contestan": [
+      [
+        "Seguimiento, 4 días después del DM (sáb 26 si mandaste el mar 22)",
+        "Te lo dejo de nuevo por si se perdió: https://pipa-beach-bocas-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Buena temporada!"
+      ],
+      [
+        "Si tampoco contestan",
+        "no insistas más por Instagram. Queda a tu criterio pasar por Pipa (Big Creek, antes del puente) a tomar algo y mostrarlo en el celu."
+      ]
+    ]
+  },
+  "preguntas_llamada": [
+    "¿Cuánta gente les escribe por Instagram por semana para preguntar carta, horario o reservar, y quién contesta?",
+    "¿De dónde les llega más gente: Google Maps, Instagram, hoteles de la zona o boca a boca?",
+    "¿Los markets y eventos los quieren hacer crecer? ¿Qué les falta para llenarlos?"
+  ],
+  "demo": "https://pipa-beach-bocas-ramalab.vercel.app"
+}

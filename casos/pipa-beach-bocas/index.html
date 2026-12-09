@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="fotos/logo-perfil.jpg">
+<title>Pipa Beach Bocas · Restaurante y bar de playa en Big Creek, Bocas del Toro</title>
+<meta name="description" content="Pipa Beach Bocas: restaurante y bar con los pies en la arena en Big Creek, Isla Colón. Abierto todos los días de 7 am a 10 pm.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10261d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --selva:#10261d;      /* verde palma oscuro: el fondo negro-verde de su logo */
+  --acento:#c2255c;     /* hibisco: las flores de su logo */
+  --acento-claro:#f4a9c4;
+  --crema:#f8f0e1;      /* arena */
+  --arena:#efe2cb;
+  --tinta:#1c2b24;
+  --suave:#55655d;
+  --display:"Fraunces",Georgia,serif;
+  --texto:"Figtree",system-ui,sans-serif;
+  --margen:clamp(20px,5vw,72px);
+  --radio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);overflow-x:hidden;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+@media (min-width:760px){body{padding-bottom:0}}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0;text-wrap:pretty}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+
+.franja{background:#08130e;color:#d9e3dc;font-size:.6875rem;letter-spacing:.05em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;transition:background-color .35s ease,top .35s ease,box-shadow .35s ease}
+.cabecera.fija{top:0;background:rgba(16,38,29,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--margen)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.marca img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
+.marca span{font:500 1.05rem/1 var(--display);letter-spacing:.01em}
+@media (max-width:520px){.marca span{display:none}}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.45);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:#fff;font:600 .72rem/1 var(--texto);letter-spacing:.12em;padding:0 12px;min-height:40px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:#fff;color:var(--selva)}
+.nav{display:none;gap:26px;font:600 .74rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase}
+.nav a{color:#fff;text-decoration:none;opacity:.9}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media (min-width:980px){.nav{display:flex}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:99px;background:var(--acento);color:#fff;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--acento);cursor:pointer}
+.boton.chico{min-height:40px;padding:0 18px;font-size:.7rem}
+.boton.fantasma{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.boton.tinta{background:transparent;color:var(--selva);border-color:var(--selva)}
+.etiqueta{display:block;font:700 .72rem/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-bottom:14px}
+.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+
+/* ---- pantallas completas ---- */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--selva);color:#fff;isolation:isolate}
+.pleno>img,.pleno>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pleno .velo{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(to top,rgba(16,38,29,.74) 0%,rgba(16,38,29,.56) 14%,rgba(16,38,29,.34) 28%,rgba(16,38,29,.14) 40%,rgba(16,38,29,.04) 50%,rgba(16,38,29,0) 56%)}
+.pleno .funde{position:absolute;left:0;right:0;bottom:-1px;height:72px;z-index:-1;background:linear-gradient(to top,var(--abajo,var(--crema)),transparent)}
+.pleno .bloque{width:100%;max-width:560px;margin:0 var(--margen);padding:0 0 clamp(96px,13vh,140px)}
+.pleno .bloque h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.1;text-shadow:0 1px 14px rgba(0,0,0,.28)}
+.pleno .bloque p{margin-top:14px;font-weight:500;font-size:1.09rem;line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.3);max-width:44ch}
+.pleno .bloque .boton{margin-top:26px}
+.pleno.centro{align-items:flex-end;justify-content:center;text-align:center}
+.pleno.centro .bloque{margin:0 auto;max-width:520px;padding-left:20px;padding-right:20px}
+.pleno.centro .bloque p{margin-left:auto;margin-right:auto}
+@media (max-width:759px){.hero .velo{background:linear-gradient(to top,rgba(16,38,29,.75) 0%,rgba(16,38,29,.62) 18%,rgba(16,38,29,.44) 34%,rgba(16,38,29,.22) 48%,rgba(16,38,29,.07) 58%,rgba(16,38,29,0) 64%)}}
+video.v{display:none}
+@media (max-width:759px) and (orientation:portrait){video.h{display:none}video.v{display:block}}
+
+.hero{min-height:calc(100svh - 28px)}
+.hero h1{font-size:clamp(3.5rem,8.4vw,6.4rem);line-height:.95;letter-spacing:-.025em;text-shadow:0 2px 24px rgba(0,0,0,.3)}
+.hero h1 em{font-style:italic;color:#ffd7e4}
+.hero .bajada-hero{font:400 italic clamp(1.25rem,2.3vw,1.6rem)/1.25 var(--display);margin-top:14px}
+.hero .foto-hero{z-index:-3;transform-origin:38% 60%;animation:zoom-lento 20s ease-in-out infinite}
+.hero video{z-index:-2;opacity:0}
+.js .hero video{animation:turno 20s ease-in-out infinite}
+@keyframes zoom-lento{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes turno{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
+.hero .sello{position:absolute;right:var(--margen);bottom:clamp(96px,13vh,140px);display:none;text-align:right;font:600 .72rem/1.5 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.hero .sello b{display:block;font:400 2.6rem/1 var(--display);letter-spacing:0}
+@media (min-width:900px){.hero .sello{display:block}}
+
+/* ---- cinta ---- */
+.cinta{background:var(--selva);color:var(--acento-claro);overflow:hidden;padding:16px 0;white-space:nowrap}
+.cinta .pista{display:inline-flex;gap:42px;font:400 italic 1.35rem/1 var(--display);will-change:transform}
+.cinta .pista span::after{content:"✺";margin-left:42px;font-style:normal;font-size:.9rem;color:#fff;opacity:.55}
+
+/* ---- mitad y mitad ---- */
+.mitad{display:grid;grid-template-columns:1fr;background:var(--crema)}
+.mitad .foto-borde{margin:0;position:relative;min-height:66svh;overflow:hidden}
+.mitad .foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto-borde::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;background:linear-gradient(to top,var(--crema),transparent)}
+.mitad .texto{padding:clamp(40px,8vw,112px) var(--margen) clamp(56px,9vw,120px)}
+.mitad h2,.cabeza h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.1}
+.mitad .texto>p{margin-top:16px;color:var(--suave);max-width:46ch}
+@media (min-width:900px){
+  .mitad{grid-template-columns:58% 42%;align-items:stretch}
+  .mitad.inversa{grid-template-columns:42% 58%}
+  .mitad.inversa .foto-borde{order:2}
+  .mitad .foto-borde{min-height:78vh}
+  .mitad .foto-borde::after{left:auto;top:0;bottom:0;right:-1px;width:14%;height:auto;background:linear-gradient(to left,var(--crema),transparent)}
+  .mitad.inversa .foto-borde::after{right:auto;left:-1px;background:linear-gradient(to right,var(--crema),transparent)}
+  .mitad .texto{align-self:center}
+}
+.lista{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0;max-width:440px}
+.lista li{padding:14px 0;border-top:1px solid rgba(28,43,36,.16);display:grid;gap:2px}
+.lista li:last-child{border-bottom:1px solid rgba(28,43,36,.16)}
+.lista b{font:600 1rem/1.3 var(--texto)}
+.lista small{color:var(--suave);font-size:.92rem}
+.mitad .texto .boton{margin-top:30px}
+
+/* ---- la carta ---- */
+.carta{padding:clamp(72px,10vw,140px) 0 clamp(64px,9vw,120px);background:var(--crema)}
+.cabeza{padding:0 var(--margen);max-width:760px}
+.cabeza p{margin-top:14px;color:var(--suave);max-width:52ch}
+.tarjetas{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px var(--margen) 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tarjetas::-webkit-scrollbar{display:none}
+.tarjeta{scroll-snap-align:center;background:#fffaf0;border-radius:var(--radio);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(28,43,36,.08)}
+.tarjeta .foto{aspect-ratio:4/5;overflow:hidden}
+.tarjeta .foto img{width:100%;height:100%;object-fit:cover}
+.tarjeta .cuerpo{padding:20px 20px 24px}
+.tarjeta h3{font-size:1.45rem;line-height:1.15}
+.tarjeta p{margin-top:8px;color:var(--suave);font-size:.98rem;line-height:1.5}
+.tarjeta .de{display:block;margin-top:12px;font:600 .7rem/1.4 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+@media (min-width:760px){.tarjetas{grid-auto-columns:44%}}
+@media (min-width:1100px){.tarjetas{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;gap:22px}}
+.tambien{margin:28px var(--margen) 0;padding-top:26px;border-top:1px solid rgba(28,43,36,.16);display:grid;gap:14px}
+.tambien h3{font:700 .72rem/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{padding:9px 16px;border-radius:99px;background:var(--arena);font:500 .95rem/1.2 var(--texto)}
+.carta .pie{margin:26px var(--margen) 0;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.carta .pie p{color:var(--suave);font-size:.95rem;max-width:46ch}
+
+/* ---- galería ---- */
+.galeria{background:var(--crema);padding:clamp(64px,9vw,120px) 0 clamp(72px,10vw,130px)}
+
+.galeria .fila{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px var(--margen) 8px;scrollbar-width:none}
+.galeria .fila::-webkit-scrollbar{display:none}
+.galeria figure{margin:0;scroll-snap-align:center}
+.galeria figure div{aspect-ratio:4/5;border-radius:var(--radio);overflow:hidden}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{margin-top:12px;font-size:.95rem;color:var(--suave)}
+.galeria figcaption b{display:block;color:var(--tinta);font:500 1.15rem/1.3 var(--display)}
+@media (min-width:900px){.galeria .fila{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;gap:22px}}
+
+/* ---- respiro ---- */
+.respiro{background:var(--acento);color:#fff;text-align:center;padding:clamp(80px,12vw,150px) var(--margen)}
+.respiro blockquote{margin:0 auto;max-width:21ch;font:400 italic clamp(1.9rem,4.2vw,3.2rem)/1.14 var(--display);text-wrap:balance}
+.respiro cite{display:block;margin-top:24px;font:700 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;font-style:normal;opacity:.9}
+
+/* ---- eventos ---- */
+.eventos{background:var(--selva);color:#eef3ee;padding:clamp(72px,10vw,130px) 0}
+.eventos .etiqueta{color:var(--acento-claro)}
+.eventos .cabeza p{color:#c3d1c7}
+.eventos ol{list-style:none;margin:40px var(--margen) 0;padding:0;display:grid;gap:0;counter-reset:n}
+.eventos li{counter-increment:n;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;padding:24px 0;border-top:1px solid rgba(255,255,255,.18)}
+.eventos li:last-child{border-bottom:1px solid rgba(255,255,255,.18)}
+.eventos li::before{content:"0" counter(n);font:400 italic 1.5rem/1.2 var(--display);color:var(--acento-claro);grid-row:span 2}
+.eventos h3{font-size:1.5rem;line-height:1.15}
+.eventos li p{color:#c3d1c7;max-width:56ch}
+@media (min-width:900px){.eventos ol{grid-template-columns:repeat(3,1fr);gap:0 36px}.eventos li{border-bottom:1px solid rgba(255,255,255,.18)}}
+
+/* ---- datos ---- */
+.datos{background:var(--crema);display:grid;grid-template-columns:1fr;gap:34px;text-align:center;padding:clamp(72px,10vw,120px) var(--margen)}
+.datos div b{display:block;font:400 clamp(3.2rem,7vw,5rem)/1 var(--display);color:var(--selva);letter-spacing:-.02em}
+.datos div span{display:block;margin-top:10px;font:700 .72rem/1.5 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
+@media (min-width:760px){.datos{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- reserva y mapa ---- */
+.llegar{display:grid;grid-template-columns:1fr;background:var(--arena)}
+.llegar .mapa{min-height:380px;border:0;width:100%;height:100%;filter:saturate(.9)}
+.llegar .texto{padding:clamp(48px,8vw,104px) var(--margen)}
+.llegar h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.1}
+.llegar address{font-style:normal;margin-top:16px;color:var(--tinta);font-size:1.05rem;line-height:1.6}
+.llegar address a{font-weight:600}
+.form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px}
+.form label{display:grid;gap:6px;font:700 .68rem/1.3 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.form input,.form select{width:100%;min-height:48px;border-radius:10px;border:1px solid rgba(28,43,36,.28);background:#fffaf0;padding:0 12px;font:500 1rem/1 var(--texto);color:var(--tinta)}
+.form .ancho{grid-column:1/-1}
+.form .boton{grid-column:1/-1;margin-top:6px}
+.form small{grid-column:1/-1;color:var(--suave);font-size:.88rem;line-height:1.5}
+@media (min-width:900px){.llegar{grid-template-columns:1fr 1fr}.llegar .mapa{min-height:640px}}
+
+footer{background:#08130e;color:#b9c7bd;padding:44px var(--margen) 40px;font-size:.92rem}
+footer .fila{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+footer b{color:#fff;font:500 1.2rem/1 var(--display)}
+footer a{color:#fff}
+
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1.2fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,240,225,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #e2d3b8}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .74rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.barra .wa{color:var(--selva);border:1px solid var(--selva)}
+.barra .res{background:var(--acento);color:#fff}
+@media (min-width:760px){.barra{display:none}}
+
+/* revelado propio (el resto lo pone scripts/animar.py) */
+.js .revela{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+.js .cortina{clip-path:inset(0 0 100% 0);transition:clip-path 1s cubic-bezier(.2,.7,.2,1)}
+.js .cortina.abierta{clip-path:inset(0)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero .foto-hero,.js .hero video{animation:none}
+  .js .revela,.js .cortina{opacity:1;transform:none;clip-path:none;transition:none}
+  .cinta .pista{transform:none!important}
+}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para Pipa Beach Bocas · Rama Lab</span><span data-lang="en">Proposal for Pipa Beach Bocas · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="fila">
+    <a class="marca" href="#inicio" aria-label="Pipa Beach Bocas"><img src="fotos/logo-perfil.jpg" alt="" width="44" height="44"><span>Pipa Beach</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#carta"><span data-lang="es">La carta</span><span data-lang="en">Menu</span></a>
+      <a href="#playa"><span data-lang="es">La playa</span><span data-lang="en">The beach</span></a>
+      <a href="#eventos"><span data-lang="es">Eventos</span><span data-lang="en">Events</span></a>
+      <a href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+    </nav>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#llegar"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: primero su playa (foto de su posteo del 13-nov-2026, zoom lento) y después una toma aérea de Rama -->
+  <section class="pleno hero sobre-imagen">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <img class="foto-hero" src="fotos/playa-palmeras.jpg" alt="La playa de Pipa Beach: palmeras, arena y el mar de Big Creek" width="2400" height="1350" fetchpriority="high" style="object-position:38% 50%">
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Restaurante y bar de playa · Bocas del&nbsp;Toro</span>
+      <span class="etiqueta" data-lang="en">Beach restaurant &amp; bar · Bocas del&nbsp;Toro</span>
+      <h1>Pipa <em>Beach</em></h1>
+      <p class="bajada-hero">Eat, drink, beach &amp; repeat.</p>
+      <p data-lang="es">Con los pies en la arena, a orillas del mar. Abierto todos los días de 7&nbsp;am a 10&nbsp;pm.</p>
+      <p data-lang="en">Feet in the sand, right by the sea. Open every day from 7&nbsp;am to 10&nbsp;pm.</p>
+      <a class="boton" href="#llegar"><span data-lang="es">Reserva tu mesa</span><span data-lang="en">Book your table</span></a>
+    </div>
+    <div class="sello" aria-hidden="true"><b>4,8</b><span data-lang="es">en Google · 454 reseñas</span><span data-lang="en">on Google · 454 reviews</span></div>
+    <div class="funde" style="--abajo:var(--selva)"></div>
+  </section>
+
+  <div class="cinta" aria-hidden="true"><div class="pista" data-cinta><span>Eat</span><span>Drink</span><span>Beach</span><span>Repeat</span><span>Big Creek</span><span>Isla Colón</span></div></div>
+
+  <!-- C · la playa -->
+  <section class="mitad" id="playa">
+    <figure class="foto-borde"><img src="fotos/mesa-en-la-arena.jpg" alt="Una mesa larga en la arena, bajo las palmeras, frente al mar" width="1440" height="1840" loading="lazy" style="object-position:50% 78%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">La playa</span><span class="etiqueta" data-lang="en">The beach</span>
+      <h2 data-lang="es">Pies en la&nbsp;arena</h2>
+      <h2 data-lang="en">Feet in the&nbsp;sand</h2>
+      <p data-lang="es">A orillas del mar y entre palmeras: llegas a desayunar y te quedas hasta la&nbsp;noche.</p>
+      <p data-lang="en">By the sea, under the palms: come for breakfast and stay until&nbsp;dark.</p>
+      <ul class="lista">
+        <li><b data-lang="es">Reposeras y hamacas</b><b data-lang="en">Loungers and hammocks</b><small data-lang="es">A la sombra de las palmeras</small><small data-lang="en">In the shade of the palms</small></li>
+        <li><b data-lang="es">Mar tranquilo y poco profundo</b><b data-lang="en">Calm, shallow water</b><small data-lang="es">Ideal para venir con niños, según sus reseñas</small><small data-lang="en">Great with kids, guests say</small></li>
+        <li><b data-lang="es">Ducha, juegos y mesa de pool</b><b data-lang="en">Shower, games and a pool table</b><small data-lang="es">Para pasar el día entero</small><small data-lang="en">To spend the whole day</small></li>
+      </ul>
+      <a class="boton tinta" href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+    </div>
+  </section>
+
+  <!-- D' · la carta: platos de sus propios posteos -->
+  <section class="carta" id="carta">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">La carta</span><span class="etiqueta" data-lang="en">The menu</span>
+      <h2 data-lang="es">¿Quién dijo que en la playa no se come&nbsp;sabroso?</h2>
+      <h2 data-lang="en">Who said beach food can’t be this&nbsp;good?</h2>
+      <p data-lang="es">Los clásicos de Pipa, del desayuno a la cena.</p>
+      <p data-lang="en">Pipa’s classics, from breakfast to dinner.</p>
+    </div>
+    <div class="tarjetas">
+      <article class="tarjeta">
+        <div class="foto"><img src="fotos/camarones-ajillo.jpg" alt="Camarones al ajillo con patacones y ensalada" width="874" height="1006" loading="lazy" style="object-position:40% 78%"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Camarones al ajillo</h3><h3 data-lang="en">Garlic shrimp</h3>
+          <p data-lang="es">Con patacones, arroz con coco o papas wedges.</p>
+          <p data-lang="en">With patacones, coconut rice or potato wedges.</p>
+          <span class="de" data-lang="es">Un clásico de Pipa</span><span class="de" data-lang="en">A Pipa classic</span>
+        </div>
+      </article>
+      <article class="tarjeta">
+        <div class="foto"><img src="fotos/milanesa-napolitana.jpg" alt="Milanesa napolitana con queso, papas y ensalada" width="1440" height="1255" loading="lazy"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Milanesa napolitana</h3><h3 data-lang="en">Milanesa napolitana</h3>
+          <p data-lang="es">De res, crocante y con queso a lo grande.</p>
+          <p data-lang="en">Crispy beef schnitzel under plenty of melted cheese.</p>
+          <span class="de" data-lang="es">La más nombrada en las reseñas</span><span class="de" data-lang="en">The one reviews keep naming</span>
+        </div>
+      </article>
+      <article class="tarjeta">
+        <div class="foto"><img src="fotos/ensalada.jpg" alt="Ensalada fresca con tomate, queso y aceitunas" width="1440" height="1344" loading="lazy"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Ensaladas frescas</h3><h3 data-lang="en">Fresh salads</h3>
+          <p data-lang="es">Para los días de sol, playa y calor caribeño.</p>
+          <p data-lang="en">Made for sunny, hot Caribbean beach days.</p>
+          <span class="de" data-lang="es">Almuerzo liviano</span><span class="de" data-lang="en">A light lunch</span>
+        </div>
+      </article>
+      <article class="tarjeta">
+        <div class="foto"><img src="fotos/desayuno-tostada.jpg" alt="Tostadas de aguacate con huevo, tomates y fruta" width="1448" height="1449" loading="lazy"></div>
+        <div class="cuerpo">
+          <h3 data-lang="es">Desayuno frente al mar</h3><h3 data-lang="en">Breakfast by the sea</h3>
+          <p data-lang="es">Tostada de aguacate, huevos, fruta tropical y café.</p>
+          <p data-lang="en">Avocado toast, eggs, tropical fruit and coffee.</p>
+          <span class="de" data-lang="es">Desde las 7 am</span><span class="de" data-lang="en">From 7 am</span>
+        </div>
+      </article>
+    </div>
+    <div class="tambien">
+      <h3 data-lang="es">También en la carta</h3><h3 data-lang="en">Also on the menu</h3>
+      <ul class="chips">
+        <li>Pizzas</li>
+        <li data-lang="es">Milanesa de pollo</li><li data-lang="en">Chicken milanesa</li>
+        <li data-lang="es">Salmón</li><li data-lang="en">Salmon</li>
+        <li data-lang="es">Dedos de pescado</li><li data-lang="en">Fish fingers</li>
+        <li data-lang="es">Rabas</li><li data-lang="en">Fried calamari</li>
+        <li data-lang="es">Jugos naturales</li><li data-lang="en">Fresh juices</li>
+        <li>Micheladas</li>
+        <li data-lang="es">Cócteles</li><li data-lang="en">Cocktails</li>
+        <li data-lang="es">Café</li><li data-lang="en">Coffee</li>
+      </ul>
+    </div>
+    <div class="pie">
+      <a class="boton" href="#" data-wa="carta"><span data-lang="es">Pide la carta completa</span><span data-lang="en">Ask for the full menu</span></a>
+      <p data-lang="es">La carta completa y los precios de hoy, te lo confirmamos por WhatsApp.</p>
+      <p data-lang="en">Full menu and today’s prices: we’ll confirm it on WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- B · toma aérea de Rama (separador) -->
+  <section class="pleno centro sobre-imagen">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="bloque">
+      <h2 data-lang="es">Cae el sol en Isla&nbsp;Colón</h2>
+      <h2 data-lang="en">Sunset over Isla&nbsp;Colón</h2>
+    </div>
+    <div class="funde"></div>
+  </section>
+
+  <!-- D · galería: un día en Pipa -->
+  <section class="galeria">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Un día en Pipa</span><span class="etiqueta" data-lang="en">A day at Pipa</span>
+      <h2 data-lang="es">Slow days, Pipa&nbsp;ways</h2>
+      <h2 data-lang="en">Slow days, Pipa&nbsp;ways</h2>
+    </div>
+    <div class="fila">
+      <figure><div><img src="fotos/bienvenidos.jpg" alt="Cartel de Bienvenidos con la playa y las palmeras detrás" width="1024" height="576" loading="lazy" style="object-position:62% 50%"></div><figcaption><b data-lang="es">Bienvenidos</b><b data-lang="en">Welcome</b><span data-lang="es">La entrada, directo a la arena</span><span data-lang="en">The entrance, straight onto the sand</span></figcaption></figure>
+      <figure><div><img src="fotos/hamaca.jpg" alt="Una hamaca entre dos palmeras frente al mar" width="1280" height="960" loading="lazy" style="object-position:30% 50%"></div><figcaption><b data-lang="es">La hamaca</b><b data-lang="en">The hammock</b><span data-lang="es">Una cerveza fría mirando el mar</span><span data-lang="en">A cold beer, looking at the sea</span></figcaption></figure>
+      <figure><div><img src="fotos/reposera.jpg" alt="Una reposera a la sombra de una palmera, a un paso del agua" width="1080" height="1920" loading="lazy" style="object-position:50% 70%"></div><figcaption><b data-lang="es">La orilla</b><b data-lang="en">The shore</b><span data-lang="es">Reposeras a un paso del agua</span><span data-lang="en">Loungers a step from the water</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- A · las noches -->
+  <section class="pleno sobre-imagen" id="noches">
+    <img src="fotos/noche-luces.jpg" alt="El salón abierto de Pipa Beach de noche, con guirnaldas de luces y mesas llenas" width="2400" height="1350" loading="lazy" style="object-position:55% 40%">
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Las noches de Pipa</span><span class="etiqueta" data-lang="en">Pipa nights</span>
+      <h2 data-lang="es">Cena con amigos mirando el&nbsp;mar</h2>
+      <h2 data-lang="en">Dinner with friends by the&nbsp;sea</h2>
+      <p data-lang="es">Guirnaldas de luces, buena música y buen ambiente, hasta las 10&nbsp;pm.</p>
+      <p data-lang="en">String lights, good music and a good crowd, until 10&nbsp;pm.</p>
+      <a class="boton fantasma" href="#" data-wa="cena"><span data-lang="es">Reserva para la cena</span><span data-lang="en">Book for dinner</span></a>
+    </div>
+    <div class="funde" style="--abajo:var(--acento)"></div>
+  </section>
+
+  <!-- E · respiro: palabras de su posteo del 16-ago-2025 -->
+  <section class="respiro">
+    <blockquote class="revela" data-lang="es">«Que cada persona que llegue se sienta como en&nbsp;casa.»</blockquote>
+    <blockquote class="revela" data-lang="en">“We want everyone who arrives to feel at&nbsp;home.”</blockquote>
+    <cite>Pipa Beach</cite>
+  </section>
+
+  <!-- lista · eventos -->
+  <section class="eventos" id="eventos">
+    <div class="cabeza revela">
+      <span class="etiqueta" data-lang="es">Eventos</span><span class="etiqueta" data-lang="en">Events</span>
+      <h2 data-lang="es">Siempre pasa algo en la&nbsp;arena</h2>
+      <h2 data-lang="en">There’s always something on the&nbsp;sand</h2>
+      <p data-lang="es">Las fechas se anuncian en Instagram: <a href="https://www.instagram.com/pipabeachbocas/" target="_blank" rel="noopener">@pipabeachbocas</a>.</p>
+      <p data-lang="en">Dates are announced on Instagram: <a href="https://www.instagram.com/pipabeachbocas/" target="_blank" rel="noopener">@pipabeachbocas</a>.</p>
+    </div>
+    <ol>
+      <li><h3>Pipa’s Beach Market</h3><p data-lang="es">Emprendedores de la isla en la playa, con pilates por la mañana y market hasta la tarde.</p><p data-lang="en">Island makers on the beach, with morning pilates and a market into the afternoon.</p></li>
+      <li><h3>Merry Island Kids Market</h3><p data-lang="es">El market de Navidad donde venden los niños de la isla: artesanías, juegos y música en vivo.</p><p data-lang="en">The Christmas market run by island kids: crafts, games and live music.</p></li>
+      <li><h3 data-lang="es">Halloween en Pipa</h3><h3 data-lang="en">Halloween at Pipa</h3><p data-lang="es">La cocina se disfraza: tragos especiales y sorpresas para los niños.</p><p data-lang="en">The kitchen dresses up: special drinks and surprises for the kids.</p></li>
+    </ol>
+  </section>
+
+  <!-- F · datos de su ficha de Google (9-dic-2026) -->
+  <section class="datos" aria-label="Pipa Beach en números">
+    <div><b>4,8</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+    <div><b>454</b><span data-lang="es">Reseñas</span><span data-lang="en">Reviews</span></div>
+    <div><b>7</b><span data-lang="es">Días a la semana, de 7 am a 10 pm</span><span data-lang="en">Days a week, 7 am to 10 pm</span></div>
+  </section>
+
+  <!-- reserva por WhatsApp + cómo llegar -->
+  <section class="llegar" id="llegar">
+    <iframe class="mapa" title="Mapa: Pipa Beach Bocas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=PIPA+BEACH+BOCAS,+Bocas+del+Toro,+Panam%C3%A1&z=15&output=embed"></iframe>
+    <div class="texto">
+      <span class="etiqueta" data-lang="es">Reserva y cómo llegar</span><span class="etiqueta" data-lang="en">Book &amp; find us</span>
+      <h2 data-lang="es">Nos vemos en la&nbsp;arena</h2>
+      <h2 data-lang="en">See you on the&nbsp;sand</h2>
+      <address>
+        <span data-lang="es">Big Creek, antes del puente · Isla Colón, Bocas del Toro</span><span data-lang="en">Big Creek, just before the bridge · Isla Colón, Bocas del Toro</span><br>
+        <span data-lang="es">Todos los días, de 7 am a 10 pm</span><span data-lang="en">Every day, 7 am to 10 pm</span><br>
+        <a href="tel:+50765079574">+507 6507 9574</a>
+      </address>
+      <form class="form" id="form-reserva" novalidate>
+        <label><span data-lang="es">Día</span><span data-lang="en">Date</span><input type="date" id="fecha" required></label>
+        <label><span data-lang="es">Hora</span><span data-lang="en">Time</span>
+          <select id="hora"><option>8:00 am</option><option>10:00 am</option><option>12:30 pm</option><option>2:00 pm</option><option>5:30 pm</option><option selected>7:00 pm</option><option>8:30 pm</option></select></label>
+        <label class="ancho"><span data-lang="es">Personas</span><span data-lang="en">Guests</span>
+          <select id="personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10+</option></select></label>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+        <small data-lang="es">Se abre WhatsApp con tu pedido ya escrito. Te confirmamos la mesa por ahí.</small>
+        <small data-lang="en">WhatsApp opens with your request already written. We’ll confirm your table there.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fila">
+    <b>Pipa Beach Bocas</b>
+    <span><a href="https://www.instagram.com/pipabeachbocas/" target="_blank" rel="noopener">Instagram</a> · <a href="tel:+50765079574">+507 6507 9574</a></span>
+    <span data-lang="es">Demo de propuesta hecha por Rama Lab. No es la web oficial.</span><span data-lang="en">Proposal demo by Rama Lab. Not the official website.</span>
+    <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Acciones">
+  <a class="wa" href="#" data-wa="general">WhatsApp</a>
+  <a class="res" href="#llegar"><span data-lang="es">Reservar mesa</span><span data-lang="en">Book a table</span></a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50765079574', CLAVE='pipa-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var MSG={
+    general:{es:'¡Hola Pipa Beach! Vi su página y quiero hacerles una consulta.',en:'Hi Pipa Beach! I saw your page and I have a question.'},
+    carta:{es:'¡Hola Pipa Beach! Vi su página. ¿Me pasan la carta completa con precios?',en:'Hi Pipa Beach! I saw your page. Could you send me the full menu with prices?'},
+    cena:{es:'¡Hola Pipa Beach! Vi su página y quiero reservar una mesa para cenar.',en:'Hi Pipa Beach! I saw your page and I\'d like to book a table for dinner.'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+
+  // idioma: abre en el del teléfono y recuerda el elegido
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  // reserva: arma el mensaje y abre WhatsApp
+  var fecha=document.getElementById('fecha');var hoy=new Date(Date.now()-5*36e5).toISOString().slice(0,10);fecha.min=hoy;fecha.value=hoy;
+  document.getElementById('form-reserva').addEventListener('submit',function(e){e.preventDefault();
+    var f=fecha.value||hoy,p=f.split('-'),dia=p[2]+'/'+p[1]+'/'+p[0],h=document.getElementById('hora').value,n=document.getElementById('personas').value;
+    abrir(lang()==='es'?'¡Hola Pipa Beach! Vi su página y quiero reservar una mesa para '+n+' personas el '+dia+' a las '+h+'.':'Hi Pipa Beach! I saw your page and I\'d like to book a table for '+n+' on '+dia+' at '+h+'.','reserva')});
+
+  // encabezado
+  var cab=document.getElementById('cabecera');function tope(){cab.classList.toggle('fija',window.scrollY>40)}window.addEventListener('scroll',tope,{passive:true});tope();
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  // videos: solo carga y reproduce el que se ve
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(rm||!IO){vids.forEach(function(v){v.removeAttribute('data-auto')})}
+  else{var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(getComputedStyle(v).display==='none')return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  // revelados propios
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});rev.forEach(function(e){or.observe(e)})}
+  // extras de movimiento de este caso: cortina en las fotos de mitad y cinta que corre con el scroll
+  var cort=[].slice.call(document.querySelectorAll('.mitad>.foto-borde'));
+  cort.forEach(function(f){f.classList.add('cortina');if(rm||!IO){f.classList.add('abierta');return}
+    var o=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('abierta');o.unobserve(x.target)}})},{rootMargin:'0px 0px 30% 0px',threshold:0});o.observe(f)});
+  function abrirVistas(){cort.forEach(function(f){var r=f.getBoundingClientRect();if(r.top<innerHeight*1.3)f.classList.add('abierta')})}
+  setTimeout(abrirVistas,900);window.addEventListener('scroll',abrirVistas,{passive:true});
+  if(rm)return;
+  var cinta=document.querySelector('[data-cinta]');
+  if(cinta){cinta.innerHTML+=cinta.innerHTML+cinta.innerHTML+cinta.innerHTML;var x=0,ult=window.scrollY,ancho=0;
+    (function mover(){if(!ancho)ancho=cinta.scrollWidth/4;var y=window.scrollY;x-=.5+Math.min(6,Math.abs(y-ult)*.25);ult=y;if(ancho&&-x>=ancho)x+=ancho;cinta.style.transform='translate3d('+x.toFixed(1)+'px,0,0)';requestAnimationFrame(mover)})()}
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#c2255c;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>

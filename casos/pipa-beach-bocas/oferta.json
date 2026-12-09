@@ -1,0 +1,50 @@
+{
+  "slug": "pipa-beach-bocas",
+  "marca": "Pipa Beach Bocas",
+  "idioma": "es",
+  "medido": "2026-12-09",
+  "sin_web": true,
+  "titular": "Tus 454 reseñas, con una página propia",
+  "bajada": "Una página con tu playa, la carta, los eventos y un botón que abre WhatsApp con el día, la hora y las personas ya escritos, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no tiene sitio web",
+      "dato": "Tienes 4,8 con 454 reseñas en Google Maps y la ficha muestra «Añadir sitio web»: quien te busca no ve la carta ni cómo reservar.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "El enlace de tu Instagram lleva solo al mapa",
+      "dato": "El único enlace del perfil abre Google Maps. No hay botón de WhatsApp ni de reserva; el teléfono está escrito en la bio.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "La carta, el horario y los eventos están en posteos sueltos",
+      "dato": "Los platos, el horario y los markets se anuncian en posteos distintos, casi todos en español.",
+      "fuente": "Instagram"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente, con tu foto de la playa y las palmeras en la primera pantalla.",
+    "La carta con los platos de tus posteos: camarones al ajillo, milanesa napolitana, ensaladas y desayunos.",
+    "Las noches con las guirnaldas de luces y tus eventos: Pipa's Beach Market y Merry Island Kids Market.",
+    "Un formulario con día, hora y personas que abre tu WhatsApp con el mensaje ya armado, y una barra fija para reservar en el celular.",
+    "El mapa de Big Creek, tus reseñas de Google y todo en español e inglés, con un panel para ti (en la propuesta va con datos de muestra)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican precios de la carta: pedísela y la cargo en la demo.",
+    "No se pudo verificar quién es el dueño ni que el +507 6507 9574 tenga WhatsApp: probalo antes de mandar la propuesta.",
+    "Las tomas aéreas de la demo son de Red Frog e Isla Colón: el video con dron de su playa va como opcional (USD 250).",
+    "No puse «reservas» (cobro en línea): para un restaurante de playa alcanza con el WhatsApp. Si lo querés, decime."
+  ],
+  "demo": "https://pipa-beach-bocas-ramalab.vercel.app",
+  "fecha": "2026-12-09",
+  "clave": "1957d6"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "shanti-bocas",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Shanti by Reggaeland",
+  "instagram": "shanti_bocas",
+  "lugar": "Calle principal (Calle 3ra), Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-16",
+      "hasta": "2026-12-18",
+      "pasos": [
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: seguí @shanti_bocas y me gusta al posteo 3 (la terraza). https://www.instagram.com/p/DgeBTD3AGjv/"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta al posteo 2 (café con lluvia). Mirar sus historias. https://www.instagram.com/p/Dgpwzinh58J/"
+        },
+        {
+          "fecha": "2026-12-18",
+          "texto": "Vie 18: me gusta al posteo 4 (Mango Sunset). Mirar sus historias. https://www.instagram.com/p/DgYM5lBz3vG/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-18",
+      "hasta": "2026-12-21"
+    },
+    "t4": {
+      "tope": "2026-12-22"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-16"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-09"
+}

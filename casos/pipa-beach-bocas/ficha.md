@@ -1,0 +1,13 @@
+FICHA — Pipa Beach Bocas
+Tipo: restaurante y bar de playa (restaurante con experiencia) · Lugar: Big Creek, antes del puente, Isla Colón, Bocas del Toro · País: Panamá
+Web: no tiene (en su ficha de Google aparece «Añadir sitio web»; visto el 9-dic-2026)
+Instagram: @pipabeachbocas · seguidores: 1.464 · último posteo propio: 23-nov-2026 (reel); 1-dic-2026 en colaboración con @cristypeace · link en bio: maps.app.goo.gl/22duV8LHhk8eWUKn6 (Google Maps) · 9 destacadas sin nombre (no se pudieron abrir sin sesión)
+Reserva hoy: no se ve ningún camino (ni motor, ni botón de WhatsApp, ni formulario); teléfono +507 6507 9574 escrito en la bio. Un posteo del Kids Market dice «Book a table» con un +44 de otra persona.
+Quién decide: no aparece (la cuenta de la marca; el dueño contesta las reseñas de Google sin firmar)
+Contacto público: teléfono +507 6507 9574 (bio de Instagram y Google) · WhatsApp en ese número: no se pudo verificar · correo: no aparece
+Google: 4,8 · 454 reseñas · 491 fotos · abierto todos los días 7:00 a 22:00 (9-dic-2026)
+Qué vende: desayunos (tostada de aguacate, huevos, fruta, café), almuerzos y cenas frente al mar (camarones al ajillo con patacones, arroz con coco o papas wedges; milanesa napolitana de res y de pollo; ensaladas; pizzas desde mayo 2026; salmón, dedos de pescado y rabas según reseñas), jugos naturales, micheladas, cócteles y café; playa con reposeras, hamacas, ducha, juegos y mesa de pool; noches con luces; eventos: Pipa's Beach Market (mensual, con pilates), Merry Island Kids Market (5-dic-2026), Halloween. Precios: no los publican en ningún lado que se pueda ver sin sesión.
+Por qué la frena: 454 reseñas y 4,8 en Google sin web; el único link de Instagram lleva a un mapa; la carta, los eventos y el horario viven sueltos en posteos (los horarios de los posteos cambian: 8 a 21, 7 a 22, 7 a 22:30); la cuenta escribe casi todo en español en un pueblo lleno de turistas que hablan inglés.
+Oportunidad para Rama Lab: web con carta, eventos, cómo llegar y WhatsApp directo · video con dron (playa con palmeras frente al mar: no tienen ni una toma aérea en los 36 posteos vistos)
+Descartadas: Sababa: Instagram parado desde sep-2024 · El Último Refugio: sin web y 682 reseñas, pero su último posteo es del 1-nov-2026 (38 días; queda primero en la lista para la próxima) · Bibi's on the Beach, OCTO, Buena Vista, Ohana y Leaf Eaters: ya tienen web que anda en el celu (0 px de desborde) · Merén Pool Club: es del hotel Tropical Suites y ya reserva con Tableo
+Fuente de la búsqueda: busquedas/2026-12-09-restaurantes-bocas/pagina-1.json (1 crédito de SerpAPI)
