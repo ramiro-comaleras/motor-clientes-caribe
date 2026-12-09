@@ -6,6 +6,18 @@
       "evento": "nota",
       "nota": "seguí a @bocassurfacademy_ desde Chrome",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "me gusta a los posteos 1 (Meet your coach) y 4 (first wave)",
+      "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "vi su historia: desde el bote, 'Office. Getting some filming done for @bocassurfacademy_' (están filmando contenido), de hace 23 h",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -53,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-08"
+  "actualizado": "2026-12-09"
 }

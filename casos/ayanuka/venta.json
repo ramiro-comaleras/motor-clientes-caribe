@@ -6,6 +6,12 @@
       "evento": "nota",
       "nota": "seguí a @ayanuka.panama desde Chrome",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "me gusta a los posteos 4 (cuencos de cristal, /p/DcHDpp-uoaR/) y 6 (flauta en la selva, /p/DaT7q83O6zy/)",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -57,5 +63,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-08"
+  "actualizado": "2026-12-09"
 }

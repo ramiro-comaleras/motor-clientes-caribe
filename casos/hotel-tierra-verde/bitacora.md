@@ -1,3 +1,4 @@
 # Bitácora de contacto · Hotel Tierra Verde
 
 - 2026-12-08 · nota seguí a @hoteltierraverdebocas desde Chrome (Claude)
+- 2026-12-09 · nota me gusta a los posteos 6 (hotel entre palmeras, /p/Cpv2wv0uMB9/) y 1 (perezoso, /p/CzpZL-cuGIW/). Sin historia activa (Claude)

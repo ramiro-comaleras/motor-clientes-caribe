@@ -1,3 +1,4 @@
 # Bitácora de contacto · AYANUKA
 
 - 2026-12-08 · nota seguí a @ayanuka.panama desde Chrome (Claude)
+- 2026-12-09 · nota me gusta a los posteos 4 (cuencos de cristal, /p/DcHDpp-uoaR/) y 6 (flauta en la selva, /p/DaT7q83O6zy/) (Claude)

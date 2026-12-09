@@ -6,6 +6,18 @@
       "evento": "nota",
       "nota": "seguí a @theexperiencesurfcamp desde Chrome",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "me gusta a los posteos 3 (coaches locales) y 1 (testimonios)",
+      "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "vi su historia: el mar calmo con una lancha a lo lejos, de hace 20 h",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -53,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-08"
+  "actualizado": "2026-12-09"
 }

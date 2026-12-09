@@ -1,3 +1,5 @@
 # Bitácora de contacto · Crossing With Sugar
 
 - 2026-12-08 · nota seguí a @crossingwithsugar desde Chrome (Claude)
+- 2026-12-09 · nota me gusta a los posteos 4 (One day in Bocas) y 3 (Relax en Bocas) (Claude)
+- 2026-12-09 · nota vi su historia: video selfie de Sugar caminando, de hace 18 h (Claude)
