@@ -1,0 +1,36 @@
+{
+  "slug": "bocas-surf-sessions",
+  "marca": "Bocas Surf Sessions",
+  "acento": "#9a6614",
+  "oscuro": "#0e3a3c",
+  "fondo": "#f6f0e3",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..600,0..100,0..1&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar por WhatsApp",
+    "en": "Book on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Servicios más pedidos",
+    "en": "Most requested services"
+  },
+  "items": [
+    {
+      "es": "Clases de surf",
+      "en": "Surf lessons"
+    },
+    {
+      "es": "Salidas en bote",
+      "en": "Boat sessions"
+    },
+    {
+      "es": "Alquiler de tablas",
+      "en": "Board rentals"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "bss-idioma"
+}

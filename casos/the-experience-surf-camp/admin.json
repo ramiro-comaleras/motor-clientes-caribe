@@ -1,0 +1,36 @@
+{
+  "slug": "the-experience-surf-camp",
+  "marca": "The Experience Surf Camp",
+  "acento": "#fbb03b",
+  "oscuro": "#164f62",
+  "fondo": "#f6f2ea",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"Poppins\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar por WhatsApp",
+    "en": "Book on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Paquetes más vistos",
+    "en": "Most viewed packages"
+  },
+  "items": [
+    {
+      "es": "Quick Surf Trip · 5 días",
+      "en": "Quick Surf Trip · 5 days"
+    },
+    {
+      "es": "Full Surf Camp · 7 días",
+      "en": "Full Surf Camp · 7 days"
+    },
+    {
+      "es": "Extended Surf Camp · 10 días",
+      "en": "Extended Surf Camp · 10 days"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "tesc-idioma"
+}

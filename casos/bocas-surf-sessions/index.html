@@ -268,6 +268,7 @@ footer a{text-underline-offset:3px}
 .boton:active{transform:scale(.97)}
 
 /* movimiento */
+@media (max-width:759px){.js .galeria .fila>.revela{opacity:1;transform:none}}
 .js .revela{transition-delay:calc(var(--i,0)*90ms)}
 .js .cortina img{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1)}
 .js .cortina.visto img{clip-path:inset(0 0 0 0)}
@@ -563,6 +564,7 @@ footer a{text-underline-offset:3px}
     <div>WhatsApp <a href="#" data-wa="general">+507 6810-4853</a><br>Instagram <a href="https://www.instagram.com/bocassurfsessions/" target="_blank" rel="noopener">@bocassurfsessions</a></div>
     <div data-lang="es">Propuesta de Rama Lab · fotos y video de su Instagram<br>y tomas aéreas de Rama Lab</div>
     <div data-lang="en">Proposal by Rama Lab · photos and video from their Instagram<br>and aerial footage by Rama Lab</div>
+    <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
   </div>
 </footer>
 
@@ -645,7 +647,7 @@ footer a{text-underline-offset:3px}
       var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
       barra.style.transform='scaleX('+(h>0?y/h:0)+')';
       var vh=window.innerHeight;
-      par.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var c=(r.top+r.height/2-vh/2)/vh;im.style.transform='scale(1.08) translateY('+(c*-3.5).toFixed(2)+'%)'});
+      par.forEach(function(im){if(!im.naturalWidth||im.naturalWidth<im.clientWidth*1.08)return;var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var c=(r.top+r.height/2-vh/2)/vh;im.style.transform='scale(1.08) translateY('+(c*-3.5).toFixed(2)+'%)'});
     }
     window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(cuadro)}},{passive:true});cuadro();
     if(cinta){var ancho=0;(function mover(){if(!ancho)ancho=cinta.scrollWidth/3;var y=window.scrollY;x-=.6+Math.min(6,Math.abs(y-ult)*.25);ult=y;if(-x>=ancho)x+=ancho;cinta.style.transform='translateX('+x.toFixed(1)+'px)';requestAnimationFrame(mover)})()}

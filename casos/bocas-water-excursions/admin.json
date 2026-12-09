@@ -1,0 +1,36 @@
+{
+  "slug": "bocas-water-excursions",
+  "marca": "Bocas Water Excursions",
+  "acento": "#14804f",
+  "oscuro": "#0d2d45",
+  "fondo": "#f8f4ea",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedir por WhatsApp",
+    "en": "Request on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Salidas más vistas",
+    "en": "Most viewed trips"
+  },
+  "items": [
+    {
+      "es": "Zapatilla y delfines",
+      "en": "Zapatilla & dolphins"
+    },
+    {
+      "es": "Cayo Coral y estrellas",
+      "en": "Coral Cay & starfish"
+    },
+    {
+      "es": "Water taxi",
+      "en": "Water taxi"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "bwe-idioma"
+}

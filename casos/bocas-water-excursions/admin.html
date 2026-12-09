@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Panel · Bocas Water Excursions</title>
+<!-- Panel de admin de la demo. Lo arma scripts/admin.py desde casos/<slug>/admin.json.
+     TODOS los números son de muestra (se generan acá mismo, no salen de ninguna medición).
+     Cuando la web sea del cliente, datos() se reemplaza por una lectura de Google Analytics 4. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#14804f; --oscuro:#0d2d45; --fondo:#f8f4ea;
+  --sup:#ffffff; --tinta:#1b1f22; --gris:#5f676a; --linea:#e4e0d8; --lavado:color-mix(in srgb,var(--acento) 10%,#fff);
+  --display:"DM Serif Display",Georgia,serif; --texto:"Figtree",system-ui,sans-serif;
+  --m:clamp(16px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 16px/1.5 var(--texto);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.franja{background:var(--oscuro);color:#fff;font-size:12px;letter-spacing:.08em;text-align:center;padding:7px 12px}
+.muestra-barra{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;border-bottom:1px solid #ecd58f;font-size:13px;line-height:1.35;padding:9px var(--m);display:flex;gap:10px;align-items:center;justify-content:center;text-align:center}
+.muestra-barra b{font-weight:700}
+.muestra-barra svg{flex:none}
+.cab{background:var(--oscuro);color:#fff;padding:22px var(--m) 26px}
+.cab-in,.cuerpo{max-width:1180px;margin:0 auto}
+.cab-fila{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.volver{font-size:13px;text-decoration:none;opacity:.85;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.volver:hover{opacity:1;text-decoration:underline}
+.idioma{display:inline-flex;border:1px solid rgba(255,255,255,.4);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:#fff;font-size:12px;letter-spacing:.14em;padding:0 14px;min-height:36px;opacity:.7}
+.idioma button[aria-pressed=true]{background:#fff;color:var(--oscuro);opacity:1;font-weight:700}
+.ceja{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;margin:18px 0 6px}
+h1{font:400 clamp(1.9rem,5vw,2.9rem)/1.08 var(--display);margin:0;text-wrap:balance}
+.cab p{margin:10px 0 0;max-width:56ch;opacity:.88;font-size:15px;text-wrap:pretty}
+.cuerpo{padding:22px var(--m) 72px}
+.filtros{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.periodo{display:inline-flex;background:var(--sup);border:1px solid var(--linea);border-radius:999px;padding:3px}
+.periodo button{background:none;border:0;border-radius:999px;font-size:14px;padding:0 16px;min-height:38px;color:var(--gris)}
+.periodo button[aria-pressed=true]{background:var(--oscuro);color:#fff;font-weight:600}
+.rango{font-size:13px;color:var(--gris)}
+.rejilla{display:grid;gap:14px}
+.kpis{grid-template-columns:repeat(2,1fr)}
+.dos{grid-template-columns:1fr}
+@media(min-width:860px){.kpis{grid-template-columns:repeat(4,1fr)}.dos{grid-template-columns:1fr 1fr}}
+.tarjeta{background:var(--sup);border:1px solid var(--linea);border-radius:14px;padding:18px;position:relative;min-width:0}
+.sello{position:absolute;top:12px;right:12px;font-size:10px;letter-spacing:.14em;font-weight:700;text-transform:uppercase;color:#7a5c00;background:#fff4d6;border:1px solid #ecd58f;border-radius:999px;padding:2px 8px}
+.kpi .sello{position:static;display:inline-block;margin-bottom:10px}
+.kpi .et{font-size:13px;color:var(--gris);min-height:2.6em;line-height:1.3}
+.kpi .num{font:400 clamp(1.9rem,6vw,2.6rem)/1.1 var(--display);margin-top:6px;font-variant-numeric:lining-nums tabular-nums}
+.kpi .delta{font-size:13px;color:var(--gris);margin-top:4px}
+.kpi .delta b{font-weight:700;color:var(--tinta)}
+h2{font:400 1.35rem/1.2 var(--display);margin:0 0 2px;padding-right:70px}
+.sub{font-size:13px;color:var(--gris);margin:0 0 14px}
+section.bloque{margin-top:14px}
+.graf{position:relative}
+.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.graf text{font:12px var(--texto);fill:var(--gris)}
+.tip{position:absolute;pointer-events:none;background:var(--tinta);color:#fff;font-size:12px;line-height:1.3;border-radius:8px;padding:6px 9px;transform:translate(-50%,-110%);white-space:nowrap;opacity:0;transition:opacity .12s}
+.tip b{display:block;font-size:14px}
+.barras{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.barras li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;font-size:14px}
+.barras .nom{overflow-wrap:anywhere}
+.barras .val{font-variant-numeric:lining-nums tabular-nums;font-weight:600}
+.barras .val small{font-weight:400;color:var(--gris);margin-left:6px}
+.barras .pista{grid-column:1/-1;height:10px;background:#f1eee8;border-radius:0 4px 4px 0;overflow:hidden}
+.barras .relleno{height:100%;background:var(--acento);border-radius:0 4px 4px 0}
+.fichas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.ficha .n{font:400 1.9rem/1.1 var(--display);font-variant-numeric:lining-nums tabular-nums}
+.ficha .t{font-size:13px;color:var(--gris)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);text-align:left;font-weight:600;padding:8px 10px 8px 0;border-bottom:1px solid var(--linea)}
+td{padding:11px 10px 11px 0;border-bottom:1px solid var(--linea);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tabla-scroll{overflow-x:auto}
+details{margin-top:10px;font-size:13px}
+summary{cursor:pointer;color:var(--gris);min-height:32px;display:flex;align-items:center}
+.conex{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.conex li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linea)}
+.conex li:last-child{border-bottom:0}
+.conex b{font-weight:600}
+.conex span.q{grid-column:1;font-size:13px;color:var(--gris)}
+.estado{font-size:12px;border:1px solid var(--linea);border-radius:999px;padding:3px 10px;color:var(--gris);white-space:nowrap;grid-row:1/span 2;grid-column:2}
+.nota{font-size:13px;color:var(--gris);margin:12px 0 0;text-wrap:pretty}
+.pie{max-width:1180px;margin:0 auto;padding:0 var(--m) 40px;font-size:12px;color:var(--gris)}
+[data-es],[data-en]{}
+</style>
+</head>
+<body>
+<div class="franja">Propuesta para Bocas Water Excursions · Rama Lab</div>
+<div class="muestra-barra" role="note">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
+  <span data-es="<b>Datos de muestra.</b> Ningún número de esta página es real: muestran cómo se vería tu panel." data-en="<b>Sample data.</b> No number on this page is real: they show what your dashboard would look like."></span>
+</div>
+
+<header class="cab"><div class="cab-in">
+  <div class="cab-fila">
+    <a class="volver" href="index.html"><span aria-hidden="true">←</span> <span data-es="Volver a la web" data-en="Back to the site"></span></a>
+    <div class="idioma" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button>
+    </div>
+  </div>
+  <p class="ceja" data-es="Panel del dueño" data-en="Owner dashboard"></p>
+  <h1>Bocas Water Excursions</h1>
+  <p data-es="Aquí ves qué pasa en tu web: cuánta gente entra, de dónde llega, qué mira y cuántos te escriben." data-en="See what happens on your site: how many people visit, where they come from, what they look at and how many write to you."></p>
+</div></header>
+
+<main class="cuerpo">
+  <div class="filtros">
+    <div class="periodo" role="group" aria-label="Periodo">
+      <button type="button" data-d="7" data-es="7 días" data-en="7 days"></button>
+      <button type="button" data-d="30" data-es="30 días" data-en="30 days"></button>
+      <button type="button" data-d="90" data-es="90 días" data-en="90 days"></button>
+    </div>
+    <span class="rango" id="rango"></span>
+  </div>
+
+  <div class="rejilla kpis" id="kpis"></div>
+
+  <section class="bloque tarjeta">
+    <span class="sello" data-es="Muestra" data-en="Sample"></span>
+    <h2 data-es="Visitas por día" data-en="Visits per day"></h2>
+    <p class="sub" data-es="Personas que abrieron tu web cada día." data-en="People who opened your site each day."></p>
+    <div class="graf" id="linea"><div class="tip" id="tip"></div></div>
+    <details><summary data-es="Ver como tabla" data-en="View as table"></summary><div class="tabla-scroll" id="tabla-dias"></div></details>
+  </section>
+
+  <div class="rejilla dos bloque" style="margin-top:14px">
+    <section class="tarjeta">
+      <span class="sello" data-es="Muestra" data-en="Sample"></span>
+      <h2 data-es="De dónde llegan" data-en="Where they come from"></h2>
+      <p class="sub" data-es="Visitas según el lugar desde donde entraron." data-en="Visits by the place they came in from."></p>
+      <ul class="barras" id="fuentes"></ul>
+    </section>
+    <section class="tarjeta">
+      <span class="sello" data-es="Muestra" data-en="Sample"></span>
+      <h2 id="items-t"></h2>
+      <p class="sub" data-es="Veces que alguien abrió cada una." data-en="Times someone opened each one."></p>
+      <ul class="barras" id="items"></ul>
+    </section>
+  </div>
+
+  <div class="rejilla dos bloque" style="margin-top:14px">
+    <section class="tarjeta">
+      <span class="sello" data-es="Muestra" data-en="Sample"></span>
+      <h2 data-es="De qué país" data-en="By country"></h2>
+      <p class="sub" data-es="Visitas según el país del visitante." data-en="Visits by the visitor's country."></p>
+      <ul class="barras" id="paises"></ul>
+    </section>
+    <section class="tarjeta">
+      <span class="sello" data-es="Muestra" data-en="Sample"></span>
+      <h2 data-es="Cómo te ven" data-en="How they see you"></h2>
+      <p class="sub" data-es="Aparato e idioma de quienes entran." data-en="Device and language of your visitors."></p>
+      <div class="fichas" id="fichas"></div>
+    </section>
+  </div>
+
+  <section class="bloque tarjeta">
+    <span class="sello" data-es="Muestra" data-en="Sample"></span>
+    <h2 data-es="Últimas consultas" data-en="Latest enquiries"></h2>
+    <p class="sub" data-es="Cada vez que alguien toca un botón y te escribe por WhatsApp desde la web." data-en="Each time someone taps a button and writes to you on WhatsApp from the site."></p>
+    <div class="tabla-scroll"><table id="consultas"></table></div>
+    <p class="nota" data-es="Los nombres y los teléfonos no pasan por el panel: quedan en tu WhatsApp." data-en="Names and phone numbers never go through the dashboard: they stay in your WhatsApp."></p>
+  </section>
+
+  <section class="bloque tarjeta">
+    <h2 data-es="De dónde saldrán los datos reales" data-en="Where the real data will come from"></h2>
+    <p class="sub" data-es="Hoy no hay nada conectado: esta es una propuesta. Se conecta cuando la web esté en tu dominio." data-en="Nothing is connected today: this is a proposal. It gets connected once the site is on your domain."></p>
+    <ul class="conex">
+      <li><b>Google Analytics 4</b><span class="q" data-es="Visitas, países, aparatos y de dónde llegan." data-en="Visits, countries, devices and sources."></span><span class="estado" data-es="Sin conectar" data-en="Not connected"></span></li>
+      <li><b data-es="Botones de la web" data-en="Site buttons"></b><span class="q" data-es="Cada toque en «Pedir por WhatsApp» y en WhatsApp se cuenta como un evento." data-en="Every tap on “Request on WhatsApp” and on WhatsApp is counted as an event."></span><span class="estado" data-es="Listo en la demo" data-en="Ready in the demo"></span></li>
+      <li><b data-es="Perfil de Google (Maps)" data-en="Google Business Profile (Maps)"></b><span class="q" data-es="Cuántos te encuentran en Google y tocan «Sitio web» o «Llamar»." data-en="How many find you on Google and tap “Website” or “Call”."></span><span class="estado" data-es="Sin conectar" data-en="Not connected"></span></li>
+      <li><b data-es="Píxel de Meta (Instagram)" data-en="Meta Pixel (Instagram)"></b><span class="q" data-es="Para saber qué visitas vienen de tus posteos y anuncios." data-en="To know which visits come from your posts and ads."></span><span class="estado" data-es="Sin conectar" data-en="Not connected"></span></li>
+    </ul>
+    <p class="nota" data-es="En la web real el panel se abre con tu clave. Lo que se mide son visitas y toques en los botones; el panel no promete reservas." data-en="On the real site the dashboard opens with your password. It measures visits and button taps; it does not promise bookings."></p>
+  </section>
+</main>
+<p class="pie">Bocas Water Excursions · <span data-es="Propuesta de diseño por Rama Lab · no es la web oficial · datos de muestra" data-en="Design proposal by Rama Lab · not the official site · sample data"></span></p>
+
+<script>
+(function(){
+"use strict";
+var C={"slug": "bocas-water-excursions", "accion": {"es": "Pedir por WhatsApp", "en": "Request on WhatsApp"}, "items": [{"es": "Zapatilla y delfines", "en": "Zapatilla & dolphins"}, {"es": "Cayo Coral y estrellas", "en": "Coral Cay & starfish"}, {"es": "Water taxi", "en": "Water taxi"}], "items_titulo": {"es": "Salidas más vistas", "en": "Most viewed trips"}, "fuentes": [{"nombre": {"es": "Instagram", "en": "Instagram"}, "peso": 38}, {"nombre": {"es": "Búsqueda en Google", "en": "Google search"}, "peso": 27}, {"nombre": {"es": "Google Maps", "en": "Google Maps"}, "peso": 16}, {"nombre": {"es": "Entraron directo", "en": "Direct"}, "peso": 13}, {"nombre": {"es": "Otros sitios", "en": "Other sites"}, "peso": 6}], "paises": [{"nombre": {"es": "Estados Unidos", "en": "United States"}, "peso": 34}, {"nombre": {"es": "Panamá", "en": "Panama"}, "peso": 24}, {"nombre": {"es": "Canadá", "en": "Canada"}, "peso": 11}, {"nombre": {"es": "Alemania", "en": "Germany"}, "peso": 8}, {"nombre": {"es": "Costa Rica", "en": "Costa Rica"}, "peso": 7}, {"nombre": {"es": "Otros países", "en": "Other countries"}, "peso": 16}], "clave_idioma": "bwe-idioma", "base_visitas": 60, "pct_ingles": 55};
+var L=(function(){try{var g=localStorage.getItem(C.clave_idioma||"idioma");if(g==="es"||g==="en")return g}catch(e){}return C.idioma_inicial||((navigator.language||"es").slice(0,2)==="es"?"es":"en")})();
+var D=30;
+var T={
+ es:{visitas:"Visitas",clics:"Toques en «"+C.accion.es+"»",wa:"Conversaciones de WhatsApp iniciadas",tasa:"De cada 100 visitas, te escriben",vs:"que los {n} días anteriores",mas:"más",menos:"menos",igual:"igual",cel:"entran desde el celular",ing:"ven la web en inglés",nuevos:"entran por primera vez",min:"tiempo medio en la web",fecha:"Fecha",pidio:"Qué consultó",pers:"Personas",vino:"Llegó desde",dia:"Día",del:"Del",al:"al",meses:["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"]},
+ en:{visitas:"Visits",clics:"Taps on “"+C.accion.en+"”",wa:"WhatsApp conversations started",tasa:"Out of 100 visits, this many write to you",vs:"than the previous {n} days",mas:"more",menos:"fewer",igual:"same",cel:"visit from a phone",ing:"view the site in English",nuevos:"are first-time visitors",min:"average time on site",fecha:"Date",pidio:"Asked about",pers:"People",vino:"Came from",dia:"Day",del:"From",al:"to",meses:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}
+};
+function t(k){return T[L][k]}
+function tx(o){return typeof o==="string"?o:(o[L]||o.es)}
+function nf(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,L==="es"?".":",")}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+/* ---- datos de muestra: generador con semilla fija (mismo resultado cada vez) ---- */
+function semilla(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function azar(a){return function(){a|=0;a=a+0x6D2B79F5|0;var x=Math.imul(a^a>>>15,1|a);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296}}
+var HOY=new Date();HOY.setHours(12,0,0,0);
+var SERIE=(function(){var r=azar(semilla(C.slug)),out=[],base=C.base_visitas||60;
+  for(var i=179;i>=0;i--){var d=new Date(HOY);d.setDate(d.getDate()-i-1);var dow=d.getDay();
+    var sem=(dow===0||dow===6)?1.18:(dow===5?1.08:.95),tend=1+(179-i)/179*.25,ruido=.78+r()*.44;
+    var v=Math.max(3,Math.round(base*sem*tend*ruido));
+    out.push({d:d,v:v,c:Math.round(v*(.07+r()*.05)),w:Math.round(v*(.025+r()*.03))})}
+  return out})();
+function reparto(total,pesos,r){var s=0,ps=pesos.map(function(p){var q=p*(.9+r()*.2);s+=q;return q}),ac=0;
+  return ps.map(function(p,i){var n=i===ps.length-1?total-ac:Math.round(total*p/s);ac+=n;return Math.max(0,n)})}
+function datos(dias){ /* <- en la web real, esto lee Google Analytics 4 */
+  var act=SERIE.slice(-dias),ant=SERIE.slice(-2*dias,-dias),r=azar(semilla(C.slug+dias));
+  function suma(a,k){return a.reduce(function(s,x){return s+x[k]},0)}
+  var V=suma(act,"v");
+  return {serie:act,V:V,Vp:suma(ant,"v"),Cl:suma(act,"c"),Clp:suma(ant,"c"),W:suma(act,"w"),Wp:suma(ant,"w"),
+    fuentes:reparto(V,C.fuentes.map(function(f){return f.peso}),r),
+    items:reparto(Math.round(V*.62),C.items.map(function(_,i){return 1/(i+1.4)}),r),
+    paises:reparto(V,C.paises.map(function(p){return p.peso}),r),
+    cel:Math.round(74+r()*10),ing:Math.round((C.pct_ingles||55)-4+r()*8),nuevos:Math.round(68+r()*10),seg:Math.round(70+r()*60)}
+}
+function fecha(d){return d.getDate()+" "+t("meses")[d.getMonth()]}
+
+function pintarTextos(){
+  document.documentElement.lang=L;
+  document.querySelectorAll("[data-es]").forEach(function(e){e.innerHTML=e.getAttribute("data-"+L)});
+  document.querySelectorAll(".idioma button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
+  document.querySelectorAll(".periodo button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.d===D)});
+  document.getElementById("items-t").textContent=tx(C.items_titulo);
+}
+function delta(a,p){if(!p)return"";var pc=Math.round((a-p)/p*100);var pal=pc>0?t("mas"):pc<0?t("menos"):t("igual");
+  return "<b>"+(pc===0?"":Math.abs(pc)+"% ")+pal+"</b> "+t("vs").replace("{n}",D)}
+function kpi(et,num,dl){return '<div class="tarjeta kpi"><span class="sello">'+(L==="es"?"Muestra":"Sample")+'</span><div class="et">'+esc(et)+'</div><div class="num">'+num+'</div><div class="delta">'+dl+'</div></div>'}
+function barras(id,noms,vals){var mx=Math.max.apply(null,vals)||1,tot=vals.reduce(function(a,b){return a+b},0)||1;
+  var filas=noms.map(function(n,i){return{n:n,v:vals[i],o:/^(Otros|Other)/.test(n)?1:0}}).sort(function(a,b){return a.o-b.o||b.v-a.v});
+  document.getElementById(id).innerHTML=filas.map(function(f){return '<li><span class="nom">'+esc(f.n)+'</span><span class="val">'+nf(f.v)+'<small>'+Math.round(f.v/tot*100)+'%</small></span><div class="pista"><div class="relleno" style="width:'+(f.v/mx*100).toFixed(1)+'%"></div></div></li>'}).join("")}
+
+function linea(serie){
+  var caja=document.getElementById("linea"),tip=document.getElementById("tip");
+  var W=Math.max(300,caja.clientWidth),H=W<520?210:260,ml=34,mr=12,mt=12,mb=26,n=serie.length;
+  var mx=Math.max.apply(null,serie.map(function(s){return s.v}));var paso=Math.pow(10,Math.floor(Math.log10(mx)));var tope=Math.ceil(mx/paso)*paso;if(tope/paso<3){paso/=2}
+  function x(i){return ml+(W-ml-mr)*(n===1?.5:i/(n-1))}function y(v){return mt+(H-mt-mb)*(1-v/tope)}
+  var g="";for(var v=0;v<=tope+.001;v+=paso){g+='<line x1="'+ml+'" x2="'+(W-mr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#ebe7df" stroke-width="1"/><text x="'+(ml-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+nf(v)+'</text>'}
+  var cada=Math.ceil(n/(W<520?4:7)),ej="";for(var i=n-1;i>=0;i-=cada){ej+='<text x="'+x(i)+'" y="'+(H-6)+'" text-anchor="'+(i===n-1?"end":"middle")+'">'+fecha(serie[i].d)+'</text>'}
+  var pts=serie.map(function(s,i){return x(i).toFixed(1)+","+y(s.v).toFixed(1)});
+  var area="M"+x(0)+","+y(0)+" L"+pts.join(" L")+" L"+x(n-1)+","+y(0)+" Z";
+  var old=caja.querySelector("svg");if(old)old.remove();
+  caja.insertAdjacentHTML("afterbegin",'<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(t("visitas"))+'">'+g+ej+'<path d="'+area+'" fill="var(--acento)" opacity=".1"/><polyline points="'+pts.join(" ")+'" fill="none" stroke="var(--acento)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><line id="cruz" y1="'+mt+'" y2="'+(H-mb)+'" stroke="#9aa0a2" stroke-width="1" opacity="0"/><circle id="pto" r="5" fill="var(--acento)" stroke="#fff" stroke-width="2" opacity="0"/><rect x="'+ml+'" y="0" width="'+(W-ml-mr)+'" height="'+H+'" fill="transparent" id="zona"/></svg>');
+  var svg=caja.querySelector("svg"),cruz=svg.querySelector("#cruz"),pto=svg.querySelector("#pto");
+  function mover(ev){var b=svg.getBoundingClientRect(),px=((ev.touches?ev.touches[0].clientX:ev.clientX)-b.left)/b.width*W;
+    var i=Math.max(0,Math.min(n-1,Math.round((px-ml)/(W-ml-mr)*(n-1))));
+    cruz.setAttribute("x1",x(i));cruz.setAttribute("x2",x(i));cruz.setAttribute("opacity",1);
+    pto.setAttribute("cx",x(i));pto.setAttribute("cy",y(serie[i].v));pto.setAttribute("opacity",1);
+    tip.innerHTML="<b>"+nf(serie[i].v)+" "+t("visitas").toLowerCase()+"</b>"+fecha(serie[i].d);
+    var lx=x(i)/W*b.width;tip.style.left=Math.max(60,Math.min(b.width-60,lx))+"px";tip.style.top=(y(serie[i].v)/H*b.height)+"px";tip.style.opacity=1}
+  function salir(){cruz.setAttribute("opacity",0);pto.setAttribute("opacity",0);tip.style.opacity=0}
+  var z=svg.querySelector("#zona");z.addEventListener("mousemove",mover);z.addEventListener("mouseleave",salir);
+  z.addEventListener("touchstart",mover,{passive:true});z.addEventListener("touchmove",mover,{passive:true});
+  document.getElementById("tabla-dias").innerHTML="<table><tr><th>"+t("dia")+"</th><th>"+t("visitas")+"</th></tr>"+serie.slice().reverse().map(function(s){return"<tr><td>"+fecha(s.d)+"</td><td>"+nf(s.v)+"</td></tr>"}).join("")+"</table>";
+}
+function consultas(){var r=azar(semilla(C.slug+"c")),f=C.fuentes,filas="";
+  for(var i=0;i<6;i++){var d=new Date(HOY);d.setDate(d.getDate()-1-Math.floor(i*1.3+r()*1.2));
+    var it=C.items[Math.floor(r()*r()*C.items.length)],fu=f[Math.floor(r()*r()*f.length)];
+    filas+="<tr><td>"+fecha(d)+"</td><td>"+esc(tx(it))+"</td><td>"+(1+Math.floor(r()*4))+"</td><td>"+esc(tx(fu.nombre))+"</td></tr>"}
+  document.getElementById("consultas").innerHTML="<tr><th>"+t("fecha")+"</th><th>"+t("pidio")+"</th><th>"+t("pers")+"</th><th>"+t("vino")+"</th></tr>"+filas}
+function pintar(){
+  pintarTextos();var d=datos(D);
+  document.getElementById("rango").textContent=t("del")+" "+fecha(d.serie[0].d)+" "+t("al")+" "+fecha(d.serie[d.serie.length-1].d);
+  document.getElementById("kpis").innerHTML=kpi(t("visitas"),nf(d.V),delta(d.V,d.Vp))+kpi(t("clics"),nf(d.Cl),delta(d.Cl,d.Clp))+kpi(t("wa"),nf(d.W),delta(d.W,d.Wp))+kpi(t("tasa"),(d.W/d.V*100).toFixed(1).replace(".",L==="es"?",":"."),"&nbsp;");
+  linea(d.serie);
+  barras("fuentes",C.fuentes.map(function(f){return tx(f.nombre)}),d.fuentes);
+  barras("items",C.items.map(tx),d.items);
+  barras("paises",C.paises.map(function(p){return tx(p.nombre)}),d.paises);
+  var m=Math.floor(d.seg/60),s=d.seg%60;
+  document.getElementById("fichas").innerHTML=[[d.cel+"%",t("cel")],[d.ing+"%",t("ing")],[d.nuevos+"%",t("nuevos")],[m+":"+(s<10?"0":"")+s+" min",t("min")]].map(function(f){return'<div class="ficha"><div class="n">'+f[0]+'</div><div class="t">'+f[1]+'</div></div>'}).join("");
+  consultas();
+}
+document.querySelectorAll(".idioma button").forEach(function(b){b.addEventListener("click",function(){L=b.dataset.l;try{localStorage.setItem(C.clave_idioma||"idioma",L)}catch(e){}pintar()})});
+document.querySelectorAll(".periodo button").forEach(function(b){b.addEventListener("click",function(){D=+b.dataset.d;pintar()})});
+var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){linea(datos(D).serie)},150)});
+pintar();
+})();
+</script>
+</body>
+</html>

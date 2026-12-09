@@ -207,6 +207,37 @@ footer a{text-underline-offset:3px}
 .pasos b{display:block;color:var(--mar);font-weight:600;font-size:1.0625rem}
 .pasos span{display:block;color:#33444a;font-size:.95rem;margin-top:4px}
 @media (min-width:900px){.pasos{grid-template-columns:repeat(5,1fr)}}
+
+/* ===== movimiento (9 dic 2026, pedido de Rama: webs bien animadas). Todo se apaga con prefers-reduced-motion. ===== */
+.progreso{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--amarillo,var(--sol));z-index:70;pointer-events:none}
+.cinta{background:var(--crema);overflow:hidden;padding:18px 0 4px;white-space:nowrap}
+.cinta .pista{display:inline-flex;will-change:transform}
+.cinta span{font-family:var(--display);font-size:clamp(1.25rem,1rem + 1.2vw,2rem);color:var(--mar);padding-right:.9em;opacity:.9}
+.cinta span::after{content:"✺";font-size:.55em;margin-left:.9em;vertical-align:.25em;color:var(--sol)}
+.mapa{background:var(--crema);padding:0 var(--margen) clamp(40px,5vw,72px)}
+.mapa .caja{max-width:1280px;margin-inline:auto;display:grid;border-radius:16px;overflow:hidden;border:1px solid rgba(0,0,0,.12);background:#fff}
+.mapa iframe{width:100%;height:320px;border:0;display:block}
+.mapa .dir{padding:22px 24px;color:var(--tinta);font-size:1rem;line-height:1.55}
+.mapa .dir b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1.15;color:var(--mar);margin-bottom:6px}
+.mapa .dir a{color:var(--mar);font-weight:600;text-underline-offset:3px}
+@media (min-width:900px){.mapa .caja{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.mapa iframe{height:380px}.mapa .dir{display:flex;flex-direction:column;justify-content:center;padding:36px}}
+.tarjeta{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.tarjeta img,.galeria .marco img{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){.tarjeta:hover{transform:translateY(-6px);box-shadow:0 22px 44px -22px rgba(0,0,0,.45)}.tarjeta:hover img{transform:scale(1.06)}.galeria figure:hover .marco img{transform:scale(1.05)}}
+.boton{transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+.boton:active{transform:scale(.97)}
+.js .revela{transition-delay:calc(var(--i,0)*90ms)}
+.js .sube{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
+.js .sube.visto{opacity:1;transform:none}
+@media (max-width:759px){.js .galeria .fila>.sube{opacity:1;transform:none}}
+.js .cortina img{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.2,.7,.2,1)}
+.js .cortina.visto img{clip-path:inset(0 0 0 0)}
+.js .hero .bloque>*{opacity:0;animation:aparece .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:.15s}
+.js .hero .bloque>*:nth-child(2){animation-delay:.27s}.js .hero .bloque>*:nth-child(3),.js .hero .bloque>*:nth-child(4){animation-delay:.42s}.js .hero .bloque>*:nth-child(5),.js .hero .bloque>*:nth-child(6){animation-delay:.56s}.js .hero .bloque>*:nth-child(n+7){animation-delay:.7s}
+.js .hero video{animation:acerca 9s ease-out forwards}
+@keyframes aparece{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes acerca{from{transform:scale(1.1)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.js .sube{opacity:1;transform:none;transition:none}.js .cortina img{clip-path:none;transition:none}.js .hero .bloque>*,.js .hero video{animation:none;opacity:1}.progreso{display:none}.tarjeta,.tarjeta img,.galeria .marco img{transition:none}}
 </style>
 </head>
 <body>
@@ -243,6 +274,8 @@ footer a{text-underline-offset:3px}
       </div>
     </div>
   </section>
+
+  <div class="cinta" aria-hidden="true"><div class="pista" data-cinta><span>Coaching</span><span>Surf guiding</span><span>Surf camps</span><span>Bocas del Toro</span><span>Las mejores olas, en bote</span></div></div>
 
   <!-- C · coaching -->
   <section class="mitad" id="coaching">
@@ -400,6 +433,18 @@ footer a{text-underline-offset:3px}
   </section>
 
   <!-- F · datos y reseñas (Google, 7 dic 2026) -->
+  <!-- mapa de Google con la dirección en texto oscuro (pedido de Rama, 8 dic) -->
+  <section class="mapa" id="mapa">
+    <div class="caja">
+      <iframe title="Mapa: Bocas Surf Academy" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Bocas+Surf+Academy,+Bocas+Town,+Panama&z=16&output=embed"></iframe>
+      <div class="dir">
+        <b>Bocas Surf Academy</b>
+        <span data-lang="es">Dentro de Bocas Pirates Dive Center</span><span data-lang="en">Inside Bocas Pirates Dive Center</span><br>Isla Colón, Bocas del Toro, Panamá<br>
+        <a href="https://www.google.com/maps/search/?api=1&query=Bocas+Surf+Academy+Bocas+del+Toro" target="_blank" rel="noopener"><span data-lang="es">Cómo llegar →</span><span data-lang="en">Directions →</span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="datos">
     <div class="contenedor">
       <span class="etiqueta" data-lang="es">Lo que dicen</span><span class="etiqueta" data-lang="en">What surfers say</span>
@@ -442,6 +487,7 @@ footer a{text-underline-offset:3px}
     <div>WhatsApp <a href="#" data-wa="general">+507 6922-3607</a><br><a href="mailto:bocasurfacademy@gmail.com">bocasurfacademy@gmail.com</a><br>Instagram <a href="https://www.instagram.com/bocassurfacademy_/" target="_blank" rel="noopener">@bocassurfacademy_</a></div>
     <div data-lang="es">Propuesta de Rama Lab · fotos de su web<br>y tomas aéreas de Rama Lab</div>
     <div data-lang="en">Proposal by Rama Lab · photos from their website<br>and aerial footage by Rama Lab</div>
+    <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
   </div>
 </footer>
 
@@ -508,6 +554,38 @@ footer a{text-underline-offset:3px}
     var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.15});
     document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
   }
+})();
+</script>
+<script>
+/* movimiento (9 dic 2026): barra de avance, cinta, cortinas, paralaje suave, entradas escalonadas y contadores. */
+(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  function ver(els,cls,th){els.forEach(function(el){if(rm||!IO){el.classList.add('visto');return}
+    var o=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');o.unobserve(x.target)}})},{threshold:th||.1,rootMargin:'0px 0px -6% 0px'});o.observe(el)})}
+  var cort=[].slice.call(document.querySelectorAll('.mitad>.foto-borde'));
+  cort.forEach(function(f){f.classList.add('cortina')});ver(cort,'cortina',.12);
+  var esc=[];
+  ['.tarjetas>.tarjeta','.galeria .fila>figure','.resenas>blockquote','.cifras>div','.pasos>*','.metodo li','.mapa .caja'].forEach(function(s){
+    var g={};[].slice.call(document.querySelectorAll(s)).forEach(function(el){
+      if(el.classList.contains('revela')||(el.closest&&el.parentNode.closest('.revela')))return;
+      var p=el.parentNode;p.__n=(p.__n||0);el.style.setProperty('--i',p.__n%3);p.__n++;el.classList.add('sube');esc.push(el)})});
+  ver(esc,'sube',.08);
+  document.querySelectorAll('.cifras b').forEach(function(el){
+    var txt=el.textContent.trim();if(rm||!IO||!/^\d+([.,]\d+)?$/.test(txt))return;
+    var coma=txt.indexOf(',')>-1,fin=parseFloat(txt.replace(',','.')),dec=(txt.split(/[.,]/)[1]||'').length;
+    var o=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;o.disconnect();var t0=null;
+      function paso(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1300),e=1-Math.pow(1-p,3),v=(fin*e).toFixed(dec);el.textContent=coma?v.replace('.',','):v;if(p<1)requestAnimationFrame(paso);else el.textContent=txt}
+      requestAnimationFrame(paso)})},{threshold:.6});o.observe(el)});
+  if(rm)return;
+  var barra=document.createElement('div');barra.className='progreso';document.body.appendChild(barra);
+  var cinta=document.querySelector('[data-cinta]');if(cinta){cinta.innerHTML+=cinta.innerHTML+cinta.innerHTML}
+  var par=[].slice.call(document.querySelectorAll('.mitad>.foto-borde img'));
+  var tick=false,x=0,ult=window.scrollY,ancho=0;
+  function cuadro(){tick=false;var y=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight,vh=window.innerHeight;
+    barra.style.transform='scaleX('+(h>0?y/h:0)+')';
+    par.forEach(function(im){if(!im.naturalWidth||im.naturalWidth<im.clientWidth*1.08)return;var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var c=(r.top+r.height/2-vh/2)/vh;im.style.transform='scale(1.08) translateY('+(c*-3.5).toFixed(2)+'%)'})}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(cuadro)}},{passive:true});cuadro();
+  if(cinta){(function mover(){if(!ancho)ancho=cinta.scrollWidth/3;var y=window.scrollY;x-=.6+Math.min(6,Math.abs(y-ult)*.25);ult=y;if(ancho&&-x>=ancho)x+=ancho;cinta.style.transform='translateX('+x.toFixed(1)+'px)';requestAnimationFrame(mover)})()}
 })();
 </script>
 </body>
