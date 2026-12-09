@@ -477,7 +477,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   function lang(){return d.lang==='es'?'es':'en'}
   function setLang(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem('ayanuka-idioma',l)}catch(e){}}
   var guardado=null;try{guardado=localStorage.getItem('ayanuka-idioma')}catch(e){}
-  setLang(guardado==='es'?'es':'en');
+  setLang(guardado==='es'||guardado==='en'?guardado:((navigator.language||'en').slice(0,2)==='es'?'es':'en'));
   document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
   // medición: GA4 ya está en su web; falta el píxel de Meta. Cada reserva dispara un evento con la sesión.
   function medir(nombre){try{if(window.fbq)fbq('track','Contact',{sesion:nombre});if(window.gtag)gtag('event','reserva_whatsapp',{sesion:nombre})}catch(e){}}
@@ -537,5 +537,100 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
   }
 })();
 </script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#8f5f26;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
 </body>
 </html>

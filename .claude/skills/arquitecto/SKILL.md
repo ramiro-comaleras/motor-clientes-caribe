@@ -47,13 +47,20 @@ La página tiene que sentirse como pasar fotos, no como leer un documento. Rama 
 - Arriba, la franja fina: "Propuesta para <marca> · Rama Lab".
 - **No inventes nada:** ni reseñas, ni precios, ni premios, ni años. Si falta una foto, se resuelve con diseño, nunca con stock ni con personas generadas con IA.
 
+## Antes de la revisión: fotos, movimiento, panel y chequeo
+1. **Fotos del Instagram:** `python3 scripts/fotos_ig.py <cuenta> casos/<slug>` y elegí mirando `fotos-ig/` (estándar, sección 12).
+2. **Todo lo que la marca publica está en la demo:** hacé la lista (web, Instagram, Google, Booking) y tachá. Si falta algo, Rama lo va a ver.
+3. **Movimiento:** `python3 scripts/animar.py casos/<slug>` (estándar, sección 10).
+4. **Panel del dueño:** `python3 scripts/admin.py casos/<slug> --iniciar`, completá `admin.json` y `python3 scripts/admin.py casos/<slug>` (estándar, sección 11).
+5. **Chequeo:** `python3 scripts/chequeo.py casos/<slug>` hasta que dé `"ok": true` (celu y PC, español e inglés). Leé la tabla de errores anteriores (estándar, sección 9) antes de pasar el turno.
+
 ## Revisión
 1. Capturas: `captura.py ... despues-movil.png movil` y `despues-escritorio.png`, más el `recorrido`. Tiene que dar `scroll_horizontal_px` 0, sin errores de consola y sin contenido invisible.
 2. Guardá en `diseno.md` los números, la dirección visual en una línea, qué hiciste con cada fuga y de dónde sale cada dato delicado (precios, nombres y fotos).
 3. Pasale el turno al **director-de-arte** (skill del repo). Aplicá sus cambios de `revision.md`. Como mucho 2 rondas.
 
 ## Cuando dice APROBADA
-`python3 scripts/publicar.py casos/<slug>` (sube solo `index.html` y los videos del hero). Comprobá que la salida trae `"publica": true` y que la URL quedó en `url.txt`. Después:
+`python3 scripts/publicar.py casos/<slug>` (sube `index.html`, `admin.html`, los videos y las fotos locales). Comprobá que la salida trae `"publica": true` y que la URL quedó en `url.txt`. Después:
 `python3 scripts/estado.py pasar casos/<slug> arquitecto comunicador --nota "APROBADA; URL en url.txt"`.
 
 ## Lo que no hacés

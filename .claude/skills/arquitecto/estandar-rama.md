@@ -85,7 +85,56 @@ Hay seis composiciones. **Nunca uses la misma dos veces seguidas**, y en una pá
 - El logo de la marca si es un SVG o una imagen limpia. Si no, su nombre con la tipografía de títulos, en versalitas.
 - En el celular, solo el logo, el idioma y el botón de reservar o de WhatsApp.
 
-## 8. Revisión antes de entregar
+## 8. Revisión antes de entregar: celu Y PC, siempre las dos
 
-- Capturas en 393, 1440 y 2560 px, y el recorrido completo en el celular y en la computadora.
+- `python3 scripts/chequeo.py casos/<slug>` tiene que dar `"ok": true`. Abre la demo en celu (390 px) y en PC (1440 px), en español y en inglés, y falla con los errores de la sección 9. Los `avisos` se resuelven o se justifican en `diseno.md`.
+- Después, capturas en 393, 1440 y 2560 px, y el recorrido completo en el celular y en la computadora. Una demo revisada solo en el celu, o solo en la PC, no está revisada.
+- Cambiá el idioma y volvé a mirar: el español es más largo que el inglés y rompe cosas que en inglés entran.
+- Abrí también `admin.html` en las dos pantallas.
 - En cada pantalla del recorrido preguntate: ¿la imagen se ve más que el texto? ¿El texto está en un rincón tranquilo? ¿Esta sección se ve distinta de la anterior?
+
+## 9. Errores que ya cometimos (y la regla que salió de cada uno)
+
+Rama pidió el 8-dic-2026 que nadie repita un error anterior. Cada línea es un error real, con su caso. Lo que se puede medir lo frena `scripts/chequeo.py`; lo demás es de ojo y lo frena el director de arte.
+
+| Qué pasó | Regla | Quién lo frena |
+|---|---|---|
+| El nombre de la marca iba chico en el encabezado y el hero decía otra cosa (8 dic, varias demos; Bocas Real Estate seguía así el 9 dic) | La marca es protagonista del hero: su logo real en grande, o su nombre como h1 aunque pase de 64 px | chequeo.py |
+| Texto blanco sobre arena u orilla clara (The Experience, Surf Academy) | El texto va sobre una toma oscura o se mueve. Miralo en cada pantalla del recorrido | director de arte |
+| Tours «a consultar» sin nada más (Crossing, Water Excursions) | Cada tour, clase o servicio lleva descripción, qué incluye, duración y precio si está publicado; si no, «te lo confirmamos por WhatsApp» y se anota pedírselo | chequeo.py avisa |
+| La demo tenía menos que la web original (Tours Bocas: faltaban las suites) | Antes de diseñar, lista de TODO lo que la marca publica (web, Instagram, Google, Booking). La demo no puede tener menos. Rama las compara | director de arte, contra la web original |
+| Habitaciones con una foto y «Consultar» (Tierra Verde, Divers) | Cada categoría con carrusel de fotos, descripción, camas o m², «Ver precio» y «desde US$X» con fuente y fecha; check-in y check-out, servicios y qué hay cerca con distancias | chequeo.py avisa |
+| Demo solo en inglés para un público mezclado | Selector EN/ES, español de tú (Panamá, Costa Rica: nunca voseo), y la demo abre en el idioma del teléfono | chequeo.py |
+| La dirección iba escrita sobre un video de olas (Ayanuka) | Sección «Cómo llegar» con el mapa de Google embebido (`maps?q=<marca>&output=embed`) y la dirección en texto oscuro sobre fondo liso | chequeo.py avisa |
+| El plan decía «su web está suspendida» y andaba (Divers) | Nada sobre la web del cliente se afirma sin abrirla dos veces el mismo día | radiólogo |
+| «La web se rompe en el celu» y no se rompía (Tours Bocas, Coral Bay) | Las fugas se prueban en celu real o en la Mac a 393 px, dos veces (skill del radiólogo) | radiólogo |
+| Se vendió «reserva directa» a quien ya la tenía (Coral Bay) | Si ya reserva directo en 1 o 2 toques, el ángulo es otro: dron, contenido, medición | radiólogo |
+| Fotos de 1000 px a pantalla completa (Divers, 6 dic) | Solo las tomas de Rama van a pantalla completa; las fotos del negocio, mitad y mitad o galería | chequeo.py avisa |
+| Degradados que apagaban la foto, títulos gigantes al centro, Bodoni que no se leía (Divers, 6 dic) | Secciones 1, 2 y 3 de este estándar | director de arte |
+| En el celu en español la página se corría 163 px de costado; en inglés no (Tierra Verde, encontrado el 9 dic: un `span:last-child` con `nowrap` agarraba el texto largo) | Se revisa en los dos idiomas y en las dos pantallas. 0 px de desborde en las cuatro combinaciones | chequeo.py |
+| Demos «aprobadas» que nadie había abierto en la otra pantalla | Sin celu Y PC no hay APROBADA | director de arte |
+| Un hero de baja resolución que a Rama le gustaba casi se cambia (Divers) | Si a Rama le gusta algo, no se cambia sin preguntarle, aunque rompa una regla | arquitecto |
+
+Cuando Rama corrija algo nuevo: 1) se arregla, 2) se suma una fila acá, y 3) si se puede medir, se suma el chequeo a `scripts/chequeo.py`. Así el error no depende de la memoria de nadie.
+
+## 10. Movimiento: webs bien animadas
+
+Pedido de Rama (8-dic-2026): que las demos se sientan vivas. Se pone con `python3 scripts/animar.py casos/<slug>` (se puede volver a correr), que suma, encima de los `.revela` de la demo:
+
+- **Entrada del hero** por partes: etiqueta, nombre, bajada y botón suben uno detrás del otro.
+- **Revelado escalonado** de todo lo que entra en pantalla: títulos, párrafos, listas, tarjetas (90 ms entre hermanos).
+- **Fotos que entran con un zoom corto** (de 1,045 a 1), solo si no llegan al borde.
+- **Texto que flota** unos 30 px sobre las imágenes a pantalla completa mientras bajás.
+- **Barra de avance** fina arriba, con el color de la marca.
+- **Cifras que cuentan** hasta su valor (el valor final es el que estaba escrito y verificado).
+- **Botones y tarjetas que responden** al mouse y al toque.
+
+Los límites no cambian: solo `transform` y `opacity`, nada de scroll secuestrado ni de `background-attachment: fixed`, todo se apaga con `prefers-reduced-motion`, y sin JS se ve todo. El movimiento acompaña a la imagen: si distrae de la foto, sobra. Si una demo pide algo propio (un carrusel que avanza solo, un video que arranca al entrar), se suma en su `index.html` y se anota en `diseno.md`.
+
+## 11. Panel del dueño
+
+Cada demo lleva `admin.html` (`python3 scripts/admin.py casos/<slug>`, detalle en `scripts/LEEME.md`): visitas, de dónde llegan, qué miran y cuántos escriben, con **datos de muestra marcados como muestra** y la lista de lo que se conecta después (Google Analytics 4, perfil de Google, píxel de Meta). Los `items` del panel son lo que la demo muestra de verdad. Nunca un número presentado como real.
+
+## 12. Fotos del Instagram de la marca
+
+`python3 scripts/fotos_ig.py <cuenta> casos/<slug>` baja las fotos de los 6 posteos públicos más nuevos (con carruseles) y deja `fotos-ig/indice.json` ordenado por me gusta y resolución. Elegí mirándolas: la más votada no siempre muestra lo que vende. Son fotos de la marca para SU demo; en `diseno.md` va de qué posteo sale cada una. Las de menos de 1000 px, solo en galería chica.
