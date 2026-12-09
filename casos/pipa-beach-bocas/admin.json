@@ -1,0 +1,40 @@
+{
+  "slug": "pipa-beach-bocas",
+  "marca": "Pipa Beach Bocas",
+  "acento": "#c2255c",
+  "oscuro": "#10261d",
+  "fondo": "#f8f0e1",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar por WhatsApp",
+    "en": "Book on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Lo más visto de la carta",
+    "en": "Most viewed on the menu"
+  },
+  "items": [
+    {
+      "es": "Camarones al ajillo",
+      "en": "Garlic shrimp"
+    },
+    {
+      "es": "Milanesa napolitana",
+      "en": "Milanesa napolitana"
+    },
+    {
+      "es": "Ensaladas frescas",
+      "en": "Fresh salads"
+    },
+    {
+      "es": "Desayuno frente al mar",
+      "en": "Breakfast by the sea"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "pipa-idioma"
+}

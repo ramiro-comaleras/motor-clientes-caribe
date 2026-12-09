@@ -1,0 +1,269 @@
+{
+  "marca": "Shanti by Reggaeland",
+  "tipo": "Café, bar y restaurante con terraza sobre el agua",
+  "lugar": "Calle principal (Calle 3ra), Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "instagram": "shanti_bocas",
+  "en_una_frase": "Tiene 4,9 con 148 reseñas, pero en Google su «Sitio web» abre Instagram, donde el menú está solo en destacadas y no hay link para reservar. Le armamos la página con el menú, la terraza y su misma reserva a un toque.",
+  "ofrecer_primero": "La página web con menú (ya está la demo). De segundo, video con dron de la terraza al atardecer y fotos limpias de las pizzas. Después, el asistente de WhatsApp. No ofrecer sistema de reservas: ya tienen Eveve.",
+  "portada": {
+    "antes": "antes-movil.png",
+    "despues": "despues-movil-recorrido-01.png"
+  },
+  "buscador": {
+    "titulo": "4,9 en Google y su «web» es Instagram",
+    "por_que": [
+      "En Google, «Sitio web» lleva a instagram.com/shanti_bocas (9 dic 2026).",
+      "El perfil de Instagram no tiene link, teléfono ni WhatsApp; la reserva solo aparece en Google.",
+      "El menú está solo en historias destacadas; publicaron 2 precios en una pizarra."
+    ],
+    "datos": [
+      [
+        "Instagram",
+        "804 seguidores · 75 publicaciones · último posteo 8 dic 2026 · cuenta en inglés"
+      ],
+      [
+        "Web",
+        "No tiene (Google apunta a Instagram)"
+      ],
+      [
+        "Google",
+        "4,9 · 148 reseñas · lun a sáb 7:30 a 21:00, domingo cerrado (9 dic 2026)"
+      ],
+      [
+        "Reserva hoy",
+        "Eveve, solo desde la ficha de Google"
+      ],
+      [
+        "Quién decide",
+        "No aparece (Google: «se identifica como mujer empresaria»)"
+      ],
+      [
+        "Teléfono",
+        "+507 6981-2749 · WhatsApp: no se pudo verificar"
+      ]
+    ],
+    "descartadas": [],
+    "capturas": [
+      [
+        "antes-movil.png",
+        "Lo que encuentra hoy quien los busca desde el celu"
+      ],
+      [
+        "radiografia/instagram-sin-sesion-393.png",
+        "Su Instagram sin sesión"
+      ]
+    ]
+  },
+  "radiologo": {
+    "titulo": "El botón «Sitio web» abre Instagram",
+    "fugas": [
+      [
+        "«Sitio web» en Google lleva a Instagram",
+        "Sin sesión aparece el cartel de la app, y el menú está solo en historias destacadas."
+      ],
+      [
+        "En Instagram no hay cómo reservar",
+        "Sin link, teléfono ni WhatsApp. La reserva (Eveve) solo aparece en Google."
+      ],
+      [
+        "El horario no coincide",
+        "Google: lun a sáb 7:30 a 21:00. Bio de Instagram: 7:30 am a 10:30 pm."
+      ]
+    ],
+    "datos": [
+      [
+        "Toques hasta reservar",
+        "Desde Google, 1 toque. Desde Instagram, no hay camino"
+      ],
+      [
+        "Anuncios en Meta",
+        "A verificar"
+      ],
+      [
+        "TripAdvisor",
+        "No se pudo verificar"
+      ]
+    ],
+    "frase": "En Google, tu botón «Sitio web» abre Instagram: el que no tiene la app no ve el menú ni puede reservar.",
+    "capturas": [
+      [
+        "radiografia/instagram-sin-sesion-393.png",
+        "Su perfil en el celu, sin sesión"
+      ]
+    ]
+  },
+  "demo_web": {
+    "titulo": "Su logo, su terraza, su menú y su misma reserva",
+    "como_tapa_las_fugas": [
+      "Página propia que abre de una, con menú, fotos y mapa.",
+      "«Reserva tu mesa» arriba, en el hero, en la barra fija y al final, apuntando a su reserva de siempre (no se vende un sistema nuevo).",
+      "Solo afirma el horario que coincide (abre 7:30, domingo cerrado); la hora de cierre queda para confirmar."
+    ],
+    "capturas": [
+      [
+        "despues-movil-recorrido-01.png",
+        "Hero: tu toma de Bocas Town con su logo"
+      ],
+      [
+        "despues-movil-recorrido-02.png",
+        "La terraza"
+      ],
+      [
+        "despues-movil-recorrido-04.png",
+        "El menú con sus 2 precios publicados"
+      ],
+      [
+        "despues-movil-recorrido-06.png",
+        "Street Pizzas"
+      ],
+      [
+        "despues-movil-recorrido-08.png",
+        "Sus palabras y el café"
+      ],
+      [
+        "despues-movil-recorrido-13.png",
+        "Mapa y reserva"
+      ],
+      [
+        "despues-escritorio.png",
+        "En la PC"
+      ]
+    ],
+    "vueltas": [
+      [
+        "Versión 1",
+        "El director de arte pidió agrandar el logo del hero, cambiar la foto del café que se estiraba en pantalla grande, sacar textos que no salían de sus posteos y separar el equipo del mapa."
+      ],
+      [
+        "Versión 2",
+        "APROBADA."
+      ]
+    ],
+    "medido": "Revisada en 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada ni repetida. chequeo.py ok en vivo."
+  },
+  "pendientes": [
+    "Probá que el +507 6981-2749 tenga WhatsApp antes de mostrar la demo.",
+    "Pedí el menú completo con precios (solo hay 2 publicados) y la hora de cierre real.",
+    "Las fotos de pizza tienen luz roja de neón: ofrecé fotos limpias.",
+    "La toma del hero es del pueblo, no de su terraza: ofrecé filmarla con el dron."
+  ],
+  "no_decir": [
+    "Quién es la dueña (no aparece).",
+    "Que el +507 6981-2749 es su WhatsApp (no se pudo verificar).",
+    "No ofrezcas «sistema de reservas»: ya tienen Eveve.",
+    "La hora de cierre (Google y su bio no coinciden)."
+  ],
+  "contacto": {
+    "idioma": "inglés (toda su cuenta está en inglés). Si te contestan en español, seguí en español de tú.",
+    "antes": "Antes de mandarlo: buscá \"Shanti by Reggaeland\" en Google desde el celu y tocá \"Sitio web\": tiene que seguir llevando a su Instagram. Y fijate que su perfil de Instagram siga sin link ni botón de reserva. Si ya lo cambiaron, avisá y se reescribe el DM.",
+    "tiempos": [
+      {
+        "titulo": "Calentar",
+        "cuando": "Mié 16 a vie 18 de diciembre",
+        "pasos": [
+          "Mié 16: seguí @shanti_bocas y me gusta al posteo 3 (la terraza). https://www.instagram.com/p/DgeBTD3AGjv/",
+          "Jue 17: me gusta al posteo 2 (café con lluvia). Mirar sus historias. https://www.instagram.com/p/Dgpwzinh58J/",
+          "Vie 18: me gusta al posteo 4 (Mango Sunset). Mirar sus historias. https://www.instagram.com/p/DgYM5lBz3vG/"
+        ],
+        "mensajes": []
+      },
+      {
+        "titulo": "Responder una historia",
+        "cuando": "Vie 18 a lun 21",
+        "pasos": [
+          "Una sola respuesta, según lo que suban."
+        ],
+        "mensajes": [
+          [
+            "Si suben la terraza o la vista",
+            "That view never gets old. Is sunset the busiest time on the deck?"
+          ],
+          [
+            "Si suben un plato o una pizza",
+            "That looks so good. Is it on the regular menu or today's special?"
+          ],
+          [
+            "Si suben un trago",
+            "Love the flower on top. What's in it?"
+          ],
+          [
+            "Si suben música en vivo",
+            "Great vibe! Which nights do you have live music?"
+          ],
+          [
+            "Si no suben historias hasta el lun 21: comentario en el posteo 3",
+            "Best deck in town. Those views!"
+          ]
+        ]
+      },
+      {
+        "titulo": "Conversar",
+        "cuando": "Si contestan",
+        "pasos": [
+          "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+        ],
+        "mensajes": [
+          [
+            "Mensaje 1",
+            "Thanks for the reply! I live here in Bocas and I shoot drone video and build websites for hotels and restaurants on the island."
+          ],
+          [
+            "Mensaje 2",
+            "I saw you have 4.9 on Google with 148 reviews. That's hard to get. Do most people book a table or just walk in?"
+          ],
+          [
+            "Mensaje 3",
+            "Your deck over the water would look amazing from above at sunset."
+          ]
+        ]
+      },
+      {
+        "titulo": "El ofrecimiento",
+        "cuando": "Cuando está caliente (o el mar 22 si no contestaron)",
+        "pasos": [
+          "Antes de mandarlo: buscá \"Shanti by Reggaeland\" en Google desde el celu y tocá \"Sitio web\": tiene que seguir llevando a su Instagram. Y fijate que su perfil de Instagram siga sin link ni botón de reserva. Si ya lo cambiaron, avisá y se reescribe el DM."
+        ],
+        "mensajes": [
+          [
+            "DM",
+            "One thing I noticed: on Google, your 'Website' button opens Instagram, so a visitor can't see the menu or book without the app. And your booking link only shows on Google, not on your profile. I put together how it could look: https://shanti-bocas-ramalab.vercel.app Could we go over it on a 15-minute call, or I can stop by?"
+          ]
+        ]
+      }
+    ],
+    "si_contestan": [
+      [
+        "«Yes, let's talk»",
+        "Great! Does tomorrow or Thursday work? 15 minutes, on a call or I can stop by when it's quiet."
+      ],
+      [
+        "«How much is it?» (no des precio por chat)",
+        "It depends on what you need (the website, WhatsApp answering on its own, or video too). Let's take 15 minutes and I'll send you a proposal with numbers."
+      ],
+      [
+        "«We already have someone» / «Instagram is enough»",
+        "Good to hear! Keep the proposal as an idea. And if you ever want drone video of the deck at sunset, I'm around."
+      ],
+      [
+        "«Who are you?»",
+        "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and WhatsApp bookings for hotels and restaurants in the area."
+      ]
+    ],
+    "si_no_contestan": [
+      [
+        "Seguimiento, 4 días después del DM (sáb 26 si mandaste el mar 22)",
+        "Leaving this here again in case it got buried: https://shanti-bocas-ramalab.vercel.app If it's not the right time, just tell me and I won't insist."
+      ],
+      [
+        "Si tampoco contestan",
+        "no insistas más por Instagram. Queda a tu criterio pasar por Shanti (calle principal, Bocas Town; domingos cerrado) a tomar un café y mostrarlo en el celu."
+      ]
+    ]
+  },
+  "preguntas_llamada": [
+    "¿Cuántas mesas les entran por la reserva de Google por semana y cuántas por mensaje de Instagram?",
+    "¿El turista que llega a Bocas los encuentra antes de venir, o los descubre caminando por la calle principal?",
+    "¿Qué quieren llenar más: los desayunos, las cenas o las noches de música en vivo?"
+  ],
+  "demo": "https://shanti-bocas-ramalab.vercel.app"
+}

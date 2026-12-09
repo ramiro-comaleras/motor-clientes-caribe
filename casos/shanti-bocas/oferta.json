@@ -1,0 +1,50 @@
+{
+  "slug": "shanti-bocas",
+  "marca": "Shanti by Reggaeland",
+  "idioma": "en",
+  "medido": "2026-12-09",
+  "sin_web": true,
+  "titular": "Your menu and your deck, one tap away",
+  "bajada": "A page of your own with the deck, the menu, Street Pizzas and your booking button, to put on Google and on your Instagram profile.",
+  "vimos": [
+    {
+      "titulo": "On Google, your Website button opens Instagram",
+      "dato": "You have 4.9 with 148 reviews on Google Maps. The Website button goes to instagram.com/shanti_bocas, which asks visitors without the app to log in.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "Your Instagram profile has no link",
+      "dato": "There is no link, phone number or WhatsApp button on the profile. Your table booking shows only on Google.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "The menu lives in story highlights",
+      "dato": "The menu is only in highlights. Two prices appear on a chalkboard photo from September 20.",
+      "fuente": "Instagram"
+    }
+  ],
+  "propuesta": [
+    "Your real logo up front, over Bocas Town at sunset in the first screen.",
+    "The deck over the water, the menu with the dishes from your posts, Street Pizzas, cocktails, desserts and coffee.",
+    "A Book a table button at the top, in the first screen and in a fixed bar on mobile, opening the same booking you use today.",
+    "Live music, birthdays, gift cards, your team and your Google rating, with a map of the main street.",
+    "Everything in English and Spanish, with a dashboard for you (shown with sample data in the proposal)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No va «reservas»: ya usan Eveve desde Google y la demo apunta ahí.",
+    "Solo hay 2 precios publicados: pedí el menú completo y la hora de cierre real (Google dice 21:00, su bio 10:30 pm).",
+    "No se pudo verificar quién es la dueña ni que el +507 6981-2749 tenga WhatsApp.",
+    "El video con dron de la terraza va como opcional (USD 250). Fotos limpias de las pizzas no están en el catálogo: si las querés cotizar, decime."
+  ],
+  "demo": "https://shanti-bocas-ramalab.vercel.app",
+  "fecha": "2026-12-09",
+  "clave": "bca4d7"
+}

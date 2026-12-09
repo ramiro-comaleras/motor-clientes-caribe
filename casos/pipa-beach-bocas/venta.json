@@ -1,0 +1,50 @@
+{
+  "slug": "pipa-beach-bocas",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Pipa Beach Bocas",
+  "instagram": "pipabeachbocas",
+  "lugar": "Big Creek, antes del puente, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-16",
+      "hasta": "2026-12-18",
+      "pasos": [
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: seguí @pipabeachbocas y me gusta al posteo 4 (Pipa es familia). https://www.instagram.com/p/Dfsd9TzFP1X/"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta al posteo 2 (este sol, estos colores). Mirar sus historias. https://www.instagram.com/p/DgFiBBSBQYE/"
+        },
+        {
+          "fecha": "2026-12-18",
+          "texto": "Vie 18: me gusta al posteo 1 (Kids Market). Mirar sus historias. https://www.instagram.com/p/Dga0bQspHi8/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-18",
+      "hasta": "2026-12-21"
+    },
+    "t4": {
+      "tope": "2026-12-22"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-16"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-09"
+}

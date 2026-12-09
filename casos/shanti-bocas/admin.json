@@ -1,0 +1,40 @@
+{
+  "slug": "shanti-bocas",
+  "marca": "Shanti by Reggaeland",
+  "acento": "#c8321a",
+  "oscuro": "#24160e",
+  "fondo": "#fbf4e6",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"DM Sans\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar mesa",
+    "en": "Book a table"
+  },
+  "items_titulo": {
+    "es": "Lo más visto del menú",
+    "en": "Most viewed on the menu"
+  },
+  "items": [
+    {
+      "es": "Shrimp Burger",
+      "en": "Shrimp Burger"
+    },
+    {
+      "es": "Street Pizzas",
+      "en": "Street Pizzas"
+    },
+    {
+      "es": "Chipotle Shrimp",
+      "en": "Chipotle Shrimp"
+    },
+    {
+      "es": "Café y jugos",
+      "en": "Coffee & juices"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 65,
+  "clave_idioma": "shanti-idioma"
+}

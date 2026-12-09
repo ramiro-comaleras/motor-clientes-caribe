@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Baja las fotos de los últimos posteos públicos de una cuenta de Instagram y las ordena.
 
-Uso:  python3 scripts/fotos_ig.py <cuenta> casos/<slug> [--carpeta fotos-ig]
+Uso:  python3 scripts/fotos_ig.py <cuenta> casos/<slug> [--carpeta fotos-ig] [--posteos cod1,cod2,...]
+
+--posteos suma posteos más viejos por su código (los que se ven en el perfil público desde
+el navegador de la Mac): así se eligen fotos de más de 6 posteos sin iniciar sesión.
 
 Lee el embed público (instagram.com/<cuenta>/embed/), sin iniciar sesión: da los 6 posteos
 más nuevos, con sus carruseles, me gusta, comentarios, fecha y texto. Guarda cada foto en
@@ -38,12 +41,29 @@ def contexto(html):
         return None
 
 
+def fecha_de(code):
+    """La fecha de un posteo sale de su código (los primeros 41 bits son el momento)."""
+    A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
+    n = 0
+    for ch in code[:11]:
+        n = n * 64 + A.index(ch)
+    return ((n >> 23) + 1314220021721) // 1000
+
+
 def main():
+    extra = []
+    if "--posteos" in sys.argv:
+        i = sys.argv.index("--posteos")
+        extra = [x for x in sys.argv[i + 1].split(",") if x]
+        del sys.argv[i:i + 2]
+    if "--carpeta" in sys.argv:
+        i = sys.argv.index("--carpeta")
+        sys.argv[i + 1:i + 2] = ["--carpeta=" + sys.argv[i + 1]]
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 2:
         salir(False, error="uso: fotos_ig.py <cuenta> casos/<slug> [--carpeta fotos-ig]")
     cuenta, caso = args[0].lstrip("@"), args[1].rstrip("/")
-    carpeta = sys.argv[sys.argv.index("--carpeta") + 1] if "--carpeta" in sys.argv else "fotos-ig"
+    carpeta = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--carpeta=")), "fotos-ig")
     if not os.path.isdir(caso):
         salir(False, error="no existe " + caso)
     try:
@@ -73,6 +93,40 @@ def main():
     destino = os.path.join(caso, carpeta)
     os.makedirs(destino, exist_ok=True)
     fotos, avisos = [], []
+    vistos = {(g.get("shortcode_media") or {}).get("shortcode") for g in c["graphql_media"]}
+    for code in extra:
+        if code in vistos:
+            continue
+        rp = pedir(f"https://www.instagram.com/p/{code}/embed/captioned/")
+        cp = contexto(rp.text) if rp else None
+        sm = ((cp or {}).get("gql_data") or {}).get("shortcode_media")
+        if not sm and rp:  # posteo de una sola foto: viene en el HTML, sin JSON
+            import html as _html
+            im = re.search(r'<img[^>]*class="EmbeddedMediaImage"[^>]*>', rp.text)
+            if im:
+                tag = _html.unescape(im.group(0))
+                urls = re.findall(r'(https://\S+?) (\d+)w', (re.search(r'srcset="([^"]*)"', tag) or [None, ""])[1])
+                mejor = max(urls, key=lambda u: int(u[1]))[0] if urls else (re.search(r'src="([^"]*)"', tag) or [None, None])[1]
+                quien = re.search(r'class="UsernameText">([^<]+)', rp.text)
+                cap = re.search(r'class="Caption"(.*?)</div>', rp.text, re.S)
+                texto = _html.unescape(re.sub(r"<[^>]+>", " ", cap.group(1))).strip() if cap else ""
+                A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
+                n = 0
+                for ch in code[:11]:
+                    n = n * 64 + A.index(ch)
+                sm = {"shortcode": code, "display_url": mejor, "is_video": False, "__typename": "GraphImage",
+                      "taken_at_timestamp": ((n >> 23) + 1314220021721) // 1000,
+                      "owner": {"username": quien.group(1) if quien else cuenta},
+                      "edge_media_to_caption": {"edges": [{"node": {"text": texto}}]}}
+        if not sm:
+            avisos.append(f"{code}: no se pudo leer el posteo")
+            continue
+        if ((sm.get("owner") or {}).get("username") or cuenta).lower() != cuenta.lower():
+            avisos.append(f"{code}: es de @{sm['owner']['username']}, no de la marca; no se bajó")
+            continue
+        vistos.add(code)
+        c["graphql_media"].append({"shortcode_media": sm})
+        time.sleep(1.5)
     for g in c["graphql_media"]:
         p = g.get("shortcode_media") or {}
         code = p.get("shortcode")
@@ -81,13 +135,16 @@ def main():
         texto = ((p.get("edge_media_to_caption") or {}).get("edges") or [{}])[0].get("node", {}).get("text", "")
         base = {
             "posteo": f"https://www.instagram.com/p/{code}/",
-            "fecha": datetime.datetime.fromtimestamp(p.get("taken_at_timestamp", 0), datetime.timezone.utc).strftime("%Y-%m-%d"),
+            "fecha": datetime.datetime.fromtimestamp(p.get("taken_at_timestamp") or fecha_de(code), datetime.timezone.utc).strftime("%Y-%m-%d"),
             "me_gusta": (p.get("edge_liked_by") or {}).get("count"),
             "comentarios": (p.get("edge_media_to_comment") or {}).get("count"),
             "texto": texto[:220],
         }
         medios = [(p.get("display_url"), p.get("is_video", False))]
-        if p.get("__typename") == "GraphSidecar":
+        if p.get("__typename") == "GraphSidecar" and (p.get("edge_sidecar_to_children") or {}).get("edges"):
+            medios = [(h["node"].get("display_url"), h["node"].get("is_video", False))
+                      for h in p["edge_sidecar_to_children"]["edges"]]
+        elif p.get("__typename") == "GraphSidecar":
             rp = pedir(f"https://www.instagram.com/p/{code}/embed/captioned/")
             cp = contexto(rp.text) if rp else None
             hijos = (((cp or {}).get("context", {}).get("media") or (cp or {}).get("gql_data", {}).get("shortcode_media") or {})
@@ -127,7 +184,7 @@ def main():
         "cuenta": cuenta, "nombre": c.get("full_name"), "seguidores": c.get("followers_count"),
         "publicaciones": c.get("posts_count"), "historia_publica": c.get("has_public_story"),
         "visto": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "fuente": f"instagram.com/{cuenta}/embed/ (público, sin sesión): solo los 6 posteos más nuevos",
+        "fuente": f"instagram.com/{cuenta}/embed/ (público, sin sesión): los 6 posteos más nuevos" + (f" y {len(extra)} pedidos por código" if extra else ""),
         "ultimo_posteo": max((f["fecha"] for f in fotos), default=None),
         "fotos": fotos, "avisos": avisos,
     }
