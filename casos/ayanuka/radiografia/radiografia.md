@@ -31,3 +31,13 @@ Frase: "Tenés casi 30 mil seguidores y 11 sesiones por semana, pero cada lugar 
 Marca wellness, en inglés (su público son viajeros). La demo tiene que tapar las 3 fugas: agenda de la semana como texto (no imagen) con un botón "Book" por sesión que abra WhatsApp con texto precargado ("Hi! I'd like to book <sesión> on <día> for <N> people") como muestra del agente; precios reales de su web (pricing-movil.png); colores cálidos y dorados como su material. No inventes sesiones, horarios ni precios.
 
 Fuentes: pixeles.json (buscador, 7 dic), portada-movil.png, bookings-movil.png, schedule-1-movil.png y pricing-movil.png (captura.py, 7 dic), texto de /bookings y /schedule-1 leído con Playwright, biblioteca-anuncios-meta.png, búsqueda web (Expedia, Wotif, Travelocity, Lokalee), ficha.md.
+
+
+## Revisión del 9 dic 2026 · probada en celu (regla del 8 dic)
+Probada en celu: 9 dic 2026, 00:53 UTC · navegador de la Mac de Rama a 393 px, más cargas desde la nube como iPhone · ayanuka.com abre bien (0 px de desborde, 10.700 px de alto).
+
+1. **[comprobada]** Cada reserva es un chat manual: todos los botones («Join a Session», la franja «Click here to book your session») abren wa.me/50769334601 sin texto.
+2. **[a verificar]** OTAs: no se volvió a mirar.
+3. **[comprobada en parte]** Sin píxel de Meta (carga GA4, G-13Y0YS5DYV). Que la agenda y los precios estén en imágenes no se volvió a medir hoy: queda como se vio el 7 dic.
+
+Qué le vendemos primero: sin cambios (reserva por sesión con el mensaje armado y, después, el asistente).

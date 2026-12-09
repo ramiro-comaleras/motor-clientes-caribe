@@ -224,6 +224,23 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 /* 9 dic: la marca es el título del hero (regla del 8 dic) */
 .hero .bloque{max-width:min(92vw,760px)}
 .hero .bloque h1{font-size:clamp(2.7rem,6.2vw,5.25rem);line-height:1.02;letter-spacing:.01em;text-wrap:balance}
+/* 9 dic: para dueños (vender, alquilar, cuidar) */
+.duenos{background:var(--arena);color:var(--tinta);padding-block:clamp(64px,8vw,120px)}
+.duenos .cab{max-width:720px;margin-bottom:clamp(32px,4vw,56px)}
+.duenos .cab h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:8px 0 10px;color:var(--selva)}
+.duenos .tres{display:grid;gap:clamp(28px,3vw,48px)}
+@media (min-width:900px){.duenos .tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.duenos article{border-top:1px solid rgba(15,46,53,.25);padding-top:20px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.duenos h3{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,2.2vw,2rem);color:var(--selva)}
+.duenos .cifra-d{font-family:var(--display);font-size:clamp(3.2rem,5vw,4.5rem);line-height:.9;color:var(--teja)}
+.duenos .rangos{list-style:none;width:100%;margin:0;padding:0}
+.duenos .rangos li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(15,46,53,.15);font-size:.95rem}
+.duenos .rangos b{white-space:nowrap;color:var(--selva)}
+.duenos .chica{font-size:.8125rem;color:var(--gris)}
+.duenos .rebaja{margin-top:clamp(32px,4vw,56px);padding:18px 20px;background:var(--cal);border-radius:14px;line-height:1.6;max-width:none}
+.duenos .rebaja s{color:var(--gris)}
+.duenos .rebaja a{color:var(--teja-osc);font-weight:600;text-underline-offset:3px;display:inline-block;padding:6px 0}
+.duenos .licencia{margin-top:16px;letter-spacing:.14em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -462,6 +479,41 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     </div>
   </section>
 
+  <!-- 9 dic · para dueños: vender, alquilar o cuidar (su Instagram, posteo del 7 dic 2026) · composición E/F, sin imagen -->
+  <section class="duenos" id="duenos" aria-labelledby="t-duenos">
+    <div class="contenedor">
+      <div class="cab">
+        <p class="etiqueta revela"><span data-lang="en">Already own in Bocas?</span><span data-lang="es">¿Ya tienes una propiedad en Bocas?</span></p>
+        <h2 id="t-duenos" class="revela d1"><span data-lang="en">Sell it, rent it out or have it looked&nbsp;after</span><span data-lang="es">Véndela, alquílala o déjala en buenas&nbsp;manos</span></h2>
+        <p class="revela d2"><span data-lang="en">A mother-and-son agency. Our family has lived in Bocas since&nbsp;2000.</span><span data-lang="es">Una agencia de madre e hijo. Nuestra familia vive en Bocas desde el&nbsp;2000.</span></p>
+      </div>
+      <div class="tres">
+        <article class="revela">
+          <p class="cifra-d"><span class="cifra">14</span></p>
+          <h3><span data-lang="en">Sell it</span><span data-lang="es">Véndela</span></h3>
+          <p><span data-lang="en">14 of our listings are now sold: a boutique hotel in Big Creek, a beachfront B&amp;B on Bluff Beach, an over-the-water home on Bastimentos and building lots on Colón and Carenero.</span><span data-lang="es">14 de nuestras propiedades ya se vendieron: un hotel boutique en Big Creek, un B&amp;B frente a la playa en Bluff, una casa sobre el agua en Bastimentos y lotes en Colón y Carenero.</span></p>
+        </article>
+        <article class="revela d1">
+          <h3><span data-lang="en">Rent it out</span><span data-lang="es">Alquílala</span></h3>
+          <p><span data-lang="en">What long-term rentals in Bocas go for, as a rough monthly guide:</span><span data-lang="es">Lo que se paga por mes en alquileres largos en Bocas, como guía:</span></p>
+          <ul class="rangos">
+            <li><span>Bocas Town · <span data-lang="en">studio or simple home</span><span data-lang="es">estudio o casa sencilla</span></span><b>$600–$800</b></li>
+            <li><span><span data-lang="en">Oceanfront condo</span><span data-lang="es">Condominio frente al mar</span></span><b>$1,200–$2,500</b></li>
+            <li><span>Big Creek, Paunch, Bluff · <span data-lang="en">house</span><span data-lang="es">casa</span></span><b>$800–$3,000</b></li>
+          </ul>
+          <p class="chica"><span data-lang="en">Typical ranges, not a guarantee: rent depends on size, location and amenities.</span><span data-lang="es">Rangos típicos, no una garantía: el alquiler depende del tamaño, la ubicación y lo que incluye.</span></p>
+        </article>
+        <article class="revela d2">
+          <h3><span data-lang="en">Have it looked after</span><span data-lang="es">Déjala cuidada</span></h3>
+          <p><span data-lang="en">If you don't live here all year, our property management gives you someone on the island looking after your place.</span><span data-lang="es">Si no vives aquí todo el año, nuestra administración de propiedades te da a alguien en la isla que cuida tu casa.</span></p>
+          <a class="boton fantasma tinta" href="#" data-wa="dueno"><span data-lang="en">Tell us about your property</span><span data-lang="es">Cuéntanos de tu propiedad</span></a>
+        </article>
+      </div>
+      <p class="rebaja revela"><b><span data-lang="en">Price reduced</span><span data-lang="es">Precio rebajado</span></b> · <span data-lang="en">Off-grid home on Isla Solarte: 1,700 m² of titled land, a two-story cabin and an approved building permit.</span><span data-lang="es">Casa autosuficiente en Isla Solarte: 1.700 m² de terreno titulado, cabaña de dos pisos y permiso de construcción aprobado.</span> <b>$225,000</b> <s>$250,000</s> · <a href="#" data-wa="offgrid"><span data-lang="en">Ask about it</span><span data-lang="es">Consultar por esta casa</span></a></p>
+      <p class="chica licencia"><span data-lang="en">License</span><span data-lang="es">Licencia</span> PJ-1424-2022</p>
+    </div>
+  </section>
+
   <!-- cómo llegar: mapa de Google (pedido de Rama, 8 dic) -->
   <section class="llegar" id="como-llegar" aria-labelledby="t-llegar">
     <div class="contenedor grilla">
@@ -552,10 +604,12 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     santarita:['Casa Santa Rita in Big Creek','Casa Santa Rita en Big Creek','$1,200,000'],
     botanico:['the Home in the Botanical Garden (Finca Los Monos)','la casa en el jardín botánico (Finca Los Monos)','$850,000'],
     inti:['Villa Inti in Big Creek','Villa Inti en Big Creek','$320,000'],
-    pueblo:['the 3-Bedroom Home near Bocas Town','la casa de 3 habitaciones cerca de Bocas Town','$300,000']};
+    pueblo:['the 3-Bedroom Home near Bocas Town','la casa de 3 habitaciones cerca de Bocas Town','$300,000'],
+    offgrid:['the off-grid home on Isla Solarte','la casa autosuficiente en Isla Solarte','$225,000']};
   function texto(k){
     var es=lang()==='es';
     var hola=es?'¡Hola Maria y Juan! Los encontré en '+PAGINA:'Hi Maria & Juan! I found you on '+PAGINA;
+    if(k==='dueno')return hola+(es?' y tengo una propiedad en Bocas del Toro. Quiero saber cómo pueden ayudarme a venderla, alquilarla o cuidarla.':' and I own a property in Bocas del Toro. I\'d like to know how you can help me sell it, rent it out or look after it.');
     if(k==='general')return hola+(es?' y busco una propiedad en Bocas del Toro.':' and I\'m looking for property in Bocas del Toro.');
     var p=P[k]; return hola+(es?'. Me interesa '+p[1]+' ('+p[2]+'). ¿Me mandan más información y un video?':'. I\'m interested in '+p[0]+' ('+p[2]+'). Could you send me more details and a video?');
   }
