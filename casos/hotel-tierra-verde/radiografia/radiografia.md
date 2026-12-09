@@ -30,3 +30,18 @@ Frase: "Tienen 8,4 en Booking con 291 reseñas, pero el que entra a su web ve pr
 Las preferencias de diseño de Rama están en ficha.md (hero igual al actual: foto del edificio entre palmeras, Caveat + Amatic SC, en loop lento tipo video; abajo, imágenes grandes de playas de Bocas con su texto). La demo tiene que tapar las 3 fugas: reserva directa como botón principal arriba (no los logos de OTAs), un solo WhatsApp con texto precargado y lugar para el píxel y GA4.
 
 Fuentes: pixeles.json (buscador, 6 dic), reserva-movil.png (captura.py, 7 dic), booking.png, airbnb-perfil-anfitrion.png, biblioteca-anuncios-meta.png, instagram-pide-login.png, búsqueda web (Fodor's, Kayak, Momondo, anywhere.com), ficha.md.
+
+
+## Revisión del 9 dic 2026 · probada en celu (regla del 8 dic)
+Probada en celu: 9 dic 2026, 00:52 UTC · navegador de la Mac de Rama a 393 px · hoteltierraverde.com abre bien (0 px de desborde, 7.708 px de alto). Desde la nube la portada dio 502 dos veces (es el proxy de la nube, no su web).
+
+La web cambió desde el 7 dic. Cómo queda cada fuga:
+1. **[ya no vale]** «La web empuja a las OTAs»: hoy el orden en el celu es WhatsApp (+507 6423 4929, con link wa.link), «Chat with us now!», «Book Directly with us!» y recién después Airbnb y Booking.com. La reserva directa va primero.
+2. **[comprobada]** «Book Directly with us!» lleva a /home/booking, que hoy solo dice «For Reservations WhatsApp +1 905 706 1164 or email»: no hay fechas, disponibilidad ni pago. El formulario de Jotform ya no está en esa página.
+3. **[comprobada en parte]** Siguen los dos números (+507 en la portada, +1 905 en la página de reservas y en el pie). El WhatsApp de la portada ahora sí tiene link. Medición: no se pudo verificar hoy (la nube no pudo abrir la portada); el 6 dic no tenía píxel ni GA4.
+
+Nuevo, y cambia lo que se ofrece: **ya tienen un asistente de chat** («Chat with us now!» abre un agente de Jotform). El asistente de WhatsApp no es novedad para ellos: lo que les falta es ver precio y fechas y poder reservar sin esperar respuesta.
+Nuevo: **su Instagram está inactivo.** @hoteltierraverdebocas: 227 seguidores, 8 publicaciones, último posteo 15 nov 2023 (embed público, 9 dic 2026). El plan de contacto por Instagram tiene poca chance; el WhatsApp +507 6423 4929 y el correo están en la portada.
+Registrado para la demo (todo lo que publican): edificio principal con 8 suites, 2 casitas, The Garden House (3 suites), piscina y deck, jardines, alquiler de equipo de playa, parque para niños, desayuno opcional, excursiones con guías, caminata al mirador de Carenero, y cómo llegar (caminar 5 a 10 minutos del aeropuerto a los muelles y bote a su muelle, US$2 por persona).
+
+Qué le vendemos primero: web con precios y fechas a la vista y pedido de reserva armado (lo que hoy no tiene). Segundo, video con dron.

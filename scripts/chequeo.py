@@ -74,7 +74,8 @@ def main():
     if not bilingue:
         avisos.append("no es bilingüe EN/ES: si el público mezcla turistas y locales, va con selector")
     fotos = re.findall(r'<img[^>]*\ssrc="([^"]+)"', cuerpo)
-    rep = sorted({f for f in fotos if fotos.count(f) > 1})
+    # el logo puede ir dos veces (chico en el encabezado y grande en el hero): no cuenta como repetida
+    rep = sorted({f for f in fotos if fotos.count(f) > 1 and "logo" not in f.split("/")[-1].lower()})
     if rep:
         errores.append("fotos repetidas: " + ", ".join(r.split("/")[-1] for r in rep[:6]))
     if "output=embed" not in h and "maps/embed" not in h:

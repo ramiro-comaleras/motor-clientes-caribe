@@ -42,3 +42,11 @@ Pedido de Rama tras revisar desde el celu. Qué cambió:
 - Nueva sección "Más casas y negocios" con 5 fichas y precios publicados en su web (Solarte overwater $795.000, Casa Santa Rita $1.200.000, casa jardín botánico $850.000, Villa Inti $320.000, 3 habitaciones cerca del pueblo $300.000) + tarjeta al catálogo.
 
 Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
+
+## 9 dic 2026 · puesta al día
+- **La marca es el título del hero** («Bocas Real Estate Group»); «Propiedades en Bocas del Toro» pasó a la bajada. Antes el h1 no nombraba a la marca (regla del 8 dic).
+- **Sección «Para dueños»** (composición E/F, sin imagen): vender, alquilar o cuidar. Todo sale de su Instagram @bocasrealestate, carrusel del 7 dic 2026 (instagram.com/p/DgqDiJXkjdl/): 14 propiedades vendidas y cuáles, rangos de alquiler mensual («typical ranges, not a guarantee», se dice igual en la demo), administración de propiedades, «mother-and-son agency… since 2000» y la licencia PJ-1424-2022.
+- **Precio rebajado, casa autosuficiente en Isla Solarte, $225,000 (antes $250,000):** posteo del 2 dic 2026 (instagram.com/p/Dgc-CeSFRaO/). Va en una franja de texto, sin foto: sus imágenes de ese posteo llevan texto encima. **Falta: pedirles las fotos limpias de esa casa.**
+- **Dónde estamos:** mapa de Google embebido. No se encontró una dirección de oficina publicada: dice solo «Isla Colón».
+- **Fotos de Instagram:** revisadas con `scripts/fotos_ig.py` (18 de 6 posteos). Son todas piezas gráficas con texto; no hay fotos limpias que sumar. Las fotos de la demo siguen saliendo de su web.
+- **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados.

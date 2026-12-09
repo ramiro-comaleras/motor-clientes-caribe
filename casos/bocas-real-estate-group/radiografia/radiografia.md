@@ -33,3 +33,14 @@ Frase: "Tienen una isla privada y un hotel frente a la playa de 4 millones, y la
 Inmobiliaria, no hotel: demo en inglés. Hero con una propiedad estrella frente al agua (foto de su web; pedí el archivo grande, no el de 390 px) y el botón "Message us on WhatsApp" con texto precargado que nombre la propiedad. Debajo, 3 o 4 propiedades reales con su precio y un bloque de video aéreo por propiedad (lugar para el dron de Rama). No inventes propiedades ni precios.
 
 Fuentes: pixeles.json (buscador, 7 dic), portada-movil.png, contacto-movil.png y ficha-propiedad-movil.png (captura.py, 7 dic), 4 fichas leídas con Playwright, biblioteca-anuncios-meta.png, ficha.md.
+
+
+## Revisión del 9 dic 2026 · probada en celu (regla del 8 dic)
+Probada en celu: 9 dic 2026, 00:53 UTC · navegador de la Mac de Rama a 393 px, más dos cargas desde la nube como iPhone · bocasrealestategroup.com abre bien (0 px de desborde, 11.754 px de alto).
+
+1. **[comprobada]** El WhatsApp llega en blanco: «Start Chat» abre api.whatsapp.com/send?phone=50769496463, sin texto.
+2. **[a verificar]** Fichas sin video: hoy no se volvieron a abrir las fichas una por una. En la portada hay 1 video. No usar la cifra «3 de 4» hasta contarlas de nuevo.
+3. **[comprobada en parte]** Sin píxel de Meta (solo cargan dos GA4). Lo de las fotos de 390 px pasa a mejora: con la regla nueva, el tamaño de las fotos no es una fuga.
+
+Nuevo: su Instagram @bocasrealestate volvió a publicar (2, 5 y 7 dic 2026) con piezas nuevas: servicios para dueños (vender, alquilar, administrar), 14 propiedades vendidas, licencia PJ-1424-2022. Ya está en la demo.
+Qué le vendemos primero: sigue siendo el video con dron por propiedad; segundo, el WhatsApp que llega con la propiedad escrita.

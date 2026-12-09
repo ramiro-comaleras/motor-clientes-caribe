@@ -54,3 +54,9 @@ Pedido de Rama tras revisar desde el celu. Qué cambió:
 - No se pudo verificar: lavandería y atención 24 h (Rama las mencionó; no aparecen en su web ni en Booking) — no se incluyeron. La asignación de fotos a cada tipo de habitación se infirió de Booking: confirmar con el hotel.
 
 Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
+
+## 9 dic 2026 · puesta al día
+- **Arreglo:** en el celu en español la página se corría 163 px de costado (un `span:last-child` con `nowrap` agarraba «Restaurantes del sendero…»). En inglés no pasaba, por eso no se vio antes. Ahora 0 px en los dos idiomas.
+- **Cómo llegar:** mapa de Google embebido; «se llega en bote» sale de su propia lista de cercanía (Bocas Town a minutos en taxi acuático).
+- **Instagram:** @hoteltierraverdebocas tiene 227 seguidores, 8 publicaciones y el último posteo es del 15 nov 2023 (embed público, 9 dic 2026). Sus 7 fotos son de 2023 y de paisaje; no suman a lo que ya hay de su web y de Booking.
+- **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados (títulos del panel en Figtree: la manuscrita de la marca no sirve para cifras).

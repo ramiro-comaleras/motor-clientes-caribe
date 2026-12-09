@@ -85,3 +85,10 @@ Pedido de Rama tras revisar desde el celu. Qué cambió:
 - No se pudo verificar: sunset cruise (no aparece en su web ni en su IG) — no se incluyó.
 
 Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
+
+## 9 dic 2026 · puesta al día
+- **Sunset Cruise:** tarjeta nueva en «Más que un hotel». Datos del posteo de su Instagram del 5 dic 2026 (instagram.com/p/DgQWe_2Hw4-/): 8 de diciembre, 5:00 a 7:30 p. m., US$55 por persona, música en vivo, 25 % en la cena de Pier 19. Va como «en fechas especiales» porque solo se vio esa fecha. Foto: su posteo del 29 oct 2026 (DfD8zFRlkwP, 1440 px), el atardecer con veleros.
+- **Cómo llegar:** mapa de Google embebido y dirección (Avenida Sur con Calle 4a; aeropuerto a 1,3 km: HotelsCombined, 6 dic 2026).
+- **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados (`scripts/admin.py`).
+- **Hero:** sigue la foto de 1000 px del hotel al anochecer (en PC se muestra a 1454 px). No se cambia sin preguntarle a Rama. Opción para ofrecerle: su posteo del 29 oct trae la misma vista a 1440 px (`fotos-ig/DfD8zFRlkwP-1.jpg`).
+- Fotos de Instagram revisadas con `scripts/fotos_ig.py` (23 fotos de 6 posteos; índice en `fotos-ig/indice.json`): la mayoría son piezas con texto encima (eventos de Pier 19), no sirven como foto limpia.

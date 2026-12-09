@@ -27,3 +27,10 @@ Pedido de Rama tras revisar desde el celu. Qué cambió:
 - No se pudo verificar: lavandería y atención 24 h (Rama las mencionó; no aparecen en su web ni en Booking) — no se incluyeron. La asignación de fotos a cada tipo de habitación se infirió de Booking: confirmar con el hotel.
 
 Revisión director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
+
+## Revisión del 9 dic 2026 (puesta al día de Bocas)
+APROBADA.
+- `scripts/chequeo.py`: True | errores: 0 | avisos: ninguno
+- Visto en celu (393 px) y en PC (1440 px), recorrido completo en español; el chequeo pasó además las dos pantallas en inglés. `admin.html` visto en celu y PC: la barra «Datos de muestra» está siempre a la vista.
+- Errores anteriores (estandar-rama.md, sección 9): revisados. Ver diseno.md, «9 dic 2026 · puesta al día», para lo que se arregló en esta demo.
+- Lo mejor del cambio: la página ahora se mueve (entrada del hero, revelados, barra de avance) y el dueño tiene su panel con el ejemplo de métricas.

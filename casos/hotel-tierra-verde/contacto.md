@@ -36,13 +36,13 @@ Si es Edgar o contesta en español:
 Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.
 
 ## Tiempo 4 · El ofrecimiento
-Antes de mandarlo: entrá a hoteltierraverde.com desde el celu y fijate que los botones de Airbnb y Booking sigan antes que "Book Directly with us!" y que este lleve al formulario. Si cambió, avisá y se reescribe el DM.
+Antes de mandarlo: entrá a hoteltierraverde.com desde el celu y tocá "Book Directly with us!" y fijate que siga llevando a una página con un WhatsApp y un correo, sin fechas ni precios (así estaba el 9 dic 2026). Si cambió, avisá y se reescribe el DM.
 
 DM en inglés (56 palabras):
-"Quick thing I noticed: on your website the Airbnb and Booking buttons come first, and 'Book Directly' is a form with no dates or payment, so most guests end up booking with commission. I put together how it could look, with my drone shots of Bocas: https://hotel-tierra-verde-ramalab.vercel.app Want to go over it on a 15-minute call?"
+"Quick thing I noticed: on your website 'Book Directly' opens a page with a phone number and an email, no dates or prices, so a guest in a hurry ends up on Booking or Airbnb. I put together how it could look, with my drone shots of Bocas: https://hotel-tierra-verde-ramalab.vercel.app Want to go over it on a 15-minute call?"
 
 DM en español (si la charla fue en español, 56 palabras):
-"Te cuento algo que vi: en su web los botones de Airbnb y Booking aparecen primero, y el 'Book Directly' es un formulario sin fechas ni pago, así que casi todos terminan reservando con comisión. Les armé cómo podría verse, con mis tomas de dron de Bocas: https://hotel-tierra-verde-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
+"Te cuento algo que vi: en su web el 'Book Directly' abre una página con un teléfono y un correo, sin fechas ni precios, así que el que tiene apuro termina en Booking o Airbnb. Les armé cómo podría verse, con mis tomas de dron de Bocas: https://hotel-tierra-verde-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
 
 ## Si no contestan nunca
 - Si para el domingo 13 no contestaron la historia ni el comentario: mandá igual el DM en inglés el martes 15, sin conversación previa.
@@ -64,6 +64,11 @@ DM en español (si la charla fue en español, 56 palabras):
 - El Instagram tiene 8 posteos y 228 seguidores: es probable que el tiempo 2 no tenga historias. Por eso el plan B del comentario.
 - 3 preguntas para la llamada (con Jason):
   1. ¿Qué parte de las reservas les entra por Booking y Airbnb, y cuánto les queda después de la comisión?
-  2. Cuando alguien manda el formulario de la web, ¿cuánto tardan en contestarle y cuántos terminan reservando?
+  2. Cuando alguien les escribe desde la web (WhatsApp, correo o el chat), ¿cuánto tardan en contestarle y cuántos terminan reservando?
   3. ¿Cuál es el WhatsApp bueno para reservas, el de Panamá o el de Canadá?
-- Qué ofrecer primero: web con reserva directa (motor con disponibilidad y pago en lugar del formulario) y botón de WhatsApp de verdad. De segundo, agente de WhatsApp; después, dron.
+- Qué ofrecer primero: web con precios y fechas a la vista y el pedido de reserva ya armado (hoy "Book Directly" es solo un teléfono y un correo). De segundo, dron. Ojo con el asistente: ya tienen un chat automático en la web ("Chat with us now!", de Jotform), así que no lo presentes como novedad.
+
+## Actualización del 9 dic 2026 (leer antes de cualquier toque)
+- **Su Instagram está inactivo:** @hoteltierraverdebocas tiene 227 seguidores, 8 publicaciones y el último posteo es del 15 nov 2023 (visto sin sesión el 9 dic). Es poco probable que contesten una historia o un DM. Canales que sí publican en su web: WhatsApp +507 6423 4929 y hoteltierraverde507@gmail.com. Decisión de Rama: seguir por Instagram, escribirles por WhatsApp desde su número, o pasar por el hotel.
+- **Su web cambió:** ahora "Book Directly" va antes que Airbnb y Booking, y sumaron un chat automático. El DM de arriba ya está corregido; no digas que "los botones de Airbnb y Booking van primero".
+- No se pudo comprobar hoy si tienen píxel o Analytics: no lo menciones.

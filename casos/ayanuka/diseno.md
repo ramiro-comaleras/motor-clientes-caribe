@@ -41,3 +41,8 @@ Pedido de Rama tras revisar desde el celu. Qué cambió:
 - Botón EN/ES con todo traducido (tú), también los mensajes de WhatsApp y las fechas.
 
 Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizontal, sin errores de consola, sin fotos rotas. Única foto estirada: la del hero en 2560 px donde Rama ya la había aprobado (Divers, Tierra Verde). Aprobada en la primera ronda.
+
+## 9 dic 2026 · puesta al día
+- **Idioma:** ahora abre en el idioma del teléfono (antes siempre en inglés).
+- **Instagram:** revisado con `scripts/fotos_ig.py` (9 piezas de 6 posteos, 29.732 seguidores, último posteo 8 dic 2026). Las fotos son verticales de 640 a 720 px o piezas con texto: no se suman. La temporada nueva (desde el 23 nov), Lumina y el precio del sound healing (US$20 turistas, US$16 residentes) ya estaban en la demo.
+- **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados.

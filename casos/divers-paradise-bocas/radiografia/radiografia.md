@@ -25,3 +25,17 @@ Para la llamada:
 Frase: "Tienen 4,7 en Google con 336 reseñas y un Instagram que se mueve todas las semanas, pero el que toca el link de la bio cae en 'Account Suspended'. Esa gente hoy reserva por Expedia o no reserva."
 
 Fuentes: pixeles.json y web-movil.png (6 dic 2026), instagram-perfil-movil.png (perfil público sin sesión), biblioteca-anuncios-meta.png, búsqueda web de listados OTA (Expedia, Hotels.com, Travelocity, Priceline, Momondo, HotelsCombined, Logitravel), ficha.md del buscador.
+
+
+## Revisión del 9 dic 2026 · probada en celu (regla del 8 dic)
+Probada en celu: 9 dic 2026, 00:50 UTC · navegador de la Mac de Rama a 393 px, más dos cargas desde la nube como iPhone · bocasdiversparadise.com abre bien las tres veces (HTTP 200, 0 px de desborde).
+
+**Las 3 fugas de arriba eran falsas. No se usan.**
+1. ~~No hay reserva directa~~ → Tiene motor propio (SimpleBooking) y el botón «Reservar · Ahorra 10 %» está arriba de todo en el celu. Reserva directa a 1 toque.
+2. ~~El link lleva a "Account Suspended"~~ → La web anda. Lo del 6 dic fue una caída pasajera o un error nuestro (ya corregido en contacto.md el 8 dic).
+3. ~~Cero medición~~ → Carga Google Tag Manager (GTM-PH8RBTHS) y Google Ads. Píxel de Meta: no se vio en las cargas de hoy (sin aceptar cookies; puede cargar después del consentimiento).
+
+Mejoras (no son fugas): la portada mide unos 19.900 px de alto en el celu; tres de los cuatro WhatsApp del pie (hotel, buceo, Divers Air) abren sin texto; el de Pier 19 sí lo trae («I want to make a reservation»). No se vio video en la portada.
+
+Qué le vendemos primero: **video con dron** (hotel sobre el agua, salidas de buceo, Pier 19, Sunset Cruise). La web con reserva directa NO: ya la tienen y funciona. La demo sirve como muestra de cómo se verían sus cuatro marcas en una sola página con tomas de Rama, no como «les falta web».
+Prioridad: B (lugar bueno que se puede mostrar mejor), ya no A.
