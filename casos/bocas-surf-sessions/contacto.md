@@ -1,7 +1,7 @@
 CONTACTO — Bocas Surf Sessions · @bocassurfsessions · quién decide: no aparece. Todo va a la cuenta de la escuela. En las reseñas nombran a los instructores Hernando, Juan y Josué; en 2 posteos etiquetan a @klitin19 (Juan Carlos Oliva), sin confirmar que sea el dueño.
 
 Idioma: español, de tú (Panamá). Se presentan como "young local surfers" de Bocas. Su IG está casi todo en inglés porque le habla al turista: si contestan en inglés, seguí en inglés.
-Demo: https://bocas-surf-sessions-ramalab.vercel.app (abre en el móvil el 7 dic 2026, scroll horizontal 0). En el celu, el hero es su propio reel de surf que se funde con tu toma aérea de Red Frog; después clases, sus fotos de olas, la base en Klika, sus reseñas y un formulario (qué, fecha, personas, nivel) que arma el WhatsApp.
+Demo: https://bocas-surf-sessions-ramalab.vercel.app (abre en el móvil el 7 dic 2026, scroll horizontal 0). Versión del 9 dic: su nombre grande con su reel de surf en el celu; tres servicios con foto y qué incluye; el crew; 6 fotos de olas; su reel de un día de clase; la base en Klika con mapa; reseñas; formulario (qué, fecha, personas, nivel) que arma el WhatsApp; animaciones y panel del dueño con datos de muestra (`/admin.html`).
 
 ## Su Instagram (embed público, 7 dic 2026)
 1.643 seguidores · 45 publicaciones · historia publicada el 7 dic: sí. Los 6 posteos que se ven:
@@ -25,8 +25,14 @@ Una sola respuesta, según lo que suba:
 - Si sube algo de Klika o del pueblo: "Qué buen lugar tienen ahí frente al agua. ¿Hace cuánto están en Klika?"
 - Si no sube historias hasta el miércoles 23: comentario en el posteo 1: "Born in Bocas 🤙 Se nota en cada video."
 
+## Atajo: es amigo de Rama y ya dijo que quiere web (dato de Rama, 8 dic)
+No hace falta calentar ni pasar por los 4 tiempos. Mensaje directo por donde ya hablan (WhatsApp o en persona), cuando Rama quiera:
+"Hermano, me quedé pensando en lo de la web que me dijiste. Te armé una propuesta para que veas cómo quedaría, con tus fotos y tu reel: https://bocas-surf-sessions-ramalab.vercel.app Mírala en el celu y me dices qué le cambiarías."
+Si pregunta cuánto sale, va la propuesta con números (`propuesta.html`). Para la charla: pedile la lista de precios y la duración de cada clase, el número de WhatsApp de reservas y fotos o videos nuevos.
+Los tiempos 3 y 4 de abajo quedan por si Rama prefiere ir por Instagram.
+
 ## Tiempo 3 · Si contestan · Conversar (2 o 3 mensajes, sin vender)
-- "Gracias por responder. Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona. Sus olas desde arriba se verían brutales."
+- "Gracias por responder. Sus olas desde arriba se verían brutales, un día subo el dron al bote."
 - "Vi que en Google tienen 91 reseñas con 5,0 y que todos hablan de los instructores y del bote. ¿Cómo les llegan hoy las reservas: por WhatsApp, Instagram o la gente que pasa por Klika?"
 - "¿Cómo viene la temporada de olas este año?" (sirve para la llamada)
 Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.

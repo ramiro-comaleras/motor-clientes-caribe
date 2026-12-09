@@ -26,16 +26,17 @@ Una sola respuesta, según lo que suba:
 - Si no sube historias hasta el lunes 21: comentario en el posteo 1: "Desde arriba Bocas es otra cosa. Qué color tiene ese arrecife."
 
 ## Tiempo 3 · Si contestan · Conversar (2 o 3 mensajes, sin vender)
-- "¡Gracias! Vivo acá en Bocas y hago video con dron para hoteles y tours de la zona. Sus salidas a Zapatilla se verían increíbles desde arriba."
-- "Leí sus reseñas en Google y hablan mucho del capitán y de lo segura que es la lancha. ¿Cómo hacen las reservas, por WhatsApp o en la calle?"
-- "¿Tienen video de los delfines? Es lo que más cuesta mostrar." (sirve para conseguir lo que le falta a la demo)
+Ángulo pedido por Rama el 8 dic: estrategia de contenido + web. Detalle en `plan-contenido.md`.
+- "¡Gracias! Vivo acá en Bocas y hago video con dron y contenido para hoteles y tours de la zona. Tienen 6.500 seguidores: muy pocos tours de Bocas tienen esa audiencia."
+- "Vi las fotos de Zapatilla de octubre, están muy buenas. ¿Quién les lleva el Instagram, ustedes mismos entre salida y salida?"
+- "¿Tienen video de los delfines o de la lancha llegando a Zapatilla? En reels es lo que más se mueve."
 Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.
 
 ## Tiempo 4 · El ofrecimiento
-Antes de mandarlo: buscá "Bocas Water Excursions" en Google Maps desde el celu y fijate que siga diciendo "Añadir sitio web", y mirá si la bio del IG ya tiene link. Si ya tienen web, avisá y se reescribe el DM.
+Antes de mandarlo: buscá "Bocas Water Excursions" en Google Maps desde el celu y fijate que siga diciendo "Añadir sitio web", y mirá si la bio del IG ya tiene link y si volvieron a publicar. Si cambió algo, avisá y se reescribe el DM.
 
-DM (51 palabras):
-"Les cuento algo que vi: sus posteos dicen 'Book your adventure', pero no hay dónde tocar para reservar, y en Google solo aparece un teléfono, con 126 reseñas de 4,8. Les armé cómo podría verse: https://bocas-water-excursions-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+DM (58 palabras):
+"Les cuento lo que vi: tienen 6.500 seguidores y 126 reseñas de 4,8 en Google, y sus posteos dicen 'Book your adventure' pero no hay dónde tocar para reservar. Les armé una página para eso y una idea de contenido para que el Instagram trabaje todo el mes: https://bocas-water-excursions-ramalab.vercel.app ¿Lo vemos en 15 minutos?"
 
 ## Si no contestan nunca
 - Si para el lunes 21 no contestaron la historia ni el comentario: mandá igual el DM el miércoles 23, sin conversación previa.
@@ -59,4 +60,8 @@ DM (51 palabras):
   1. ¿Cómo les llegan hoy las reservas: por teléfono, WhatsApp, Instagram o en la calle?
   2. ¿Qué tours hacen y a qué precio por persona? (Zapatilla con delfines y snorkel, Cayo Coral, water taxi)
   3. ¿Por qué paró el Instagram después del 12 de octubre? ¿Falta material o tiempo?
-- Qué ofrecer primero: la página con reserva directa por WhatsApp (ya está la demo). De segundo, video con dron de sus salidas para que el IG no se corte. Después, el agente de WhatsApp.
+- Qué ofrecer primero (cambio del 9 dic, pedido de Rama): contenido para el mes + la página con reserva directa por WhatsApp, juntos. El dron entra como parte del contenido. Después, el agente de WhatsApp.
+- Datos del 9 dic para la charla (embed público): 6.546 seguidores; los 6 posteos visibles (4 al 12 oct) tienen 6, 4, 5, 7, 6 y 17 me gusta; todos son fotos, ninguno reel. No lo digas como reproche: preguntá quién lleva la cuenta.
+- Precios: no están publicados en ningún lado (buscado de nuevo el 9 dic). Pedile la lista en la charla.
+- La demo ahora tiene animaciones, mapa y un panel del dueño con datos de muestra (`/admin.html`): mostráselo como "así verías cuánta gente llega desde tu Instagram".
+- Las fechas reales del Tiempo 1 están en `toques/plan.json` (seguir 9 dic, me gusta 10, historia tuya 11).

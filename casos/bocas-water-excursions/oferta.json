@@ -1,0 +1,44 @@
+{
+  "slug": "bocas-water-excursions",
+  "marca": "Bocas Water Excursions",
+  "idioma": "es",
+  "medido": "2026-12-07",
+  "sin_web": true,
+  "titular": "Tus 6.500 seguidores, con dónde reservar",
+  "bajada": "Una página con tus salidas, tus reseñas de Google y un botón que abre WhatsApp con el tour, la fecha y las personas ya escritos, para poner en tu Instagram y en cada posteo.",
+  "vimos": [
+    {
+      "titulo": "Tus posteos invitan a reservar y no dicen dónde",
+      "dato": "Los seis posteos de Instagram que se ven terminan en «Book your adventure», sin número ni enlace. La cuenta tiene 6.545 seguidores.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "Quien te busca en Google no ve las salidas",
+      "dato": "Tienes 4,8 con 126 reseñas en Google Maps, pero la ficha no tiene sitio web: muestra un teléfono y nada sobre Zapatilla, Cayo Coral o el water taxi, que es de lo que hablan las reseñas.",
+      "fuente": "Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre y tu logo al frente, con Cayo Zapatilla desde el aire en la primera pantalla.",
+    "Cada salida con su foto y lo que se ve: Zapatilla y delfines, Cayo Coral y estrellas de mar, y el water taxi.",
+    "Un formulario con tour, fecha y personas que abre tu WhatsApp con el mensaje ya armado, y una barra fija para reservar en el celular.",
+    "Tus fotos de Instagram, tus reseñas de Google y el mapa de Calle 1ra, en español e inglés.",
+    "Un panel para ti, con las visitas y cuántas llegan desde Instagram (en la propuesta va con datos de muestra)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "contenido",
+    "video-dron",
+    "reservas"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Tu ángulo es contenido + web. El contenido del mes va como «para sumar cuando quieras» porque así lo pide la regla del ofertador; si lo querés adentro del número principal, decime y lo paso a incluidos.",
+    "El plan de contenido de muestra para la charla está en casos/bocas-water-excursions/plan-contenido.md.",
+    "No publican precios (lo volví a buscar el 9 dic en su Instagram, Google, Expedia, Viator y GetYourGuide): pedile la lista y la cargo en la demo.",
+    "No se pudo verificar quién es el dueño ni que el +507 6796-1233 tenga WhatsApp.",
+    "La tercera fuga (Instagram sin posteos desde el 12 de octubre) está [a verificar] y no entró: usala como pregunta en la charla."
+  ]
+}
