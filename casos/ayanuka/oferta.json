@@ -1,0 +1,46 @@
+{
+  "slug": "ayanuka",
+  "marca": "AYANUKA",
+  "idioma": "en",
+  "medido": "2026-12-09",
+  "titular": "Every session, one tap from booked",
+  "bajada": "A new website for AYANUKA: this week's sessions as text with time and price, and a button on each one that opens WhatsApp with the session already written.",
+  "vimos": [
+    {
+      "titulo": "Every booking button opens an empty WhatsApp chat",
+      "dato": "“Join a Session” and “Click here to book your session” open WhatsApp with no text. Each guest has to type which session, which day and how many people.",
+      "fuente": "ayanuka.com on a phone"
+    },
+    {
+      "titulo": "The website has Google Analytics but no Meta pixel",
+      "dato": "Without the pixel, Instagram can't show a session again to someone who already visited the website.",
+      "fuente": "ayanuka.com"
+    }
+  ],
+  "propuesta": [
+    "AYANUKA and your studio on the first screen, with this week's sessions right below: time and price as text you can read on a phone.",
+    "A “Book” button on each session that opens WhatsApp with the session written in.",
+    "Sound healing, yoga, the Full Moon Kirtan and your macramé, each with its own section, plus pricing in one place.",
+    "English and Spanish, and a Google map of the studio in Bocas Town.",
+    "Ready to measure: every tap on a booking button is recorded, with an owner's panel to read it."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "reservas",
+    "agente-instagram",
+    "video-dron"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No incluí 'reservas con seña' en el número: son clases sueltas de precio bajo y la demo resuelve con el mensaje armado. Va como complemento para sumar.",
+    "Que la agenda y los precios estén en imágenes en su web se vio el 7 dic y no se volvió a medir: no lo puse en 'lo que vimos'.",
+    "No decir 'IA' ni 'agente' en el primer contacto (viene del resumen). En la página el asistente aparece con el nombre del catálogo.",
+    "El horario y los precios de la demo salen de su web: confirmarlos con Yalisa antes de mandar."
+  ],
+  "demo": "https://ayanuka-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "32c5ca"
+}

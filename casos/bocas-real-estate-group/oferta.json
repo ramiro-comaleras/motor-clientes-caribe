@@ -1,0 +1,46 @@
+{
+  "slug": "bocas-real-estate-group",
+  "marca": "Bocas Real Estate Group",
+  "idioma": "es",
+  "medido": "2026-12-09",
+  "titular": "Cada consulta llega con la propiedad escrita",
+  "bajada": "Una web nueva para Bocas Real Estate Group: cada propiedad con sus fotos grandes y su precio, y un botón que abre WhatsApp con el nombre de la propiedad ya escrito.",
+  "vimos": [
+    {
+      "titulo": "El WhatsApp de la web llega en blanco",
+      "dato": "«Start Chat» abre WhatsApp sin texto. Quien escribe tiene que contar qué propiedad vio, y el mensaje no dice de qué página viene.",
+      "fuente": "bocasrealestategroup.com en un celular"
+    },
+    {
+      "titulo": "La web tiene Google Analytics, pero no el píxel de Meta",
+      "dato": "Sin el píxel, Instagram y Facebook no pueden volver a mostrarle una propiedad a quien ya la miró en la web.",
+      "fuente": "bocasrealestategroup.com"
+    }
+  ],
+  "propuesta": [
+    "El nombre de la marca en la primera pantalla y un buscador «Cuéntanos qué buscas» que arma el mensaje de WhatsApp.",
+    "Cada propiedad con sus fotos, su precio y un botón que abre WhatsApp con el nombre y el precio ya escritos.",
+    "Una explicación corta de titulado y derecho posesorio, pensada para el comprador de afuera.",
+    "Una sección para dueños (vender, alquilar o cuidar su propiedad) y un mapa de Google de la oficina.",
+    "En inglés y en español, y lista para medir: cada toque en WhatsApp queda registrado, con un panel para verlo."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "sitio-seo"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "Lo primero que les vendemos sigue siendo el video con dron por propiedad (USD 250 del catálogo, producción completa). Si querés cotizar por propiedad o por paquete, eso lo definís vos: no está en el catálogo.",
+    "El nombre del sistema en el catálogo dice «reserva directa»: para una inmobiliaria suena raro. Si querés otro nombre para este rubro, hay que cambiar el catálogo.",
+    "«Fichas sin video» no se volvió a contar el 9 dic: no lo puse en 'lo que vimos'.",
+    "La isla de Solarte es ROP con titulación en curso: no decir que está titulada.",
+    "Faltan fotos limpias de la casa off-grid de Solarte (las de Instagram tienen texto encima)."
+  ],
+  "demo": "https://bocas-real-estate-group-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "dcf169"
+}

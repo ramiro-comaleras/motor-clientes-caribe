@@ -1,0 +1,49 @@
+{
+  "slug": "hotel-tierra-verde",
+  "marca": "Hotel Tierra Verde",
+  "idioma": "en",
+  "medido": "2026-12-09",
+  "titular": "Rooms, rates and dates on one page",
+  "bajada": "A new website for Hotel Tierra Verde: every suite and house with its photos and a starting rate, a date picker up front, and a booking request that reaches you already written.",
+  "vimos": [
+    {
+      "titulo": "“Book Directly with us!” opens a page with a phone number and an email",
+      "dato": "The button leads to /home/booking, which reads “For Reservations WhatsApp +1 905 706 1164 or email”. There are no dates, availability or rates to pick on that page.",
+      "fuente": "hoteltierraverde.com on a phone"
+    },
+    {
+      "titulo": "Two different WhatsApp numbers on the same website",
+      "dato": "The home page shows +507 6423 4929. The booking page and the footer show +1 905 706 1164.",
+      "fuente": "hoteltierraverde.com on a phone"
+    }
+  ],
+  "propuesta": [
+    "Your hotel name and the building among the palms on the first screen, with a “Check your dates” picker right below.",
+    "Each room and house with its own photo carousel, a starting rate and a “See price” button.",
+    "Dates, guests and room go out in one WhatsApp message to a single number, so the request arrives complete.",
+    "What's included, what's nearby and a Google map of Isla Carenero, in English and Spanish.",
+    "Ready to measure: every tap on WhatsApp and on the booking buttons is recorded, with an owner's panel to read it."
+  ],
+  "incluidos": [
+    "reservas"
+  ],
+  "opcionales": [
+    "video-dron",
+    "resenas"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "Incluí 'reservas con seña' porque hoy no tienen motor ni cobro en línea (su página de reserva solo da un WhatsApp y un correo). Eso sube el número: si preferís ofrecer solo el sistema, sacalo de 'incluidos' y volvé a correr propuesta.py.",
+    "Ya tienen un asistente de chat en la web (Jotform): el asistente de WhatsApp no es novedad para ellos, no lo pongas como gancho.",
+    "Su Instagram está inactivo desde nov 2023: el contacto va por WhatsApp +507 o correo, lo decidís vos.",
+    "Las tarifas 'desde' de la demo salen de su web y de Booking (8 dic 2026): confirmarlas con el hotel.",
+    "No se pudo verificar si hoy tienen píxel o Analytics (el 6 dic no tenían): no lo puse en 'lo que vimos'.",
+    "La captura 'hoy' (antes-movil.png) es del 6 dic; su portada cambió el orden de los botones desde entonces."
+  ],
+  "demo": "https://hotel-tierra-verde-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "09161b"
+}
