@@ -38,3 +38,11 @@ Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · foto
 - **Sección nueva "Progreso con propósito":** el método en 5 pasos de su posteo de IG del 4 dic 2026 ("The Method").
 - **Cierre legible:** atardecer en lugar de la orilla clara, velo dentro del estándar.
 - Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0.
+
+## Cambios 9 dic 2026 (pedido de Rama: demo increíble, animada, revisada en celu y PC)
+- **Movimiento:** `scripts/animar.py` (entrada del hero, revelado escalonado, texto que flota, barra de avance, cifras que cuentan) más un bloque propio chico: cinta de palabras que corre debajo del hero, cortina en las fotos de mitad y paralaje suave (solo si la foto tiene resolución de sobra). Todo se apaga con `prefers-reduced-motion`.
+- **Mapa de Google** embebido con la dirección en texto oscuro, antes de las reseñas.
+- **Panel del dueño** (`admin.html`, `scripts/admin.py`): datos de muestra marcados como muestra; los ítems son los que la demo muestra de verdad.
+- **Revisión:** `scripts/chequeo.py` en celu (390) y PC (1440), en español e inglés, y recorrido propio en 393, 1440 y 2560 px: desborde 0, errores de consola 0, nada invisible, ninguna foto más grande que su tamaño real. El chequeo marca "fotos repetidas: logo-blanco.png" (encabezado y hero): es a propósito.
+- **Diagnóstico vuelto a mirar el 9 dic** en perfil de celu: su web sigue sin enlace de WhatsApp y con `mailto:info@mysite.com` en el pie (además de un correo mal escrito, bocasurfacademy@gamail.com).
+

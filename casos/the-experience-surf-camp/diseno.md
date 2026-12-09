@@ -39,3 +39,11 @@ Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · foto
 - **Fotos de las habitaciones:** galería nueva "Tu casa en la isla" con las 4 fotos de su página /accommodation: Front Beach Surf Houses, la galería de la casa, Island Villas (con piscina) y Doña Mara. Todas las habitaciones con baño privado (lo dice su página de packs). Packs con "qué incluye" (desayuno, sesiones con bote, cenas, traslados, anfitrión).
 - **Falta:** su web no tiene ninguna foto del interior de las habitaciones. Pedírselas al camp.
 - Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0 (Doña Mara es de 634 px y va en tarjeta chica).
+
+## Cambios 9 dic 2026 (pedido de Rama: demo increíble, animada, revisada en celu y PC)
+- **Movimiento:** `scripts/animar.py` (entrada del hero, revelado escalonado, texto que flota, barra de avance, cifras que cuentan) más un bloque propio chico: cinta de palabras que corre debajo del hero, cortina en las fotos de mitad y paralaje suave (solo si la foto tiene resolución de sobra). Todo se apaga con `prefers-reduced-motion`.
+- **Mapa de Google** embebido con la dirección en texto oscuro, antes de las reseñas.
+- **Panel del dueño** (`admin.html`, `scripts/admin.py`): datos de muestra marcados como muestra; los ítems son los que la demo muestra de verdad.
+- **Revisión:** `scripts/chequeo.py` en celu (390) y PC (1440), en español e inglés, y recorrido propio en 393, 1440 y 2560 px: desborde 0, errores de consola 0, nada invisible, ninguna foto más grande que su tamaño real. El chequeo marca "fotos repetidas: logo-transparente.png" (encabezado y hero): es a propósito.
+- **Diagnóstico vuelto a mirar el 9 dic** en perfil de celu: sin abrir el menú, el primer "Book Now" visible está a más de 4.000 px; ningún enlace de WhatsApp; el traductor sigue dado de baja.
+

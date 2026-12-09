@@ -44,5 +44,8 @@
     "No aparece quién es el dueño, ni si el precio de la habitación privada es por persona o por habitación: no lo digas.",
     "Su web no tiene fotos del interior de las habitaciones: pedírselas.",
     "El píxel de Meta y Google Analytics sí están en su web: no digas que no miden."
-  ]
+  ],
+  "demo": "https://the-experience-surf-camp-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "0ab8f5"
 }
