@@ -1,6 +1,13 @@
 {
   "slug": "bocas-surf-academy",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "seguí a @bocassurfacademy_ desde Chrome",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Bocas Surf Academy",
@@ -8,36 +15,36 @@
   "lugar": "Isla Colón, Bocas del Toro, Panamá (dentro de Bocas Pirates Dive Center)",
   "plan": {
     "t1": {
-      "desde": "2026-12-17",
-      "hasta": "2026-12-19",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-17",
+          "fecha": "2026-12-08",
           "texto": "Jue 17: seguí @bocassurfacademy_ y me gusta al «Meet your coach» (4 dic): https://www.instagram.com/p/Dgh-sYhpcJi/"
         },
         {
-          "fecha": "2026-12-18",
+          "fecha": "2026-12-09",
           "texto": "Vie 18: me gusta a su video «first wave» (19 nov): https://www.instagram.com/p/Df7rSNfp53g/ Mirá sus historias."
         },
         {
-          "fecha": "2026-12-19",
+          "fecha": "2026-12-10",
           "texto": "Sáb 19: me gusta a «island vibes» (6 oct): https://www.instagram.com/p/DeKDzr7jbnN/ Mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2026-12-19",
-      "hasta": "2026-12-22"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-23"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-08"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

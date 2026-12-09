@@ -6,6 +6,12 @@
       "evento": "nota",
       "nota": "intenté seguir @diversparadiseboutiquehotel desde Chrome y Instagram respondió 'Vuelve a intentarlo más tarde' (límite de follows). No quedó seguida. Toques en pausa hasta que Rama diga.",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "seguí a @diversparadiseboutiquehotel desde Chrome",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -15,19 +21,19 @@
   "lugar": "Isla Colón, Bocas del Toro, Panamá",
   "plan": {
     "t1": {
-      "desde": "2026-12-07",
-      "hasta": "2026-12-09",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-07",
+          "fecha": "2026-12-08",
           "texto": "Lun 7: seguí @diversparadiseboutiquehotel y dale me gusta al posteo del barco del dive center."
         },
         {
-          "fecha": "2026-12-08",
+          "fecha": "2026-12-09",
           "texto": "Mar 8: me gusta al posteo de Pier 19 (eventos). Mirá sus historias."
         },
         {
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-10",
           "texto": "Mié 9: me gusta al reel del atardecer. Mirá sus historias."
         },
         {
@@ -37,20 +43,18 @@
       ]
     },
     "t2": {
-      "desde": "2026-12-09",
-      "hasta": "2026-12-12"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-15"
+      "tope": "2026-12-16"
     }
   },
-  "plan_revisar": [
-    "Tiempo 4 sin fecha tope escrita: quedó 3 días después del Tiempo 2"
-  ],
+  "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-07"
+    "fecha": "2026-12-08"
   },
   "dinero": {
     "cobrado": 0,
@@ -59,5 +63,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

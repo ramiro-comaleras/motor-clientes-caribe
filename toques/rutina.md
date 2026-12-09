@@ -13,7 +13,7 @@ git fetch origin main && git checkout -B toques-hoy origin/main
 python3 scripts/toques.py hoy
 ```
 - `frenado` con datos → Instagram bloqueó hace poco: no hagas nada, no escribas a Rama, terminá.
-- `toques` = lo de hoy. `pausados` = casos que no se tocan (`toques/pausados.json`; se sacan de ahí cuando Rama confirma la cuenta).
+- `toques` = lo de hoy (si el caso está en `toques/plan.json`, las fechas salen de ahí y no del `contacto.md`: seguir un día, me gusta al siguiente, historia de Rama al tercero). `pausados` = casos que no se tocan (`toques/pausados.json`; se sacan de ahí cuando Rama confirma la cuenta).
 - `responder_historia_rama` = casos donde hoy arranca el Tiempo 2: eso lo hace Rama a mano; nombralos en el mensaje.
 
 ## 2. Pendientes
@@ -29,7 +29,7 @@ python3 scripts/toques.py hoy
 
 ## 4. Ritmo humano y frenos
 - Entre una acción y la otra, 20 a 60 segundos; entre una cuenta y la otra, 1 a 2 minutos.
-- Topes por día, contando todo: **4 follows y 8 me gusta** hasta el 20 dic (la cuenta ya tuvo un bloqueo el 7 dic); después, 8 follows y 15 me gusta.
+- Topes por día, contando todo: **8 follows y 15 me gusta** (la cuenta tuvo un bloqueo de follows el 7 dic; el 8 dic se siguieron 7 cuentas espaciadas sin problema). Lo que pase del tope queda para el día siguiente.
 - **Frená todo en el acto**, sin reintentar, si aparece "Vuelve a intentarlo más tarde", "Limitamos la frecuencia", "Restringimos cierta actividad", "Acción bloqueada", un captcha, "Confirma que eres tú", un pedido de código o cualquier verificación. Tocá solo "Aceptar" para cerrar el aviso (nunca "Avísanos"). Escribí `toques/freno.json` con `"hasta"` = hoy + 2 días y el motivo, commit, avisale a Rama y terminá.
 
 ## 5. Bitácora y cierre

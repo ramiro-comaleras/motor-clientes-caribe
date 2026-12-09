@@ -14,6 +14,9 @@ Freno: toques/freno.json ({"hasta": "AAAA-MM-DD", "motivo": "..."}) apaga los to
 
 Pausas: toques/pausados.json ({"<slug>": "motivo"}) saca un caso del calendario
 hasta que Rama confirme (por ejemplo, Instagram sin confirmar).
+Plan corrido: toques/plan.json ({"<slug>": {"seguir": "AAAA-MM-DD", "me_gusta": "AAAA-MM-DD",
+"posteos": [n, n], "historia_rama": "AAAA-MM-DD"}}) reemplaza las fechas del Tiempo 1 de contacto.md
+(Rama lo pidió el 8 dic para Bocas: seguir un día, me gusta al siguiente, historia el tercero).
 Cuentas: toques/cuentas.json ({"<slug>": "usuario"}) pisa el @ de contacto.md
 cuando se confirmó otra cuenta.
 
@@ -150,6 +153,18 @@ def leer_caso(carpeta, pausados, cuentas):
             n = int(p.group(1))
             toque["me_gusta"] = {"posteo": n, **lista.get(n, {"link": None, "descripcion": "no aparece en la lista"})}
         caso["toques"].append(toque)
+
+    corrido = leer_json(TOQUES / "plan.json").get(slug)
+    if corrido:
+        caso["toques"] = [{"fecha": corrido["seguir"], "texto": f"seguir @{usuario}", "seguir": True,
+                           "me_gusta": None, "nuevo_si_hay": False, "historias": False}]
+        for n in corrido.get("posteos", []):
+            caso["toques"].append({"fecha": corrido["me_gusta"], "texto": f"me gusta al posteo {n}", "seguir": False,
+                                   "me_gusta": {"posteo": n, **lista.get(n, {"link": None, "descripcion": "no aparece en la lista"})},
+                                   "nuevo_si_hay": False, "historias": True})
+        caso["tiempo2"] = corrido.get("historia_rama")
+        caso["corrido"] = True
+        return caso
 
     t2 = re.search(r"^## Tiempo 2[^\n]*", texto, re.M)
     if t2 and ultima_fecha:

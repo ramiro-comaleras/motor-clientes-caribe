@@ -1,6 +1,13 @@
 {
   "slug": "hotel-tierra-verde",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "seguí a @hoteltierraverdebocas desde Chrome",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Hotel Tierra Verde",
@@ -34,7 +41,7 @@
       "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-15"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
@@ -50,5 +57,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

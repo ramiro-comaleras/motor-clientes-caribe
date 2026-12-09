@@ -1,0 +1,65 @@
+{
+  "divers-paradise-bocas": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      3,
+      5
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "hotel-tierra-verde": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      6,
+      1
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "bocas-real-estate-group": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      2,
+      4
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "ayanuka": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      6,
+      4
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "crossing-with-sugar": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      4,
+      3
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "bocas-surf-academy": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      1,
+      4
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "the-experience-surf-camp": {
+    "seguir": "2026-12-08",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      3,
+      1
+    ],
+    "historia_rama": "2026-12-10"
+  }
+}

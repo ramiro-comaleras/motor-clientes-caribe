@@ -1,6 +1,13 @@
 {
   "slug": "ayanuka",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "seguí a @ayanuka.panama desde Chrome",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "AYANUKA",
@@ -8,19 +15,19 @@
   "lugar": "Calle 5a, Isla Colón, Bocas del Toro, Panamá",
   "plan": {
     "t1": {
-      "desde": "2026-12-10",
-      "hasta": "2026-12-12",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-10",
+          "fecha": "2026-12-08",
           "texto": "Jue 10: seguí @ayanuka.panama y dale me gusta al reel de la flauta en la selva."
         },
         {
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-09",
           "texto": "Vie 11: me gusta al reel de los cuencos de cristal. Mirá sus historias."
         },
         {
-          "fecha": "2026-12-12",
+          "fecha": "2026-12-10",
           "texto": "Sáb 12: me gusta al reel de yoga en el estudio. Mirá sus historias."
         },
         {
@@ -30,18 +37,18 @@
       ]
     },
     "t2": {
-      "desde": "2026-12-12",
-      "hasta": "2026-12-15"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-17"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-08"
   },
   "dinero": {
     "cobrado": 0,
@@ -50,5 +57,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }
