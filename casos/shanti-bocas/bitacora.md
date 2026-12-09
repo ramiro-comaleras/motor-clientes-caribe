@@ -1,0 +1,3 @@
+# Bitácora de contacto · Shanti by Reggaeland
+
+- 2026-12-09 · seguí y di me gusta: seguí @shanti_bocas y me gusta a los posteos 3 (terraza) y 2 (café con lluvia); sin historia activa (Claude)

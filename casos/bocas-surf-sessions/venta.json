@@ -12,6 +12,18 @@
       "evento": "nota",
       "nota": "@bocassurfsessions ya figuraba como Siguiendo (no hizo falta tocar nada)",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "me gusta a los posteos 1 (Born in Bocas) y 3 (Rooted in Bocas), adelantados a pedido de Rama",
+      "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "vi su historia: repost de una foto de una chica surfeando",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -21,36 +33,36 @@
   "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá (base en Klika Hostel, Calle 1)",
   "plan": {
     "t1": {
-      "desde": "2026-12-09",
-      "hasta": "2026-12-11",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-08",
           "texto": "Vie 18: seguí @bocassurfsessions y me gusta al «Born in Bocas» (5 oct): https://www.instagram.com/p/DeHjmrVPaqI/"
         },
         {
-          "fecha": "2026-12-10",
+          "fecha": "2026-12-09",
           "texto": "Sáb 19: me gusta a «Rooted in Bocas» (2 sep): https://www.instagram.com/p/Dcyn0u4FnBY/ Mirá sus historias."
         },
         {
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-10",
           "texto": "Dom 20: me gusta a las olas de Paunch (14 sep): https://www.instagram.com/p/DdSPAgUFmjv/ Mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2026-12-11",
-      "hasta": "2026-12-14"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-17"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-09"
+    "fecha": "2026-12-08"
   },
   "dinero": {
     "cobrado": 0,

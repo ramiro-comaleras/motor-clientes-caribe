@@ -64,21 +64,39 @@
   },
   "bocas-water-excursions": {
     "seguir": "2026-12-09",
-    "me_gusta": "2026-12-10",
+    "me_gusta": "2026-12-09",
     "posteos": [
       1,
       3
     ],
-    "historia_rama": "2026-12-11"
+    "historia_rama": "2026-12-10"
   },
   "bocas-surf-sessions": {
     "seguir": "2026-12-09",
-    "me_gusta": "2026-12-10",
+    "me_gusta": "2026-12-09",
     "posteos": [
       1,
       3
     ],
-    "historia_rama": "2026-12-11"
+    "historia_rama": "2026-12-10"
+  },
+  "pipa-beach-bocas": {
+    "seguir": "2026-12-09",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      4,
+      2
+    ],
+    "historia_rama": "2026-12-10"
+  },
+  "shanti-bocas": {
+    "seguir": "2026-12-09",
+    "me_gusta": "2026-12-09",
+    "posteos": [
+      3,
+      2
+    ],
+    "historia_rama": "2026-12-10"
   },
   "3-bamboo": {
     "seguir": "2026-12-14",

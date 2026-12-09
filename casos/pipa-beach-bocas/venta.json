@@ -1,6 +1,19 @@
 {
   "slug": "pipa-beach-bocas",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-09",
+      "evento": "t1",
+      "nota": "@pipabeachbocas ya estaba seguida y el posteo 4 (Pipa es familia) ya tenía tu me gusta; sumé me gusta al posteo 2 (este sol, estos colores)",
+      "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "vi su historia: vaso de jugo en la playa con el texto 'Feliz día :)'",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Pipa Beach Bocas",
@@ -8,36 +21,36 @@
   "lugar": "Big Creek, antes del puente, Isla Colón, Bocas del Toro, Panamá",
   "plan": {
     "t1": {
-      "desde": "2026-12-16",
-      "hasta": "2026-12-18",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-08",
           "texto": "Mié 16: seguí @pipabeachbocas y me gusta al posteo 4 (Pipa es familia). https://www.instagram.com/p/Dfsd9TzFP1X/"
         },
         {
-          "fecha": "2026-12-17",
+          "fecha": "2026-12-09",
           "texto": "Jue 17: me gusta al posteo 2 (este sol, estos colores). Mirar sus historias. https://www.instagram.com/p/DgFiBBSBQYE/"
         },
         {
-          "fecha": "2026-12-18",
+          "fecha": "2026-12-10",
           "texto": "Vie 18: me gusta al posteo 1 (Kids Market). Mirar sus historias. https://www.instagram.com/p/Dga0bQspHi8/"
         }
       ]
     },
     "t2": {
-      "desde": "2026-12-18",
-      "hasta": "2026-12-21"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-22"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-16"
+    "accion": "t2",
+    "fecha": "2026-12-11"
   },
   "dinero": {
     "cobrado": 0,

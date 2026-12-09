@@ -12,6 +12,12 @@
       "evento": "t1",
       "nota": "seguí a @bocas_water_excursions desde Chrome",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "nota",
+      "nota": "me gusta a los posteos 1 (aérea del arrecife) y 3 (lancha junto al acantilado), adelantados a pedido de Rama",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -21,29 +27,29 @@
   "lugar": "Calle 1ra, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
   "plan": {
     "t1": {
-      "desde": "2026-12-09",
-      "hasta": "2026-12-11",
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
       "pasos": [
         {
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-08",
           "texto": "Mié 16: seguí @bocas_water_excursions y me gusta a la aérea del arrecife (12 oct): https://www.instagram.com/p/DeYAgrHt6Lb/"
         },
         {
-          "fecha": "2026-12-10",
+          "fecha": "2026-12-09",
           "texto": "Jue 17: me gusta a la lancha junto al acantilado (7 oct): https://www.instagram.com/p/DeMx1DMyq05/ Mirá sus historias."
         },
         {
-          "fecha": "2026-12-11",
+          "fecha": "2026-12-10",
           "texto": "Vie 18: me gusta a Zapatilla entre árboles (4 oct): https://www.instagram.com/p/DeE3tiwy1sQ/ Mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2026-12-11",
-      "hasta": "2026-12-14"
+      "desde": "2026-12-10",
+      "hasta": "2026-12-13"
     },
     "t4": {
-      "tope": "2026-12-17"
+      "tope": "2026-12-16"
     }
   },
   "plan_revisar": [],
