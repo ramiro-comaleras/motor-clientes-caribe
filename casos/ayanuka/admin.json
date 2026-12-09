@@ -1,0 +1,48 @@
+{
+  "slug": "ayanuka",
+  "marca": "AYANUKA",
+  "acento": "#8f5f26",
+  "oscuro": "#2e2116",
+  "fondo": "#f6f0e6",
+  "display": "\"Cormorant Garamond\",Georgia,serif",
+  "texto": "\"Lato\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar",
+    "en": "Book"
+  },
+  "items_titulo": {
+    "es": "Clases y sesiones más vistas",
+    "en": "Most viewed classes and sessions"
+  },
+  "items": [
+    {
+      "en": "Sound healing",
+      "es": "Sound healing"
+    },
+    {
+      "en": "This week's schedule",
+      "es": "La semana de clases"
+    },
+    {
+      "en": "Full Moon Kirtan & Sound Bath",
+      "es": "Full Moon Kirtan & Sound Bath"
+    },
+    {
+      "en": "Pricing and passes",
+      "es": "Precios y pases"
+    },
+    {
+      "en": "Yoga",
+      "es": "Yoga"
+    },
+    {
+      "en": "Handmade macramé",
+      "es": "Macramé hecho a mano"
+    }
+  ],
+  "base_visitas": 35,
+  "pct_ingles": 58,
+  "clave_idioma": "ayanuka-idioma"
+}

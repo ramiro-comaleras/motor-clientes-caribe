@@ -11,9 +11,27 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 | `cazar.py` | `"<tipo>" "<lugar>" [--pagina N] [--salida archivo.json]` (Google Maps, cualquier país, 1 crédito por llamada) | `SERPAPI_KEY` |
 | `resumen.py` | `casos/<slug>` → `casos/<slug>/resumen.html` desde `resumen.json` (plantilla `plantilla-resumen.html`; capturas achicadas adentro) | Pillow |
 | `toques.py` | `hoy [--fecha AAAA-MM-DD]` · `calendario` · `anotar casos/<slug> "<texto>"` (lee el Tiempo 1 de cada `contacto.md`; pausas en `toques/pausados.json`, cuentas corregidas en `toques/cuentas.json`; rutina en `toques/rutina.md`) | nada |
+| `admin.py` | `casos/<slug> [--iniciar]` → `casos/<slug>/admin.html` (panel del dueño con métricas de muestra; ver abajo) | nada |
 | `decisor.py` | `"<dominio>" [--nombre "Nombre Apellido"] [--salida archivo.json]` | `HUNTER_API_KEY` |
 
 `_comun.py` tiene lo compartido (perfiles de móvil y escritorio, arranque de Chromium).
+
+## Panel de admin de la demo (pedido de Rama, 8-dic-2026)
+
+Cada demo lleva un panel donde el dueño ve sus métricas: `casos/<slug>/admin.html`, enlazado desde el pie del `index.html` («Panel del dueño (muestra)»).
+
+```
+python3 scripts/admin.py casos/<slug> --iniciar   # escribe admin.json leyendo colores, fuentes y marca del index.html
+# completá en admin.json: accion (el botón principal de la demo), items_titulo e items (lo que la demo muestra: habitaciones, tours, clases, propiedades), y clave_idioma si el index guarda el idioma en localStorage
+python3 scripts/admin.py casos/<slug>             # arma admin.html desde scripts/plantilla-admin.html y pone el enlace en el pie (entre <!-- admin:inicio --> y <!-- admin:fin -->; se puede volver a correr)
+python3 scripts/publicar.py casos/<slug>          # sube admin.html junto al index
+```
+
+- **Los números son de muestra y la página lo dice** en una barra fija arriba, en un sello «Muestra» por tarjeta y en el pie. Se generan en el navegador con una semilla fija (el slug): no se escribe ni un dato real ni uno inventado como real. No cambies eso: es la regla 2.
+- `items` salen de lo que la demo muestra de verdad (los títulos de sus secciones). No pongas productos que la marca no vende.
+- Opcionales de `admin.json`: `base_visitas` (escala de la muestra), `pct_ingles`, `fuentes` y `paises` (listas `{nombre:{es,en}, peso}`), `idioma_inicial`, `display`/`texto` (si la fuente de títulos de la marca no sirve para números, p. ej. una manuscrita).
+- **Google Analytics a futuro:** en el JS de la plantilla, la función `datos(dias)` es el único lugar que fabrica números. En la web real del cliente se reemplaza por una lectura de la API de datos de GA4 (propiedad del cliente, con una función en Vercel que guarda la clave). Eso todavía no está hecho: es trabajo del `entregador` cuando haya un cliente con dominio y GA4. Los eventos de los botones ya salen de la demo (`gtag`/`fbq` si existen).
+- El panel no está en `fabrica/catalogo.json` como producto aparte: hoy se muestra como parte de la «medición» del sistema. Si Rama quiere cobrarlo aparte, lo agrega él al catálogo.
 
 ## Fábrica (de la demo a la venta)
 

@@ -1,0 +1,48 @@
+{
+  "slug": "hotel-tierra-verde",
+  "marca": "Hotel Tierra Verde",
+  "acento": "#b4552f",
+  "oscuro": "#1d3a2c",
+  "fondo": "#f6f2e9",
+  "display": "\"Figtree\",system-ui,sans-serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Caveat:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Ver precio",
+    "en": "See price"
+  },
+  "items_titulo": {
+    "es": "Habitaciones y casas más vistas",
+    "en": "Most viewed rooms and houses"
+  },
+  "items": [
+    {
+      "en": "Main-building suites",
+      "es": "Suites del edificio principal"
+    },
+    {
+      "en": "The casitas",
+      "es": "Las casitas"
+    },
+    {
+      "en": "Top-floor suite",
+      "es": "Suite del último piso"
+    },
+    {
+      "en": "The Garden House",
+      "es": "The Garden House"
+    },
+    {
+      "en": "What's nearby",
+      "es": "Qué hay cerca"
+    },
+    {
+      "en": "Excursions by boat",
+      "es": "Excursiones en bote"
+    }
+  ],
+  "base_visitas": 55,
+  "pct_ingles": 62,
+  "clave_idioma": "tv-lang"
+}

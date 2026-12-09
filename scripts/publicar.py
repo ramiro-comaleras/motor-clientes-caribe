@@ -84,6 +84,9 @@ def main():
 
     avisos, faltan = [], []
     rutas = {"index.html": index}
+    # el panel de admin de la demo (scripts/admin.py), si el caso lo tiene
+    if os.path.isfile(os.path.join(caso, "admin.html")):
+        rutas["admin.html"] = os.path.join(caso, "admin.html")
     # también las fotos locales de <img>/<source> (las URLs de Google Sites vencen, hay que servirlas desde la demo)
     for ref in sorted(lector.hero | lector.otros):
         if not es_local(ref):

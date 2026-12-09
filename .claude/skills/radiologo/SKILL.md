@@ -19,6 +19,17 @@ Mirás la marca como el viajero que la encuentra en Instagram con ganas de reser
 6. **Anuncios:** la Biblioteca de anuncios de Meta (con el enlace de `pixeles.json`). Contá solo los de esa página y anotá cuándo los contaste. No hagas clic en ningún anuncio.
 7. **Idioma:** ¿la web y el Instagram están en inglés y en español? En el Caribe la mitad del público no habla español.
 
+## Antes de declarar una fuga (regla del 8-dic-2026)
+
+El 8 dic Rama abrió las demos desde el celu y dos diagnósticos eran falsos (Tours Bocas del Toro y Coral Bay: sus webs andaban bien). Desde entonces, una fuga solo es `[comprobada]` si pasa estas pruebas; si no, va como `[a verificar]` o no va.
+
+- **Probá la web como un celular de verdad, dos veces.** Una sola captura de `captura.py` no alcanza. Abrila de nuevo el mismo día y, si la Mac de Rama está enlazada, también en su navegador a 393 px (Claude_Browser). Anotá en la radiografía la línea `Probada en celu: <fecha y hora> · <cómo> · <qué se vio>`.
+- **No son fugas:** 8 px de scroll horizontal, carteles de app, cookies o notificaciones, botones con opacidad 0 mientras dura una animación, una página larga, fotos chicas, o un WhatsApp sin texto precargado. Son mejoras: van aparte, en "Mejoras".
+- **"Su web no anda" se comprueba dos veces** con horas de diferencia antes de escribirlo (Divers Paradise andaba y el plan decía "Account Suspended").
+- **Si ya tiene reserva directa que se encuentra en 1 o 2 toques, no se le vende "reserva directa".** Buscá otro ángulo (contenido con dron, estrategia de Instagram, anuncios, medición) o proponé descartar el caso.
+- **El embed público de Instagram (`/embed/`) falla seguido:** no alcanza para decir "Instagram roto" ni "sin link". Probá el camino real: del perfil a la web y de la web al perfil. Lo que no se ve sin sesión es "no se pudo verificar".
+- **Registrá TODO lo que vende la marca** (Tours Bocas también vende suites): lo que falte en la radiografía falta después en la demo, y Rama la compara con la web original.
+
 ## `radiografia/radiografia.md`
 ```
 RADIOGRAFÍA — [marca]
@@ -30,10 +41,12 @@ WhatsApp: [con texto precargado | sin texto | no tiene]
 Idiomas: web [ES/EN] · Instagram [ES/EN]
 Medición: píxel de Meta sí/no · GA4 sí/no
 Anuncios: [N, contados el <fecha y hora>] | no se pudo verificar
+Probada en celu: <fecha y hora> · [navegador de la Mac a 393 px | celu de Rama | dos cargas de captura.py] · qué se vio
 Fugas (máx. 3, de más a menos plata perdida, cada una con su dato):
 1. [comprobada | a verificar] ...
 2. ...
 3. ...
+Mejoras (no son fugas): ...
 Qué le vendemos primero: [dron | web con reserva directa | agente de WhatsApp | retiro o evento] — por qué, en una línea
 Prioridad: [A: depende de OTAs o pierde reservas hoy | B: lugar bueno mal mostrado | C: resto]
 Para la llamada: 3 preguntas y una frase que Rama pueda decir, solo con datos comprobados.
