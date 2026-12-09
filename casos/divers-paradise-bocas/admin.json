@@ -1,0 +1,52 @@
+{
+  "slug": "divers-paradise-bocas",
+  "marca": "Divers Paradise Boutique Hotel",
+  "acento": "#a3232b",
+  "oscuro": "#0f2a33",
+  "fondo": "#f7f3ec",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"Manrope\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Ver precio",
+    "en": "Check price"
+  },
+  "items_titulo": {
+    "es": "Habitaciones y buceo más vistos",
+    "en": "Most viewed rooms and dives"
+  },
+  "items": [
+    {
+      "en": "Oceanfront King Suite",
+      "es": "Suite King frente al mar"
+    },
+    {
+      "en": "Discover Scuba Diving",
+      "es": "Discover Scuba Diving"
+    },
+    {
+      "en": "Twin, Caribbean Sea view",
+      "es": "Doble 2 camas, vista al Caribe"
+    },
+    {
+      "en": "PADI Open Water Diver",
+      "es": "PADI Open Water Diver"
+    },
+    {
+      "en": "King, balcony",
+      "es": "King con balcón"
+    },
+    {
+      "en": "Pier 19 · table over the water",
+      "es": "Pier 19 · mesa sobre el agua"
+    },
+    {
+      "en": "Fun dive (certified)",
+      "es": "Inmersión recreativa (certificados)"
+    }
+  ],
+  "base_visitas": 85,
+  "pct_ingles": 68,
+  "clave_idioma": "dp-lang"
+}

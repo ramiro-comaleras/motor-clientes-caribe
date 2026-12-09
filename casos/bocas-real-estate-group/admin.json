@@ -1,0 +1,96 @@
+{
+  "slug": "bocas-real-estate-group",
+  "marca": "Bocas Real Estate Group",
+  "acento": "#9a6430",
+  "oscuro": "#0f2e35",
+  "fondo": "#f7f4ee",
+  "display": "\"Cormorant Garamond\",Georgia,serif",
+  "texto": "\"Montserrat\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Consultar por esta propiedad",
+    "en": "Ask about this property"
+  },
+  "items_titulo": {
+    "es": "Propiedades más vistas",
+    "en": "Most viewed properties"
+  },
+  "items": [
+    {
+      "en": "70 metres of beachfront",
+      "es": "70 metros frente a la playa"
+    },
+    {
+      "en": "Ocean-view home by the surf",
+      "es": "Casa con vista al mar, junto a la ola"
+    },
+    {
+      "en": "Your own Caribbean island",
+      "es": "Tu propia isla en el Caribe"
+    },
+    {
+      "en": "Five bungalows, already running",
+      "es": "Cinco bungalows, ya funcionando"
+    },
+    {
+      "en": "Overwater resort, 7 suites",
+      "es": "Resort sobre el agua, 7 suites"
+    },
+    {
+      "en": "Casa Santa Rita",
+      "es": "Casa Santa Rita"
+    },
+    {
+      "en": "Villa Inti",
+      "es": "Villa Inti"
+    }
+  ],
+  "base_visitas": 45,
+  "pct_ingles": 78,
+  "paises": [
+    {
+      "nombre": {
+        "es": "Estados Unidos",
+        "en": "United States"
+      },
+      "peso": 41
+    },
+    {
+      "nombre": {
+        "es": "Canadá",
+        "en": "Canada"
+      },
+      "peso": 17
+    },
+    {
+      "nombre": {
+        "es": "Panamá",
+        "en": "Panama"
+      },
+      "peso": 14
+    },
+    {
+      "nombre": {
+        "es": "Alemania",
+        "en": "Germany"
+      },
+      "peso": 8
+    },
+    {
+      "nombre": {
+        "es": "Países Bajos",
+        "en": "Netherlands"
+      },
+      "peso": 6
+    },
+    {
+      "nombre": {
+        "es": "Otros países",
+        "en": "Other countries"
+      },
+      "peso": 14
+    }
+  ],
+  "clave_idioma": "breg-lang"
+}
