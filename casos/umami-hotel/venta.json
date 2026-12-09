@@ -1,6 +1,13 @@
 {
   "slug": "umami-hotel",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "plan corrido a pedido de Rama (8 dic): seguir lun 14 dic, me gusta mar 15, mensaje de Rama sin ofrecer nada mié 16",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Umami Hotel Garden Spa",
@@ -8,36 +15,36 @@
   "lugar": "Centro de Puerto Viejo de Talamanca, Limón, Costa Rica",
   "plan": {
     "t1": {
-      "desde": "2027-01-04",
-      "hasta": "2027-01-06",
+      "desde": "2026-12-14",
+      "hasta": "2026-12-16",
       "pasos": [
         {
-          "fecha": "2027-01-04",
+          "fecha": "2026-12-14",
           "texto": "Lun 4: seguí @umamihotel y me gusta al posteo del 5 dic (o al más nuevo): https://www.instagram.com/p/DglMfFmk9Ob/"
         },
         {
-          "fecha": "2027-01-05",
+          "fecha": "2026-12-15",
           "texto": "Mar 5: me gusta al video del 25 nov: https://www.instagram.com/p/DgLco7bP_Xg/ · mirá sus historias."
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2026-12-16",
           "texto": "Mié 6: me gusta al carrusel «A slower rhythm» del 21 nov: https://www.instagram.com/p/DgBMrxSj4Ls/ · mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2027-01-07",
-      "hasta": "2027-01-11"
+      "desde": "2026-12-16",
+      "hasta": "2026-12-19"
     },
     "t4": {
-      "tope": "2027-01-12"
+      "tope": "2026-12-22"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2027-01-04"
+    "fecha": "2026-12-14"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

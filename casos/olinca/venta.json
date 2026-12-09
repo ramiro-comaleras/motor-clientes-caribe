@@ -1,6 +1,13 @@
 {
   "slug": "olinca",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "plan corrido a pedido de Rama (8 dic): seguir lun 14 dic, me gusta mar 15, mensaje de Rama sin ofrecer nada mié 16",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Olinca Boutique Hotel",
@@ -8,19 +15,19 @@
   "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
   "plan": {
     "t1": {
-      "desde": "2026-12-23",
-      "hasta": "2026-12-28",
+      "desde": "2026-12-14",
+      "hasta": "2026-12-16",
       "pasos": [
         {
-          "fecha": "2026-12-23",
+          "fecha": "2026-12-14",
           "texto": "Mié 23: seguí @olincaboutiquehotel y me gusta al posteo 1: https://www.instagram.com/p/DgamzxaAIPh/"
         },
         {
-          "fecha": "2026-12-26",
+          "fecha": "2026-12-15",
           "texto": "Sáb 26 (24 y 25 no): me gusta al posteo 4: https://www.instagram.com/p/DgY_YxGRkRn/ Mirá sus historias."
         },
         {
-          "fecha": "2026-12-28",
+          "fecha": "2026-12-16",
           "texto": "Lun 28: me gusta a un posteo nuevo si subieron algo; si no, al posteo 6: https://www.instagram.com/p/DgY_SbmxlEp/ Mirá sus historias."
         },
         {
@@ -30,18 +37,18 @@
       ]
     },
     "t2": {
-      "desde": "2026-12-28",
-      "hasta": "2026-12-30"
+      "desde": "2026-12-16",
+      "hasta": "2026-12-19"
     },
     "t4": {
-      "tope": "2027-01-02"
+      "tope": "2026-12-22"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-14"
   },
   "dinero": {
     "cobrado": 0,
@@ -50,5 +57,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

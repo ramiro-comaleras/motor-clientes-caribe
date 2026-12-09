@@ -1,6 +1,13 @@
 {
   "slug": "black-bamboo",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "plan corrido a pedido de Rama (8 dic): seguir lun 14 dic, me gusta mar 15, mensaje de Rama sin ofrecer nada mié 16",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Black Bamboo",
@@ -8,36 +15,36 @@
   "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
   "plan": {
     "t1": {
-      "desde": "2026-12-29",
-      "hasta": "2027-01-04",
+      "desde": "2026-12-14",
+      "hasta": "2026-12-16",
       "pasos": [
         {
-          "fecha": "2026-12-29",
+          "fecha": "2026-12-14",
           "texto": "Mar 29: seguí @blackbamboo.cr y me gusta al posteo «Golden Hour»: https://www.instagram.com/p/DgTWkKEET_N/"
         },
         {
-          "fecha": "2026-12-30",
+          "fecha": "2026-12-15",
           "texto": "Mié 30 (31 y 1 no): me gusta al reel del Día de la Cultura Afrocostarricense: https://www.instagram.com/p/Dctsdo-xbWR/ Mirá sus historias."
         },
         {
-          "fecha": "2027-01-04",
+          "fecha": "2026-12-16",
           "texto": "Lun 4 de enero: me gusta a un posteo nuevo si subieron algo; si no, a «El lugar perfecto para descansar»: https://www.instagram.com/p/DcUP19NGgq5/ Mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2027-01-05",
-      "hasta": "2027-01-07"
+      "desde": "2026-12-16",
+      "hasta": "2026-12-19"
     },
     "t4": {
-      "tope": "2027-01-08"
+      "tope": "2026-12-22"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-29"
+    "fecha": "2026-12-14"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

@@ -1,6 +1,13 @@
 {
   "slug": "bocas-water-excursions",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "Rama confirmó la cuenta el 8 dic. Plan: seguir 9 dic, me gusta 10, historia de Rama 11",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Bocas Water Excursions",
@@ -8,36 +15,36 @@
   "lugar": "Calle 1ra, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
   "plan": {
     "t1": {
-      "desde": "2026-12-16",
-      "hasta": "2026-12-18",
+      "desde": "2026-12-09",
+      "hasta": "2026-12-11",
       "pasos": [
         {
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-09",
           "texto": "Mié 16: seguí @bocas_water_excursions y me gusta a la aérea del arrecife (12 oct): https://www.instagram.com/p/DeYAgrHt6Lb/"
         },
         {
-          "fecha": "2026-12-17",
+          "fecha": "2026-12-10",
           "texto": "Jue 17: me gusta a la lancha junto al acantilado (7 oct): https://www.instagram.com/p/DeMx1DMyq05/ Mirá sus historias."
         },
         {
-          "fecha": "2026-12-18",
+          "fecha": "2026-12-11",
           "texto": "Vie 18: me gusta a Zapatilla entre árboles (4 oct): https://www.instagram.com/p/DeE3tiwy1sQ/ Mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2026-12-18",
-      "hasta": "2026-12-21"
+      "desde": "2026-12-11",
+      "hasta": "2026-12-14"
     },
     "t4": {
-      "tope": "2026-12-23"
+      "tope": "2026-12-17"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2026-12-16"
+    "fecha": "2026-12-09"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }

@@ -1,6 +1,13 @@
 {
   "slug": "playa-506",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-08",
+      "evento": "nota",
+      "nota": "plan corrido a pedido de Rama (8 dic): seguir lun 14 dic, me gusta mar 15, mensaje de Rama sin ofrecer nada mié 16",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "Playa 506 Beachfront Hostel & Ecolodge",
@@ -8,36 +15,36 @@
   "lugar": "Playa Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica",
   "plan": {
     "t1": {
-      "desde": "2027-01-05",
-      "hasta": "2027-01-07",
+      "desde": "2026-12-14",
+      "hasta": "2026-12-16",
       "pasos": [
         {
-          "fecha": "2027-01-05",
+          "fecha": "2026-12-14",
           "texto": "Mar 5: seguí @playa506 y me gusta al posteo del 16 nov (o al más nuevo): https://www.instagram.com/p/Df0Z0qrIO--/"
         },
         {
-          "fecha": "2027-01-06",
+          "fecha": "2026-12-15",
           "texto": "Mié 6: me gusta al video del 11 nov: https://www.instagram.com/p/DfnDmAkjxRZ/ · mirá sus historias."
         },
         {
-          "fecha": "2027-01-07",
+          "fecha": "2026-12-16",
           "texto": "Jue 7: me gusta al video «Nature has its own rhythm» del 23 oct: https://www.instagram.com/p/De2HX1Ajdzp/ · mirá sus historias."
         }
       ]
     },
     "t2": {
-      "desde": "2027-01-08",
-      "hasta": "2027-01-12"
+      "desde": "2026-12-16",
+      "hasta": "2026-12-19"
     },
     "t4": {
-      "tope": "2027-01-13"
+      "tope": "2026-12-22"
     }
   },
   "plan_revisar": [],
   "etapa": "lista",
   "proxima": {
     "accion": "t1",
-    "fecha": "2027-01-05"
+    "fecha": "2026-12-14"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-07"
+  "actualizado": "2026-12-08"
 }
