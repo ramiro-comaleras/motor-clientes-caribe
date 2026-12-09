@@ -43,3 +43,12 @@ Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · foto
 - **Fotos de su Instagram** (posteos de feb y oct 2026, 1600 a 4032 px): estela de la lancha, banco de arena, cala con gente nadando, lancha en la cala, playa larga, lanchas sobre el arrecife, playa entre ramas. Las de la ficha de Google quedan solo en la reserva (manglar).
 - OJO: el IG sigue "sin confirmar" para los toques (toques/pausados.json). Las fotos se tomaron de @bocas_water_excursions porque su foto de perfil es el mismo logo que la ficha de Google; si Rama descarta esa cuenta, hay que volver a las fotos de Google.
 - Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0; corregidos dos cortes duros (video → galería → respiro).
+
+## Cambios 9 dic 2026 (pedido de Rama: demo increíble, animada, revisada en celu y PC)
+- **Movimiento:** `scripts/animar.py` (entrada del hero, revelado escalonado, texto que flota, barra de avance, cifras que cuentan) más un bloque propio chico: cinta de palabras que corre debajo del hero, cortina en las fotos de mitad y paralaje suave (solo si la foto tiene resolución de sobra). Todo se apaga con `prefers-reduced-motion`.
+- **Mapa de Google** embebido con la dirección en texto oscuro, antes de las reseñas.
+- **Panel del dueño** (`admin.html`, `scripts/admin.py`): datos de muestra marcados como muestra; los ítems son los que la demo muestra de verdad.
+- **Revisión:** `scripts/chequeo.py` en celu (390) y PC (1440), en español e inglés, y recorrido propio en 393, 1440 y 2560 px: desborde 0, errores de consola 0, nada invisible, ninguna foto más grande que su tamaño real. 
+- **Precios: siguen sin aparecer** (buscado de nuevo el 9 dic en su Instagram, Google, Expedia, Viator y GetYourGuide). La demo dice "te los confirmamos por WhatsApp". Pedírselos.
+- **Ángulo nuevo (Rama, 8 dic): contenido + web.** Ver `plan-contenido.md` y el Tiempo 3 y 4 de `contacto.md`.
+

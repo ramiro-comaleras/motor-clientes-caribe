@@ -1,0 +1,51 @@
+{
+  "slug": "the-experience-surf-camp",
+  "marca": "The Experience Surf Camp",
+  "idioma": "en",
+  "medido": "2026-12-07",
+  "titular": "Your surf week, booked from a phone",
+  "bajada": "A page where guests pick their arrival Sunday, pack and room, see the published price and message you on WhatsApp with everything already written.",
+  "vimos": [
+    {
+      "titulo": "On a phone, there is no booking button in sight",
+      "dato": "Without opening the menu, the first “Book Now” shows up after scrolling more than 4,000 pixels. It leads to a 7-question form with a reply within 24 hours.",
+      "fuente": "theexperiencesurfcamp.com on mobile (checked again on December 9)"
+    },
+    {
+      "titulo": "The site has no WhatsApp link",
+      "dato": "Anyone with a question before requesting a booking has to copy the number by hand or write an email.",
+      "fuente": "theexperiencesurfcamp.com"
+    },
+    {
+      "titulo": "The site is English-only today",
+      "dato": "The site's translation tool shows as removed, so guests from Panama, Costa Rica and the rest of Latin America only see it in English.",
+      "fuente": "theexperiencesurfcamp.com"
+    }
+  ],
+  "propuesta": [
+    "Your logo up front and a surf lesson on video on the first screen, with the booking button in sight.",
+    "The three packs with what they include and their published price, the lessons and a day at the camp, hour by hour.",
+    "The houses on Carenero Island with their photos and a map.",
+    "A form with arrival Sunday, pack, guests and room that shows the price and opens your WhatsApp with the request already written.",
+    "Everything in English and Spanish, plus a dashboard for you with your visits (shown with sample data in this proposal)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "reservas",
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "El depósito en el mismo paso es el complemento «reservas»: va como opcional igual que en las otras propuestas.",
+    "No aparece quién es el dueño, ni si el precio de la habitación privada es por persona o por habitación: no lo digas.",
+    "Su web no tiene fotos del interior de las habitaciones: pedírselas.",
+    "El píxel de Meta y Google Analytics sí están en su web: no digas que no miden."
+  ],
+  "demo": "https://the-experience-surf-camp-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "0ab8f5"
+}

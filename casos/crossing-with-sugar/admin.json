@@ -1,0 +1,40 @@
+{
+  "slug": "crossing-with-sugar",
+  "marca": "Crossing with Sugar",
+  "acento": "#e5862a",
+  "oscuro": "#0f2a33",
+  "fondo": "#f7f1e6",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedir por WhatsApp",
+    "en": "Request on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Tours más vistos",
+    "en": "Most viewed tours"
+  },
+  "items": [
+    {
+      "es": "Bioluminiscencia",
+      "en": "Bioluminescence"
+    },
+    {
+      "es": "Bastimentos y Zapatilla",
+      "en": "Bastimentos & Zapatilla"
+    },
+    {
+      "es": "Snorkel en el arrecife",
+      "en": "Reef snorkeling"
+    },
+    {
+      "es": "Perezosos y fauna",
+      "en": "Sloths & wildlife"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "cws-idioma"
+}

@@ -42,3 +42,11 @@ Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · foto
 - **Fotos nuevas de su IG** (carrusel del 14 oct 2026, 1440 px y un cuadro del reel de coral del 29 ago): noche en la bahía, playa turquesa, arrecife, perezoso, martín pescador.
 - **Falta y hay que pedírselo a Sugar:** video o foto de la bioluminiscencia (tiene reels del 21 sep 2026 y 16 feb 2024, pero el video no se puede bajar sin sesión) y fotos propias de snorkel en alta (la del arrecife es un cuadro de 640 px de TikTok, recortado sin las marcas).
 - Revisión (ronda 1 de 2): 393, 1440 y 2560 px; scroll horizontal 0, errores 0, invisibles 0, fotos estiradas 0.
+
+## Cambios 9 dic 2026 (pedido de Rama: demo increíble, animada, revisada en celu y PC)
+- **Movimiento:** `scripts/animar.py` (entrada del hero, revelado escalonado, texto que flota, barra de avance, cifras que cuentan) más un bloque propio chico: cinta de palabras que corre debajo del hero, cortina en las fotos de mitad y paralaje suave (solo si la foto tiene resolución de sobra). Todo se apaga con `prefers-reduced-motion`.
+- **Mapa de Google** embebido con la dirección en texto oscuro, antes de las reseñas.
+- **Panel del dueño** (`admin.html`, `scripts/admin.py`): datos de muestra marcados como muestra; los ítems son los que la demo muestra de verdad.
+- **Revisión:** `scripts/chequeo.py` en celu (390) y PC (1440), en español e inglés, y recorrido propio en 393, 1440 y 2560 px: desborde 0, errores de consola 0, nada invisible, ninguna foto más grande que su tamaño real. 
+- **Precios: siguen sin aparecer** (buscado de nuevo el 9 dic en su Instagram, Google, GetYourGuide, Expedia y Rezdy; otros operadores publican la bioluminiscencia entre US$30 y US$65 por persona, dato solo para Rama). Pedírselos a Sugar.
+

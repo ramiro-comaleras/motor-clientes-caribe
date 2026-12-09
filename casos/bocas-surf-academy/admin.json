@@ -1,0 +1,44 @@
+{
+  "slug": "bocas-surf-academy",
+  "marca": "Bocas Surf Academy",
+  "acento": "#1670c2",
+  "oscuro": "#0c2a33",
+  "fondo": "#f4f1ea",
+  "display": "\"Archivo\",system-ui,sans-serif",
+  "texto": "\"Archivo\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar por WhatsApp",
+    "en": "Book on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Servicios más vistos",
+    "en": "Most viewed services"
+  },
+  "items": [
+    {
+      "es": "Coaching privado",
+      "en": "Private coaching"
+    },
+    {
+      "es": "Coaching semiprivado",
+      "en": "Semi-private coaching"
+    },
+    {
+      "es": "Coaching en grupo",
+      "en": "Group coaching"
+    },
+    {
+      "es": "Surf guiding",
+      "en": "Surf guiding"
+    },
+    {
+      "es": "Surf camps",
+      "en": "Surf camps"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "bsa-idioma"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "bocas-surf-sessions",
+  "marca": "Bocas Surf Sessions",
+  "idioma": "es",
+  "medido": "2026-12-07",
+  "sin_web": true,
+  "titular": "Tus clases, con reserva a un toque",
+  "bajada": "Una página con tus clases, las salidas en bote, el alquiler de tablas y tus reseñas de Google, y un botón que abre WhatsApp con el servicio, la fecha, las personas y el nivel ya escritos.",
+  "vimos": [
+    {
+      "titulo": "Quien te busca en Google no encuentra dónde ver las clases",
+      "dato": "Tienes 5,0 con 91 reseñas en Google Maps, pero la ficha no tiene sitio web: muestra un teléfono y nada sobre qué clases hay ni cuándo. De las 10 escuelas de surf de Bocas que salen en la misma búsqueda, 8 tienen página.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "El contacto no está a mano",
+      "dato": "No hay botón de WhatsApp en Google y el número no aparece en ninguno de los seis posteos de Instagram que se ven. Cada consulta empieza de cero.",
+      "fuente": "Google Maps e Instagram"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre y tu logo al frente, con tu propio video de surf en la primera pantalla del celular.",
+    "Clases, salidas en bote y alquiler de tablas, cada uno con su foto, qué incluye y su botón.",
+    "Un formulario con servicio, fecha, personas y nivel que abre tu WhatsApp con el mensaje ya armado.",
+    "El crew, tus fotos de olas, tu reel de un día de clase y el mapa de la base en Klika, en español e inglés.",
+    "Un panel para ti, con las visitas y los toques en WhatsApp (en la propuesta va con datos de muestra)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido",
+    "reservas"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Es tu amigo y ya te dijo que quiere web: podés mandarle la demo y esta propuesta juntas, sin los 4 tiempos.",
+    "No publican precios ni duración de las clases: la demo dice «te los confirmamos por WhatsApp». Pedile la lista y la cargo.",
+    "No se pudo verificar que el +507 6810-4853 tenga WhatsApp: probalo antes de mostrarle el formulario.",
+    "La tercera fuga de la radiografía está [a verificar]: no entró.",
+    "Si le querés hacer precio de amigo, eso lo decidís vos y se cambia en el catálogo; yo no toco números."
+  ],
+  "demo": "https://bocas-surf-sessions-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "9551c5"
+}

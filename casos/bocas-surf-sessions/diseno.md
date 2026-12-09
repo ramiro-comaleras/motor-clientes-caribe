@@ -32,3 +32,14 @@
 
 ## Números
 Scroll horizontal 0 (393 y 1440) · errores de consola 0 · invisibles 0 · fotos estiradas 0 en 393/1440/2560 · fotos repetidas 0 · títulos: hero 56 px, secciones 44 px.
+
+## Cambios 9 dic 2026 (pedido de Rama: demo increíble, animada, revisada en celu y PC)
+- **Movimiento:** `scripts/animar.py` (entrada del hero, revelado escalonado, texto que flota, barra de avance, cifras que cuentan) más un bloque propio chico: cinta de palabras que corre debajo del hero, cortina en las fotos de mitad y paralaje suave (solo si la foto tiene resolución de sobra). Todo se apaga con `prefers-reduced-motion`.
+- **Mapa de Google** embebido con la dirección en texto oscuro, antes de las reseñas.
+- **Panel del dueño** (`admin.html`, `scripts/admin.py`): datos de muestra marcados como muestra; los ítems son los que la demo muestra de verdad.
+- **Revisión:** `scripts/chequeo.py` en celu (390) y PC (1440), en español e inglés, y recorrido propio en 393, 1440 y 2560 px: desborde 0, errores de consola 0, nada invisible, ninguna foto más grande que su tamaño real. El chequeo marca "fotos repetidas: logo.jpg" porque el logo va en el encabezado y como sello en el hero: es a propósito.
+- **Marca protagonista:** h1 = "Bocas Surf Sessions" (pasa los 64 px a pedido de Rama) con su logo como sello arriba.
+- **Servicios con detalle:** 3 tarjetas (clases, salidas en bote, alquiler de tablas) con foto, descripción y qué incluye. **Duración y precio: no los publican; la demo dice "te los confirmamos por WhatsApp". Pedírselos.**
+- **Más contenido de su Instagram:** el crew (posteo del 2 sep: instructor con alumno, capitán, bote, grupo en el agua), 6 fotos de olas (posteos del 14 sep "Paunch" y 7 jul), su reel del 15 ago ("This is what Bocas feels like", recomprimido a 608 px, 3 MB, sin audio) dentro de un marco de celular, y su texto del 2 sep. Fotos de 720 px solo en tamaños chicos. El reel del 26 jul no se usa: es de un tercero (marca "Tripea").
+- **Horario:** "Abrimos a las 8:30" es lo que muestra Google; la demo pide confirmarlo.
+

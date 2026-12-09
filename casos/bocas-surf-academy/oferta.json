@@ -1,0 +1,51 @@
+{
+  "slug": "bocas-surf-academy",
+  "marca": "Bocas Surf Academy",
+  "idioma": "es",
+  "medido": "2026-12-07",
+  "titular": "Reservar tu coaching, sin correos de por medio",
+  "bajada": "Una página con tu coaching, el surf guiding y los surf camps, con tus precios, donde la persona elige, ve cuánto es y te escribe por WhatsApp con todo ya armado.",
+  "vimos": [
+    {
+      "titulo": "Para reservar hay que pagar, sacar captura y esperar",
+      "dato": "Hoy la persona paga el 50 % por un enlace, manda la captura del comprobante por correo o mensaje y espera la respuesta. No hay calendario ni confirmación en el momento.",
+      "fuente": "bocassurfacademy.com"
+    },
+    {
+      "titulo": "La web no tiene WhatsApp y un correo del pie no es tuyo",
+      "dato": "Tu posteo del 4 de diciembre invita a escribir por WhatsApp, pero en la web no hay ningún enlace de WhatsApp. Uno de los correos del pie enlaza a info@mysite.com, la dirección de ejemplo de la plantilla.",
+      "fuente": "bocassurfacademy.com e Instagram (visto de nuevo el 9 de diciembre)"
+    },
+    {
+      "titulo": "No se mide quién visita la web",
+      "dato": "La web no tiene píxel de Meta ni Google Analytics, así que no se puede saber cuánta gente mira los surf camps y se va sin escribir.",
+      "fuente": "bocassurfacademy.com"
+    }
+  ],
+  "propuesta": [
+    "Tu sello original al frente y una ola de Bocas en video en la primera pantalla.",
+    "El coaching con lo que incluye y tu tabla de precios por sesiones, el surf guiding y los surf camps de 4, 6 y 8 noches.",
+    "Un formulario que muestra el precio publicado de lo que eligen y abre tu WhatsApp con el pedido ya armado.",
+    "Tu método en 5 pasos, la historia de tu familia y tus opiniones de Google, en español e inglés.",
+    "Un panel para ti, con las visitas y qué servicio miran más (en la propuesta va con datos de muestra)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "reservas",
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "La radiografía recomienda cobrar el depósito en el mismo paso: eso es el complemento «reservas», que va como opcional igual que en las otras propuestas. Si lo querés adentro del número, decime.",
+    "No se pudo verificar que el +507 6922-3607 sea su WhatsApp.",
+    "En su web vi otro correo mal escrito (bocasurfacademy@gamail.com). No lo puse en la propuesta; sirve para la charla.",
+    "Es competencia directa de Bocas Surf Sessions: no menciones una a la otra."
+  ],
+  "demo": "https://bocas-surf-academy-ramalab.vercel.app",
+  "fecha": "2026-12-08",
+  "clave": "6bd53f"
+}
