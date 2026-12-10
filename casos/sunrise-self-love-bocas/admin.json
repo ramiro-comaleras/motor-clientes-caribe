@@ -1,0 +1,48 @@
+{
+  "slug": "sunrise-self-love-bocas",
+  "marca": "Sunrise Self Love",
+  "acento": "#9c5f36",
+  "oscuro": "#2b1d16",
+  "fondo": "#f8f1e7",
+  "display": "\"Cormorant Garamond\",Georgia,serif",
+  "texto": "\"Jost\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedir cita",
+    "en": "Book"
+  },
+  "items_titulo": {
+    "es": "Servicios más vistos",
+    "en": "Most viewed services"
+  },
+  "items": [
+    {
+      "es": "Manicure",
+      "en": "Manicure"
+    },
+    {
+      "es": "Pedicure",
+      "en": "Pedicure"
+    },
+    {
+      "es": "Ritual de masaje",
+      "en": "Massage ritual"
+    },
+    {
+      "es": "Uñas naturales",
+      "en": "Natural nails"
+    },
+    {
+      "es": "Diseños",
+      "en": "Nail art"
+    },
+    {
+      "es": "Novias y bridal parties",
+      "en": "Brides & bridal parties"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "sunrise-idioma"
+}

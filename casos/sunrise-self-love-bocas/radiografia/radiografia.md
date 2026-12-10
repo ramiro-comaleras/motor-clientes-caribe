@@ -1,0 +1,22 @@
+RADIOGRAFÍA — Sunrise Self Love Spa & Wellness Center
+Cómo la encuentran: Google Maps (4,8 · 72 reseñas · 57 fotos) e Instagram (@sunrise.self.love, 911 seguidores). También aparece en directorios que no maneja (micita.pa, addagio.io, TripAdvisor). Nada propio aparece al buscarla: la web de la ficha de Google no existe.
+Reserva: WhatsApp o DM, a mano · toques hasta reservar: desde Google, el botón «Sitio web» da error y queda solo «Llamar» (6421-4596); desde Instagram, el link de la bio no sirve para pedir cita y hay que copiar a mano el número de un posteo
+OTAs: no corresponde (spa). TripAdvisor: tiene ficha («Sunrise Self Love Spa & Wellness Center», 3 fotos según el buscador); nota: no se pudo verificar
+Instagram: link en bio → pay.hotmart.com/L100231797R (checkout del libro digital «Mapa del Amor Propio», B/. 12.00) debajo de «Para citas y consultas ⬇️» · destacadas: sí, 10 con nombre (Manicure, REVIEW, Pedicure, Corporal, Ubicacion, Hair, 1 aniversario, Facial, Bienestar, Braids; no se pudieron abrir sin sesión) · último posteo: 9-nov-2026 · ritmo: un posteo por mes, más o menos (9-nov, 5-oct, 25-ago, 4-jul, 13-jun, 7-jun) · material aéreo: no · videos: sí, reels con el celu · casi todo son placas con texto encima; fotos limpias del local hay pocas · contestan comentarios: no se pudo verificar
+WhatsApp: no tiene botón ni enlace propio; el +507 6421 4596 está escrito en los posteos («Reserva tu cita por WhatsApp»). El único enlace wa.me con texto es el de micita.pa, un directorio ajeno
+Idiomas: web [no tiene] · Instagram [ES; un solo posteo en inglés, de una facilitadora invitada, feb-2025]
+Medición: píxel de Meta no corresponde (sin web) · GA4 no corresponde (sin web)
+Anuncios: no se pudo verificar (la Biblioteca de anuncios de Meta por palabra «Sunrise Self Love» devuelve más de 50.000 resultados de otras páginas; vista el 9-dic-2026 a las 23:12 de Panamá)
+Probada en celu: 9-dic-2026 23:11 (Panamá) · navegador de la Mac de Rama a 393 px, sin sesión · sunriseselflove.negocio.site abre «Error 404 (Not Found)»; el perfil de Instagram abre con el cartel «Mira el perfil completo en la app» y detrás se lee la bio; el link de la bio abre el checkout de Hotmart del libro. Primera prueba: 9-dic-2026 23:00, desde la nube con perfil de iPhone (mismo 404 y mismo checkout). Capturas: web-de-google-404-movil.png y link-de-la-bio-movil.png
+Fugas (máx. 3, de más a menos plata perdida, cada una con su dato):
+1. [comprobada] El botón «Sitio web» de su ficha de Google lleva a un error 404. Tiene 4,8 con 72 reseñas, y quien toca para ver servicios o pedir cita cae en una página que no existe (los sitios negocio.site de Google dejaron de funcionar).
+2. [comprobada] El único link de Instagram lleva a comprar un libro, no a pedir cita. La bio dice «Para citas y consultas ⬇️» y la flecha apunta al checkout de Hotmart: para reservar hay que encontrar el número en un posteo y copiarlo a mano.
+3. [comprobada] No hay un lugar propio con los servicios y los precios. Manicure, pedicure, masajes, faciales, corporales, novias: todo vive suelto en destacadas y posteos, solo en español, y los únicos «precios» que encuentra Google son los que inventa un directorio con IA (micita.pa: manicure B/. 30, pedicure B/. 35, marcados «IA»).
+Mejoras (no son fugas): la dirección no coincide (Google dice Calle 3a; un posteo de ene-2025, «calle 1b con avenida E») · el yoga («Yoga, Sound & Soul», 5,0 · 20 reseñas) tiene ficha aparte en Google y no se ve en 2026: confirmar si sigue · Facebook parado desde nov-2025 · faltan fotos limpias del local (la sala de masajes y la mesa de manicure con vista al mar se ven lindas en Google) · un posteo por mes es poco para un spa
+Qué le vendemos primero: web con reserva directa por WhatsApp (servicios, fotos, cómo llegar, español e inglés) — arregla las tres fugas de una; el agente de WhatsApp va de segundo, para dar turnos sin depender de que alguien conteste
+Prioridad: A (pierde citas hoy: los dos enlaces por donde llega la gente no llevan a reservar)
+Para la llamada:
+- ¿Cuántas citas por semana les llegan por Google y cuántas por Instagram? ¿Sabían que el botón «Sitio web» de Google da error?
+- ¿Quién contesta el WhatsApp y cuánto tarda cuando están atendiendo?
+- ¿Tienen la lista de servicios con precios en un PDF o una foto? ¿El yoga sigue?
+Frase: «Tienen 72 reseñas con 4,8 en Google, pero el botón de la web da error y el link de Instagram lleva al libro: les armé cómo se vería una web propia donde pedir cita sea un toque.»

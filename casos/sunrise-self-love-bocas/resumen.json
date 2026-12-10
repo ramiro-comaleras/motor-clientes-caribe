@@ -1,0 +1,299 @@
+{
+ "marca": "Sunrise Self Love Spa & Wellness Center",
+ "tipo": "Spa, estética y centro de bienestar",
+ "lugar": "Calle 3a, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+ "instagram": "sunrise.self.love",
+ "demo": "https://sunrise-self-love-bocas-ramalab.vercel.app",
+ "en_una_frase": "Tiene 4,8 con 72 reseñas, pero el botón «Sitio web» de Google da error 404 y el link de Instagram lleva a un libro, no a pedir cita. Le armamos la página con sus servicios, su local y la cita por WhatsApp a un toque.",
+ "ofrecer_primero": "La página web con cita por WhatsApp (ya está la demo). De segundo, el asistente de WhatsApp que da turnos. El dron acá pesa poco: es un local en el pueblo.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,8 en Google y la web da error",
+  "por_que": [
+   "En Google, «Sitio web» lleva a sunriseselflove.negocio.site y da Error 404 (9 dic 2026, probado dos veces).",
+   "El link de la bio de Instagram lleva al checkout de un libro digital, aunque dice «Para citas y consultas».",
+   "Servicios y precios no están en ningún lugar propio; toda cita es por WhatsApp o DM, a mano."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "911 seguidores · 187 publicaciones · último posteo 9 nov 2026 · todo en español"
+   ],
+   [
+    "Web",
+    "No tiene una que ande (la de Google da 404)"
+   ],
+   [
+    "Google",
+    "4,8 · 72 reseñas · 57 fotos · horario completo: no se pudo verificar"
+   ],
+   [
+    "Reserva hoy",
+    "WhatsApp o DM, a mano"
+   ],
+   [
+    "Quién decide",
+    "No aparece con nombre (Google: «se identifica como mujer empresaria»)"
+   ],
+   [
+    "WhatsApp",
+    "+507 6421 4596 (escrito en su posteo del 9 nov)"
+   ],
+   [
+    "Ojo",
+    "Es sobre todo spa de uñas, con masajes y faciales. No es escuela de yoga ni retiro"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Solarte EcoLodge",
+    "Retiros con páginas rotas, pero Instagram sin postear desde el 6 sep (elegiste no abrirlo)"
+   ],
+   [
+    "Roam, Bluff Beach Retreat, Palmar, La Coralina",
+    "Web buena y reserva directa"
+   ],
+   [
+    "La Selva, Bluff Beach Jungle Spa, Lil' Spa Shop, Kali Therapies",
+    "Instagram parado"
+   ],
+   [
+    "Yalisa (yoga y sound healing)",
+    "Es quien decide en AYANUKA, caso ya abierto"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Lo que abre hoy el botón «Sitio web» de Google"
+   ],
+   [
+    "radiografia/link-de-la-bio-movil.png",
+    "A dónde lleva el link de su Instagram"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Los dos enlaces por donde llega la gente no llevan a reservar",
+  "fugas": [
+   [
+    "«Sitio web» en Google da error 404",
+    "4,8 con 72 reseñas, y quien toca para ver servicios cae en una página que no existe."
+   ],
+   [
+    "El link de Instagram lleva a comprar un libro",
+    "La bio dice «Para citas y consultas ⬇️» y la flecha apunta al checkout de Hotmart."
+   ],
+   [
+    "No hay un lugar propio con servicios y precios",
+    "Todo vive suelto en destacadas y posteos, solo en español; un directorio ajeno muestra precios hechos con IA."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "9 dic 2026, 23:11 (Panamá), navegador de tu Mac a 393 px; antes, 23:00 desde la nube"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar"
+   ],
+   [
+    "TripAdvisor",
+    "Tiene ficha; nota: no se pudo verificar"
+   ],
+   [
+    "Prioridad",
+    "A: pierde citas hoy"
+   ]
+  ],
+  "frase": "Tienen 72 reseñas con 4,8 en Google, pero el botón de la web da error y el link de Instagram lleva al libro: les armé cómo se vería una web propia donde pedir cita sea un toque.",
+  "capturas": [
+   [
+    "radiografia/web-de-google-404-movil.png",
+    "El error 404 en el celu"
+   ],
+   [
+    "radiografia/link-de-la-bio-movil.png",
+    "El checkout del libro"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su local, sus servicios y la cita a un toque",
+  "como_tapa_las_fugas": [
+   "Esta página es la web que va en el botón «Sitio web» de Google.",
+   "«Pedir cita» arriba, barra fija WhatsApp · Pedir cita en el celu, un botón por servicio y formulario con el mensaje ya escrito. El libro queda, con su lugar propio.",
+   "Todos los servicios juntos, en español e inglés; los precios se piden por WhatsApp hasta que los pasen."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: sus velas y el nombre grande"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: la mesa de manicure con el mar atrás"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Servicios, cada uno con su botón de cita"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Tu toma de Bocas y la sala de masajes"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Novias, jornadas y el libro"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Mapa y cita por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió arreglar dos fotos que se estiraban a 2560 px, que «2024» no contara desde cero y darle sombra al menú sobre la ventana clara."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada ni repetida. chequeo.py ok en vivo."
+ },
+ "pendientes": [
+  "Pedí la lista de servicios con precios y duración: la demo dice «te lo confirmamos por WhatsApp».",
+  "Confirmá horario y dirección exacta (Google dice Calle 3a; un posteo de ene-2025, «calle 1b con avenida E»).",
+  "Preguntá si el yoga («Yoga, Sound & Soul») sigue: no está en la demo.",
+  "Dos fotos muestran a una clienta y a la manicurista (son de su ficha de Google): preguntá si las quieren.",
+  "Pedí un logo limpio y fotos sin texto encima."
+ ],
+ "no_decir": [
+  "Quién es la dueña (no aparece).",
+  "El horario y la dirección exacta (no se pudieron verificar).",
+  "Que hacen yoga (no se pudo verificar que siga).",
+  "No le hables de retiros: es un spa de uñas, masajes y faciales."
+ ],
+ "contacto": {
+  "idioma": "español de tú (toda su cuenta está en español).",
+  "antes": "Antes de mandarlo: buscá «Sunrise Self Love Spa» en Google desde el celu y tocá «Sitio web»: tiene que seguir dando error. Y fijate que el link de su perfil siga llevando al libro. Si ya lo cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Jue 17 a sáb 19 de diciembre",
+    "pasos": [
+     "Jue 17: seguí @sunrise.self.love y me gusta al posteo 2 (la bienvenida). https://www.instagram.com/p/DeHhqNXxqeE/",
+     "Vie 18: me gusta al posteo 1 (la receta). Mirar sus historias. https://www.instagram.com/p/DfhtK1tx746/",
+     "Sáb 19: me gusta al posteo 5 (la novia). Mirar sus historias. https://www.instagram.com/p/DZok8d6RsVA/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Sáb 19 a mar 22",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben uñas recién hechas",
+      "Qué lindas quedaron. ¿Eso es gel sobre uña natural?"
+     ],
+     [
+      "Si suben el local o la sala de masajes",
+      "Qué lindo espacio. ¿La sala con velas es para masajes en pareja también?"
+     ],
+     [
+      "Si suben una clienta o un testimonio",
+      "Se nota que salen felices. ¿Cuánto llevan ya en Bocas?"
+     ],
+     [
+      "Si suben una jornada o una promo",
+      "Buenísimo. ¿Se agenda por WhatsApp o por acá?"
+     ],
+     [
+      "Si no suben historias hasta el mar 22: comentario en el posteo 1",
+      "La mejor receta que vi en Bocas. Genial la idea."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Vivo acá en Bocas y hago video con dron y páginas web para negocios de la isla."
+     ],
+     [
+      "Mensaje 2",
+      "Vi que tienen 4,8 en Google con 72 reseñas. Eso no es fácil. ¿La mayoría les escribe por WhatsApp o por Instagram?"
+     ],
+     [
+      "Mensaje 3",
+      "El local se ve precioso en las fotos, con esa puerta al mar."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mié 23 si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá «Sunrise Self Love Spa» en Google desde el celu y tocá «Sitio web»: tiene que seguir dando error. Y fijate que el link de su perfil siga llevando al libro. Si ya lo cambiaron, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Una cosa que noté: en Google, el botón 'Sitio web' de Sunrise abre una página de error, y el link de tu perfil lleva al libro, no a pedir cita. Te armé cómo podría verse una página propia, con tus fotos y la cita por WhatsApp en un toque: https://sunrise-self-love-bocas-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos, o paso por el local?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Genial! ¿Te queda mejor mañana o el jueves? Son 15 minutos, por llamada o paso cuando esté tranquilo."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesites (la página, que el WhatsApp dé turnos solo, o también video). Hablemos 15 minutos y te mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédate con la propuesta como idea. Y avísale a Google que el botón de la web da error, así no pierden a nadie por ahí."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y WhatsApp que da turnos para negocios de la zona."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (dom 27 si mandaste el mié 23)",
+    "Te lo dejo de nuevo por si se perdió: https://sunrise-self-love-bocas-ramalab.vercel.app Si no es el momento, me dices y no insisto."
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda a tu criterio pasar por el local (Calle 3a, Bocas Town) y mostrarlo en el celu."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuántas citas por semana les llegan por Google y cuántas por Instagram? ¿Sabían que el botón «Sitio web» da error?",
+  "¿Quién contesta el WhatsApp y cuánto tarda cuando están atendiendo?",
+  "¿Tienen la lista de servicios con precios en un PDF o una foto? ¿El yoga sigue?"
+ ]
+}
