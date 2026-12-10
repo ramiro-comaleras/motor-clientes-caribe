@@ -1,0 +1,50 @@
+{
+  "slug": "sunrise-self-love-bocas",
+  "marca": "Sunrise Self Love",
+  "idioma": "es",
+  "medido": "2026-12-09",
+  "sin_web": true,
+  "titular": "Tus 72 reseñas, con una página propia",
+  "bajada": "Una página con tu spa, tus servicios y un botón que abre WhatsApp con el servicio y el día ya escritos, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "El sitio web de tu ficha de Google no abre",
+      "dato": "Tienes 4,8 con 72 reseñas en Google Maps, y el botón «Sitio web» lleva a una página que da error 404.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "El enlace de tu Instagram lleva a la compra del libro",
+      "dato": "El único enlace del perfil abre el pago del libro «Mapa del Amor Propio». No hay botón para pedir una cita.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "No hay un lugar con tus servicios juntos",
+      "dato": "Manicure, pedicure, masajes y novias aparecen en posteos y fotos sueltas, sin lista de servicios, precios ni horario.",
+      "fuente": "Instagram y Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente, con las fotos de tu spa en la primera pantalla.",
+    "Cada servicio con su botón: manicure, pedicure, ritual de masaje, uñas naturales y diseños.",
+    "Un formulario con servicio, día y hora que abre tu WhatsApp con el mensaje ya armado, y una barra fija para pedir cita en el celular.",
+    "Un lugar para las novias, las jornadas y tu libro, con su enlace de compra.",
+    "El mapa, tus reseñas de Google y todo en español e inglés, con un panel para ti (en la propuesta va con datos de muestra)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican precios ni horario: pedíselos y los cargo en la demo.",
+    "No se pudo verificar quién decide ni la dirección exacta (Google dice Calle 3a; un posteo viejo, calle 1b con avenida E).",
+    "Es sobre todo spa de uñas y masajes: el yoga no se pudo verificar, así que no va en la demo ni en la propuesta.",
+    "Las tomas aéreas de la demo son de Bocas en general: el video con dron va como opcional."
+  ],
+  "demo": "https://sunrise-self-love-bocas-ramalab.vercel.app",
+  "fecha": "2026-12-10",
+  "clave": "df40fa"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sunrise-self-love-bocas",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Sunrise Self Love Spa & Wellness Center",
+  "instagram": "sunrise.self.love",
+  "lugar": "Calle 3a, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-17",
+      "hasta": "2026-12-19",
+      "pasos": [
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: seguí @sunrise.self.love y me gusta al posteo 2 (la bienvenida). https://www.instagram.com/p/DeHhqNXxqeE/"
+        },
+        {
+          "fecha": "2026-12-18",
+          "texto": "Vie 18: me gusta al posteo 1 (la receta). Mirar sus historias. https://www.instagram.com/p/DfhtK1tx746/"
+        },
+        {
+          "fecha": "2026-12-19",
+          "texto": "Sáb 19: me gusta al posteo 5 (la novia). Mirar sus historias. https://www.instagram.com/p/DZok8d6RsVA/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-22"
+    },
+    "t4": {
+      "tope": "2026-12-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-17"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-09"
+}
