@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "me gusta a los posteos 2 (Live off-grid, /p/Dgc-CeSFRaO/) y 4 (Who we are?, /p/C4lSFMxL_2T/). Sin historia activa",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "nota",
+      "nota": "10 dic: vi su historia: reel aéreo de casas sobre el agua, 'Shoveling snow this week?'",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -63,5 +69,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-10"
 }

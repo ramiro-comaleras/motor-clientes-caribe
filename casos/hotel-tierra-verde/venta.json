@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "me gusta a los posteos 6 (hotel entre palmeras, /p/Cpv2wv0uMB9/) y 1 (perezoso, /p/CzpZL-cuGIW/). Sin historia activa",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "nota",
+      "nota": "10 dic: sin historia activa a las 14:40",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -63,5 +69,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-10"
 }

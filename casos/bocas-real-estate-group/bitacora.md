@@ -2,3 +2,4 @@
 
 - 2026-12-08 · nota seguí a @bocasrealestate desde Chrome (@bocas_real_estate_group no existe: la cuenta activa es @bocasrealestate) (Claude)
 - 2026-12-09 · nota me gusta a los posteos 2 (Live off-grid, /p/Dgc-CeSFRaO/) y 4 (Who we are?, /p/C4lSFMxL_2T/). Sin historia activa (Claude)
+- 2026-12-10 · nota 10 dic: vi su historia: reel aéreo de casas sobre el agua, 'Shoveling snow this week?' (Claude)

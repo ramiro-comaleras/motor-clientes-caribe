@@ -18,6 +18,12 @@
       "evento": "nota",
       "nota": "me gusta a los posteos 1 (aérea del arrecife) y 3 (lancha junto al acantilado), adelantados a pedido de Rama",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "nota",
+      "nota": "10 dic: sin historia activa a las 14:40",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -65,5 +71,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-10"
 }

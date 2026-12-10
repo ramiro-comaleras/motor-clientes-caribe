@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "vi su historia: vaso de jugo en la playa con el texto 'Feliz día :)'",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "nota",
+      "nota": "10 dic: vi su historia: cartelito en la barra 'Sonríe, hay café'",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -59,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-10"
 }

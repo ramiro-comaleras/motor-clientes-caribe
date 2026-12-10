@@ -18,6 +18,12 @@
       "evento": "nota",
       "nota": "vi su historia: el mar calmo con una lancha a lo lejos, de hace 20 h",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "nota",
+      "nota": "10 dic: vi su historia: grupo calentando en el deck sobre el agua, con las tablas",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -65,5 +71,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-09"
+  "actualizado": "2026-12-10"
 }
