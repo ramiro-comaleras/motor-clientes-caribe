@@ -1,0 +1,278 @@
+{
+ "marca": "La Placita Inn",
+ "tipo": "Hotel boutique",
+ "lugar": "Bananarama Dr, West Bay, Roatán, Honduras",
+ "instagram": "laplacitainnhn",
+ "demo": "https://la-placita-inn-roatan-ramalab.vercel.app",
+ "en_una_frase": "Tiene 14 mil seguidores y motor de reservas propio, pero la portada no tiene botón de reserva y los huéspedes piden habitaciones en la caja de comentarios. Le armamos la web con sus fotos y «Check availability» abriendo su Cloudbeds en el primer toque.",
+ "ofrecer_primero": "La web con reserva directa a la vista (ya está la demo). De segundo, medición (GA4 y píxel). El dron acá suma menos: ya tienen fotos aéreas buenas.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "14 mil seguidores y una portada sin botón de reserva",
+  "por_que": [
+   "El único botón de la primera pantalla es «like us on facebook».",
+   "Ya pagan un motor (Cloudbeds), pero está a 3 toques y la portada no lo enlaza.",
+   "Los huéspedes nombran reservas por Expedia y Hotels.com en los comentarios de la web."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "14.280 seguidores · 1.596 publicaciones · último posteo 11 dic 2026 · 6 destacadas"
+   ],
+   [
+    "Web",
+    "laplacitainn.com (WordPress, inglés)"
+   ],
+   [
+    "Google",
+    "4,6 · 257 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Cloudbeds escondido (menú → Accommodations → Check Availability) y OTAs"
+   ],
+   [
+    "Quién decide",
+    "No aparece"
+   ],
+   [
+    "Contacto",
+    "reservations@laplacitainn.com · +504 9666-1150 · +1 888 224-5055 · WhatsApp por un ícono en el pie"
+   ],
+   [
+    "Ojo",
+    "Reemplaza a Sun Divers, que se descartó para web"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Sun Divers Roatan",
+    "Web nueva de agencia, completa y premiada: una demo tendría menos que su web. Solo le falta reserva al instante"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su portada hoy en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su portada en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "El motor está, pero nadie lo encuentra",
+  "fugas": [
+   [
+    "La portada no tiene botón de reserva",
+    "El único botón de la primera pantalla es «like us on facebook»; «BOOK WITH US NOW» lleva a Contact. El motor queda a 3 toques."
+   ],
+   [
+    "Los huéspedes piden habitaciones en los comentarios públicos",
+    "15 comentarios en Contact y 3 en la portada (nov 2025 a jun 2026), sin respuesta visible, con teléfonos y números de reserva a la vista."
+   ],
+   [
+    "La web quedó a medio hacer y no mide nada",
+    "Última noticia de marzo 2020, un producto de prueba público, la página Activities vacía, sin GA4 ni píxel."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "12 dic 2026, 17:50 y 18:10 (Panamá): dos cargas desde la nube y el navegador de tu Mac a 393 px"
+   ],
+   [
+    "Tarifas de Cloudbeds",
+    "No se pudo verificar (la página no cargó en el navegador automático)"
+   ],
+   [
+    "Anuncios en Meta",
+    "A verificar: la búsqueda da «~5 results», sin filtrar por su página"
+   ],
+   [
+    "Prioridad",
+    "A: pierde reservas directas hoy y expone datos de huéspedes"
+   ]
+  ],
+  "frase": "On your homepage the only button on the first screen is 'like us on facebook', and guests are asking for rooms in the public comment box. I built a version where 'Check availability' opens your own Cloudbeds on the first tap.",
+  "capturas": [
+   [
+    "radiografia/paso-2-contact.png",
+    "Contact: los comentarios de huéspedes están al pie"
+   ],
+   [
+    "radiografia/paso-2-accommodations.png",
+    "Donde está escondido el motor"
+   ],
+   [
+    "radiografia/activities.png",
+    "La página Activities, vacía"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su plaza desde el aire y la reserva en el primer toque",
+  "como_tapa_las_fugas": [
+   "«Check availability» en el hero, el encabezado y la barra fija; la barra de fechas abre SU Cloudbeds con las fechas puestas.",
+   "Sin caja de comentarios: «Talk to the front desk» con WhatsApp, teléfonos tocables y correo.",
+   "Una sola página completa (4 habitaciones, playa, 11 locales) y panel del dueño de muestra."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: la aérea de la plaza y el nombre"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Fechas que abren su motor"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Habitaciones con carrusel"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "La playa de West Bay"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "La Placita de West Bay"
+   ],
+   [
+    "despues-movil-recorrido-11.png",
+    "Contacto con WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 3 cambios: la barra de fechas se pasaba 10 px en el celu, el nombre caía sobre las sombrillas blancas y una etiqueta amarilla se perdía sobre el plato."
+   ],
+   [
+    "Versión 2",
+    "APROBADA y publicada."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en inglés: scroll horizontal 0, errores de consola 0, nada invisible, ninguna foto repetida. chequeo.py ok en vivo. A 2560 px dos fotos superan su tamaño real."
+ },
+ "pendientes": [
+  "Abrí su Cloudbeds desde tu celu y anotá la tarifa más baja con fecha: la demo no muestra «desde US$X».",
+  "Preguntá si la Junior Suite ya está abierta (la web dice «Coming Soon», Cloudbeds la lista).",
+  "Preguntá si ofrecen traslados al aeropuerto: los huéspedes los piden, la demo no los nombra.",
+  "No se sabe quién decide: averigualo en la charla.",
+  "La demo es solo en inglés; si querés, se suma español para el público hondureño."
+ ],
+ "no_decir": [
+  "Que su web «está mal» o «abandonada».",
+  "Cuántas reservas pierden: no se midió.",
+  "Lo de los datos de huéspedes a la vista decilo en la llamada, con tacto, no por chat.",
+  "Precios tuyos por chat."
+ ],
+ "preguntas_llamada": [
+  "How many bookings a month come direct through Cloudbeds versus Expedia and Hotels.com?",
+  "Who reads the comments guests leave on the website?",
+  "Is the Junior Suite open already?"
+ ],
+ "contacto": {
+  "idioma": "inglés (su web y su cuenta son en inglés)",
+  "antes": "Antes de mandarlo: abrí laplacitainn.com en el celu. La primera pantalla tiene que seguir sin botón de reserva y los comentarios de huéspedes tienen que seguir al pie de la portada y de Contact. Si lo cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 15 a jue 17 de diciembre",
+    "pasos": [
+     "Mar 15: seguí @laplacitainnhn y me gusta al posteo 5 (pileta, playa y tiendas). https://www.instagram.com/p/DgaCaQ2oBtD/",
+     "Mié 16: me gusta al posteo 2 (las habitaciones). Mirar sus historias. https://www.instagram.com/p/Dgsq4mYIBO8/",
+     "Jue 17: me gusta al posteo 1 (Navidad en Roatán). Mirar sus historias. https://www.instagram.com/p/Dgyjh7jNXrJ/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Jue 17 a dom 20",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben la plaza o los locales",
+      "The plaza looks great from above. Are the restaurants open to people not staying at the hotel?"
+     ],
+     [
+      "Si suben una habitación",
+      "Clean, bright rooms. Is that the Queen Deluxe with the big balcony?"
+     ],
+     [
+      "Si suben la playa",
+      "West Bay looks unreal. How far is the walk from the hotel?"
+     ],
+     [
+      "Si suben una promo de fiestas",
+      "Nice. Is that booked on your website or by message?"
+     ],
+     [
+      "Si no suben historias hasta el dom 20: comentario en el posteo 5",
+      "Family first, then a solo trip to recover."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar, si contestan",
+    "cuando": "Cuando contesten",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "Thanks for answering! I'm Rama, I live in Bocas del Toro, Panama. I shoot drone video and build websites for boutique hotels around the Caribbean."
+     ],
+     [
+      "Algo real de ellos",
+      "The aerial photo of the plaza on your site is a great shot. Having the shops and restaurants downstairs is a real plus."
+     ],
+     [
+      "La pregunta que abre el tema",
+      "Do most of your guests book on your own site, or through Expedia and the like?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Lun 21 a mié 23 de diciembre, o antes si la charla está caliente",
+    "pasos": [
+     "Antes de mandarlo: abrí laplacitainn.com en el celu. La primera pantalla tiene que seguir sin botón de reserva y los comentarios de huéspedes tienen que seguir al pie de la portada y de Contact. Si lo cambiaron, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM del ofrecimiento",
+      "One thing I noticed on your website: the homepage has no booking button, and guests are asking for rooms in the public comment box at the bottom. I put together how it could look with your own photos, with 'Check availability' opening your Cloudbeds on the first tap: https://la-placita-inn-roatan-ramalab.vercel.app Worth a 15-minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Seguimiento a los 4 días del DM",
+    "Leaving this here in case it got buried: https://la-placita-inn-roatan-ramalab.vercel.app If now isn't the time, just tell me and I won't bring it up again."
+   ],
+   [
+    "Si no contestaron nunca: un solo seguimiento el lun 28 de diciembre",
+    "One thing I noticed on your website: the homepage has no booking button, and guests are asking for rooms in the public comment box at the bottom. I put together how it could look with your own photos, with 'Check availability' opening your Cloudbeds on the first tap: https://la-placita-inn-roatan-ramalab.vercel.app Worth a 15-minute call?"
+   ],
+   [
+    "Si tampoco contestan",
+    "Se cierra. No insistas más por Instagram."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "west-end-divers-roatan",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "West End Divers",
+  "instagram": "westenddivers",
+  "lugar": "West End Road, West End, Roatán, Honduras",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-15",
+      "hasta": "2026-12-17",
+      "pasos": [
+        {
+          "fecha": "2026-12-15",
+          "texto": "Mar 15: seguí @westenddivers y me gusta al posteo 1 (debajo del muelle). https://www.instagram.com/p/Dg0VUgczFPC/"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: me gusta al posteo 4 (el calamar). Mirar sus historias. https://www.instagram.com/p/DgiyrdBopQe/"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta al posteo 3 (Tub Talks). Mirar sus historias. https://www.instagram.com/p/DgqNMmJT94Z/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-17",
+      "hasta": "2026-12-20"
+    },
+    "t4": {
+      "tope": "2026-12-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-15"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-12"
+}

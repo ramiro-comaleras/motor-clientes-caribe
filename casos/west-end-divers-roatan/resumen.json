@@ -1,0 +1,282 @@
+{
+ "marca": "West End Divers",
+ "tipo": "Centro de buceo PADI 5 Star",
+ "lugar": "West End Road, West End, Roatán, Honduras",
+ "instagram": "westenddivers",
+ "demo": "https://west-end-divers-roatan-ramalab.vercel.app",
+ "en_una_frase": "Bucean desde 1991 y son los únicos de Roatán con Black Water, pero «Book Now» abre un Google Form de 22 preguntas sin precio. Les armamos la web con sus fotos, donde se elige buceo, día y barco y el pedido llega escrito al WhatsApp.",
+ "ofrecer_primero": "La web con reserva por WhatsApp (ya está la demo). De segundo, video con dron y bajo el agua: no tienen video propio en la web y tus tomas son de Bocas.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "35 años buceando y reservan con un Google Form",
+  "por_que": [
+   "Web hecha en Google Sites: el botón «Book Now» de cada página abre un Google Form de 22 preguntas.",
+   "El WhatsApp +504 9513 2287 está escrito como texto: no se puede tocar.",
+   "Producto único: dicen ser el primer centro de Roatán con Black Water Diving, y tienen 3 barcos."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "2.414 seguidores · último posteo 11 dic 2026 · reels cada 2 o 3 días · 7 destacadas"
+   ],
+   [
+    "Web",
+    "westenddivers.com (Google Sites, 22 páginas, solo inglés)"
+   ],
+   [
+    "Google",
+    "4,8 · 154 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Google Form de 22 preguntas, sin precio ni confirmación"
+   ],
+   [
+    "Quién decide",
+    "John Hart y Gary Carlson (Co-Owners) · Courtney Blankenship (Shop Manager)"
+   ],
+   [
+    "WhatsApp",
+    "+504 9513 2287 (texto en el pie)"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Sun Divers Roatan",
+    "Web nueva de agencia, completa y premiada: una demo tendría menos que su web. Solo le falta reserva al instante"
+   ],
+   [
+    "Roatan Trips and Tours",
+    "Instagram de 266 seguidores"
+   ],
+   [
+    "Roatán Tec Diving",
+    "Instagram no aparece en su web"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su portada hoy en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su portada en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "El que quiere bucear mañana tiene que llenar 22 preguntas",
+  "fugas": [
+   [
+    "«Book Now» abre un Google Form de 22 preguntas",
+    "Sin precio, sin horarios y sin confirmación. En el celu el formulario mide 4.597 px de alto."
+   ],
+   [
+    "El WhatsApp no se puede tocar",
+    "El número es texto plano en el pie: 0 enlaces de WhatsApp y 0 de llamada en toda la web."
+   ],
+   [
+    "El precio no está en el camino a la reserva",
+    "Vive en un PDF «2024 Price List» dentro de Drive, y el fun dive no coincide con la página Fun Diving."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "12 dic 2026, 17:40 y 17:55 (Panamá): dos cargas desde la nube y el navegador de tu Mac a 393 px"
+   ],
+   [
+    "Medición",
+    "GA4 sí · píxel de Meta no"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 activos (búsqueda por nombre, 12 dic 18:05)"
+   ],
+   [
+    "TripAdvisor",
+    "Tiene ficha; nota: no se pudo verificar"
+   ],
+   [
+    "Prioridad",
+    "A: pierde reservas hoy en el paso del formulario"
+   ]
+  ],
+  "frase": "Your Book Now button opens a 22-question Google Form with no price on it. I built a version where a diver picks the dive, the day and the 9:00, 11:30 or 2:30 boat, and it lands in your WhatsApp already written.",
+  "capturas": [
+   [
+    "radiografia/paso-2-reserva.png",
+    "Lo que abre «Book Now»"
+   ],
+   [
+    "radiografia/paso-precios.png",
+    "La página de precios: un PDF"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Sus fotos bajo el agua y la reserva en 7 campos",
+  "como_tapa_las_fugas": [
+   "«Pick it, date it, send it»: 7 campos en vez de 22, con el precio publicado y el mensaje de WhatsApp ya escrito.",
+   "WhatsApp con enlace en el formulario, en Contacto, en Dive & Stay y en la barra fija del celu.",
+   "Cada buceo y cada curso con su precio y de dónde sale (lista 2024 o página web)."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: el naufragio, el pulpo y el nombre"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Fun diving con horarios y precio"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La reserva que arma el WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Black Water Diving"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Cursos con precios"
+   ],
+   [
+    "despues-movil-recorrido-15.png",
+    "Contacto y mapa"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 5 cambios: el botón del hero tapado por la barra en el celu, tarjetas de carrusel que no aparecían, una foto deformada, el encuadre del barco y texto blanco sobre zonas claras."
+   ],
+   [
+    "Versión 2",
+    "APROBADA y publicada."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en inglés: scroll horizontal 0, errores de consola 0, nada invisible, ninguna foto repetida. chequeo.py ok en vivo. A 2560 px tres fotos a pantalla completa superan su tamaño real."
+ },
+ "pendientes": [
+  "Confirmá con ellos qué precios valen: la lista 2024 (PDF) y la página Fun Diving no coinciden. La demo usa el PDF.",
+  "Pedí precio de naufragios y snorkel: la demo dice «Price on WhatsApp».",
+  "Pedí fotos del equipo con nombre y originales de las fotos grandes.",
+  "La demo va sin video: tus tomas son de Bocas. Es el pie para ofrecer dron y cámara bajo el agua en Roatán.",
+  "La demo es solo en inglés (su web también)."
+ ],
+ "no_decir": [
+  "Que su web «está mal» o que es «de Google Sites».",
+  "Que pierden reservas: no se midió cuántas.",
+  "Precios tuyos por chat.",
+  "Quién maneja la cuenta: no se sabe."
+ ],
+ "preguntas_llamada": [
+  "How many of the people who open the booking form actually finish it?",
+  "When someone messages you on WhatsApp, what do they ask first: price, schedule or availability?",
+  "Which prices are current: the pages or the 2024 PDF?"
+ ],
+ "contacto": {
+  "idioma": "inglés (su web y su cuenta son en inglés)",
+  "antes": "Antes de mandarlo: abrí westenddivers.com en el celu y tocá «Book Now»: tiene que seguir abriendo el Google Form. Si lo cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Mar 15 a jue 17 de diciembre",
+    "pasos": [
+     "Mar 15: seguí @westenddivers y me gusta al posteo 1 (debajo del muelle). https://www.instagram.com/p/Dg0VUgczFPC/",
+     "Mié 16: me gusta al posteo 4 (el calamar). Mirar sus historias. https://www.instagram.com/p/DgiyrdBopQe/",
+     "Jue 17: me gusta al posteo 3 (Tub Talks). Mirar sus historias. https://www.instagram.com/p/DgqNMmJT94Z/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Jue 17 a dom 20",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben vida marina",
+      "That's a great find. Was it on one of the sites right off your dock?"
+     ],
+     [
+      "Si suben el barco o el muelle",
+      "Delfin III looks like a proper dive boat. How many divers do you usually take out?"
+     ],
+     [
+      "Si suben Black Water o buceo nocturno",
+      "Black water over that kind of depth must be wild. How often do you run it?"
+     ],
+     [
+      "Si suben al equipo o un evento",
+      "Looks like a fun crew. How long has the shop been in West End?"
+     ],
+     [
+      "Si no suben historias hasta el dom 20: comentario en el posteo 4",
+      "The squid clearly has good taste."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar, si contestan",
+    "cuando": "Cuando contesten",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "Thanks for answering! I'm Rama, I live in Bocas del Toro, Panama. I shoot drone video and build websites for dive shops and small hotels around the Caribbean."
+     ],
+     [
+      "Algo real de ellos",
+      "Black water diving is what caught my eye. I hadn't seen another shop on Roatan offering it."
+     ],
+     [
+      "La pregunta que abre el tema",
+      "Do most people book through the form on your site, or do they just WhatsApp you?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Lun 21 a mié 23 de diciembre, o antes si la charla está caliente",
+    "pasos": [
+     "Antes de mandarlo: abrí westenddivers.com en el celu y tocá «Book Now»: tiene que seguir abriendo el Google Form. Si lo cambiaron, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM del ofrecimiento",
+      "One thing I noticed: 'Book Now' on your site opens a long Google Form with no prices on it. I put together how it could look with your own photos: a diver picks the dive, the day and the boat, sees your price and it lands in your WhatsApp already written. https://west-end-divers-roatan-ramalab.vercel.app Worth a 15-minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Seguimiento a los 4 días del DM",
+    "Leaving this here in case it got buried: https://west-end-divers-roatan-ramalab.vercel.app If now isn't the time, just tell me and I won't bring it up again."
+   ],
+   [
+    "Si no contestaron nunca: un solo seguimiento el lun 28 de diciembre",
+    "One thing I noticed: 'Book Now' on your site opens a long Google Form with no prices on it. I put together how it could look with your own photos: a diver picks the dive, the day and the boat, sees your price and it lands in your WhatsApp already written. https://west-end-divers-roatan-ramalab.vercel.app Worth a 15-minute call?"
+   ],
+   [
+    "Si tampoco contestan",
+    "Se cierra. No insistas más por Instagram."
+   ]
+  ]
+ }
+}

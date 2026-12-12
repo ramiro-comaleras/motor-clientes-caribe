@@ -1,0 +1,50 @@
+{
+  "slug": "la-placita-inn-roatan",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "La Placita Inn",
+  "instagram": "laplacitainnhn",
+  "lugar": "Bananarama Dr, West Bay, Roatán, Honduras",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-15",
+      "hasta": "2026-12-17",
+      "pasos": [
+        {
+          "fecha": "2026-12-15",
+          "texto": "Mar 15: seguí @laplacitainnhn y me gusta al posteo 5 (pileta, playa y tiendas). https://www.instagram.com/p/DgaCaQ2oBtD/"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "Mié 16: me gusta al posteo 2 (las habitaciones). Mirar sus historias. https://www.instagram.com/p/Dgsq4mYIBO8/"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "Jue 17: me gusta al posteo 1 (Navidad en Roatán). Mirar sus historias. https://www.instagram.com/p/Dgyjh7jNXrJ/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2026-12-17",
+      "hasta": "2026-12-20"
+    },
+    "t4": {
+      "tope": "2026-12-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-15"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-12"
+}

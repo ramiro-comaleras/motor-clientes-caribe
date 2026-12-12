@@ -1,0 +1,51 @@
+{
+  "slug": "la-placita-inn-roatan",
+  "marca": "La Placita Inn",
+  "acento": "#8f1d2c",
+  "oscuro": "#2a1015",
+  "fondo": "#fbf4e4",
+  "display": "\"Cormorant Garamond\",Georgia,serif",
+  "texto": "\"Jost\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&display=swap",
+  "idioma_inicial": "en",
+  "accion": {
+    "es": "Ver precios",
+    "en": "See rates"
+  },
+  "items_titulo": {
+    "es": "Habitaciones y secciones más vistas",
+    "en": "Most viewed rooms and sections"
+  },
+  "items": [
+    {
+      "es": "King",
+      "en": "King"
+    },
+    {
+      "es": "Double Queen",
+      "en": "Double Queen"
+    },
+    {
+      "es": "Queen Deluxe",
+      "en": "Queen Deluxe"
+    },
+    {
+      "es": "Junior Suite",
+      "en": "Junior Suite"
+    },
+    {
+      "es": "West Bay Beach",
+      "en": "West Bay Beach"
+    },
+    {
+      "es": "La Placita de West Bay",
+      "en": "La Placita de West Bay"
+    },
+    {
+      "es": "Contact",
+      "en": "Contact"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 80
+}
