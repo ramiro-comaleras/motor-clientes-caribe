@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "url": "https://www.laplacitainn.com",
+  "url_final": "https://laplacitainn.com/",
+  "estado_http": 200,
+  "nombre": "La Placita Inn",
+  "titulo": "Home - La Placita Inn",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "like us on facebook",
+      "href": "https://facebook.com/laplacitainn",
+      "destino": "facebook",
+      "primera_pantalla": true,
+      "y_px": 557
+    },
+    {
+      "texto": "Sign Up",
+      "href": "http://laplacitainn.com/contact/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1399
+    },
+    {
+      "texto": "BOOK WITH US NOW",
+      "href": "http://laplacitainn.com/contact/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 5165
+    },
+    {
+      "texto": "facebook",
+      "href": "https://www.facebook.com/laplacitainn",
+      "destino": "facebook",
+      "primera_pantalla": false,
+      "y_px": 5727
+    },
+    {
+      "texto": "whatsapp",
+      "href": "https://wa.link/56fs2j",
+      "destino": "externo:wa.link",
+      "primera_pantalla": false,
+      "y_px": 5727
+    },
+    {
+      "texto": "phone",
+      "href": "tel:+504 96661150",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 5727
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "like us on facebook"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "https://facebook.com/laplacitainn",
+    "instagram": "https://www.instagram.com/laplacitainnhn/"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=La+Placita+Inn&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=laplacitainn.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

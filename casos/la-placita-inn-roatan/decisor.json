@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "dominio": "laplacitainn.com",
+  "organizacion": "La Placita Inn",
+  "patron_correo": null,
+  "correos_genericos": [
+    "reservations@laplacitainn.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": "communication",
+      "correo": "reservations@laplacitainn.com",
+      "tipo_correo": "generic",
+      "confianza": 99,
+      "verificacion": "valid",
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://laplacitainn.com/contact",
+        "https://laplacitainn.com",
+        "https://roatan.online/west-bay-roatan"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}

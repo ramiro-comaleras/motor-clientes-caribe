@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "url": "https://www.sundiversroatan.com",
+  "url_final": "https://sundiversroatan.com/",
+  "estado_http": 200,
+  "nombre": "sun-divers-roatan",
+  "titulo": "Enjoy diving Honduras with Roatan's #1 Dive Shop!",
+  "idioma_html": "en-US",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-FZCDB2YDCY"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+      "GTM-T5C6HZB"
+    ],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "BOOK NOW →",
+      "href": "https://sundiversroatan.com/#homeContact",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 891
+    },
+    {
+      "texto": "Book Your Dive Experience",
+      "href": "https://sundiversroatan.com/contact-us/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 8896
+    },
+    {
+      "texto": "Book Your Dive Adventure",
+      "href": "https://sundiversroatan.com/contact-us/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 23007
+    },
+    {
+      "texto": "Sun Divers Golf Tournament Raises $28,000 for Roatan Students",
+      "href": "https://sundiversroatan.com/2026/09/21/2026-sun-divers-charity-golf-tournament-roatan/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 23806
+    },
+    {
+      "texto": "CONTACT US",
+      "href": "https://sundiversroatan.com/contact-us/",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 25142
+    },
+    {
+      "texto": "+504-9585-2113",
+      "href": "tel:50495852113",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 25326
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "BOOK NOW →"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/sundiversroatan/",
+    "youtube": "https://www.youtube.com/channel/UCH0NddnjNdX5utKiCFvWkGQ"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=sun-divers-roatan&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=sundiversroatan.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
