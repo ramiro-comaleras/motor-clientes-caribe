@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>West End Divers · Roatan scuba diving since 1991</title>
+<meta name="description" content="PADI 5 Star Dive Resort in West End, Roatan. Fun dives three times a day, Black Water diving, courses and Dive &amp; Stay. Pick your dive and book on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071a24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--acento:#c8202b;--acento-osc:#a11520;--luz:#f5d327;--oscuro:#071a24;--oscuro2:#0e2a38;--fondo:#f6f3ea;--arena:#ece6d6;--crema:#f7f1e3;--tinta:#14212a;--gris:#5a666c;
+--display:"Fraunces",Georgia,serif;--texto:"Figtree",system-ui,sans-serif;--margen:clamp(20px,5vw,72px);--ancho:1280px;--rgb:7,26,36;
+--velo:linear-gradient(0deg,rgba(var(--rgb),.74) 0%,rgba(var(--rgb),.54) 12%,rgba(var(--rgb),.34) 24%,rgba(var(--rgb),.17) 36%,rgba(var(--rgb),.05) 46%,rgba(var(--rgb),0) 54%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--fondo);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.62;overflow-x:hidden;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3vw,2.75rem)}
+h3{font-size:clamp(1.25rem,1.6vw,1.5rem)}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento)}
+.sobre .etiqueta{color:var(--luz);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.franja{background:#111;color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(var(--rgb),.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--margen)}
+.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1rem,.95rem + .4vw,1.25rem);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.nav a.l{font:600 .72rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.nav a.l:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media (max-width:899px){.nav a.l{display:none}}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acento);color:#fff;text-decoration:none;font:700 .76rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--acento);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px;text-align:center}
+.boton:hover{background:var(--acento-osc);border-color:var(--acento-osc)}
+.boton.chico{padding:11px 16px;min-height:40px;font-size:.6875rem;letter-spacing:.14em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(255,255,255,.8)}
+.fantasma:hover{background:var(--crema);color:var(--oscuro);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.enlace{color:var(--acento);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none}
+.enlace:hover{text-decoration:underline}
+/* A: pantalla completa */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--oscuro)}
+.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno::after{content:"";position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno:not(.centro)::before{content:"";position:absolute;z-index:1;left:0;bottom:0;width:min(760px,100%);height:62%;background:radial-gradient(120% 100% at 0% 100%,rgba(var(--rgb),.55) 0%,rgba(var(--rgb),.3) 38%,rgba(var(--rgb),0) 72%);pointer-events:none}
+.pleno .bloque{position:relative;z-index:2;width:100%;padding:0 var(--margen) clamp(40px,7vh,84px)}
+.pleno .bloque>*{max-width:min(560px,100%)}
+.pleno h2,.pleno h1{text-shadow:0 1px 14px rgba(0,0,0,.3)}
+.pleno p{margin-top:14px;font-weight:500;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.pleno .boton{margin-top:24px}
+.pleno.centro .bloque{text-align:center}.pleno.centro .bloque>*{margin-inline:auto}
+.hero{min-height:calc(100svh - 28px)}
+.hero>img{animation:zoom 22s ease-out both}
+@keyframes zoom{from{transform:scale(1.09)}to{transform:scale(1)}}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.2rem);margin-top:12px}
+.hero .bajada{font-size:clamp(1.05rem,1.3vw,1.19rem);max-width:30em}
+/* C: mitad y mitad */
+.mitad{display:grid;grid-template-columns:58fr 42fr;min-height:72vh;background:var(--fondo)}
+.mitad.inv{grid-template-columns:42fr 58fr}
+.mitad .foto{position:relative;min-height:60svh;overflow:hidden}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;top:0;bottom:0;right:0;width:14%;background:linear-gradient(90deg,transparent,var(--fondo));pointer-events:none}
+.mitad.inv .foto{order:2}.mitad.inv .foto::after{right:auto;left:0;background:linear-gradient(270deg,transparent,var(--fondo))}
+.mitad .txt{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(40px,6vw,88px) var(--margen)}
+.mitad .txt>*{max-width:30rem}
+.mitad.osc{background:var(--oscuro);color:var(--crema)}.mitad.osc .foto::after{background:linear-gradient(90deg,transparent,var(--oscuro))}.mitad.osc.inv .foto::after{background:linear-gradient(270deg,transparent,var(--oscuro))}
+.mitad.osc .etiqueta{color:var(--luz)}
+@media (max-width:859px){.mitad,.mitad.inv{grid-template-columns:1fr;min-height:0}.mitad .foto{min-height:64svh;order:0 !important}.mitad .foto::after,.mitad.inv .foto::after{top:auto;left:0;right:0;bottom:0;width:auto;height:56px;background:linear-gradient(180deg,transparent,var(--fondo))}.mitad.osc .foto::after,.mitad.osc.inv .foto::after{background:linear-gradient(180deg,transparent,var(--oscuro))}}
+.lista{list-style:none;display:grid;gap:9px;font-size:.96rem}
+.lista li{padding-left:20px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--acento)}
+.osc .lista li::before,.sobre .lista li::before{background:var(--luz)}
+.precio{font-family:var(--display);font-size:1.5rem;line-height:1.1}
+.precio small{display:block;font:500 .78rem/1.4 var(--texto);color:var(--gris);margin-top:4px;letter-spacing:0}
+.osc .precio small{color:rgba(255,255,255,.72)}
+/* secciones lisas */
+.seccion{padding:clamp(64px,9vw,128px) 0}
+.seccion.osc{background:var(--oscuro);color:var(--crema)}.seccion.osc .etiqueta{color:var(--luz)}
+.seccion.arena{background:var(--arena)}
+.cab{display:grid;gap:14px;max-width:44rem;margin-bottom:clamp(28px,4vw,52px)}
+/* D: galería / tarjetas */
+.fila3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.fila2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.6vw,24px)}
+.tarjeta{display:flex;flex-direction:column;background:var(--fondo);color:var(--tinta);border-radius:14px;overflow:hidden}
+.osc .tarjeta{background:var(--oscuro2);color:var(--crema)}
+.tarjeta .img{aspect-ratio:4/3;overflow:hidden;background:var(--oscuro2)}
+.tarjeta .img img{width:100%;height:100%;object-fit:cover}
+.tarjeta .c{padding:22px 22px 26px;display:grid;gap:10px;align-content:start;flex:1}
+.tarjeta .c p{font-size:.95rem}
+.tarjeta .meta{font:600 .72rem/1.5 var(--texto);letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
+.osc .tarjeta .meta{color:rgba(255,255,255,.7)}
+.gal figure{border-radius:14px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--oscuro2)}
+.gal.ancha figure{aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:#fff;font-weight:600;font-size:.9rem;background:linear-gradient(0deg,rgba(var(--rgb),.7),rgba(var(--rgb),0))}
+@media (max-width:859px){.carr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scrollbar-width:none;-webkit-overflow-scrolling:touch}.carr::-webkit-scrollbar{display:none}.carr>*{flex:0 0 84%;scroll-snap-align:center}.fila2:not(.carr),.fila3:not(.carr){grid-template-columns:1fr}}
+/* E: respiro */
+.respiro{background:var(--acento);color:#fff;text-align:center;padding:clamp(72px,11vw,150px) var(--margen)}
+.respiro blockquote{font-family:var(--display);font-size:clamp(1.7rem,3.4vw,2.9rem);line-height:1.18;max-width:20em;margin:0 auto;text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;font-style:normal;opacity:.9}
+/* F: datos */
+.datos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);text-align:left}
+.dato b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1;color:var(--acento)}
+.osc .dato b{color:var(--luz)}
+.dato span{display:block;margin-top:10px;font-size:.9rem;max-width:15em}
+@media (max-width:859px){.datos{grid-template-columns:repeat(2,1fr)}}
+/* tablas de precios */
+.tabla{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla td{padding:11px 0;border-bottom:1px solid rgba(128,128,128,.28);vertical-align:top}
+.tabla td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:16px}
+.nota{font-size:.8rem;color:var(--gris)}
+.osc .nota{color:rgba(255,255,255,.7)}
+/* preguntas */
+details{border-bottom:1px solid rgba(128,128,128,.3);padding:18px 0}
+summary{cursor:pointer;font-family:var(--display);font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--texto);color:var(--acento)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;max-width:46rem;font-size:.96rem}
+/* contacto */
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:stretch}
+.contacto iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:14px}
+.contacto dl{display:grid;gap:18px}
+.contacto dt{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-bottom:4px}
+@media (max-width:859px){.contacto{grid-template-columns:1fr}}
+.pie{background:#0c0c0c;color:#cfc9bd;padding:36px var(--margen) 110px;font-size:.8rem;text-align:center;display:grid;gap:10px}
+.pie a{color:#fff}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(var(--rgb),.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.barra a{flex:1;min-height:46px;padding:12px 8px}
+@media (max-width:859px){.barra{display:flex}.pleno .bloque{padding-bottom:96px}}
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (max-width:859px){.js .carr>.revela{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.hero>img{animation:none}.cabecera{transition:none}}
+
+#t-bw{}.barcos .foto img{object-position:50% 30%}.plan label{min-width:0}.plan select,.plan input{min-width:0;-webkit-appearance:none;appearance:none}.bw>img{object-position:50% 22%}
+
+.hero .logo{width:clamp(120px,15vw,200px);height:auto;margin-bottom:18px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.45))}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 18px;align-items:end}
+.plan label{display:grid;gap:8px;font:600 .72rem/1.2 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--luz)}
+.plan select,.plan input{width:100%;min-height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:var(--oscuro2);color:#fff;font:500 1rem var(--texto);padding:0 14px;letter-spacing:0;text-transform:none;color-scheme:dark}
+.plan label:first-child{grid-column:span 2}
+.plan .total{grid-column:1/-1;margin-top:10px;padding:26px;border-radius:16px;background:var(--oscuro2);display:grid;gap:10px;justify-items:start}
+.plan .total .precio{font-size:clamp(1.6rem,3vw,2.3rem);color:#fff}
+.plan .oculto{display:none}
+@media (max-width:859px){.plan{grid-template-columns:1fr 1fr}.plan label:first-child{grid-column:1/-1}.plan .total .boton{width:100%}}
+.estancias{gap:28px 48px}.estancias h3{margin-bottom:8px}.estancias p{font-size:.96rem}
+.eq{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.eq figure{border-radius:14px;overflow:hidden}
+@media (max-width:859px){.eq{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="franja">Propuesta para West End Divers · Rama Lab — a proposal, not the official website</div>
+
+<header class="cabecera"><div class="fila">
+  <a class="marca" href="#top">West End Divers</a>
+  <nav class="nav"><a class="l" href="#diving">Diving</a><a class="l" href="#courses">Courses</a><a class="l" href="#cruise">Cruise day</a><a class="l" href="#stay">Dive &amp; Stay</a><a class="l" href="#find">Find us</a><a class="boton chico" href="#book">Book a dive</a></nav>
+</div></header>
+
+<main id="top">
+<section class="pleno hero sobre" aria-labelledby="h1">
+  <img src="hero-wreck-diver.jpg" alt="A diver beside a shipwreck railing off Roatan" width="2000" height="1419" fetchpriority="high">
+  <div class="bloque">
+    <img class="logo" src="logo-west-end-divers.png" alt="West End Divers logo: a green octopus, since 1991" width="700" height="576">
+    <p class="etiqueta">PADI 5 Star Dive Resort · Roatan, Honduras</p>
+    <h1 id="h1">West End Divers</h1>
+    <p class="bajada">The longest continuously operating dive shop in West End. Three boats, small groups and 40+ moored sites a short ride from our&nbsp;dock.</p>
+    <a class="boton" href="#book">Book some diving</a>
+  </div>
+</section>
+
+<section class="seccion" aria-label="West End Divers in numbers"><div class="contenedor">
+  <div class="datos">
+    <div class="dato revela"><b>1991</b><span>Diving West End since, as the octopus on our sign says.</span></div>
+    <div class="dato revela"><b>40+</b><span>Moored dive sites in the marine park around our shop and dock.</span></div>
+    <div class="dato revela"><b>6</b><span>Divers or fewer per Divemaster on every fun&nbsp;dive.</span></div>
+    <div class="dato revela"><b>4.8</b><span>On Google, from 154 reviews (December&nbsp;2026).</span></div>
+  </div>
+</div></section>
+
+<section class="mitad" id="diving" aria-labelledby="t-fun">
+  <div class="foto"><img src="fun-dive-diver.jpg" alt="A West End Divers guest giving the shaka sign underwater" width="1500" height="1061" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela">Fun diving</p>
+    <h2 id="t-fun" class="revela">Three boats a day</h2>
+    <p class="revela">Put your name on the white board, show up 20 minutes before departure and your gear is set up and waiting. With 40+ sites we will not take you to the same place&nbsp;twice.</p>
+    <ul class="lista revela">
+      <li>Boats leave at 9:00, 11:30 and 2:30</li>
+      <li>Deeper, advanced dives at 9:00; shallower sites later</li>
+      <li>50 minutes to an hour, mild currents, great visibility</li>
+      <li>Secure storage if you bring your own kit</li>
+    </ul>
+    <p class="precio revela">From US$40.25 per dive<small>10+ dives, gear rental waived. 1–2 dives US$60 with gear. 2024 price list, all taxes and fees&nbsp;included.</small></p>
+    <p class="revela"><a class="boton fantasma tinta" href="#book">Pick your dives</a></p>
+  </div>
+</section>
+
+<section class="seccion osc" id="book" aria-labelledby="t-book"><div class="contenedor reserva">
+  <div class="cab">
+    <p class="etiqueta revela">Book in a minute</p>
+    <h2 id="t-book" class="revela">Pick it, date it, send&nbsp;it</h2>
+    <p class="revela">Choose what you want to do and when. You see the published price, and the request lands on our WhatsApp already written. We confirm your spot on the&nbsp;boat.</p>
+  </div>
+  <form class="plan revela" id="plan" onsubmit="return false">
+    <label>What<select id="p-exp"></select></label>
+    <label>Date<input type="date" id="p-fecha"></label>
+    <label id="l-hora">Boat<select id="p-hora"><option>9:00</option><option>11:30</option><option>2:30</option></select></label>
+    <label>Divers<select id="p-n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>
+    <label id="l-dives">Dives each<select id="p-dives"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option></select></label>
+    <label id="l-gear">Rental gear<select id="p-gear"><option value="1">Yes, please</option><option value="0">I bring my own</option></select></label>
+    <label>Certification<select id="p-cert"><option>Not certified yet</option><option selected>Open Water</option><option>Advanced Open Water</option><option>Rescue or higher</option></select></label>
+    <div class="total"><p class="etiqueta">Your plan</p><p class="precio" id="p-total"></p><p class="nota" id="p-nota"></p>
+      <a class="boton" id="p-wa" href="https://wa.me/50495132287" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <p class="nota">Opens WhatsApp with your plan written out. Nothing is charged here.</p></div>
+  </form>
+</div></section>
+
+<section class="pleno sobre bw" aria-labelledby="t-bw">
+  <img src="black-water-creature.jpg" alt="A translucent deep-water creature photographed on a Black Water dive" width="2000" height="1359" loading="lazy" decoding="async">
+  <div class="bloque">
+    <p class="etiqueta revela">First on Roatan to offer it</p>
+    <h2 id="t-bw" class="revela">Black Water Diving</h2>
+    <p class="revela">At night, tethered to the boat over more than 1,000 feet of water, in the middle of the largest animal migration on Earth. For advanced divers with night experience and 25+ logged&nbsp;dives.</p>
+    <p class="revela precio">US$150 per person<small style="color:#fff">plus 15% sales tax · 60-minute dive · high-intensity lights and gear included · meet at 6:00-ish&nbsp;PM</small></p>
+    <a class="boton" href="#book" data-exp="bw">Ask for the next one</a>
+  </div>
+</section>
+
+<section class="seccion osc" aria-labelledby="t-more"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">More ways to get wet</p><h2 id="t-more" class="revela">After dark, on a wreck, with&nbsp;sharks</h2></div>
+  <div class="fila3 carr">
+    <article class="tarjeta revela"><div class="img"><img src="night-coral.jpg" alt="Coral glowing green on a night dive" width="2000" height="1407" loading="lazy" decoding="async"></div><div class="c"><p class="meta">About an hour · 40 ft</p><h3>Night diving</h3><p>King crabs, lobsters and octopus come out after dark. Near the end everyone kneels on a sand patch, lights off, for the “Strings of Pearls”.</p><p class="precio">US$69<small>torch included · 2024 price list, taxes included</small></p></div></article>
+    <article class="tarjeta revela"><div class="img"><img src="wreck-bow.jpg" alt="Divers above the wreck of a freighter" width="2000" height="1419" loading="lazy" decoding="async"></div><div class="c"><p class="meta">Two wrecks · 110 ft</p><h3>Wreck diving</h3><p>El Aguila, broken in three by hurricane Mitch, and the 300-foot Odyssey. Both rest on sand at about 110&nbsp;feet.</p><p class="precio">Price on WhatsApp<small>not on the published list · Advanced certification for this depth</small></p></div></article>
+    <article class="tarjeta revela"><div class="img"><img src="shark-reef.jpg" alt="Caribbean reef sharks over the reef" width="2000" height="1246" loading="lazy" decoding="async"></div><div class="c"><p class="meta">About 30 minutes · 75 ft</p><h3>Shark dive</h3><p>With Waihuka Adventure Divers in Coxen Hole. We make the reservation, provide the gear and arrange the transport.</p><p class="precio">US$110<small>per person, plus 15% sales tax · not available for cruise ship guests</small></p></div></article>
+  </div>
+  <div class="fila2 carr" style="margin-top:clamp(14px,1.6vw,24px)">
+    <article class="tarjeta revela"><div class="img"><img src="lionfish-hunter.jpg" alt="A diver with a spear and a lionfish" width="2000" height="1407" loading="lazy" decoding="async"></div><div class="c"><p class="meta">Two tanks · Roatan Marine Park licence required</p><h3>Lionfish hunting</h3><p>A two-tank hunt up-island for licensed hunters, in groups of two or more. Afterwards we show you how to clean and fillet your catch.</p><p class="precio">US$45 per dive<small>plus 15% sales tax and US$5 gear rental · tell us before your visit and we arrange the licence class</small></p></div></article>
+    <article class="tarjeta revela"><div class="img"><img src="rebreather-entry.jpg" alt="A technical diver stepping off the boat" width="2000" height="1811" loading="lazy" decoding="async"></div><div class="c"><p class="meta">CCR · bring your own unit</p><h3>Rebreather diving</h3><p>CCR divers join our regular fun dives. We stock Sofnolime 797, rent 19 and 40 cu ft bottles and fill oxygen to 3000&nbsp;psi.</p><p class="precio">US$50 per dive<small>oxygen included, plus 15% sales tax · Sofnolime US$8 per pound</small></p></div></article>
+  </div>
+</div></section>
+
+<section class="mitad inv" id="courses" aria-labelledby="t-courses">
+  <div class="foto"><img src="course-student.jpg" alt="A student diver adjusting her mask underwater" width="2000" height="1407" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela">PADI courses</p>
+    <h2 id="t-courses" class="revela">Learn here, dive&nbsp;anywhere</h2>
+    <p class="revela">From your first breath underwater to Divemaster. Start the theory at home with PADI eLearning or use the computers in our&nbsp;classroom.</p>
+    <table class="tabla revela">
+      <tr><td>Discover Scuba Diving<br><span class="nota">Three hours, one reef dive to 40 ft. Counts toward your certification.</span></td><td>US$115</td></tr>
+      <tr><td>Open Water, with eLearning</td><td>US$460</td></tr>
+      <tr><td>Advanced Open Water</td><td>US$460</td></tr>
+      <tr><td>Rescue Diver</td><td>US$460</td></tr>
+      <tr><td>Emergency First Responder</td><td>US$138</td></tr>
+      <tr><td>Specialties: Nitrox, Deep, Night, Wreck and more</td><td>from US$184</td></tr>
+      <tr><td>Divemaster</td><td>US$1,150</td></tr>
+      <tr><td>Refresher</td><td>US$46</td></tr>
+    </table>
+    <p class="nota revela">2024 price list, all taxes and fees included. Combo packs: Open Water + Advanced US$851, Advanced + Nitrox US$575, Rescue + EFR US$575.</p>
+    <p class="revela"><a class="boton fantasma tinta" href="#book" data-exp="ow">Book a course</a></p>
+  </div>
+</section>
+
+<section class="seccion arena" aria-label="Course photos"><div class="contenedor">
+  <div class="fila3 carr gal ancha">
+    <figure class="revela"><img src="course-boat.jpg" alt="Students setting up their gear on the boat" width="2000" height="1407" loading="lazy" decoding="async"><figcaption>Gear set-up on the boat</figcaption></figure>
+    <figure class="revela"><img src="discover-first-dive.jpg" alt="A happy first-time diver waving underwater" width="1200" height="844" loading="lazy" decoding="async"><figcaption>First dive, Discover Scuba</figcaption></figure>
+    <figure class="revela"><img src="course-classroom.jpg" alt="Students doing the paperwork at the dive shop" width="2000" height="1407" loading="lazy" decoding="async"><figcaption>Theory at the shop</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="pleno sobre" id="cruise" aria-labelledby="t-cruise">
+  <img src="cruise-school-fish.jpg" alt="A school of fish over the reef in Roatan" width="1651" height="1365" loading="lazy" decoding="async">
+  <div class="bloque">
+    <p class="etiqueta revela">Cruise ship excursions</p>
+    <h2 id="t-cruise" class="revela">One port day, one great&nbsp;reef</h2>
+    <p class="revela">Fun dives, Discover Scuba or a guided snorkel trip, timed to any ship's schedule. Our driver meets you at Coxen Hole or Mahogany Bay with a West End Divers sign and gets you back on&nbsp;time.</p>
+    <ul class="lista revela" style="margin-top:14px;color:#fff;font-weight:500"><li>Round trip US$20 per person, parties of two or more</li><li>No more than 6 divers per Divemaster</li></ul>
+    <a class="boton" href="#book" data-exp="cruise">Plan my port day</a>
+  </div>
+</section>
+
+<section class="seccion" id="stay" aria-labelledby="t-stay"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">Dive &amp; Stay</p><h2 id="t-stay" class="revela">A week of diving, a bed nearby</h2>
+  <p class="revela">Bundle a week of accommodation with 10 fun dives or a PADI course: Open Water, Advanced or Rescue. All on the main stretch of West End. Rental rates are&nbsp;seasonal.</p></div>
+  <div class="fila2 carr gal ancha">
+    <figure class="revela"><img src="stay-2.jpg" alt="A house with a pool among the trees, one of the Dive and Stay options" width="2000" height="1500" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="stay-4.jpg" alt="A villa with a driveway and garden, one of the Dive and Stay options" width="1920" height="1440" loading="lazy" decoding="async"></figure>
+  </div>
+  <div class="fila2 estancias" style="margin-top:28px">
+    <div class="revela"><h3>Vista al Mar</h3><p>Two 2-bedroom apartments with private balconies, A/C, plunge pool and a gear rinsing room. A 15-minute walk. 10% off Airbnb's posted prices when you book direct with the&nbsp;owner.</p></div>
+    <div class="revela"><h3>Casa Canuck / Sierra</h3><p>On the water at Mangrove Bight, a few minutes' walk. Two-bedroom units and studios, a private dock and three kayaks. Discounted rate when you book&nbsp;direct.</p></div>
+    <div class="revela"><h3>Lost Paradise Inn</h3><p>The oldest family-owned inn in West End: beachside bungalows with A/C and two double beds. A 7-minute&nbsp;walk.</p></div>
+    <div class="revela"><h3>Cozy Condo</h3><p>In the gated community of Sunset Villas, a five-minute walk, with an on-site&nbsp;pool.</p></div>
+  </div>
+  <p class="revela" style="margin-top:28px"><a class="boton fantasma tinta" href="https://wa.me/50495132287?text=Hi%20West%20End%20Divers%21%20I%27d%20like%20to%20ask%20about%20a%20Dive%20%26%20Stay%20package." target="_blank" rel="noopener">Ask Courtney about Dive &amp; Stay</a></p>
+</div></section>
+
+<section class="mitad osc barcos" aria-labelledby="t-boats">
+  <div class="foto"><img src="boat-delfin.jpg" alt="Delfin III, the red West End Divers dive boat" width="1682" height="1100" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela">Boats and gear</p>
+    <h2 id="t-boats" class="revela">Your gear is on the boat</h2>
+    <p class="revela">Walk down our private dock and it is set up and waiting. Captains with over 35 years of combined experience on this reef; oxygen and first aid on every&nbsp;boat.</p>
+    <ul class="lista revela">
+      <li><strong>Delfin III</strong>: 45 feet, up to twenty divers, dive platform</li>
+      <li><strong>Kiko</strong>: 200 hp, small groups, fast</li>
+      <li><strong>Sea Cat</strong>: the Captain's favorite panga for the closer sites</li>
+      <li>Free regulator bench test while you wait, with co-owner John&nbsp;Hart</li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="t-team"><div class="contenedor equipo">
+  <div class="cab"><p class="etiqueta revela">Our team</p><h2 id="t-team" class="revela">The people on the&nbsp;dock</h2></div>
+  <div class="eq">
+    <figure class="revela"><img src="shop-front.jpg" alt="The West End Divers shop front with part of the team" width="699" height="653" loading="lazy" decoding="async"></figure>
+    <ul class="lista revela">
+      <li><strong>Courtney Blankenship</strong>, Shop Manager. “She Who Must Be Obeyed.”</li>
+      <li><strong>Alex Hernandez</strong>, Scuba Instructor. Raised on Roatan, thousands of dives on this reef.</li>
+      <li><strong>Stuart “Pid” Morgan</strong>, Scuba Instructor. 13 years teaching on Roatan.</li>
+      <li><strong>Taryll Bennett</strong>, Technician</li>
+      <li><strong>Nelson Martinez</strong> and <strong>Marcos Chirinos</strong>, Boat Captains</li>
+      <li><strong>John Hart</strong>, Co-Owner. PADI Master Instructor, 5000+ dives.</li>
+      <li><strong>Gary Carlson</strong>, Co-Owner. On Roatan since 2006.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="respiro"><blockquote class="revela">“Your best diving holiday is here, come and join us for&nbsp;it!”</blockquote><cite class="revela">West End Divers</cite></section>
+
+<section class="seccion" aria-labelledby="t-faq"><div class="contenedor" style="max-width:920px">
+  <div class="cab"><p class="etiqueta revela">Good to know</p><h2 id="t-faq" class="revela">Before you fly</h2></div>
+  <details class="revela"><summary>What is the diving like on Roatan?</summary><p>West End has light currents and shelter from the prevailing winds, with more than 40 moored sites in the marine park a short ride from our dock. Dives run 50 minutes to an hour, generally with great visibility.</p></details>
+  <details class="revela"><summary>What certification do I need?</summary><p>PADI Open Water or equivalent for dives up to 60 feet (18 m). Advanced Open Water for dives up to 130 feet (40 m). Some dives require specialty certifications. Never dived? Start with Discover Scuba.</p></details>
+  <details class="revela"><summary>What is the Roatan Marine Park?</summary><p>Established in 2005 by dive operators and local citizens to conserve the reef in the West End area. Their wristbands, sold as a user fee, support the park.</p></details>
+  <details class="revela"><summary>I am arriving on a cruise ship. Can I dive?</summary><p>Yes: fun dives, Discover Scuba or snorkeling, with a driver from Coxen Hole or Mahogany Bay and back in time for departure. The shark dive is not available on port days.</p></details>
+  <details class="revela"><summary>How do I get there?</summary><p>Non-stop flights reach Roatan from hubs like Houston, Toronto and Atlanta. We are in the village of West End, on West End Road.</p></details>
+</div></section>
+
+<section class="seccion arena" id="find" aria-labelledby="t-find"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">Find us</p><h2 id="t-find" class="revela">West End Road, Roatan</h2></div>
+  <div class="contacto">
+    <dl class="revela">
+      <div><dt>Address</dt><dd>West End Divers, West End Road, West End, Bay Islands, Honduras</dd></div>
+      <div><dt>Open daily</dt><dd>8 AM – 5 PM. Closed Christmas Day and New Year's Day.</dd></div>
+      <div><dt>Phone and WhatsApp</dt><dd><a href="https://wa.me/50495132287" target="_blank" rel="noopener">+504 9513 2287</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/westenddivers/" target="_blank" rel="noopener">@westenddivers</a></dd></div>
+      <div><a class="boton" href="https://wa.me/50495132287?text=Hi%20West%20End%20Divers%21%20I%20have%20a%20question%20about%20diving%20with%20you." target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+    </dl>
+    <iframe class="revela" title="Map: West End Divers, Roatan" loading="lazy" src="https://www.google.com/maps?q=West+End+Divers+Roatan&output=embed"></iframe>
+  </div>
+</div></section>
+
+<section class="pleno sobre centro" aria-labelledby="t-fin" style="min-height:72svh">
+  <img src="dock-sunset.jpg" alt="Sunset from the dock in West End, Roatan" width="1536" height="1436" loading="lazy" decoding="async">
+  <div class="bloque"><h2 id="t-fin" class="revela">See you on the dock</h2><a class="boton" href="#book">Book some diving</a></div>
+</section>
+</main>
+
+<footer class="pie">
+  <p>Proposal prepared by Rama Lab for West End Divers. Texts, prices and photos come from westenddivers.com and its 2024 price list; nothing is charged on this page.</p>
+  <p><!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px">Owner dashboard (sample)</a><!-- admin:fin --></p>
+</footer>
+<div class="barra"><a class="boton fantasma" href="https://wa.me/50495132287?text=Hi%20West%20End%20Divers%21%20I%20have%20a%20question%20about%20diving%20with%20you." target="_blank" rel="noopener">WhatsApp</a><a class="boton" href="#book">Book a dive</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var c=document.querySelector('.cabecera');
+  function s(){c.classList.toggle('solida',window.scrollY>60)}
+  s();window.addEventListener('scroll',s,{passive:true});
+  var els=[].slice.call(document.querySelectorAll('.revela'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visto')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('visto')})},1500);
+})();
+var EXP=[{"k": "fun", "n": "Fun dives (certified divers)", "hora": 1, "dives": 1, "gear": 1}, {"k": "night", "n": "Night dive", "precio": 69, "nota": "US$69 per diver, torch included (2024 price list, taxes included)."}, {"k": "bw", "n": "Black Water dive", "precio": 150, "mas": 1, "nota": "US$150 per diver plus 15% sales tax. Advanced divers with night experience and 25+ logged dives."}, {"k": "wreck", "n": "Wreck dive: El Aguila or Odyssey", "hora": 1, "nota": "Price confirmed on WhatsApp. About 110 ft: Advanced certification."}, {"k": "shark", "n": "Shark dive", "precio": 110, "mas": 1, "nota": "US$110 per diver plus 15% sales tax. Open Water certification required."}, {"k": "lion", "n": "Lionfish hunt (two tanks)", "nota": "US$45 per dive plus 15% sales tax. Roatan Marine Park licence required."}, {"k": "dsd", "n": "Discover Scuba Diving (never dived)", "precio": 115, "nota": "US$115 per person, three hours, gear included (2024 price list, taxes included)."}, {"k": "ow", "n": "PADI Open Water course", "precio": 460, "nota": "US$460 per student with eLearning (2024 price list, taxes included)."}, {"k": "aow", "n": "PADI Advanced Open Water course", "precio": 460, "nota": "US$460 per student with eLearning (2024 price list, taxes included)."}, {"k": "cruise", "n": "Cruise ship port day", "hora": 0, "nota": "Tell us your ship and port times. Round trip transport US$20 per person for parties of two or more."}, {"k": "snorkel", "n": "Snorkel trip from the dive boat", "hora": 1, "nota": "Price confirmed on WhatsApp."}];
+(function(){
+  var $=function(i){return document.getElementById(i)},s=$('p-exp');
+  EXP.forEach(function(e){var o=document.createElement('option');o.value=e.k;o.textContent=e.n;s.appendChild(o)});
+  var f=$('p-fecha'),d=new Date();d.setDate(d.getDate()+1);f.min=d.toISOString().slice(0,10);
+  function money(x){return 'US$'+(Math.round(x*100)/100).toLocaleString('en-US',{minimumFractionDigits:x%1?2:0,maximumFractionDigits:2})}
+  function calc(){
+    var e=EXP.filter(function(x){return x.k==s.value})[0],n=parseInt($('p-n').value,10)||1,dv=parseInt($('p-dives').value,10),g=$('p-gear').value=='1',tot=null,nota=e.nota||'';
+    $('l-hora').classList.toggle('oculto',!e.hora);$('l-dives').classList.toggle('oculto',!e.dives);$('l-gear').classList.toggle('oculto',!e.gear);
+    if(e.k=='fun'){var u=dv<=2?60:(dv>=10?40.25:(g?46:40.25));tot=u*dv*n;nota=money(u)+' per dive'+(dv<=2?', gear included':(dv>=10?', gear rental waived':(g?' with gear rental':' with your own gear')))+' (2024 price list, taxes included).'}
+    else if(e.precio){tot=e.precio*n}
+    $('p-total').textContent=tot?money(tot)+(e.mas?' + tax':'')+' for '+$('p-n').value+(n>1?' divers':' diver'):e.n;
+    $('p-nota').textContent=nota;
+    var m='Hi West End Divers! I would like to book: '+e.n+(e.dives?' ('+dv+' each)':'')+'. Date: '+(f.value||'to be agreed')+(e.hora?'. Boat: '+$('p-hora').value:'')+'. Divers: '+$('p-n').value+'. Certification: '+$('p-cert').value+(e.gear?'. Rental gear: '+(g?'yes':'no'):'')+(tot?'. Price list estimate: '+money(tot)+(e.mas?' + tax':''):'')+'. My name is ';
+    $('p-wa').href='https://wa.me/50495132287?text='+encodeURIComponent(m);
+  }
+  [].forEach.call(document.querySelectorAll('#plan select,#plan input'),function(x){x.addEventListener('change',calc);x.addEventListener('input',calc)});
+  [].forEach.call(document.querySelectorAll('[data-exp]'),function(a){a.addEventListener('click',function(){s.value=a.getAttribute('data-exp');calc()})});
+  calc();
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#c8202b;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>

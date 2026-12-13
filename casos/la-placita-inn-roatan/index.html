@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Placita Inn · Boutique hotel in West Bay, Roatan</title>
+<meta name="description" content="Boutique hotel in the heart of West Bay, Roatan, joined to La Placita shopping center and within walking distance of the beach. Check availability and book direct.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a1015">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--acento:#8f1d2c;--acento-osc:#6f1321;--luz:#f6d55c;--oscuro:#2a1015;--oscuro2:#3a1a20;--fondo:#fbf8f1;--arena:#f3ecdc;--crema:#fbf4e4;--tinta:#2a1c1c;--gris:#6d5f5c;
+--display:"Cormorant Garamond",Georgia,serif;--texto:"Jost",system-ui,sans-serif;--margen:clamp(20px,5vw,72px);--ancho:1280px;--rgb:42,16,21;
+--velo:linear-gradient(0deg,rgba(var(--rgb),.74) 0%,rgba(var(--rgb),.54) 12%,rgba(var(--rgb),.34) 24%,rgba(var(--rgb),.17) 36%,rgba(var(--rgb),.05) 46%,rgba(var(--rgb),0) 54%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--fondo);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.62;overflow-x:hidden;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:.01em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3vw,2.75rem)}
+h3{font-size:clamp(1.25rem,1.6vw,1.5rem)}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento)}
+.sobre .etiqueta{color:var(--luz);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.franja{background:#111;color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(var(--rgb),.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--margen)}
+.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1rem,.95rem + .4vw,1.25rem);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.nav a.l{font:600 .72rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.nav a.l:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media (max-width:899px){.nav a.l{display:none}}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acento);color:#fff;text-decoration:none;font:700 .76rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--acento);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px;text-align:center}
+.boton:hover{background:var(--acento-osc);border-color:var(--acento-osc)}
+.boton.chico{padding:11px 16px;min-height:40px;font-size:.6875rem;letter-spacing:.14em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(255,255,255,.8)}
+.fantasma:hover{background:var(--crema);color:var(--oscuro);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.enlace{color:var(--acento);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none}
+.enlace:hover{text-decoration:underline}
+/* A: pantalla completa */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--oscuro)}
+.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno::after{content:"";position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno:not(.centro)::before{content:"";position:absolute;z-index:1;left:0;bottom:0;width:min(760px,100%);height:62%;background:radial-gradient(120% 100% at 0% 100%,rgba(var(--rgb),.55) 0%,rgba(var(--rgb),.3) 38%,rgba(var(--rgb),0) 72%);pointer-events:none}
+.pleno .bloque{position:relative;z-index:2;width:100%;padding:0 var(--margen) clamp(40px,7vh,84px)}
+.pleno .bloque>*{max-width:min(560px,100%)}
+.pleno h2,.pleno h1{text-shadow:0 1px 14px rgba(0,0,0,.3)}
+.pleno p{margin-top:14px;font-weight:500;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.pleno .boton{margin-top:24px}
+.pleno.centro .bloque{text-align:center}.pleno.centro .bloque>*{margin-inline:auto}
+.hero{min-height:calc(100svh - 28px)}
+.hero>img{animation:zoom 22s ease-out both}
+@keyframes zoom{from{transform:scale(1.09)}to{transform:scale(1)}}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.2rem);margin-top:12px}
+.hero .bajada{font-size:clamp(1.05rem,1.3vw,1.19rem);max-width:30em}
+/* C: mitad y mitad */
+.mitad{display:grid;grid-template-columns:58fr 42fr;min-height:72vh;background:var(--fondo)}
+.mitad.inv{grid-template-columns:42fr 58fr}
+.mitad .foto{position:relative;min-height:60svh;overflow:hidden}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;top:0;bottom:0;right:0;width:14%;background:linear-gradient(90deg,transparent,var(--fondo));pointer-events:none}
+.mitad.inv .foto{order:2}.mitad.inv .foto::after{right:auto;left:0;background:linear-gradient(270deg,transparent,var(--fondo))}
+.mitad .txt{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(40px,6vw,88px) var(--margen)}
+.mitad .txt>*{max-width:30rem}
+.mitad.osc{background:var(--oscuro);color:var(--crema)}.mitad.osc .foto::after{background:linear-gradient(90deg,transparent,var(--oscuro))}.mitad.osc.inv .foto::after{background:linear-gradient(270deg,transparent,var(--oscuro))}
+.mitad.osc .etiqueta{color:var(--luz)}
+@media (max-width:859px){.mitad,.mitad.inv{grid-template-columns:1fr;min-height:0}.mitad .foto{min-height:64svh;order:0 !important}.mitad .foto::after,.mitad.inv .foto::after{top:auto;left:0;right:0;bottom:0;width:auto;height:56px;background:linear-gradient(180deg,transparent,var(--fondo))}.mitad.osc .foto::after,.mitad.osc.inv .foto::after{background:linear-gradient(180deg,transparent,var(--oscuro))}}
+.lista{list-style:none;display:grid;gap:9px;font-size:.96rem}
+.lista li{padding-left:20px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--acento)}
+.osc .lista li::before,.sobre .lista li::before{background:var(--luz)}
+.precio{font-family:var(--display);font-size:1.5rem;line-height:1.1}
+.precio small{display:block;font:500 .78rem/1.4 var(--texto);color:var(--gris);margin-top:4px;letter-spacing:0}
+.osc .precio small{color:rgba(255,255,255,.72)}
+/* secciones lisas */
+.seccion{padding:clamp(64px,9vw,128px) 0}
+.seccion.osc{background:var(--oscuro);color:var(--crema)}.seccion.osc .etiqueta{color:var(--luz)}
+.seccion.arena{background:var(--arena)}
+.cab{display:grid;gap:14px;max-width:44rem;margin-bottom:clamp(28px,4vw,52px)}
+/* D: galería / tarjetas */
+.fila3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.fila2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.6vw,24px)}
+.tarjeta{display:flex;flex-direction:column;background:var(--fondo);color:var(--tinta);border-radius:14px;overflow:hidden}
+.osc .tarjeta{background:var(--oscuro2);color:var(--crema)}
+.tarjeta .img{aspect-ratio:4/3;overflow:hidden;background:var(--oscuro2)}
+.tarjeta .img img{width:100%;height:100%;object-fit:cover}
+.tarjeta .c{padding:22px 22px 26px;display:grid;gap:10px;align-content:start;flex:1}
+.tarjeta .c p{font-size:.95rem}
+.tarjeta .meta{font:600 .72rem/1.5 var(--texto);letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
+.osc .tarjeta .meta{color:rgba(255,255,255,.7)}
+.gal figure{border-radius:14px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--oscuro2)}
+.gal.ancha figure{aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:#fff;font-weight:600;font-size:.9rem;background:linear-gradient(0deg,rgba(var(--rgb),.7),rgba(var(--rgb),0))}
+@media (max-width:859px){.carr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scrollbar-width:none;-webkit-overflow-scrolling:touch}.carr::-webkit-scrollbar{display:none}.carr>*{flex:0 0 84%;scroll-snap-align:center}.fila2:not(.carr),.fila3:not(.carr){grid-template-columns:1fr}}
+/* E: respiro */
+.respiro{background:var(--acento);color:#fff;text-align:center;padding:clamp(72px,11vw,150px) var(--margen)}
+.respiro blockquote{font-family:var(--display);font-size:clamp(1.7rem,3.4vw,2.9rem);line-height:1.18;max-width:20em;margin:0 auto;text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;font-style:normal;opacity:.9}
+/* F: datos */
+.datos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);text-align:left}
+.dato b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1;color:var(--acento)}
+.osc .dato b{color:var(--luz)}
+.dato span{display:block;margin-top:10px;font-size:.9rem;max-width:15em}
+@media (max-width:859px){.datos{grid-template-columns:repeat(2,1fr)}}
+/* tablas de precios */
+.tabla{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla td{padding:11px 0;border-bottom:1px solid rgba(128,128,128,.28);vertical-align:top}
+.tabla td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:16px}
+.nota{font-size:.8rem;color:var(--gris)}
+.osc .nota{color:rgba(255,255,255,.7)}
+/* preguntas */
+details{border-bottom:1px solid rgba(128,128,128,.3);padding:18px 0}
+summary{cursor:pointer;font-family:var(--display);font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--texto);color:var(--acento)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;max-width:46rem;font-size:.96rem}
+/* contacto */
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:stretch}
+.contacto iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:14px}
+.contacto dl{display:grid;gap:18px}
+.contacto dt{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-bottom:4px}
+@media (max-width:859px){.contacto{grid-template-columns:1fr}}
+.pie{background:#0c0c0c;color:#cfc9bd;padding:36px var(--margen) 110px;font-size:.8rem;text-align:center;display:grid;gap:10px}
+.pie a{color:#fff}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(var(--rgb),.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.barra a{flex:1;min-height:46px;padding:12px 8px}
+@media (max-width:859px){.barra{display:flex}.pleno .bloque{padding-bottom:96px}}
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (max-width:859px){.js .carr>.revela{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.hero>img{animation:none}.cabecera{transition:none}}
+
+.hero .logo{width:clamp(64px,7vw,96px);height:auto;margin-bottom:16px;filter:drop-shadow(0 3px 14px rgba(0,0,0,.4))}
+.hero h1{letter-spacing:.03em}
+.fechas{padding:clamp(36px,5vw,64px) 0}
+.motor{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) auto;gap:18px;align-items:end}
+.motor h2{font-size:clamp(1.6rem,2.4vw,2.2rem);margin-top:8px}
+.motor label{min-width:0;display:grid;gap:8px;font:600 .72rem/1.2 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--acento)}
+.motor input{min-height:54px;border-radius:12px;border:1px solid rgba(42,28,28,.3);background:#fff;color:var(--tinta);font:500 1rem var(--texto);padding:0 10px;width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}
+.motor .boton{min-height:54px}
+@media (max-width:859px){.motor{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.motor>div,.motor .boton{grid-column:1/-1}}
+.habs{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,2.4vw,36px)}
+.hab{background:var(--fondo);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.hab .carrusel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:3/2;background:var(--oscuro2)}
+.hab .carrusel::-webkit-scrollbar{display:none}
+.hab .s{flex:0 0 100%;scroll-snap-align:start;height:100%}
+.hab .s img{width:100%;height:100%;object-fit:cover}
+.hab .desliza{font:600 .68rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--gris);padding:12px 26px 0}
+.hab .c{padding:14px 26px 28px;display:grid;gap:14px;align-content:start;flex:1}
+.hab h3{font-size:clamp(1.6rem,2.2vw,2rem)}
+@media (max-width:859px){.habs{grid-template-columns:1fr}}
+.locales{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px 48px;margin-top:clamp(32px,4vw,56px)}
+.locales h3{margin-bottom:14px}
+@media (max-width:859px){.locales{grid-template-columns:1fr}}
+.voces{margin-top:clamp(28px,4vw,48px)}
+.voces blockquote{font-family:var(--display);font-size:1.35rem;line-height:1.3;border-top:2px solid var(--luz);padding-top:18px}
+.voces cite{display:block;margin-top:12px;font:600 .72rem/1.4 var(--texto);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:var(--gris)}
+@media (max-width:859px){.voces{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="franja">Propuesta para La Placita Inn · Rama Lab — a proposal, not the official website</div>
+
+<header class="cabecera"><div class="fila">
+  <a class="marca" href="#top">La Placita Inn</a>
+  <nav class="nav"><a class="l" href="#rooms">Rooms</a><a class="l" href="#beach">West Bay</a><a class="l" href="#plaza">La Placita</a><a class="l" href="#find">Contact</a><a class="boton chico" href="#dates">Check availability</a></nav>
+</div></header>
+
+<main id="top">
+<section class="pleno hero sobre" aria-labelledby="h1">
+  <img src="hero-aerial-plaza.jpg" alt="La Placita Inn and its plaza seen from the air, West Bay, Roatan" width="2800" height="2100" fetchpriority="high">
+  <div class="bloque">
+    <img class="logo" src="logo-shell.png" alt="La Placita Inn logo: a yellow nautilus shell" width="267" height="345">
+    <p class="etiqueta">Boutique hotel · West Bay, Roatan</p>
+    <h1 id="h1">La Placita Inn</h1>
+    <p class="bajada">In the heart of West Bay, joined to La Placita shopping center and within walking distance of the&nbsp;beach.</p>
+    <a class="boton" href="#dates">Check availability</a>
+  </div>
+</section>
+
+<section class="seccion arena fechas" id="dates" aria-labelledby="t-dates"><div class="contenedor">
+  <form class="motor revela" onsubmit="return false">
+    <div><p class="etiqueta">Book direct</p><h2 id="t-dates">When are you&nbsp;coming?</h2></div>
+    <label>Check-in<input type="date" id="f-in"></label>
+    <label>Check-out<input type="date" id="f-out"></label>
+    <a class="boton" id="f-ir" href="https://hotels.cloudbeds.com/en/reservation/fcAmKX" target="_blank" rel="noopener">See rates</a>
+  </form>
+  <p class="nota revela" style="margin-top:14px">Opens La Placita Inn's own booking engine (Cloudbeds) with your dates. All rates include breakfast. Taxes not&nbsp;included.</p>
+</div></section>
+
+<section class="seccion" aria-label="La Placita Inn in numbers"><div class="contenedor">
+  <div class="datos">
+    <div class="dato revela"><b>4.6</b><span>On Google, from 257 reviews (December&nbsp;2026).</span></div>
+    <div class="dato revela"><b>4</b><span>Room types: King, Double Queen, Queen Deluxe and Junior&nbsp;Suite.</span></div>
+    <div class="dato revela"><b>11</b><span>Shops, cafés and kitchens downstairs at La Placita de West&nbsp;Bay.</span></div>
+    <div class="dato revela"><b>3 PM</b><span>Check-in. Check-out is at 11&nbsp;AM.</span></div>
+  </div>
+</div></section>
+
+<section class="seccion arena" id="rooms" aria-labelledby="t-rooms" style="padding-top:clamp(56px,7vw,96px)"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">Accommodations</p><h2 id="t-rooms" class="revela">Modern rooms, breakfast&nbsp;included</h2>
+  <p class="revela">Every room is non-smoking and sleeps up to four. Rates include breakfast; taxes are not&nbsp;included.</p></div>
+  <div class="habs">
+    <article class="hab revela" id="king"><div class="carrusel" tabindex="0" aria-label="King photos"><div class="s"><img src="room-king-a.jpg" alt="King room with a king size bed" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-king-b.jpg" alt="King room seen from the entrance" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-king-bath.jpg" alt="King room bathroom with glass shower" width="2000" height="1333" loading="lazy" decoding="async"></div></div><p class="desliza">3 photos · swipe</p>
+<div class="c"><h3>King</h3><p>A king size bed and a double futon, with a seating area and a working desk.</p><ul class="lista"><li>King size bed and double futon</li><li>Mini bar, coffee maker, Smart TV and cable</li><li>Air conditioning, WiFi, safety box, hair dryer</li><li>Private bathroom with hot water</li></ul>
+<p><a class="boton fantasma tinta ver" href="https://hotels.cloudbeds.com/en/reservation/fcAmKX" target="_blank" rel="noopener">See rates</a></p></div></article>
+    <article class="hab revela" id="double-queen"><div class="carrusel" tabindex="0" aria-label="Double Queen photos"><div class="s"><img src="room-dq-a.jpg" alt="Double Queen room with two queen beds" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-dq-b.jpg" alt="Double Queen room and shelving" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-dq-c.jpg" alt="Double Queen room with garden light" width="1024" height="682" loading="lazy" decoding="async"></div></div><p class="desliza">3 photos · swipe</p>
+<div class="c"><h3>Double Queen</h3><p>Designed for a family of four or a group of friends, with a sitting area and a working desk.</p><ul class="lista"><li>Two queen size beds</li><li>Mini bar, coffee maker, Smart TV and cable</li><li>Air conditioning, WiFi, safety box, hair dryer</li><li>Private bathroom with hot water</li></ul>
+<p><a class="boton fantasma tinta ver" href="https://hotels.cloudbeds.com/en/reservation/fcAmKX" target="_blank" rel="noopener">See rates</a></p></div></article>
+    <article class="hab revela" id="queen-deluxe"><div class="carrusel" tabindex="0" aria-label="Queen Deluxe photos"><div class="s"><img src="room-qd-a.jpg" alt="Queen Deluxe room with two queen beds and balcony doors" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-qd-balcony.jpg" alt="The plus-sized balcony of the Queen Deluxe" width="749" height="1000" loading="lazy" decoding="async"></div><div class="s"><img src="room-qd-b.jpg" alt="Queen Deluxe room, second view" width="2000" height="1333" loading="lazy" decoding="async"></div><div class="s"><img src="room-qd-bath.jpg" alt="Queen Deluxe bathroom" width="2000" height="1333" loading="lazy" decoding="async"></div></div><p class="desliza">4 photos · swipe</p>
+<div class="c"><h3>Queen Deluxe</h3><p>Two queen beds and a plus-sized balcony overlooking La Placita.</p><ul class="lista"><li>Two queen size beds</li><li>Plus-sized balcony over La Placita</li><li>Mini bar, coffee maker, Smart TV and cable</li><li>Air conditioning, WiFi, safety box, hair dryer</li><li>Private bathroom with hot water</li></ul>
+<p><a class="boton fantasma tinta ver" href="https://hotels.cloudbeds.com/en/reservation/fcAmKX" target="_blank" rel="noopener">See rates</a></p></div></article>
+    <article class="hab revela" id="junior-suite"><div class="carrusel" tabindex="0" aria-label="Junior Suite photos"><div class="s"><img src="room-js-b.jpg" alt="Junior Suite with a king size bed" width="1501" height="1000" loading="lazy" decoding="async"></div><div class="s"><img src="room-js-a.jpg" alt="Junior Suite seating area" width="1024" height="682" loading="lazy" decoding="async"></div></div><p class="desliza">2 photos · swipe</p>
+<div class="c"><h3>Junior Suite</h3><p>Our most spacious room: 55 square metres with a balcony overlooking the garden or La Placita.</p><ul class="lista"><li>King size bed and double futon</li><li>Private balcony</li><li>Espresso machine, mini bar, Smart TV</li><li>Air conditioning, WiFi, safety box</li></ul><p class="nota">Listed on the booking engine; laplacitainn.com still shows it as “coming soon”. To confirm with the hotel.</p>
+<p><a class="boton fantasma tinta ver" href="https://hotels.cloudbeds.com/en/reservation/fcAmKX" target="_blank" rel="noopener">See rates</a></p></div></article>
+  </div>
+</div></section>
+
+<section class="mitad" id="beach" aria-labelledby="t-beach">
+  <div class="foto"><img src="ig-beach.jpg" alt="A family playing in the shallow water at West Bay Beach" width="1080" height="720" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela">West Bay Beach</p>
+    <h2 id="t-beach" class="revela">White sand, two steps&nbsp;away</h2>
+    <p class="revela">West Bay is the top beach spot in the region thanks to its clear water and white sand: snorkel, scuba dive or just hang out in the&nbsp;sun.</p>
+    <ul class="lista revela"><li>Walking distance from your room</li><li>Tours and activities on Roatan booked at La Placita</li></ul>
+    <p class="revela"><a class="boton fantasma tinta" href="#dates">Check availability</a></p>
+  </div>
+</section>
+
+<section class="pleno sobre" id="plaza" aria-labelledby="t-plaza">
+  <img src="plaza-seafood.jpg" alt="A seafood plate and drinks on a terrace at La Placita de West Bay" width="2000" height="1333" loading="lazy" decoding="async">
+  <div class="bloque">
+    <p class="etiqueta revela">Downstairs</p>
+    <h2 id="t-plaza" class="revela">La Placita de West&nbsp;Bay</h2>
+    <p class="revela">Honduran kitchens, coffee from Marcala, gelato, a cocktail bar and island shops, all a few steps from your&nbsp;door.</p>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="t-shops"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">Eat, drink, shop</p><h2 id="t-shops" class="revela">Eleven doors to&nbsp;try</h2></div>
+  <div class="fila3 carr gal">
+    <figure class="revela"><img src="plaza-soup.jpg" alt="A bowl of seafood soup with crab" width="1707" height="2560" loading="lazy" decoding="async"><figcaption>Sopa de caracol and seafood</figcaption></figure>
+    <figure class="revela"><img src="plaza-baleada.jpg" alt="Stuffed corn flatbreads in a basket" width="2000" height="1333" loading="lazy" decoding="async"><figcaption>Pupusas and local dishes</figcaption></figure>
+    <figure class="revela"><img src="plaza-coffee.jpg" alt="Two iced coffee drinks from Ru-A-Tan Coffee" width="1080" height="1080" loading="lazy" decoding="async"><figcaption>Ru-A-Tan Coffee</figcaption></figure>
+  </div>
+  <div class="locales">
+    <div class="revela"><h3>Food</h3><ul class="lista"><li><strong>Arlyn's Place</strong>: Honduran fried chicken, fish and lobster</li><li><strong>Comidas de Mi Pueblo</strong>: sopa de caracol, conch soup</li><li><strong>T &amp; J Local Dish</strong>: island breakfast, coconut shrimp, grilled garlic lobster</li><li><strong>Ricas Pupusas Al Paso</strong>: pupusas and carne asada</li><li><strong>Gis Fries</strong>: fries, dips and chicken wings</li></ul></div>
+    <div class="revela"><h3>Coffee, sweets and drinks</h3><ul class="lista"><li><strong>Ru-A-Tan Coffee</strong>: coffee from Marcala, frappuccinos and pastries</li><li><strong>Costa Dulce</strong>: gelato in tropical flavors</li><li><strong>Gypsy Bar &amp; Restaurant</strong>: cocktails, wine and Caribbean cuisine</li></ul></div>
+    <div class="revela"><h3>Shops</h3><ul class="lista"><li><strong>Island Life Shop</strong>: rashguards, swimsuits and sunglasses</li><li><strong>Picki Tiki</strong>: Roatan souvenirs</li><li><strong>Roatan Cigar Factory</strong>: Honduran cigars</li></ul></div>
+  </div>
+</div></section>
+
+<section class="respiro"><blockquote class="revela">“It is by far the most affordable yet nice hotel available in West Bay,&nbsp;Roatan.”</blockquote><cite class="revela">Rick Jones, Canada · guest comment published on laplacitainn.com</cite></section>
+
+<section class="seccion" aria-labelledby="t-life"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">From @laplacitainnhn</p><h2 id="t-life" class="revela">Days at La&nbsp;Placita</h2></div>
+  <div class="fila3 carr gal ancha">
+    <figure class="revela"><img src="ig-pool.jpg" alt="Guests on sun loungers by a pool" width="1080" height="720" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="ig-friends.jpg" alt="Two friends in beachwear walking through the garden" width="1080" height="720" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="ig-shops.jpg" alt="A guest browsing a souvenir shop at La Placita" width="1080" height="720" loading="lazy" decoding="async"></figure>
+  </div>
+  <div class="fila3 voces">
+    <blockquote class="revela">“Your hotel is beautiful, elegant and your staff is first class!”<cite>Narelle Hanratty, UK</cite></blockquote>
+    <blockquote class="revela">“A very beautiful boutique hotel. Customer service has been excellent too!”<cite>Chris Blake, US</cite></blockquote>
+    <blockquote class="revela">“My new choice to stay in West Bay, it's all right there.”<cite>Alice Thornton, US</cite></blockquote>
+  </div>
+  <p class="nota revela" style="margin-top:18px">Guest comments as published on laplacitainn.com.</p>
+</div></section>
+
+<section class="seccion arena" id="find" aria-labelledby="t-find"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela">Contact</p><h2 id="t-find" class="revela">Talk to the front&nbsp;desk</h2>
+  <p class="revela">Questions, group stays or a change to your reservation: message us and a person&nbsp;answers.</p></div>
+  <div class="contacto">
+    <dl class="revela">
+      <div><dt>Address</dt><dd>Bananarama Dr, La Placita de West Bay, Roatan, Bay Islands, Honduras</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+50496661150">+504 9666-1150</a> (Honduras) · <a href="tel:+18882245055">+1 888 224-5055</a> (USA)</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:reservations@laplacitainn.com">reservations@laplacitainn.com</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/laplacitainnhn/" target="_blank" rel="noopener">@laplacitainnhn</a></dd></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="boton" href="https://wa.link/56fs2j" target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+    </dl>
+    <iframe class="revela" title="Map: La Placita Inn, West Bay, Roatan" loading="lazy" src="https://www.google.com/maps?q=La+Placita+Inn+West+Bay+Roatan&output=embed"></iframe>
+  </div>
+</div></section>
+
+<section class="mitad osc inv" aria-labelledby="t-fin">
+  <div class="foto"><img src="hotel-front.jpg" alt="The white facade and balconies of La Placita Inn" width="1200" height="800" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela">Book direct</p>
+    <h2 id="t-fin" class="revela">Your room in West&nbsp;Bay</h2>
+    <p class="revela">Pick your dates and see the rates on the hotel's own booking engine. Breakfast is&nbsp;included.</p>
+    <p class="revela"><a class="boton" href="#dates">Check availability</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <p>Proposal prepared by Rama Lab for La Placita Inn. Texts and photos come from laplacitainn.com, its public booking page and @laplacitainnhn; bookings open the hotel's own Cloudbeds engine.</p>
+  <p><!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px">Owner dashboard (sample)</a><!-- admin:fin --></p>
+</footer>
+<div class="barra"><a class="boton fantasma" href="https://wa.link/56fs2j" target="_blank" rel="noopener">WhatsApp</a><a class="boton" href="#dates">Check availability</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var c=document.querySelector('.cabecera');
+  function s(){c.classList.toggle('solida',window.scrollY>60)}
+  s();window.addEventListener('scroll',s,{passive:true});
+  var els=[].slice.call(document.querySelectorAll('.revela'));
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visto')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('visto')})},1500);
+})();
+
+(function(){
+  var a=document.getElementById('f-in'),b=document.getElementById('f-out'),base='https://hotels.cloudbeds.com/en/reservation/fcAmKX';
+  function iso(d){return d.toISOString().slice(0,10)}
+  var t=new Date();a.min=iso(t);
+  function up(){
+    if(a.value){var m=new Date(a.value+'T12:00:00');m.setDate(m.getDate()+1);b.min=iso(m);if(!b.value||b.value<=a.value)b.value=iso(m)}
+    var u=(a.value&&b.value)?base+'#checkin='+a.value+'&checkout='+b.value:base;
+    document.getElementById('f-ir').href=u;
+    [].forEach.call(document.querySelectorAll('a.ver'),function(x){x.href=u});
+  }
+  a.addEventListener('change',up);b.addEventListener('change',up);up();
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#8f1d2c;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>

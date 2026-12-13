@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "url": "https://www.westenddivers.com",
+  "url_final": "https://www.westenddivers.com/",
+  "estado_http": 200,
+  "nombre": "west-end-divers-roatan",
+  "titulo": "Home",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-HYYGD2KT2F"
+    ],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Book Now",
+      "href": "https://www.westenddivers.com/book-some-diving",
+      "destino": "interno",
+      "primera_pantalla": true,
+      "y_px": 447
+    },
+    {
+      "texto": "Contact Us",
+      "href": "https://www.westenddivers.com/contact-us",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 7290
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Book Now"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "facebook": "http://www.google.com/url?q=http%3A%2F%2Ffacebook.com%2FWest-End-Divers-189048367845215%2F&sa=D&sntz=1&usg=AOvVaw1jda-lV0ugWrF0qwUYYkFw",
+    "instagram": "https://www.google.com/url?q=https%3A%2F%2Fwww.instagram.com%2Fwestenddivers%2F&sa=D&sntz=1&usg=AOvVaw0H82ERAzGnKkCwQCpa5Rzw"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=west-end-divers-roatan&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=westenddivers.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "west-end-divers-roatan",
+  "marca": "West End Divers",
+  "acento": "#c8202b",
+  "oscuro": "#071a24",
+  "fondo": "#f7f1e3",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "en",
+  "accion": {
+    "es": "Enviar por WhatsApp",
+    "en": "Send on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Buceos y cursos más vistos",
+    "en": "Most viewed dives and courses"
+  },
+  "items": [
+    {
+      "es": "Fun dives",
+      "en": "Fun dives"
+    },
+    {
+      "es": "Black Water Diving",
+      "en": "Black Water Diving"
+    },
+    {
+      "es": "Night diving",
+      "en": "Night diving"
+    },
+    {
+      "es": "Discover Scuba Diving",
+      "en": "Discover Scuba Diving"
+    },
+    {
+      "es": "PADI Open Water",
+      "en": "PADI Open Water"
+    },
+    {
+      "es": "Cruise ship excursions",
+      "en": "Cruise ship excursions"
+    },
+    {
+      "es": "Shark dive",
+      "en": "Shark dive"
+    },
+    {
+      "es": "Dive & Stay",
+      "en": "Dive & Stay"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 85
+}

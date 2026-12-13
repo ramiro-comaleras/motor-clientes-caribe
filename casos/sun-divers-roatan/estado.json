@@ -1,0 +1,29 @@
+{
+  "slug": "sun-divers-roatan",
+  "creado": "2026-12-12T22:35:58+00:00",
+  "actualizado": "2026-12-12T22:50:43+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 0,
+  "nota": "DESCARTADO para web el 12 dic: web nueva de agencia, completa. Motivos en ficha.md. Lo reemplaza la-placita-inn-roatan",
+  "historial": [
+    {
+      "fecha": "2026-12-12T22:35:58+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-12T22:35:58+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-12T22:50:43+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "humano",
+      "nota": "DESCARTADO para web el 12 dic: web nueva de agencia, completa. Motivos en ficha.md. Lo reemplaza la-placita-inn-roatan",
+      "rondas": 0
+    }
+  ]
+}

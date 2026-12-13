@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "consulta": "La Placita Inn hotel en West Bay, Roatan, Honduras",
+  "pagina": 1,
+  "creditos_usados": 1,
+  "total": 1,
+  "resultados": [
+    {
+      "nombre": "La Placita Inn",
+      "web": "https://laplacitainn.com/",
+      "nota": 4.6,
+      "resenas": 257,
+      "telefono": "+504 9666-1150",
+      "direccion": "Bananarama Dr, 34101 West Bay, Bay Islands, Honduras",
+      "tipo": [
+        "Hotel"
+      ],
+      "precio": null,
+      "instagram": "https://www.instagram.com/laplacitainnhn",
+      "instagram_fuente": "web",
+      "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhY90F-PDaY8R0tZkJ9qstpw",
+      "place_id": "ChIJhY90F-PDaY8R0tZkJ9qstpw"
+    }
+  ],
+  "webs_sin_abrir": 0,
+  "nota": "Instagram vacío = no aparece en Maps ni en la portada de la web (no quiere decir que no tenga). Si instagram_fuente dice 'no se pudo verificar', la web no abrió: buscalo a mano."
+}
