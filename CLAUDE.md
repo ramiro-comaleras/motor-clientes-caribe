@@ -22,6 +22,15 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 | La web real del cliente que pagó | `entregador` | `entrega/` |
 | Reporte mensual y próximo complemento | `cuidador` | `cuidado/` |
 | Estado, informes y reparto de todo lo anterior | `coordinador` | `informe.md` |
+| Tablero de todos los casos, con calendario de toques (artifact) | `resumen` y `coordinador` | `fabrica/tablero.html`, `fabrica/tablero-url.txt` |
+
+## El tablero de casos
+
+Rama pidió el 13-dic-2026 ver todos los casos juntos, siempre con el mismo formato: **nombre del lugar, dónde es, rubro, problemática y solución**, más los links a la demo y al resumen. Ese formato no se cambia. Vive en una sola página para el celu (link en `fabrica/tablero-url.txt`) con dos vistas: **Casos** (una ficha por marca, agrupadas por lugar) y **Calendario** (cada marca aparece sola en los días de sus toques; al tocar una marca se abre su ficha con los mensajes para copiar).
+
+- La arma `python3 scripts/tablero.py` leyendo cada `casos/<slug>/`: problemática = `radiologo.fugas` de `resumen.json`; solución = `demo_web.como_tapa_las_fugas`; fechas = el plan de `venta.json`. No se escribe nada a mano en el tablero.
+- **Cada vez que se cierra un caso, se pausa, se descarta o se anota un toque**, se corre el script y se republica sobre el mismo artifact (versión con `get_artifact`, después `publish_files` con `index.html` = `fabrica/tablero.html`). También en la corrida diaria de la fábrica.
+- Rubros fijos: Hotel, Tours, Surf, Buceo, Inmobiliaria, Restaurante, Wellness. El script lo deduce de `tipo`; si se equivoca, poné `"rubro"` en `resumen.json`.
 
 ## Mercado
 
@@ -45,5 +54,5 @@ Rama vive en Bocas del Toro (Panamá) y vende video con dron, webs con reserva d
 
 ## Scripts (`scripts/`)
 
-Motor: `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`, `toques.py`. Fábrica: `catalogo.py`, `propuesta.py`, `publicar_propuestas.py`, `venta.py`, `hoy.py`, `probar_fabrica.py`. Uso e instalación en `scripts/LEEME.md`.
+Motor: `estado.py`, `captura.py`, `pixeles.py`, `publicar.py`, `cazar.py`, `decisor.py`, `resumen.py`, `tablero.py`, `toques.py`. Fábrica: `catalogo.py`, `propuesta.py`, `publicar_propuestas.py`, `venta.py`, `hoy.py`, `probar_fabrica.py`. Uso e instalación en `scripts/LEEME.md`.
 Claves como variables del entorno en la nube, nunca en el repo: `SERPAPI_KEY`, `HUNTER_API_KEY`, `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si la demo va en un equipo de Vercel).
