@@ -47,10 +47,10 @@ h2.zona{margin:30px 0 4px;padding-top:6px}
 h2.zona small{font:700 13px var(--body);color:var(--mute);margin-left:6px}
 /* ficha */
 .ficha{border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;background:var(--bg)}
-.ficha.fuera,.ficha.pausado{background:var(--soft)}
+.ficha.fuera,.ficha.pausado,.ficha.perdido{background:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--ink)}
-.ficha.fuera .chip,.ficha.pausado .chip{background:var(--bg)}
+.ficha.fuera .chip,.ficha.pausado .chip,.ficha.perdido .chip{background:var(--bg)}
 .chip.rubro{background:var(--sea2);color:#fff}
 .chip.alerta{background:transparent;box-shadow:inset 0 0 0 1.5px var(--t2);color:var(--ink)}
 dl.f{margin:14px 0 0}
@@ -60,7 +60,7 @@ dl.f dd{margin:3px 0 0}
 dl.f ul{margin:4px 0 0;padding-left:19px}dl.f li{margin:6px 0}
 dl.f li span{display:block;color:var(--mute);font-size:15px}
 .aviso{margin:12px 0 0;padding:10px 12px;border-radius:10px;border-left:4px solid var(--t2);background:var(--soft);font-size:15px}
-.ficha.fuera .aviso,.ficha.pausado .aviso{background:var(--bg)}
+.ficha.fuera .aviso,.ficha.pausado .aviso,.ficha.perdido .aviso{background:var(--bg)}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer}
 .btn.main{background:var(--coral);color:var(--coralk)}
@@ -151,7 +151,7 @@ var D=JSON.parse(document.getElementById('datos').textContent);
 var $=function(id){return document.getElementById(id)};
 var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 var DIAS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-var ETAPA={lista:'Lista para arrancar',calentando:'Calentando',conversando:'Conversando',ofrecida:'Demo ofrecida',propuesta:'Propuesta enviada',ganada:'Ganada','en-entrega':'En entrega',entregada:'Entregada',cuidando:'Cliente con mensualidad',cerrada:'Cerrada',pausada:'En pausa',perdida:'Perdida'};
+var ETAPA={lista:'Lista para arrancar',calentando:'Calentando',conversando:'Conversando',ofrecida:'Demo ofrecida',propuesta:'Propuesta enviada',ganada:'Ganada','en-entrega':'En entrega',entregada:'Entregada',cuidando:'Cliente con mensualidad',cerrada:'Cerrada',pausada:'En pausa',perdida:'Dada de baja'};
 var ACCION={t1:'Tiempo 1: seguir y me gusta',t2:'Tiempo 2: responder una historia',t3:'Tiempo 3: conversar',t4:'Tiempo 4: ofrecer la demo',seguimiento:'Seguimiento del ofrecimiento','seguimiento-propuesta':'Seguimiento de la propuesta','cobrar-sena':'Cobrar la primera mitad','cobrar-saldo':'Cobrar el saldo',arranque:'Arrancar la entrega',retomar:'Retomar'};
 var TIEMPO={t1:'Tiempo 1 · seguir y me gusta',t2:'Tiempo 2 · responder una historia',t4:'Tiempo 4 · tope para ofrecer la demo',hecho:'Ya hecho'};
 var ZONAS=['Bocas del Toro','Caribe tico','Roatán'];
@@ -172,6 +172,7 @@ function ficha(c,conMensajes){
   h+='</div>';
   if(c.situacion==='fuera')h+='<p class="aviso">'+link(c.nota||'No aparece el motivo.')+'</p>';
   if(c.situacion==='pausado')h+='<p class="aviso">En pausa. '+link(pausa(c))+'</p>';
+  if(c.situacion==='perdido')h+='<p class="aviso">Dada de baja. '+link(pausa(c))+'</p>';
   h+='<dl class="f"><div><dt>Dónde</dt><dd>'+esc(c.lugar)+'</dd></div><div><dt>Rubro</dt><dd>'+esc(c.tipo)+'</dd></div>';
   h+='<div><dt>Problemática</dt><dd>';
   if(c.fugas.length){h+='<ul>'+c.fugas.map(function(f){return '<li><b>'+esc(f[0])+'</b><span>'+link(f[1])+'</span></li>'}).join('')+'</ul>'}
@@ -190,7 +191,7 @@ function ficha(c,conMensajes){
   if(conMensajes)h+=mensajes(c);
   return h+'</article>';
 }
-function pausa(c){var n='';D.eventos.forEach(function(e){if(e.s===c.slug&&e.e==='pausa')n=e.t});return n||c.nota||''}
+function pausa(c){var n='';D.eventos.forEach(function(e){if(e.s===c.slug&&(e.e==='pausa'||e.e==='perdio'))n=e.t});return n||c.nota||''}
 function mensajes(c){
   var h='',m=c.mensajes||{},tit={t2:'Tiempo 2 · respuestas a una historia',t3:'Tiempo 3 · conversar',t4:'Tiempo 4 · el ofrecimiento'};
   if(c.situacion==='activo')['t2','t3','t4'].forEach(function(k){if(!(m[k]||[]).length)return;
@@ -275,7 +276,7 @@ function ruta(){
   $('tab-casos').setAttribute('aria-current',cal?'false':'page');$('tab-calendario').setAttribute('aria-current',cal?'page':'false');
 }
 addEventListener('hashchange',ruta);
-var act=D.casos.filter(function(c){return c.situacion==='activo'}).length,pau=D.casos.filter(function(c){return c.situacion==='pausado'}).length,fue=D.casos.filter(function(c){return c.situacion==='fuera'}).length;
+var act=D.casos.filter(function(c){return c.situacion==='activo'}).length,pau=D.casos.filter(function(c){return c.situacion==='pausado'}).length,fue=D.casos.filter(function(c){return c.situacion==='fuera'||c.situacion==='perdido'}).length;
 var hd=fecha(D.hecho.slice(0,10));
 $('sub').textContent=act+' marcas en marcha, '+pau+' en pausa y '+fue+' fuera de la cadena. Actualizado el '+hd.getDate()+' de '+MESES[hd.getMonth()]+' a las '+D.hecho.slice(11)+' de Panamá.';
 pintarCasos();pintarCal();ruta();
