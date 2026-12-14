@@ -65,7 +65,7 @@ Antes de revisar, leé `.claude/skills/arquitecto/estandar-rama.md`: es el está
 - Todo se apaga con `prefers-reduced-motion: reduce`. Sin JS, el contenido se ve igual.
 
 **7. Conversión**
-- Botón principal visible sin scroll en móvil (reservar o WhatsApp). En móvil, barra fija abajo.
+- Botón principal visible sin scroll en móvil (reservar o WhatsApp). Sin barra fija abajo: WhatsApp flotante abajo a la derecha.
 - WhatsApp con texto precargado que diga desde qué página viene.
 - Contraste suficiente (AA) en todos los textos y botones.
 - Arriba, la franja "Propuesta para <marca> · Rama Lab".
