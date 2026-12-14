@@ -48,6 +48,9 @@ Notas para Rama
 - Qué ofrecer primero: [dron | web | agente de WhatsApp | retiro o evento].
 ```
 
+## Clientes a los que se les ofrece un agente de IA (regla de Rama, 13-dic-2026)
+Cuando lo que se ofrece primero es un agente o asistente de WhatsApp (la demo es una prueba del agente, no una web), la secuencia cambia: **1) correo, 2) si no contestan en unos días, Instagram, 3) si tampoco, WhatsApp.** El Tiempo 1 (seguir y me gusta) se mantiene. Para que `venta.py`, la Hoja de hoy y el tablero sigan andando, en `contacto.md` y en `resumen.json` el correo va en el lugar del Tiempo 2, el DM de Instagram en el del Tiempo 4 y el WhatsApp como seguimiento; aclaralo en el primer paso de cada uno. En el correo se dice que Rama Lab es un equipo de trabajo y que el Instagram del director es @ramacomaleras. Ejemplo: `casos/ayanuka/contacto.md`.
+
 ## Al terminar
 `python3 scripts/estado.py pasar casos/<slug> comunicador humano --nota "contacto.md listo; Rama arranca el tiempo 1"`.
 Primera línea de tu mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo la marca, la URL de la demo y la fuga que usa el ofrecimiento.

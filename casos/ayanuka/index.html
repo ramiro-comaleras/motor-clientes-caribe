@@ -3,459 +3,252 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AYANUKA · Yoga, Sound Healing &amp; Ecstatic Dance in Bocas del Toro</title>
-<meta name="description" content="Yin and Yang yoga, sound healing, ecstatic dance and full moon kirtan in Bocas Town, Isla Colón, Panama. See the weekly flow and book on WhatsApp.">
+<title>AYANUKA · A WhatsApp assistant you can try · Rama Lab</title>
+<meta name="description" content="A working demo of a WhatsApp assistant for AYANUKA: it knows the weekly schedule and the prices, answers in the guest's language and leaves each booking ready to confirm.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2e2116">
-<!-- Medición: acá va el píxel de Meta (hoy no tienen) junto al GA4 que ya usan. -->
+<meta name="theme-color" content="#231a12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --selva:#2e2116; --selva-2:#46331f; --turquesa:#b8843f; --teja:#8f5f26; --teja-osc:#6f4618; --oro:#e4b766;
-  --cal:#f6f0e6; --arena:#ecdfc8; --crema:#f6efe2; --tinta:#231a12; --gris:#6b5d4f;
-  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
-  --ancho:1280px; --margen:clamp(20px,5vw,64px);
-  --display:"Cormorant Garamond",Georgia,serif; --texto:"Lato",system-ui,sans-serif;
-  --trans:clamp(48px,5vw,72px);
-  /* degradado escalonado, solo abajo, con el verde de la marca; tope 0,72 */
-  --velo:linear-gradient(0deg,rgba(46,33,22,.72) 0%,rgba(46,33,22,.52) 12%,rgba(46,33,22,.32) 24%,rgba(46,33,22,.16) 36%,rgba(46,33,22,.05) 46%,rgba(46,33,22,0) 54%);
+  --selva:#2e2116; --selva-2:#46331f; --teja:#8f5f26; --oro:#e4b766;
+  --cal:#f6f0e6; --arena:#ecdfc8; --tinta:#231a12; --gris:#6b5d4f;
+  --wa:#075e54; --wa-2:#128c7e; --salida:#d9fdd3; --fondo-chat:#efe7dc;
+  --ancho:1180px; --margen:clamp(18px,5vw,64px);
+  --display:"Cormorant Garamond",Georgia,serif; --texto:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--texto);color:var(--tinta);background:var(--cal);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.6;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:.01em;text-wrap:balance}
 p{text-wrap:pretty}
 .contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
 .etiqueta{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja)}
-.sobre-imagen .etiqueta{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
 html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
 
-/* franja propuesta */
-.franja{background:var(--tinta);color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+.franja{background:#120d08;color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-/* encabezado: transparente sobre el hero, translúcido al bajar */
-.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
-.cabecera.solida{top:0;background:rgba(46,33,22,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:none}
-.marca{text-decoration:none;font-family:var(--display);font-weight:600;font-size:clamp(1.05rem,1rem + .4vw,1.35rem);letter-spacing:.12em;text-transform:uppercase;line-height:1;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
-.acciones{display:flex;align-items:center;gap:10px}
-.idioma{display:flex;border:1px solid rgba(244,237,224,.6);border-radius:99px;overflow:hidden}
-.idioma button{background:none;border:0;color:var(--crema);font:600 .6875rem/1 var(--texto);letter-spacing:.14em;padding:8px 10px;cursor:pointer;min-height:34px}
-.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--selva)}
-@media (max-width:420px){.marca{font-size:.95rem;letter-spacing:.08em}.acciones{gap:8px}.idioma button{padding:7px 8px}.boton.chico{padding:9px 12px;letter-spacing:.12em}}
+/* primera pantalla: el texto corto y el chat para probar */
+.prueba{background:radial-gradient(120% 90% at 85% 0%,#4a3520 0%,var(--selva) 46%,#1d150d 100%);color:#f3ecdf;padding-bottom:clamp(28px,5vw,72px)}
+.cabecera{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.cabecera .lab{font:700 .75rem/1 var(--texto);letter-spacing:.22em;text-transform:uppercase;color:#d9cdb8;text-decoration:none}
+.idioma{display:inline-flex;border:1px solid rgba(255,255,255,.28);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;padding:0 14px;min-height:36px;font:700 .75rem/1 var(--texto);letter-spacing:.12em;color:#d9cdb8}
+.idioma button[aria-pressed="true"]{background:var(--oro);color:var(--tinta)}
+.prueba .grilla{display:grid;gap:18px;align-items:center}
+.prueba .grilla>*{min-width:0}
+.prueba .etiqueta{color:var(--oro)}
+.prueba h1{font-size:clamp(2rem,1.3rem + 3.4vw,4rem);margin:8px 0 10px;color:#fff}
+.prueba h1 em{font-style:italic;color:var(--oro)}
+.prueba .bajada{color:#e2d7c4;max-width:44ch}
+.prueba .puntos{display:none;list-style:none;margin-top:28px;gap:14px}
+.prueba .puntos li{display:flex;gap:12px;align-items:baseline;color:#e2d7c4}
+.prueba .puntos li::before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--oro);transform:translateY(-2px)}
+.prueba .puntos b{color:#fff}
 
-/* botones: un sistema, píldora sólida + fantasma */
-.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--teja);color:#fff;text-decoration:none;font:700 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--teja);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px}
-.boton:hover{background:var(--teja-osc);border-color:var(--teja-osc)}
-.boton.chico{padding:10px 16px;min-height:36px;font-size:.6875rem;letter-spacing:.16em}
-.fantasma{background:transparent;color:var(--crema);border-color:rgba(244,237,224,.85)}
-.fantasma:hover{background:var(--crema);color:var(--selva);border-color:var(--crema)}
-.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
-.fantasma.tinta:hover{background:var(--tinta);color:var(--cal)}
-.enlace{color:var(--teja);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
-.enlace:hover{text-decoration:underline}
+/* el chat */
+.telefono{width:100%;max-width:430px;margin-inline:auto;border-radius:22px;overflow:hidden;background:var(--fondo-chat);box-shadow:0 30px 70px -20px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);display:flex;flex-direction:column;height:min(62svh,600px);min-height:380px}
+.telefono .tapa{flex:0 0 auto;background:var(--wa);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 14px}
+.telefono .avatar{flex:0 0 42px;height:42px;border-radius:50%;background:var(--selva);display:grid;place-items:center;overflow:hidden}
+.telefono .avatar img{width:34px;height:auto}
+.telefono .quien{flex:1;min-width:0;line-height:1.25}
+.telefono .quien b{display:block;font-size:1rem;letter-spacing:.06em}
+.telefono .quien small{font-size:.78rem;color:#cfe9e4}
+.telefono .de-nuevo{background:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;color:#fff;font-size:.75rem;padding:0 12px;min-height:34px}
+.mensajes{flex:1 1 0;min-height:0;overflow-y:auto;padding:14px 12px 6px;display:flex;flex-direction:column;gap:6px;overscroll-behavior:contain;background-image:radial-gradient(rgba(70,51,31,.07) 1px,transparent 1.2px);background-size:18px 18px}
+.aviso{align-self:center;background:#fdf3d1;color:#5a4a2a;font-size:.75rem;line-height:1.35;padding:6px 12px;border-radius:8px;text-align:center;max-width:92%;margin-bottom:4px}
+.globo{max-width:84%;padding:7px 10px 5px;border-radius:10px;font-size:.9375rem;line-height:1.42;color:#111b21;box-shadow:0 1px .5px rgba(0,0,0,.13);white-space:pre-wrap;overflow-wrap:anywhere;animation:entra .22s ease-out both}
+.globo.ella{align-self:flex-start;background:#fff;border-top-left-radius:2px}
+.globo.yo{align-self:flex-end;background:var(--salida);border-top-right-radius:2px}
+.globo time{display:block;text-align:right;font-size:.6875rem;color:#667781;margin-top:2px}
+.globo.yo time::after{content:" ✓✓";color:#53bdeb;letter-spacing:-2px}
+.escribe{align-self:flex-start;background:#fff;border-radius:10px;border-top-left-radius:2px;padding:12px 14px;display:flex;gap:4px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+.escribe i{width:7px;height:7px;border-radius:50%;background:#9aa6ac;animation:punto 1.1s infinite}
+.escribe i:nth-child(2){animation-delay:.15s}.escribe i:nth-child(3){animation-delay:.3s}
+@keyframes punto{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ficha{align-self:stretch;margin:6px 4px;background:#fff;border:1px solid #d8c9aa;border-left:4px solid var(--teja);border-radius:10px;padding:10px 12px;font-size:.875rem;line-height:1.45;color:var(--tinta);animation:entra .3s ease-out both}
+.ficha .t{font:700 .6875rem/1.2 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--teja);margin-bottom:6px}
+.ficha dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px}
+.ficha dt{color:var(--gris)}
+.ficha dd{font-weight:700}
+.ficha .acc{display:flex;gap:8px;margin-top:10px}
+.ficha .acc span{flex:1;text-align:center;border-radius:8px;padding:8px 6px;font-weight:700;font-size:.8125rem}
+.ficha .acc .si{background:var(--wa-2);color:#fff}
+.ficha .acc .yo-r{border:1px solid #cdbb9c;color:var(--tinta)}
+.ficha .nota{font-size:.75rem;color:var(--gris);margin-top:8px}
+.atajos{flex:0 0 auto;display:flex;gap:8px;overflow-x:auto;padding:8px 12px;scrollbar-width:none;background:var(--fondo-chat)}
+.atajos::-webkit-scrollbar{display:none}
+.atajos button{flex:0 0 auto;background:#fff;border:1px solid #d5c7ae;border-radius:999px;padding:0 14px;min-height:38px;font-size:.8438rem;color:#234;white-space:nowrap}
+.atajos button:active{background:var(--arena)}
+.redactar{flex:0 0 auto;display:flex;gap:8px;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:var(--fondo-chat);align-items:flex-end}
+.redactar textarea{flex:1;resize:none;border:0;border-radius:22px;padding:11px 16px;font:400 16px/1.35 var(--texto);background:#fff;color:#111b21;max-height:96px;min-height:44px}
+.redactar textarea:focus{outline:2px solid var(--wa-2)}
+.redactar button{flex:0 0 46px;height:46px;border-radius:50%;border:0;background:var(--wa-2);display:grid;place-items:center}
+.redactar button:disabled{opacity:.5}
+.redactar svg{width:22px;height:22px;fill:#fff}
+.bajo-chat{max-width:430px;margin:12px auto 0;font-size:.8125rem;line-height:1.45;color:#cbbfa9;text-align:center}
 
-/* A y B: pantalla completa */
-.pleno{--arriba:transparent;--abajo:var(--selva);position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--selva)}
-.pleno video,.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pleno .v{display:none}
-@media (max-width:759px){.pleno.con-v .h{display:none}.pleno.con-v .v{display:block}}
-.pleno .velo{position:absolute;inset:0;background:var(--velo);pointer-events:none}
-.pleno::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--trans);background:linear-gradient(180deg,var(--arriba),transparent);z-index:1;pointer-events:none}
-.pleno::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--trans);background:linear-gradient(0deg,var(--abajo),rgba(46,33,22,0));z-index:1;pointer-events:none}
-.pleno .contenedor{position:relative;z-index:2;max-width:none;padding-bottom:clamp(32px,4vw,56px)}
-.bloque{max-width:min(40vw,560px)}
-@media (max-width:759px){.pleno .contenedor{padding-bottom:88px}}
-@media (max-width:899px){.bloque{max-width:none}}
-.bloque h1{font-size:clamp(2.25rem,4vw,3.5rem);font-weight:500;margin:10px 0 2px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
-.bloque h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 10px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
-.bloque p{font-size:clamp(1.0625rem,1rem + .2vw,1.1875rem);font-weight:500;line-height:1.5;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45);max-width:40ch}
-.bloque .lema{font-family:var(--lema);font-weight:700;font-size:clamp(1.75rem,2.4vw,2.25rem);line-height:1.1;letter-spacing:.04em;max-width:none}
-.bloque .boton{margin-top:20px}
-/* el hero: la foto de su web, en loop lento como un video (zoom y paneo suaves) */
-.hero{min-height:calc(100svh - 28px)}
-.pleno.b{text-align:center}
-.pleno.b .bloque{margin-inline:auto}
+/* lo de abajo */
+.bloque{padding-block:clamp(52px,7vw,104px)}
+.bloque h2{font-size:clamp(1.9rem,1.4rem + 2vw,3rem);color:var(--selva);margin:8px 0 14px;max-width:20ch}
+.bloque .intro{color:#3b332a;max-width:58ch}
+.arena{background:var(--arena)}
+.tres{display:grid;gap:14px;margin-top:28px}
+.tarjeta{background:#fffaf1;border:1px solid #dccdb0;border-radius:14px;padding:20px 20px 22px}
+.arena .tarjeta{background:var(--cal)}
+.tarjeta .dato{font:500 2.1rem/1 var(--display);color:var(--teja);margin-bottom:8px}
+.tarjeta h3{font:700 1.0625rem/1.3 var(--texto);letter-spacing:0;margin-bottom:6px;color:var(--tinta)}
+.tarjeta p{color:#4a4037;font-size:.9688rem}
+.tarjeta small{display:block;margin-top:10px;font-size:.78rem;color:var(--gris)}
+.pasos{list-style:none;counter-reset:p;display:grid;gap:12px;margin-top:26px;max-width:720px}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.pasos li::before{content:counter(p);width:40px;height:40px;border-radius:50%;background:var(--selva);color:var(--oro);display:grid;place-items:center;font:500 1.3rem/1 var(--display)}
+.pasos b{display:block}
+.pasos span{color:#4a4037}
+.equipo{background:var(--selva);color:#efe6d6}
+.equipo .etiqueta{color:var(--oro)}
+.equipo h2{color:#fff}
+.equipo .intro{color:#e2d7c4}
+.botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--oro);color:var(--tinta);font-weight:700;text-decoration:none}
+.boton.linea{background:none;border:1px solid rgba(255,255,255,.45);color:#fff}
+footer{background:#120d08;color:#b9ad99;font-size:.8125rem;padding:22px 0 30px}
+footer .contenedor{display:grid;gap:6px}
 
-/* reserva */
-.reserva{background:var(--selva);color:var(--crema);padding-block:clamp(32px,5vw,56px)}
-.reserva-caja{display:grid;gap:var(--s3);max-width:var(--ancho)}
-.reserva h2{font-size:clamp(1.75rem,1.4rem + 1.2vw,2.4rem)}
-.reserva .nota{color:rgba(244,237,224,.78);font-size:.9375rem;max-width:46ch;margin-top:6px}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.campo{display:flex;flex-direction:column;gap:6px}
-.campo label{font:600 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.75)}
-.campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
-.campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
-.campos .boton{grid-column:1/-1;width:100%}
-@media (min-width:960px){.reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}.campos{grid-template-columns:repeat(4,1fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap}}
-
-/* C: mitad y mitad, foto al borde con el borde interior fundido */
-.mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
-.mitad>.foto-borde{position:relative;height:62svh;max-height:600px;overflow:hidden;margin:0;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
-.mitad>.foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mitad>.texto{padding:clamp(28px,6vw,96px) var(--margen);display:flex;flex-direction:column;justify-content:center}
-.mitad h2{font-size:clamp(1.9rem,3vw,2.75rem);margin:10px 0 12px;color:var(--selva)}
-.mitad p{max-width:42ch;color:#3b443f}
 @media (min-width:900px){
-  .mitad{grid-template-columns:min(58vw,960px) minmax(0,1fr)}
-  .mitad.invertida{grid-template-columns:minmax(0,1fr) min(58vw,960px)}
-  .mitad.invertida>.foto-borde{order:2}
-  .mitad>.foto-borde{height:min(70vh,640px);max-height:none;
-    -webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);-webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
-  .mitad.invertida>.foto-borde{
-    -webkit-mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%);
-    mask-image:linear-gradient(270deg,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
-  .mitad>.texto{padding-inline:clamp(40px,5vw,112px);max-width:640px;width:100%}
-  .mitad.invertida>.texto{justify-self:end}
+  .prueba .grilla{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;padding-top:24px}
+  .prueba .puntos{display:grid}
+  .telefono{height:min(74svh,680px)}
+  .tres{grid-template-columns:repeat(3,1fr);gap:18px}
+  .bajo-chat{text-align:left;max-width:44ch;margin:18px 0 0}
+  .cuatro{grid-template-columns:repeat(2,1fr)}
 }
-.lista{list-style:none;margin-top:var(--s3);border-top:1px solid #d8cfbd}
-.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding:13px 0;border-bottom:1px solid #d8cfbd}
-.lista b{font-weight:600;font-size:1.0625rem;line-height:1.3;color:var(--selva)}
-.lista small{display:block;color:var(--gris);font-size:.875rem;margin-top:2px}
-.mitad .fantasma{margin-top:var(--s4);align-self:flex-start}
-
-/* D: galería con epígrafe */
-.galeria{background:var(--selva);color:var(--crema);padding-block:clamp(48px,6vw,88px) clamp(56px,6vw,96px)}
-.galeria .cabeza{max-width:1560px;margin:0 auto var(--s4);padding-inline:var(--margen)}
-.galeria .cabeza h2{font-size:clamp(1.9rem,3vw,2.75rem);margin-top:8px}
-.galeria .cabeza p{color:rgba(244,237,224,.82);max-width:48ch;margin-top:6px}
-.galeria .cabeza .etiqueta{color:#e8a785}
-.galeria .fila{display:grid;gap:14px;max-width:1560px;margin-inline:auto;padding-inline:var(--margen)}
-.galeria figure{margin:0}
-.galeria .marco{overflow:hidden;background:var(--selva-2);height:58svh;max-height:540px}
-.galeria img{width:100%;height:100%;object-fit:cover}
-.galeria figcaption{font:600 .6875rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,237,224,.78);margin-top:12px}
-.galeria.clara{background:var(--cal);color:var(--tinta)}
-.galeria.clara .cabeza h2{color:var(--selva)}.galeria.clara .cabeza p{color:#3b443f}.galeria.clara .cabeza .etiqueta{color:var(--teja)}
-.galeria.clara .marco{background:var(--arena)}.galeria.clara figcaption{color:var(--gris)}
-@media (max-width:759px){.galeria .fila{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding-inline:var(--margen)}.galeria .fila::-webkit-scrollbar{display:none}.galeria figure{flex:0 0 84%;scroll-snap-align:start}}
-@media (min-width:760px){.galeria .fila{grid-template-columns:repeat(3,1fr)}.galeria .marco{height:auto;max-height:none;aspect-ratio:4/5}}
-
-/* F: datos */
-.datos{background:var(--arena);padding-block:clamp(72px,9vw,128px)}
-.cifras{display:grid;gap:var(--s5) var(--s4);grid-template-columns:1fr}
-.cifras div{border-top:1px solid var(--selva);padding-top:var(--s3)}
-.cifras b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(3.25rem,2.4rem + 3vw,4.75rem);line-height:1;color:var(--selva)}
-.cifras span{display:block;font:600 .75rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris);margin-top:12px}
-.detalle{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:var(--s6);font-size:.9375rem;color:#3b443f}
-.detalle a{text-underline-offset:3px}
-@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
-
-/* E: respiro */
-.respiro{background:var(--turquesa);color:#fff;text-align:center;padding-block:clamp(96px,13vw,176px)}
-.respiro h2{font-size:clamp(1.9rem,3.2vw,3rem);max-width:18ch;margin:12px auto 14px}
-.respiro p{max-width:46ch;margin:0 auto;color:rgba(255,255,255,.9)}
-.respiro .etiqueta{color:#fff}
-
-footer{background:var(--tinta);color:#cfc9be;font-size:.8125rem;padding:var(--s5) 0 calc(var(--s5) + 84px)}
-footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
-@media (min-width:760px){footer{padding-bottom:var(--s5)}}
-
-/* barra fija en el móvil */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,242,233,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c1}
-.barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
-.barra .wa{color:var(--selva);border:1px solid var(--selva)}
-.barra .res{background:var(--teja);color:#fff}
-@media (min-width:760px){.barra{display:none}}
-/* pedido de Rama 13 dic: primera pantalla limpia. El botón de arriba y la barra de abajo aparecen recién al bajar */
-html:not(.bajo) header .boton.chico{display:none}
-.barra{transition:transform .35s ease}
-html:not(.bajo) .barra{transform:translateY(110%)}
-@media (prefers-reduced-motion:reduce){.barra{transition:none}}
-
-/* movimiento */
-.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .revela.visto{opacity:1;transform:none}
-.js .revela.d1{transition-delay:.1s}.js .revela.d2{transition-delay:.2s}.js .revela.d3{transition-delay:.3s}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.cabecera{transition:none}}
-
-/* ficha de propiedad */
-.precio{font-family:var(--display);font-weight:600;font-size:clamp(1.9rem,1.5rem + 1.2vw,2.5rem);line-height:1;color:var(--teja);margin:4px 0 14px}
-.pleno .precio,.galeria .precio{color:#e6c79e}
-.galeria .cabeza .boton{margin-top:var(--s3)}
-.estado{display:inline-block;font:700 .625rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:var(--arena);color:var(--selva);margin-left:8px;vertical-align:middle}
-.campos.busqueda{grid-template-columns:1fr 1fr}
-@media (min-width:960px){.campos.busqueda{grid-template-columns:repeat(3,1fr) auto}}
-
-/* agenda de la semana, en texto */
-.agenda{background:var(--cal);padding-block:clamp(56px,7vw,104px)}
-.agenda .cabeza{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s5)}
-.agenda h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--selva);margin-top:8px}
-.agenda .cabeza>div{flex:1 1 520px}
-.agenda .cabeza p{color:var(--gris);max-width:46ch;margin-top:6px}
-.agenda .personas{display:flex;align-items:center;gap:10px;font:700 .6875rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
-.agenda .personas select{font:600 1rem var(--texto);border:1px solid #cdbb9c;border-radius:10px;padding:10px 32px 10px 14px;background:#fff;color:var(--tinta);appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;min-height:46px}
-.dias{display:grid;gap:14px}
-@media (min-width:760px){.dias{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1200px){.dias{grid-template-columns:repeat(3,1fr)}}
-.dia{background:#fff;border:1px solid #e6d8bf;border-radius:14px;padding:18px 20px 8px}
-.dia h3{font-size:1.6rem;color:var(--selva);margin-bottom:4px}
-.sesion{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #efe4d1}
-.sesion b{display:block;font-weight:700;font-size:1rem;line-height:1.3}
-.sesion small{display:block;color:var(--gris);font-size:.875rem}
-.sesion .book{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--teja);color:var(--teja);font:700 .6875rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:none;cursor:pointer}
-.sesion .book:hover{background:var(--teja);color:#fff}
-.agenda .nota-pie{margin-top:var(--s4);color:var(--gris);font-size:.9375rem}
-/* precios */
-.precios{display:grid;gap:var(--s4)}
-@media (min-width:900px){.precios{grid-template-columns:repeat(3,1fr)}}
-.precios h3{font:700 .75rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--teja);margin-bottom:10px}
-.precios ul{list-style:none;border-top:1px solid var(--selva)}
-.precios li>span:first-child{min-width:0}.precios li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #d8c7a8;font-size:.9375rem}
-.precios li>span:last-child{font-family:var(--display);font-weight:600;font-size:1.25rem;white-space:nowrap}
-.precios li small{display:block;color:var(--gris);font-size:.8125rem}
-.datos h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--selva);margin:8px 0 var(--s5)}
-/* ===== v2 (8 dic): nombre protagonista, portada nueva, idioma, mapa ===== */
-.idioma{margin-right:2px}
-.hero-ay{position:relative;min-height:calc(100svh - 28px);background:var(--selva);color:var(--crema);display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
-.hero-ay .foto{position:relative;margin:0;min-height:40svh;overflow:hidden}
-.hero-ay .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
-.hero-ay .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(0deg,var(--selva) 0%,rgba(46,33,22,.6) 45%,rgba(46,33,22,0) 100%)}
-.hero-ay .panel{position:relative;padding:4px var(--margen) 96px;display:flex;flex-direction:column;align-items:flex-start}
-.hero-ay h1{margin:0;line-height:0}
-.hero-ay h1 img{width:min(78vw,380px);height:auto}
-.hero-ay .que{font:700 .8125rem/1.5 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--oro);margin-top:18px}
-.hero-ay .donde{color:#fff;font-weight:500;font-size:1.0625rem;line-height:1.5;margin-top:8px;max-width:36ch}
-.hero-ay .boton{margin-top:22px}
-@media (min-width:900px){
-  .hero-ay{grid-template-columns:minmax(0,1fr) min(50vw,1280px);grid-template-rows:1fr}
-  .hero-ay .foto{order:2;min-height:0}
-  .hero-ay .foto img{object-position:50% 62%}
-  .hero-ay .foto::after{top:0;bottom:0;left:0;right:auto;width:72px;height:auto;background:linear-gradient(90deg,var(--selva) 0%,rgba(46,33,22,.6) 45%,rgba(46,33,22,0) 100%)}
-  .hero-ay .panel{justify-content:center;padding:120px clamp(40px,6vw,120px) 64px}
-  .hero-ay h1 img{width:min(36vw,620px)}
-  .hero-ay .que{font-size:.875rem;margin-top:28px}
-  .hero-ay .donde{font-size:1.1875rem}
+@media (max-width:899px){
+  .prueba .bajada{font-size:.9688rem}
+  .bajo-chat.grande{display:none}
 }
-/* el cierre sobre las olas: velo más firme y bajada más gruesa para que se lea */
-.cierre .velo{background:linear-gradient(0deg,rgba(35,26,18,.86) 0%,rgba(35,26,18,.7) 14%,rgba(35,26,18,.46) 28%,rgba(35,26,18,.2) 42%,rgba(35,26,18,0) 56%) !important}
-.cierre .bloque p{font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.5)}
-.cierre .etiqueta{text-shadow:0 1px 3px rgba(0,0,0,.7)}
-/* ubicación con mapa */
-.ubicacion{background:var(--arena);padding-block:clamp(56px,7vw,104px)}
-.ubicacion .grilla{display:grid;gap:var(--s5);align-items:center}
-.ubicacion h2{font-size:clamp(1.9rem,3vw,2.75rem);color:var(--selva);margin:8px 0 12px}
-.ubicacion address{font-style:normal;font-size:1.125rem;line-height:1.55;color:var(--tinta);font-weight:700}
-.ubicacion p{color:#3b443f;max-width:42ch;margin-top:10px}
-.ubicacion .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
-.ubicacion .mapa{position:relative;border-radius:16px;overflow:hidden;background:#ddd;height:min(70svh,520px);border:1px solid #d3c19f}
-.ubicacion iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media (min-width:900px){.ubicacion .grilla{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s6)}}
+@media (min-width:900px){.bajo-chat.chico{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;scroll-behavior:auto !important}}
 </style>
 </head>
 <body>
 
 <div class="franja">Propuesta para AYANUKA · Rama Lab</div>
 
-<header class="cabecera" id="cabecera">
-  <div class="contenedor">
-    <a class="marca" href="#inicio" aria-label="AYANUKA">Ayanuka</a>
-    <div class="acciones">
-      <div class="idioma" role="group" aria-label="Language / Idioma">
-        <button type="button" data-set="en" aria-pressed="true">EN</button>
-        <button type="button" data-set="es" aria-pressed="false">ES</button>
-      </div>
-      <a class="boton chico" href="#agenda"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
-    </div>
-  </div>
-</header>
-
-<main id="inicio">
-  <!-- hero: su sound healing frente al mandala dorado (foto de su web, 1440×2560) + el logo de AYANUKA como protagonista -->
-  <section class="hero-ay" aria-label="AYANUKA">
-    <figure class="foto"><img src="sound-healing-mandala.jpg" alt="Sound healer playing a native flute behind a crystal singing bowl, in front of the golden mandala at AYANUKA" width="1440" height="2560" fetchpriority="high"></figure>
-    <div class="panel">
-      <h1><img src="logo-ayanuka-claro.svg" alt="AYANUKA" width="1253" height="570"></h1>
-      <p class="que"><span data-lang="en">Yoga · Sound healing · Ecstatic dance</span><span data-lang="es">Yoga · Sound healing · Ecstatic dance</span></p>
-      <p class="donde"><span data-lang="en">A studio in Bocas Town, Isla Colón. Sessions in English, with Spanish if&nbsp;needed.</span><span data-lang="es">Un estudio en Bocas Town, Isla Colón. Sesiones en inglés y, si lo necesitas, en&nbsp;español.</span></p>
-      <a class="boton" href="#agenda"><span data-lang="en">Book a session</span><span data-lang="es">Reserva tu sesión</span></a>
-    </div>
-  </section>
-
-  <!-- agenda de la semana en texto: cada sesión con su botón de reserva -->
-  <section class="agenda" id="agenda" aria-labelledby="t-agenda">
+<main>
+  <section class="prueba" aria-labelledby="titulo">
     <div class="contenedor">
-      <div class="cabeza">
+      <div class="cabecera">
+        <a class="lab" href="#equipo">Rama Lab</a>
+        <div class="idioma" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set="en" aria-pressed="true">EN</button>
+          <button type="button" data-set="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+      <div class="grilla">
         <div>
-          <p class="etiqueta"><span data-lang="en">Weekly flow · 23 November – 1 March</span><span data-lang="es">Semana tipo · 23 de noviembre – 1 de marzo</span></p>
-          <h2 id="t-agenda"><span data-lang="en">This week at AYANUKA</span><span data-lang="es">Esta semana en AYANUKA</span></h2>
-          <p><span data-lang="en">Pick a session and it arrives on WhatsApp with the date and the number of people, ready to&nbsp;confirm.</span><span data-lang="es">Elige una sesión y llega por WhatsApp con la fecha y cuántas personas son, lista para&nbsp;confirmar.</span></p>
+          <p class="etiqueta"><span data-lang="en">A working demo for AYANUKA</span><span data-lang="es">Una demo que funciona, para AYANUKA</span></p>
+          <h1 id="titulo"><span data-lang="en">Your WhatsApp, answered <em>while you teach.</em></span><span data-lang="es">Tu WhatsApp, atendido <em>mientras das la clase.</em></span></h1>
+          <p class="bajada"><span data-lang="en">This assistant already knows your weekly schedule and your prices. Write to it the way a guest would, in any language.</span><span data-lang="es">Este asistente ya conoce tu agenda de la semana y tus precios. Escríbele como te escribiría un huésped, en cualquier idioma.</span></p>
+          <ul class="puntos">
+            <li><span><b><span data-lang="en">It answers in seconds,</span><span data-lang="es">Responde en segundos,</span></b> <span data-lang="en">at any hour, in the guest's language.</span><span data-lang="es">a cualquier hora, en el idioma del huésped.</span></span></li>
+            <li><span><b><span data-lang="en">It asks for the session, the date and the people,</span><span data-lang="es">Pide la sesión, la fecha y las personas,</span></b> <span data-lang="en">the three things your booking page asks for today.</span><span data-lang="es">los tres datos que hoy pide tu página de reservas.</span></span></li>
+            <li><span><b><span data-lang="en">You confirm every spot.</span><span data-lang="es">Cada lugar lo confirmas tú.</span></b> <span data-lang="en">The personal part stays with you.</span><span data-lang="es">La parte personal sigue siendo tuya.</span></span></li>
+          </ul>
+          <p class="bajo-chat grande"><span data-lang="en">This is a demo: nothing you write reaches AYANUKA and no booking is made.</span><span data-lang="es">Esto es una demo: nada de lo que escribas le llega a AYANUKA y no se hace ninguna reserva.</span></p>
         </div>
-        <label class="personas"><span data-lang="en">People</span><span data-lang="es">Personas</span>
-          <select id="personas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
-        </label>
-      </div>
-      <div class="dias">
-        <div class="dia"><h3><span data-lang="en">Tuesday</span><span data-lang="es">Martes</span></h3>
-          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="2" data-h="15:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="2" data-h="17:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-        </div>
-        <div class="dia"><h3><span data-lang="en">Wednesday</span><span data-lang="es">Miércoles</span></h3>
-          <div class="sesion"><div><b>Lumina · <span data-lang="en">Light &amp; Sound Immersion</span><span data-lang="es">inmersión de luz y sonido</span></b><small>16:45 – 17:45 · $35 · <span data-lang="en">max 4 people</span><span data-lang="es">máx. 4 personas</span></small></div><button class="book" data-s="Lumina" data-d="3" data-h="16:45"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-        </div>
-        <div class="dia"><h3><span data-lang="en">Thursday</span><span data-lang="es">Jueves</span></h3>
-          <div class="sesion"><div><b>Yin Yoga</b><small>16:45 – 17:45 · $20</small></div><button class="book" data-s="Yin Yoga" data-d="4" data-h="16:45"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-        </div>
-        <div class="dia"><h3><span data-lang="en">Friday</span><span data-lang="es">Viernes</span></h3>
-          <div class="sesion"><div><b>Yang Yoga</b><small>15:00 – 16:00 · $20</small></div><button class="book" data-s="Yang Yoga" data-d="5" data-h="15:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-          <div class="sesion"><div><b>Sunset Sound Healing</b><small>17:00 – 18:00 · $20</small></div><button class="book" data-s="Sunset Sound Healing" data-d="5" data-h="17:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-        </div>
-        <div class="dia"><h3><span data-lang="en">Saturday</span><span data-lang="es">Sábado</span></h3>
-          <div class="sesion"><div><b>Yin Yoga &amp; Sound Healing</b><small>12:00 – 13:00 · $20</small></div><button class="book" data-s="Yin Yoga & Sound Healing" data-d="6" data-h="12:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-        </div>
-        <div class="dia"><h3><span data-lang="en">Sunday</span><span data-lang="es">Domingo</span></h3>
-          <div class="sesion"><div><b>Embodied Movement</b><small>14:00 – 15:00 · $20</small></div><button class="book" data-s="Embodied Movement" data-d="0" data-h="14:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-          <div class="sesion"><div><b>Ecstatic Dance</b><small>15:30 – 17:30 · $25 · <span data-lang="en">every other Sunday</span><span data-lang="es">domingo por medio</span></small></div><button class="book" data-s="Ecstatic Dance" data-d="0" data-h="15:30"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
-          <div class="sesion"><div><b>Sound Healing</b><small>16:00 – 17:00 · $20 · <span data-lang="en">every other Sunday</span><span data-lang="es">domingo por medio</span></small></div><button class="book" data-s="Sound Healing" data-d="0" data-h="16:00"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></button></div>
+
+        <div>
+          <div class="telefono" id="chat">
+            <div class="tapa">
+              <div class="avatar"><img src="logo-ayanuka-claro.svg" alt="" width="1253" height="570"></div>
+              <div class="quien"><b>AYANUKA</b><small><span data-lang="en">Assistant · demo</span><span data-lang="es">Asistente · demo</span></small></div>
+              <button type="button" class="de-nuevo" id="de-nuevo"><span data-lang="en">Start over</span><span data-lang="es">Empezar de nuevo</span></button>
+            </div>
+            <div class="mensajes" id="mensajes" role="log" aria-live="polite" aria-label="Chat"></div>
+            <div class="atajos" id="atajos" aria-label="Examples"></div>
+            <form class="redactar" id="redactar" autocomplete="off">
+              <textarea id="texto" rows="1" maxlength="500" aria-label="Message" placeholder="Message"></textarea>
+              <button type="submit" id="enviar" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></svg></button>
+            </form>
+          </div>
+          <p class="bajo-chat chico"><span data-lang="en">This is a demo: nothing you write reaches AYANUKA and no booking is made.</span><span data-lang="es">Esto es una demo: nada de lo que escribas le llega a AYANUKA y no se hace ninguna reserva.</span></p>
         </div>
       </div>
-      <p class="nota-pie"><span data-lang="en">Monday closed · Full Moon Kirtan &amp; Sound Bath once a month · Times in Panama time (GMT−5) · 20% off for Isla Colón residents with local&nbsp;ID</span><span data-lang="es">Lunes cerrado · Full Moon Kirtan &amp; Sound Bath una vez al mes · Horarios de Panamá (GMT−5) · 20% de descuento para residentes de Isla Colón con cédula&nbsp;local</span></p>
     </div>
   </section>
 
-  <!-- C · sound healing: su estudio con los gongs (foto de su web, 2560 px) al borde izquierdo -->
-  <section class="mitad" id="sound" aria-labelledby="t-sound">
-    <figure class="foto-borde"><img src="estudio-gongs.jpg" alt="The AYANUKA studio with gongs, singing bowls and mats laid out for a sound healing" width="2560" height="1432" loading="lazy" style="object-position:62% 50%"></figure>
-    <div class="texto">
-      <p class="etiqueta revela">Sound healing</p>
-      <h2 id="t-sound" class="revela d1"><span data-lang="en">A journey of&nbsp;sound</span><span data-lang="es">Un viaje de&nbsp;sonido</span></h2>
-      <p class="revela d2"><span data-lang="en">Crystal bowls, gong, native flute, kalimba and voice, while you rest between wakefulness and&nbsp;sleep.</span><span data-lang="es">Cuencos de cuarzo, gong, flauta nativa, kalimba y voz, mientras descansas entre la vigilia y el&nbsp;sueño.</span></p>
-      <ul class="lista revela d3">
-        <li><div><b>Sunset Sound Healing</b><small><span data-lang="en">Tuesday &amp; Friday</span><span data-lang="es">Martes y viernes</span> · 17:00 · $20</small></div></li>
-        <li><div><b>Yin Yoga &amp; Sound Healing</b><small><span data-lang="en">Saturday</span><span data-lang="es">Sábado</span> · 12:00 · $20</small></div></li>
-      </ul>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="sound"><span data-lang="en">Ask about sound healing</span><span data-lang="es">Pregunta por el sound healing</span></a>
-    </div>
-  </section>
-
-  <!-- B · separador: toma de Rama de la orilla de Red Frog -->
-  <section class="pleno b con-v sobre-imagen" style="--arriba:var(--cal);--abajo:rgba(246,240,230,.9)" aria-labelledby="t-bocas">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-horizontal.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-orilla-cenital-vertical.jpg" aria-hidden="true"><source src="red-frog-orilla-cenital-vertical.mp4" type="video/mp4"></video>
-    <div class="velo" style="background:linear-gradient(0deg,rgba(46,33,22,.75) 0%,rgba(46,33,22,.58) 14%,rgba(46,33,22,.38) 28%,rgba(46,33,22,.18) 42%,rgba(46,33,22,.05) 54%,rgba(46,33,22,0) 62%)"></div>
+  <section class="bloque" aria-labelledby="t-vimos">
     <div class="contenedor">
-      <div class="bloque revela">
-        <p class="etiqueta">Bocas del Toro</p>
-        <h2 id="t-bocas"><span data-lang="en">Come back to&nbsp;yourself</span><span data-lang="es">Vuelve a&nbsp;ti</span></h2>
-      </div>
-    </div>
-  </section>
-
-  <!-- C invertida · yoga: foto de su estudio al borde derecho -->
-  <section class="mitad invertida" id="yoga" aria-labelledby="t-yoga">
-    <figure class="foto-borde"><img src="yoga-estudio.jpg" alt="Yoga pose on a mat in the AYANUKA studio, with the AYANUKA sign and golden mandalas on the wall" width="1122" height="1402" loading="lazy" style="object-position:50% 40%"></figure>
-    <div class="texto">
-      <p class="etiqueta revela">Yin &amp; Yang yoga</p>
-      <h2 id="t-yoga" class="revela d1"><span data-lang="en">Strength, then&nbsp;stillness</span><span data-lang="es">Fuerza, después&nbsp;calma</span></h2>
-      <p class="revela d2"><span data-lang="en">Yang mixes Kundalini breathwork with Vinyasa and Hatha. Yin holds long postures close to the ground so the mind can&nbsp;settle.</span><span data-lang="es">Yang mezcla respiración de Kundalini con Vinyasa y Hatha. Yin sostiene posturas largas cerca del suelo para que la mente se&nbsp;aquiete.</span></p>
-      <ul class="lista revela d3">
-        <li><div><b>Yang Yoga</b><small><span data-lang="en">Tuesday &amp; Friday</span><span data-lang="es">Martes y viernes</span> · 15:00 · $20</small></div></li>
-        <li><div><b>Yin Yoga</b><small><span data-lang="en">Thursday</span><span data-lang="es">Jueves</span> · 16:45 · $20</small></div></li>
-      </ul>
-      <a class="boton fantasma tinta revela d3" href="#agenda"><span data-lang="en">See the week</span><span data-lang="es">Ver la semana</span></a>
-    </div>
-  </section>
-
-  <!-- E · respiro: ecstatic dance, con sus palabras -->
-  <section class="respiro" aria-labelledby="t-dance">
-    <div class="contenedor">
-      <p class="etiqueta revela"><span data-lang="en">Ecstatic dance · every other Sunday</span><span data-lang="es">Ecstatic dance · domingo por medio</span></p>
-      <h2 id="t-dance" class="revela d1"><span data-lang="en">No choreography. No&nbsp;judgment.</span><span data-lang="es">Sin coreografía. Sin&nbsp;juicio.</span></h2>
-      <p class="revela d2"><span data-lang="en">Just movement, energy and connection. A musical journey held by&nbsp;Yalisa.</span><span data-lang="es">Solo movimiento, energía y conexión. Un viaje musical guiado por&nbsp;Yalisa.</span></p>
-    </div>
-  </section>
-
-  <!-- A · kirtan de luna llena: toma de Rama al atardecer -->
-  <section class="pleno con-v sobre-imagen" style="--arriba:var(--turquesa);--abajo:var(--arena)" aria-labelledby="t-luna">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
-    <div class="contenedor">
-      <div class="bloque revela">
-        <p class="etiqueta"><span data-lang="en">Once a month · on the full moon</span><span data-lang="es">Una vez al mes · en luna llena</span></p>
-        <h2 id="t-luna">Full Moon Kirtan &amp; Sound&nbsp;Bath</h2>
-        <p><span data-lang="en">A devotional journey with voice, instruments and rhythm, where sound becomes presence. $25.</span><span data-lang="es">Un viaje devocional con voz, instrumentos y ritmo, donde el sonido se vuelve presencia. $25.</span></p>
-        <a class="boton fantasma" href="#" data-wa="kirtan"><span data-lang="en">Ask for the next date</span><span data-lang="es">Pregunta la próxima fecha</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- F · precios en texto -->
-  <section class="datos" id="precios" aria-labelledby="t-precios">
-    <div class="contenedor">
-      <p class="etiqueta revela"><span data-lang="en">Classes &amp; passes</span><span data-lang="es">Clases y pases</span></p>
-      <h2 id="t-precios" class="revela d1"><span data-lang="en">Pricing</span><span data-lang="es">Precios</span></h2>
-      <div class="precios revela d2">
-        <div><h3><span data-lang="en">Classes · price / residents*</span><span data-lang="es">Clases · precio / residentes*</span></h3><ul>
-          <li><span>Yang · Yin · Sound Healing · Yin &amp; Sound · Embodied Movement</span><span>$20 / $16</span></li>
-          <li><span>Ecstatic Dance</span><span>$25 / $20</span></li>
-          <li><span>Full Moon Kirtan &amp; Sound Bath</span><span>$25 / $20</span></li>
-          <li><span>Lumina <small><span data-lang="en">max 4 people</span><span data-lang="es">máx. 4 personas</span></small></span><span>$35 / $28</span></li>
-        </ul></div>
-        <div><h3><span data-lang="en">Sunday combos</span><span data-lang="es">Combos del domingo</span></h3><ul>
-          <li><span>Embodied Movement + Ecstatic Dance</span><span>$40 / $32</span></li>
-          <li><span>Embodied Movement + Sound Healing</span><span>$35 / $28</span></li>
-        </ul></div>
-        <div><h3><span data-lang="en">Passes</span><span data-lang="es">Pases</span></h3><ul>
-          <li><span><span data-lang="en">Week Pass · 7 days</span><span data-lang="es">Pase semanal · 7 días</span> <small><span data-lang="en">All classes + 30% off Lumina &amp; Full Moon Kirtan</span><span data-lang="es">Todas las clases + 30% de descuento en Lumina y Full Moon Kirtan</span></small></span><span>$70 / $56</span></li>
-          <li><span><span data-lang="en">Month Pass · 30 days</span><span data-lang="es">Pase mensual · 30 días</span> <small><span data-lang="en">All classes + 1 Lumina &amp; 1 Full Moon Kirtan</span><span data-lang="es">Todas las clases + 1 Lumina y 1 Full Moon Kirtan</span></small></span><span>$160 / $128</span></li>
-        </ul></div>
-      </div>
-      <div class="detalle revela">
-        <span><span data-lang="en">*Isla Colón residents, 20% off with local ID</span><span data-lang="es">*Residentes de Isla Colón, 20% de descuento con cédula local</span></span>
-        <a href="#" data-wa="pase"><span data-lang="en">Ask about a pass</span><span data-lang="es">Pregunta por un pase</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- C · macramé: foto de su web al borde izquierdo -->
-  <section class="mitad" id="creations" aria-labelledby="t-macrame">
-    <figure class="foto-borde"><img src="macrame.jpg" alt="Handmade macramé hood and top worn in warm light" width="1206" height="2126" loading="lazy" style="object-position:50% 30%"></figure>
-    <div class="texto">
-      <p class="etiqueta revela"><span data-lang="en">Creations</span><span data-lang="es">Creaciones</span></p>
-      <h2 id="t-macrame" class="revela d1"><span data-lang="en">Handmade&nbsp;macramé</span><span data-lang="es">Macramé hecho a&nbsp;mano</span></h2>
-      <p class="revela d2"><span data-lang="en">Handmade pieces inspired by nature and feminine&nbsp;expression.</span><span data-lang="es">Piezas hechas a mano, inspiradas en la naturaleza y en la expresión&nbsp;femenina.</span></p>
-      <a class="boton fantasma tinta revela d3" href="#" data-wa="macrame"><span data-lang="en">Ask for the catalogue</span><span data-lang="es">Pide el catálogo</span></a>
-    </div>
-  </section>
-
-  <!-- A · cierre: toma de Rama de la costa de Red Frog (velo más firme para que el texto blanco se lea) -->
-  <section class="pleno con-v sobre-imagen cierre" style="--arriba:var(--cal);--abajo:var(--arena)" aria-labelledby="t-cierre">
-    <video class="h" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" aria-hidden="true"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
-    <div class="velo"></div>
-    <div class="contenedor">
-      <div class="bloque revela">
-        <p class="etiqueta">Bocas Town · Isla Colón</p>
-        <h2 id="t-cierre"><span data-lang="en">Save your&nbsp;spot</span><span data-lang="es">Aparta tu&nbsp;lugar</span></h2>
-        <p><span data-lang="en">Spaces are limited to keep every session&nbsp;personal.</span><span data-lang="es">Los cupos son pocos para que cada sesión sea&nbsp;personal.</span></p>
-        <a class="boton" href="#agenda"><span data-lang="en">Book a session</span><span data-lang="es">Reserva tu sesión</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ubicación: dirección en texto oscuro + mapa de Google con el pin de AYANUKA -->
-  <section class="ubicacion" id="ubicacion" aria-labelledby="t-ubicacion">
-    <div class="contenedor grilla">
-      <div>
-        <p class="etiqueta revela"><span data-lang="en">Find us</span><span data-lang="es">Cómo llegar</span></p>
-        <h2 id="t-ubicacion" class="revela d1"><span data-lang="en">In the heart of Bocas&nbsp;Town</span><span data-lang="es">En el centro de Bocas&nbsp;Town</span></h2>
-        <address class="revela d2">AYANUKA<br>Calle 5a 46-12, Local 2<br>Isla Colón, Bocas del Toro, Panamá</address>
-        <p class="revela d2"><span data-lang="en">Near Avenida F, a few blocks from the airport. Open Tuesday to Sunday, by booking.</span><span data-lang="es">Cerca de la Avenida F, a pocas cuadras del aeropuerto. Abierto de martes a domingo, con reserva.</span></p>
-        <div class="botones revela d3">
-          <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=AYANUKA%2C%20Bocas%20del%20Toro%2C%20Panam%C3%A1" target="_blank" rel="noopener"><span data-lang="en">Open in Google Maps</span><span data-lang="es">Abrir en Google Maps</span></a>
-          <a class="boton fantasma tinta" href="#" data-wa="general">WhatsApp</a>
+      <p class="etiqueta"><span data-lang="en">What we noticed</span><span data-lang="es">Lo que vimos</span></p>
+      <h2 id="t-vimos"><span data-lang="en">Every spot is booked by hand</span><span data-lang="es">Cada lugar se reserva a mano</span></h2>
+      <p class="intro"><span data-lang="en">We looked at ayanuka.com and your Instagram the way a traveler would, from a phone.</span><span data-lang="es">Miramos ayanuka.com y tu Instagram como lo haría un viajero, desde el celular.</span></p>
+      <div class="tres">
+        <div class="tarjeta">
+          <p class="dato">29.7K</p>
+          <h3><span data-lang="en">A big audience, one chat at a time</span><span data-lang="es">Mucha audiencia, un chat a la vez</span></h3>
+          <p><span data-lang="en">Almost 30 thousand people follow @ayanuka.panama, and there are 11 sessions a week. Every one of those spots goes through a WhatsApp chat that somebody has to answer.</span><span data-lang="es">Casi 30 mil personas siguen a @ayanuka.panama y hay 11 sesiones por semana. Cada uno de esos lugares pasa por un chat de WhatsApp que alguien tiene que contestar.</span></p>
+        </div>
+        <div class="tarjeta">
+          <p class="dato">3</p>
+          <h3><span data-lang="en">Three details, typed by hand</span><span data-lang="es">Tres datos, escritos a mano</span></h3>
+          <p><span data-lang="en">Your booking page asks the guest to send the experience, the date and the number of people, and then wait for the confirmation and the payment details. A message that arrives in the middle of a session has to wait.</span><span data-lang="es">Tu página de reservas le pide al huésped que mande la experiencia, la fecha y cuántas personas son, y que después espere la confirmación y los datos de pago. Un mensaje que llega en medio de una sesión tiene que esperar.</span></p>
+        </div>
+        <div class="tarjeta">
+          <p class="dato">JPG</p>
+          <h3><span data-lang="en">Schedule and prices live in images</span><span data-lang="es">La agenda y los precios están en imágenes</span></h3>
+          <p><span data-lang="en">On a phone they are hard to read, so the same questions come back to your chat: what's on today, how much is it, is there a pass.</span><span data-lang="es">En el celular cuesta leerlos, así que las mismas preguntas vuelven a tu chat: qué hay hoy, cuánto cuesta, si hay un pase.</span></p>
         </div>
       </div>
-      <div class="mapa revela d1">
-        <iframe src="https://www.google.com/maps?q=AYANUKA%2C%20Bocas%20del%20Toro%2C%20Panam%C3%A1&amp;z=17&amp;output=embed" title="AYANUKA on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="intro" style="margin-top:18px;font-size:.8438rem;color:var(--gris)"><span data-lang="en">Seen on ayanuka.com and its public Instagram on 7 December 2026.</span><span data-lang="es">Visto en ayanuka.com y en su Instagram público el 7 de diciembre de 2026.</span></p>
+    </div>
+  </section>
+
+  <section class="bloque arena" aria-labelledby="t-solucion">
+    <div class="contenedor">
+      <p class="etiqueta"><span data-lang="en">The solution</span><span data-lang="es">La solución</span></p>
+      <h2 id="t-solucion"><span data-lang="en">An assistant that answers, without losing the human touch</span><span data-lang="es">Un asistente que responde, sin perder el toque humano</span></h2>
+      <p class="intro"><span data-lang="en">It is the one you just tried, connected to your own WhatsApp number.</span><span data-lang="es">Es el que acabas de probar, conectado a tu propio número de WhatsApp.</span></p>
+      <div class="tres cuatro">
+        <div class="tarjeta">
+          <h3><span data-lang="en">24 hours a day</span><span data-lang="es">Las 24 horas del día</span></h3>
+          <p><span data-lang="en">It answers while you are guiding a session, at night and on Mondays, when the studio is closed.</span><span data-lang="es">Responde mientras guías una sesión, de noche y los lunes, cuando el estudio está cerrado.</span></p>
+        </div>
+        <div class="tarjeta">
+          <h3><span data-lang="en">In the guest's language</span><span data-lang="es">En el idioma del huésped</span></h3>
+          <p><span data-lang="en">English, Spanish, German, French, Portuguese: it replies in whatever language it is written to.</span><span data-lang="es">Inglés, español, alemán, francés, portugués: contesta en el idioma en que le escriben.</span></p>
+        </div>
+        <div class="tarjeta">
+          <h3><span data-lang="en">Only what you publish</span><span data-lang="es">Solo lo que tú publicas</span></h3>
+          <p><span data-lang="en">It works from your schedule and your prices. When it doesn't know something, it says so and passes the question to you. It doesn't make things up.</span><span data-lang="es">Trabaja con tu agenda y tus precios. Cuando no sabe algo, lo dice y te pasa la pregunta. No inventa.</span></p>
+        </div>
+        <div class="tarjeta">
+          <h3><span data-lang="en">The human touch stays yours</span><span data-lang="es">El toque humano sigue siendo tuyo</span></h3>
+          <p><span data-lang="en">It leaves each booking ready, with session, date, people and name. You confirm the spot and send the payment details, like today. Anything personal goes straight to you.</span><span data-lang="es">Te deja cada reserva lista, con sesión, fecha, personas y nombre. Tú confirmas el lugar y mandas los datos de pago, como hoy. Todo lo personal va directo a ti.</span></p>
+        </div>
+      </div>
+      <ol class="pasos">
+        <li><span><b><span data-lang="en">We load your schedule, prices and tone</span><span data-lang="es">Cargamos tu agenda, tus precios y tu tono</span></b><span data-lang="en">With you, so it sounds like AYANUKA and says only what you want it to say.</span><span data-lang="es">Contigo, para que suene a AYANUKA y diga solo lo que tú quieres que diga.</span></span></li>
+        <li><span><b><span data-lang="en">We connect it to your WhatsApp Business</span><span data-lang="es">Lo conectamos a tu WhatsApp Business</span></b><span data-lang="en">Your number and your chats stay yours.</span><span data-lang="es">Tu número y tus chats siguen siendo tuyos.</span></span></li>
+        <li><span><b><span data-lang="en">You get each booking ready to confirm</span><span data-lang="es">Recibes cada reserva lista para confirmar</span></b><span data-lang="en">And when the season or a price changes, we update it.</span><span data-lang="es">Y cuando cambia la temporada o un precio, lo actualizamos.</span></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bloque equipo" id="equipo" aria-labelledby="t-equipo">
+    <div class="contenedor">
+      <p class="etiqueta"><span data-lang="en">Who we are</span><span data-lang="es">Quiénes somos</span></p>
+      <h2 id="t-equipo"><span data-lang="en">A team based in Bocas del Toro</span><span data-lang="es">Un equipo con base en Bocas del Toro</span></h2>
+      <p class="intro"><span data-lang="en">Rama Lab is a working team: we build WhatsApp assistants and websites, and we film with drone and video, for hotels, tours and wellness spaces in the Caribbean. Our director is Rama, and you can see his work on Instagram.</span><span data-lang="es">Rama Lab es un equipo de trabajo: armamos asistentes de WhatsApp y webs, y filmamos con dron y video, para hoteles, tours y espacios wellness del Caribe. Nuestro director es Rama, y puedes ver su trabajo en Instagram.</span></p>
+      <div class="botones">
+        <a class="boton" href="https://www.instagram.com/ramacomaleras/" target="_blank" rel="noopener">Instagram · @ramacomaleras</a>
+        <a class="boton linea" href="https://ramalab.app" target="_blank" rel="noopener">ramalab.app</a>
       </div>
     </div>
   </section>
@@ -463,183 +256,253 @@ html:not(.bajo) .barra{transform:translateY(110%)}
 
 <footer>
   <div class="contenedor">
-    <span>AYANUKA · Calle 5a 46-12, Local 2 · Isla Colón, Bocas del Toro · @ayanuka.panama</span>
-    <span>Propuesta de diseño por Rama Lab · no es la web oficial</span>
-    <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+    <span><span data-lang="en">Proposal by Rama Lab for AYANUKA. This is not an official AYANUKA page.</span><span data-lang="es">Propuesta de Rama Lab para AYANUKA. Esta no es una página oficial de AYANUKA.</span></span>
+    <span><span data-lang="en">The assistant is a demo that runs on an AI model. Schedule and prices are the ones published on ayanuka.com (season 23 November to 1 March). Nothing is sent to AYANUKA and no booking or payment is made.</span><span data-lang="es">El asistente es una demo que funciona con un modelo de IA. La agenda y los precios son los publicados en ayanuka.com (temporada del 23 de noviembre al 1 de marzo). No se le envía nada a AYANUKA y no se hace ninguna reserva ni pago.</span></span>
   </div>
 </footer>
 
-<nav class="barra" aria-label="Quick actions">
-  <a class="wa" href="#" data-wa="general">WhatsApp</a>
-  <a class="res" href="#agenda"><span data-lang="en">Book</span><span data-lang="es">Reservar</span></a>
-</nav>
-
 <script>
 (function(){
-  var d=document.documentElement; d.classList.add('js');
-  var TEL='50769334601', PAGINA='ayanuka.com';
-  // idioma: EN por defecto (su público son viajeros), ES con un toque; se recuerda
-  function lang(){return d.lang==='es'?'es':'en'}
-  function setLang(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem('ayanuka-idioma',l)}catch(e){}}
-  var guardado=null;try{guardado=localStorage.getItem('ayanuka-idioma')}catch(e){}
-  setLang(guardado==='es'||guardado==='en'?guardado:((navigator.language||'en').slice(0,2)==='es'?'es':'en'));
-  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
-  // medición: GA4 ya está en su web; falta el píxel de Meta. Cada reserva dispara un evento con la sesión.
-  function medir(nombre){try{if(window.fbq)fbq('track','Contact',{sesion:nombre});if(window.gtag)gtag('event','reserva_whatsapp',{sesion:nombre})}catch(e){}}
-  function abrir(txt,nombre){medir(nombre);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
-  var textos={
-    en:{
-      general:'Hi! I found you on '+PAGINA+' and I\'d like to join a session.',
-      sound:'Hi! I found you on '+PAGINA+' and I\'d like to join a sound healing.',
-      kirtan:'Hi! I found you on '+PAGINA+'. When is the next Full Moon Kirtan & Sound Bath?',
-      pase:'Hi! I found you on '+PAGINA+' and I\'d like to ask about the Week / Month Pass.',
-      macrame:'Hi! I found you on '+PAGINA+'. Could you send me the macramé catalogue?'
-    },
-    es:{
-      general:'¡Hola! Los encontré en '+PAGINA+' y me gustaría sumarme a una sesión.',
-      sound:'¡Hola! Los encontré en '+PAGINA+' y me gustaría ir a un sound healing.',
-      kirtan:'¡Hola! Los encontré en '+PAGINA+'. ¿Cuándo es el próximo Full Moon Kirtan & Sound Bath?',
-      pase:'¡Hola! Los encontré en '+PAGINA+' y quiero consultar por el pase semanal o mensual.',
-      macrame:'¡Hola! Los encontré en '+PAGINA+'. ¿Me pueden mandar el catálogo de macramé?'
-    }
-  };
-  document.querySelectorAll('[data-wa]').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();abrir(textos[lang()][a.dataset.wa],a.dataset.wa)});
-  });
-  // próxima fecha de ese día de la semana, en hora de Panamá
+  'use strict';
+  var d=document, raiz=d.documentElement, CLAVE='ayanuka-agente-idioma';
+  var $=function(id){return d.getElementById(id)};
+  var caja=$('mensajes'), atajos=$('atajos'), campo=$('texto'), boton=$('enviar');
+
+  /* ---------- idioma de la página ---------- */
+  function idioma(){return raiz.lang==='es'?'es':'en'}
+  function ponerIdioma(l,guardar){
+    raiz.lang=l;
+    d.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l))});
+    campo.placeholder=l==='es'?'Escribe un mensaje':'Type a message';
+    campo.setAttribute('aria-label',campo.placeholder);
+    boton.setAttribute('aria-label',l==='es'?'Enviar':'Send');
+    if(guardar){try{localStorage.setItem(CLAVE,l)}catch(e){}}
+    pintarAtajos();
+  }
+  d.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){
+    var antes=idioma(); ponerIdioma(b.dataset.set,true);
+    if(antes!==idioma()&&!historia.length){estado=nuevoEstado();caja.innerHTML='';saludo()}
+  })});
+
+  /* ---------- lo que sabe el guion local (lo mismo que api/chat.js; fuente: ayanuka.com, 7-dic-2026) ---------- */
+  var KB=[
+    {id:'yang',n:'Yang Yoga',d:[2,5],h:'15:00',f:'16:00',p:20,r:16},
+    {id:'sunset',n:'Sunset Sound Healing',d:[2,5],h:'17:00',f:'18:00',p:20,r:16},
+    {id:'lumina',n:'Lumina',d:[3],h:'16:45',f:'17:45',p:35,r:28,max:4},
+    {id:'yin',n:'Yin Yoga',d:[4],h:'16:45',f:'17:45',p:20,r:16},
+    {id:'yinsound',n:'Yin Yoga & Sound Healing',d:[6],h:'12:00',f:'13:00',p:20,r:16},
+    {id:'embodied',n:'Embodied Movement',d:[0],h:'14:00',f:'15:00',p:20,r:16},
+    {id:'dance',n:'Ecstatic Dance',d:[0],h:'15:30',f:'17:30',p:25,r:20,alt:1},
+    {id:'sound',n:'Sound Healing',d:[0],h:'16:00',f:'17:00',p:20,r:16,alt:1}
+  ];
   var DIAS={en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado']};
   var MESES={en:['January','February','March','April','May','June','July','August','September','October','November','December'],es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']};
-  function proxima(dia,hora,l){
-    var ahora=new Date(Date.now()-5*36e5), hoy=ahora.getUTCDay(), suma=(dia-hoy+7)%7;
-    var h=hora.split(':'); if(suma===0&&(ahora.getUTCHours()*60+ahora.getUTCMinutes())>=(+h[0]*60+ +h[1]))suma=7;
-    var f=new Date(ahora.getTime()+suma*864e5);
-    return l==='es'?DIAS.es[dia]+' '+f.getUTCDate()+' de '+MESES.es[f.getUTCMonth()]:DIAS.en[dia]+' '+f.getUTCDate()+' '+MESES.en[f.getUTCMonth()];
+  var QUE={
+    yang:['Kundalini breathwork with Vinyasa and Hatha.','Respiración de Kundalini con Vinyasa y Hatha.'],
+    yin:['Long postures held close to the ground, so the mind can settle.','Posturas largas cerca del suelo, para que la mente se aquiete.'],
+    sunset:['Crystal bowls, gong, native flute, kalimba and voice, while you rest.','Cuencos de cuarzo, gong, flauta nativa, kalimba y voz, mientras descansas.'],
+    sound:['Crystal bowls, gong, native flute, kalimba and voice, while you rest.','Cuencos de cuarzo, gong, flauta nativa, kalimba y voz, mientras descansas.'],
+    yinsound:['Yin yoga and sound healing in one session.','Yin yoga y sound healing en una sola sesión.'],
+    lumina:['A light and sound immersion for 4 people at most.','Una inmersión de luz y sonido para 4 personas como máximo.'],
+    dance:['No choreography, no judgment: a musical journey held by Yalisa.','Sin coreografía y sin juicio: un viaje musical guiado por Yalisa.'],
+    embodied:['A movement session on Sunday afternoons.','Una sesión de movimiento los domingos por la tarde.']
+  };
+  function ses(id){for(var i=0;i<KB.length;i++)if(KB[i].id===id)return KB[i];return null}
+  function panama(){return new Date(Date.now()-5*3600*1000)}
+  function proxima(dia,hora){ /* próxima fecha (en Panamá) de ese día de la semana */
+    var a=panama(), dif=(dia-a.getUTCDay()+7)%7;
+    if(dif===0&&hora){var hm=hora.split(':'); if(a.getUTCHours()*60+a.getUTCMinutes()>=(+hm[0])*60+(+hm[1])) dif=7}
+    return new Date(a.getTime()+dif*86400000);
   }
-  document.querySelectorAll('.book').forEach(function(b){
-    b.addEventListener('click',function(){
-      var l=lang(), n=document.getElementById('personas').value, f=proxima(+b.dataset.d,b.dataset.h,l);
-      var txt=l==='es'
-        ?'¡Hola! Quiero reservar '+b.dataset.s+' el '+f+' a las '+b.dataset.h+' para '+(n==='1'?'1 persona':n+' personas')+'. (desde '+PAGINA+')'
-        :'Hi! I\'d like to book '+b.dataset.s+' on '+f+' at '+b.dataset.h+' for '+(n==='1'?'1 person':n+' people')+'. (from '+PAGINA+')';
-      abrir(txt,b.dataset.s);
+  function fechaTxt(f,l){return l==='es'?DIAS.es[f.getUTCDay()]+' '+f.getUTCDate()+' de '+MESES.es[f.getUTCMonth()]:DIAS.en[f.getUTCDay()]+' '+f.getUTCDate()+' '+MESES.en[f.getUTCMonth()]}
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[¿¡]/g,'')}
+
+  /* ---------- guion local: contesta si el modelo no está disponible ---------- */
+  function nuevoEstado(){return {l:null,activa:false,s:null,dia:null,n:null,nombre:null,paso:null,sug:null}}
+  var estado=nuevoEstado();
+  function T(en,es){return estado.l==='es'?es:en}
+  function leerSesion(t,dia){
+    if(/lumina/.test(t))return 'lumina';
+    if(/ecstatic|dance|danza|baile/.test(t))return 'dance';
+    if(/embodied|movement|movimiento/.test(t))return 'embodied';
+    if(/\byang\b/.test(t))return 'yang';
+    if(/\byin\b/.test(t))return (/sound|sonido/.test(t)||dia===6)?'yinsound':'yin';
+    if(/sunset|atardecer/.test(t))return 'sunset';
+    if(/sound|sonido|bowl|cuenco|gong/.test(t))return dia===0?'sound':dia===6?'yinsound':'sunset';
+    return null;
+  }
+  function leerDia(t){
+    var a=panama().getUTCDay();
+    if(/\b(today|tonight|hoy|esta tarde|esta noche)\b/.test(t))return a;
+    if(/\b(tomorrow|manana)\b/.test(t)&&!/por la manana|in the morning/.test(t))return (a+1)%7;
+    var en=['sunday','monday','tuesday','wednesday','thursday','friday','saturday'],es=['domingo','lunes','martes','miercoles','jueves','viernes','sabado'];
+    for(var i=0;i<7;i++)if(t.indexOf(en[i])>=0||t.indexOf(es[i])>=0)return i;
+    return null;
+  }
+  function leerPersonas(t,esperando){
+    var s=t.replace(/\d{1,2}[:.h]\d{2}/g,' ').replace(/\b\d{1,2}\s*(am|pm|hs|de la tarde)\b/g,' ').replace(/\b\d{1,2}\s*(de\s+)?(dec|december|diciembre|jan|january|enero|feb|february|febrero|nov|november|noviembre|mar|march|marzo)\b/g,' ');
+    var m=s.match(/(\d{1,2})\s*(people|persons|person|personas|persona|pax|of us|adults|adultos|guests|spots|lugares|cupos)/)||s.match(/(?:for|para|somos|we are|we're|were)\s+(\d{1,2})\b/);
+    if(m)return +m[1];
+    var pal={one:1,two:2,three:3,four:4,five:5,six:6,un:1,una:1,uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6};
+    m=s.match(/\b(?:for|para|somos|we are|we're)\s+(one|two|three|four|five|six|una|uno|un|dos|tres|cuatro|cinco|seis)\b/)||s.match(/\b(one|two|three|four|five|six|una|uno|dos|tres|cuatro|cinco|seis)\s+(people|persons|person|personas|persona|of us|adults|adultos)/);
+    if(m)return pal[m[1]];
+    if(/\b(just me|only me|myself|alone|solo yo|sola|solo para mi|para mi)\b/.test(s))return 1;
+    if(/\b(couple|pareja|my partner|mi pareja|my wife|my husband|mi esposa|mi esposo|mi novia|mi novio|me and my|a friend and|una amiga y yo|un amigo y yo)\b/.test(s))return 2;
+    if(esperando){m=s.match(/^\s*(\d{1,2})\s*$/);if(m)return +m[1];m=s.match(/^\s*(one|two|three|four|five|six|una|uno|un|dos|tres|cuatro|cinco|seis)\s*$/);if(m)return pal[m[1]];m=s.match(/\b(\d{1,2})\b/);if(m)return +m[1]}
+    return null;
+  }
+  function semana(){
+    return T('This is the week at AYANUKA:\nTue: Yang Yoga 15:00 · Sunset Sound Healing 17:00\nWed: Lumina 16:45 (max 4 people)\nThu: Yin Yoga 16:45\nFri: Yang Yoga 15:00 · Sunset Sound Healing 17:00\nSat: Yin Yoga & Sound Healing 12:00\nSun: Embodied Movement 14:00, and on alternate Sundays Ecstatic Dance 15:30 and Sound Healing 16:00\nMondays we are closed. Which one calls you?',
+             'Esta es la semana en AYANUKA:\nMar: Yang Yoga 15:00 · Sunset Sound Healing 17:00\nMié: Lumina 16:45 (máx. 4 personas)\nJue: Yin Yoga 16:45\nVie: Yang Yoga 15:00 · Sunset Sound Healing 17:00\nSáb: Yin Yoga & Sound Healing 12:00\nDom: Embodied Movement 14:00 y, domingo por medio, Ecstatic Dance 15:30 y Sound Healing 16:00\nLos lunes está cerrado. ¿Cuál te llama?');
+  }
+  function delDia(dia){
+    var hay=KB.filter(function(x){return x.d.indexOf(dia)>=0});
+    var f=proxima(dia), cuando=fechaTxt(f,estado.l);
+    if(!hay.length)return T('On Mondays the studio is closed. From Tuesday to Sunday there are sessions every day. Do you want to see the week?','Los lunes el estudio está cerrado. De martes a domingo hay sesiones todos los días. ¿Quieres ver la semana?');
+    var lista=hay.map(function(x){return x.n+' '+x.h+'–'+x.f+' ($'+x.p+')'+(x.alt?T(', every other Sunday',', domingo por medio'):'')}).join('\n');
+    return T('On '+cuando+':\n','El '+cuando+':\n')+lista+T('\nShall I save you a spot in one of them?','\n¿Te aparto un lugar en alguna?');
+  }
+  function precios(t,s){
+    if(/pass|pase|week|semana|month|mes/.test(t))return T('Week Pass (7 days): $70, all classes plus 30% off Lumina and Full Moon Kirtan.\nMonth Pass (30 days): $160, all classes plus 1 Lumina and 1 Full Moon Kirtan.\nIsla Colón residents with local ID pay $56 and $128.','Pase semanal (7 días): $70, todas las clases y 30% de descuento en Lumina y Full Moon Kirtan.\nPase mensual (30 días): $160, todas las clases más 1 Lumina y 1 Full Moon Kirtan.\nLos residentes de Isla Colón con cédula local pagan $56 y $128.');
+    if(s){var x=ses(s);estado.sug=s;return T(x.n+' is $'+x.p+' per person ($'+x.r+' for Isla Colón residents with local ID). Want me to save you a spot?',x.n+' cuesta $'+x.p+' por persona ($'+x.r+' para residentes de Isla Colón con cédula local). ¿Te aparto un lugar?')}
+    return T('Classes (Yang, Yin, Sound Healing, Embodied Movement): $20.\nEcstatic Dance and Full Moon Kirtan: $25. Lumina: $35.\nWeek Pass $70, Month Pass $160.\nIsla Colón residents with local ID get 20% off.','Clases (Yang, Yin, Sound Healing, Embodied Movement): $20.\nEcstatic Dance y Full Moon Kirtan: $25. Lumina: $35.\nPase semanal $70, pase mensual $160.\nLos residentes de Isla Colón con cédula local tienen 20% de descuento.');
+  }
+  function paso(){ /* pide lo que falta, o cierra */
+    var x=estado.s?ses(estado.s):null;
+    if(!x){estado.paso='s';return {t:T('Happy to save you a spot. Which session? This week there is Yang Yoga, Yin Yoga, Sunset Sound Healing, Lumina, Yin Yoga & Sound Healing, Embodied Movement and Ecstatic Dance.','Con gusto te aparto un lugar. ¿Para qué sesión? Esta semana hay Yang Yoga, Yin Yoga, Sunset Sound Healing, Lumina, Yin Yoga & Sound Healing, Embodied Movement y Ecstatic Dance.')}}
+    if(estado.dia!==null&&x.d.indexOf(estado.dia)<0){
+      var pedido=estado.dia; estado.dia=x.d.length===1?x.d[0]:null;
+      var cuando=x.d.map(function(k){return DIAS[estado.l][k]}).join(T(' and ',' y '));
+      if(estado.dia!==null){var f0=proxima(estado.dia,x.h);return {t:T(x.n+' is not on '+DIAS.en[pedido]+': it runs on '+cuando+' at '+x.h+'. The next one is '+fechaTxt(f0,'en')+'. Does that work?',x.n+' no se da el '+DIAS.es[pedido]+': es los '+cuando+' a las '+x.h+'. La próxima es el '+fechaTxt(f0,'es')+'. ¿Te sirve?'),espera:'ok'}}
+      estado.paso='d';return {t:T(x.n+' is not on '+DIAS.en[pedido]+': it runs on '+cuando+' at '+x.h+'. Which day suits you?',x.n+' no se da el '+DIAS.es[pedido]+': es los '+cuando+' a las '+x.h+'. ¿Qué día te queda mejor?')};
+    }
+    if(estado.dia===null){
+      if(x.d.length===1){estado.dia=x.d[0]}
+      else{estado.paso='d';return {t:T(x.n+' runs on '+x.d.map(function(k){return DIAS.en[k]}).join(' and ')+' at '+x.h+'. Which day?',x.n+' es los '+x.d.map(function(k){return DIAS.es[k]}).join(' y ')+' a las '+x.h+'. ¿Qué día?')}}
+    }
+    if(!estado.n){estado.paso='n';var f1=proxima(estado.dia,x.h);return {t:T(x.n+', '+fechaTxt(f1,'en')+' at '+x.h+'. How many people?',x.n+', '+fechaTxt(f1,'es')+' a las '+x.h+'. ¿Cuántas personas son?')}}
+    if(x.max&&estado.n>x.max){estado.n=null;estado.paso='n';return {t:T(x.n+' takes '+x.max+' people at most. How many spots shall I ask for?',x.n+' es para '+x.max+' personas como máximo. ¿Cuántos lugares pido?')}}
+    if(!estado.nombre){estado.paso='nombre';return {t:T('Great. What name shall I put it under?','Perfecto. ¿A nombre de quién lo dejo?')}}
+    var f=proxima(estado.dia,x.h), r={sesion:x.n,fecha:fechaTxt(f,estado.l),hora:x.h,personas:String(estado.n),nombre:estado.nombre};
+    var txt=T('Thank you, '+estado.nombre+'. I have '+x.n+' on '+fechaTxt(f,'en')+' at '+x.h+' for '+estado.n+(estado.n===1?' person':' people')+'. It is $'+x.p+' per person ($'+x.r+' for Isla Colón residents with local ID).'+(x.alt?' It runs every other Sunday, so Yalisa will confirm that this one is on.':'')+'\nI am passing it to Yalisa so she confirms your spot and sends you the payment details.',
+              'Gracias, '+estado.nombre+'. Tengo '+x.n+' el '+fechaTxt(f,'es')+' a las '+x.h+' para '+estado.n+(estado.n===1?' persona':' personas')+'. Son $'+x.p+' por persona ($'+x.r+' para residentes de Isla Colón con cédula local).'+(x.alt?' Se da domingo por medio, así que Yalisa te confirma si este toca.':'')+'\nSe lo paso a Yalisa para que te confirme el lugar y te mande los datos de pago.');
+    var l=estado.l; estado=nuevoEstado(); estado.l=l;
+    return {t:txt,reserva:r};
+  }
+  function local(texto){
+    var t=norm(texto);
+    if(/\b(hola|buenas|buenos|quiero|quisiera|cuanto|cuesta|precio|donde|reservar|reserva|clase|clases|gracias|manana|hoy|personas|somos|tienen|hay|horario|hablan|puedo|para el|como llego|pase|si|vale|dale|soy|me llamo)\b/.test(t))estado.l='es';
+    else if(/\b(hi|hello|hey|what|how|where|when|book|price|class|thanks|thank|today|tomorrow|people|do you|can i|is there|week|yes|please|i am|my name)\b/.test(t))estado.l='en';
+    if(!estado.l)estado.l=idioma();
+
+    if(estado.paso==='nombre'){
+      var n=texto.replace(/^(my name is|i am|i'm|im|it's|its|soy|me llamo|mi nombre es|a nombre de|under)\s+/i,'').replace(/[.!,]+$/,'').trim();
+      if(n&&n.length<=40&&!/\d/.test(n)&&n.split(/\s+/).length<=4){estado.nombre=n.replace(/\b\w/g,function(c){return c.toUpperCase()});return paso()}
+      return {t:T('Just the name for the booking, please.','Solo el nombre para la reserva, por favor.')};
+    }
+    var dia=leerDia(t), s=leerSesion(t,dia!==null?dia:estado.dia), n=leerPersonas(t,estado.paso==='n');
+    var si=/^(yes|yeah|yep|sure|ok|okay|please|perfect|great|si|claro|dale|vale|bueno|perfecto|por favor)\b/.test(t);
+    var quiere=/\b(book|reserve|reserv\w*|spot|lugar|cupo|sign up|apart\w*|anot\w*|apunt\w*|join|save|i want to (come|go|try)|quiero ir|quiero (hacer|probar|tomar))\b/.test(t);
+
+    if(estado.activa||quiere||(si&&estado.sug)||(s&&(n||dia!==null)&&!/how much|cuanto|price|precio|what is|que es/.test(t))){
+      estado.activa=true;
+      if(si&&estado.sug&&!s)s=estado.sug;
+      if(s)estado.s=s; if(dia!==null)estado.dia=dia; if(n)estado.n=n;
+      estado.sug=null;
+      return paso();
+    }
+    if(/kirtan|full moon|luna llena/.test(t))return {t:T('Full Moon Kirtan & Sound Bath happens once a month, on the full moon: a devotional journey with voice, instruments and rhythm. It is $25 ($20 for residents). I don\'t have the next date here, so I am passing your question to Yalisa.','Full Moon Kirtan & Sound Bath es una vez al mes, en luna llena: un viaje devocional con voz, instrumentos y ritmo. Cuesta $25 ($20 para residentes). No tengo aquí la próxima fecha, así que le paso tu pregunta a Yalisa.')};
+    if(/how much|price|cost|cuanto|precio|cuesta|vale|tarifa|pass\b|pase\b/.test(t))return {t:precios(t,s)};
+    if(/resident|residente|discount|descuento|local id|cedula/.test(t))return {t:T('Yes: Isla Colón residents get 20% off with local ID. A $20 class is $16.','Sí: los residentes de Isla Colón tienen 20% de descuento con cédula local. Una clase de $20 queda en $16.')};
+    if(/where|address|location|located|donde|direccion|ubicacion|como llego|map|mapa/.test(t))return {t:T('We are in Bocas Town: Calle 5a 46-12, Local 2, Isla Colón. You can find us as "AYANUKA" on Google Maps.','Estamos en Bocas Town: Calle 5a 46-12, Local 2, Isla Colón. Nos encuentras como "AYANUKA" en Google Maps.')};
+    if(/pay|payment|card|cash|pago|pagar|tarjeta|efectivo|yappy|transfer/.test(t))return {t:T('Once your spot is confirmed, Yalisa sends you the payment details herself. I don\'t handle payments.','Cuando tu lugar está confirmado, Yalisa te manda ella misma los datos de pago. Yo no manejo pagos.')};
+    if(/spanish|espanol|english|ingles|language|idioma/.test(t))return {t:T('Sessions are in English, with Spanish available if you need it. And you can write to me in any language.','Las sesiones son en inglés y, si lo necesitas, en español. Y a mí puedes escribirme en cualquier idioma.')};
+    if(/human|person|yalisa|someone|alguien|persona real|hablar con/.test(t))return {t:T('Of course. I am passing your message to Yalisa so she answers you personally. If you tell me what it is about, she will have it ready.','Claro. Le paso tu mensaje a Yalisa para que te responda personalmente. Si me cuentas de qué se trata, se lo dejo listo.')};
+    if(/macrame/.test(t))return {t:T('Yes, AYANUKA makes handmade macramé pieces. I am passing your message to Yalisa so she sends you the catalogue.','Sí, AYANUKA hace piezas de macramé a mano. Le paso tu mensaje a Yalisa para que te mande el catálogo.')};
+    if(dia!==null&&!s)return {t:delDia(dia)};
+    if(s){var x=ses(s);estado.sug=s;return {t:T(x.n+': '+QUE[s][0]+'\nIt runs on '+x.d.map(function(k){return DIAS.en[k]}).join(' and ')+(x.alt?' (every other Sunday)':'')+', '+x.h+'–'+x.f+', $'+x.p+'. Want me to save you a spot?',x.n+': '+QUE[s][1]+'\nEs los '+x.d.map(function(k){return DIAS.es[k]}).join(' y ')+(x.alt?' (domingo por medio)':'')+', '+x.h+'–'+x.f+', $'+x.p+'. ¿Te aparto un lugar?')}}
+    if(/yoga/.test(t))return {t:T('There are three yoga sessions: Yang Yoga on Tuesday and Friday at 15:00, Yin Yoga on Thursday at 16:45, and Yin Yoga & Sound Healing on Saturday at 12:00. Each is $20. Which one would you like?','Hay tres sesiones de yoga: Yang Yoga martes y viernes a las 15:00, Yin Yoga los jueves a las 16:45 y Yin Yoga & Sound Healing los sábados a las 12:00. Cada una cuesta $20. ¿Cuál te gustaría?')};
+    if(/schedule|week|class|session|what.s on|whats on|horario|agenda|semana|clases|sesiones|que hay|open|abierto|abren/.test(t))return {t:semana()};
+    if(/thank|gracias|thanks/.test(t))return {t:T('With pleasure. See you at the studio.','Con gusto. Nos vemos en el estudio.')};
+    if(/^(hi|hello|hey|hola|buenas|buenos dias|buen dia|good (morning|afternoon|evening))\b/.test(t))return {t:T('Hi! Welcome to AYANUKA. I can tell you what is on this week, the prices, or save you a spot. What are you looking for?','¡Hola! Te damos la bienvenida a AYANUKA. Puedo contarte qué hay esta semana, los precios, o apartarte un lugar. ¿Qué estás buscando?')};
+    return {t:T('I don\'t have that detail here, so I am passing your question to Yalisa and she will answer you personally. Meanwhile I can help with the schedule, the prices or a booking.','Ese dato no lo tengo aquí, así que le paso tu pregunta a Yalisa y ella te responde personalmente. Mientras tanto puedo ayudarte con la agenda, los precios o una reserva.')};
+  }
+
+  /* ---------- pantalla del chat ---------- */
+  var historia=[], ocupado=false, modo='';
+  function hora(){var a=new Date();return String(a.getHours()).padStart(2,'0')+':'+String(a.getMinutes()).padStart(2,'0')}
+  function abajo(){caja.scrollTop=caja.scrollHeight}
+  function globo(texto,quien){
+    var g=d.createElement('div');g.className='globo '+quien;g.textContent=texto;
+    var h=d.createElement('time');h.textContent=hora();g.appendChild(h);caja.appendChild(g);abajo();
+  }
+  function ficha(r){
+    var es=(estado.l||idioma())==='es', f=d.createElement('div');f.className='ficha';
+    function fila(dl,a,b){var dt=d.createElement('dt');dt.textContent=a;var dd=d.createElement('dd');dd.textContent=b;dl.appendChild(dt);dl.appendChild(dd)}
+    var t=d.createElement('p');t.className='t';t.textContent=es?'Lo que recibe Yalisa':'What Yalisa receives';f.appendChild(t);
+    var dl=d.createElement('dl');
+    fila(dl,es?'Sesión':'Session',r.sesion);fila(dl,es?'Cuándo':'When',r.fecha+' · '+r.hora);fila(dl,es?'Personas':'People',r.personas);fila(dl,es?'Nombre':'Name',r.nombre);
+    f.appendChild(dl);
+    var a=d.createElement('div');a.className='acc';a.setAttribute('aria-hidden','true');
+    var s1=d.createElement('span');s1.className='si';s1.textContent=es?'Confirmar lugar':'Confirm spot';
+    var s2=d.createElement('span');s2.className='yo-r';s2.textContent=es?'Responder yo':'Reply myself';
+    a.appendChild(s1);a.appendChild(s2);f.appendChild(a);
+    var n=d.createElement('p');n.className='nota';n.textContent=es?'Así te llegaría cada pedido. En esta demo no se envió nada.':'This is how each request would reach you. In this demo nothing was sent.';f.appendChild(n);
+    caja.appendChild(f);abajo();
+  }
+  function escribiendo(si){
+    var e=$('escribe');
+    if(si&&!e){e=d.createElement('div');e.className='escribe';e.id='escribe';e.innerHTML='<i></i><i></i><i></i>';caja.appendChild(e);abajo()}
+    if(!si&&e)e.remove();
+  }
+  function saludo(){
+    var a=d.createElement('div');a.className='aviso';
+    a.textContent=idioma()==='es'?'Demo de Rama Lab. Prueba escribirle como un huésped.':'Rama Lab demo. Try writing to it like a guest.';
+    caja.appendChild(a);
+    globo(idioma()==='es'?'¡Hola! Te damos la bienvenida a AYANUKA 🌿 Puedo contarte qué hay esta semana, los precios, o apartarte un lugar en una sesión. ¿Qué estás buscando?':'Hi! Welcome to AYANUKA 🌿 I can tell you what is on this week, the prices, or save you a spot in a session. What are you looking for?','ella');
+  }
+  var ATAJOS={en:['What\'s on this week?','Book sound healing on Friday for 2','How much is the week pass?','¿Hablan español?'],
+              es:['¿Qué hay esta semana?','Quiero reservar sound healing el viernes para 2','¿Cuánto cuesta el pase semanal?','Do you speak English?']};
+  var OTRO='Avez-vous un cours demain ?';
+  function pintarAtajos(){
+    atajos.innerHTML='';
+    ATAJOS[idioma()].concat(modo==='modelo'?[OTRO]:[]).forEach(function(t){var b=d.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){enviar(t)});atajos.appendChild(b)});
+  }
+  function pausa(ms){return new Promise(function(r){setTimeout(r,ms)})}
+  function preguntar(){
+    if(location.protocol==='file:')return Promise.resolve(null);
+    var corte=new AbortController(), reloj=setTimeout(function(){corte.abort()},22000);
+    return fetch('api/chat',{method:'POST',headers:{'Content-Type':'application/json'},signal:corte.signal,body:JSON.stringify({mensajes:historia})})
+      .then(function(r){return r.ok?r.json():null}).then(function(j){clearTimeout(reloj);return j&&j.ok&&j.texto?j:null})
+      .catch(function(){clearTimeout(reloj);return null});
+  }
+  function enviar(texto){
+    texto=(texto||'').trim().slice(0,500);
+    if(!texto||ocupado)return;
+    ocupado=true;boton.disabled=true;campo.value='';campo.style.height='';
+    globo(texto,'yo');historia.push({role:'user',content:texto});
+    var guion=local(texto);              /* el guion sigue la charla siempre, por si hace falta */
+    escribiendo(true);
+    var t0=Date.now();
+    preguntar().then(function(j){
+      var r=j?{t:j.texto,reserva:j.reserva}:guion; modo=j?'modelo':'guion';
+      return pausa(Math.max(0,650-(Date.now()-t0))).then(function(){return r});
+    }).then(function(r){
+      escribiendo(false);globo(r.t,'ella');historia.push({role:'assistant',content:r.t});
+      if(r.reserva)ficha(r.reserva);
+      if($('chat').dataset.modo!==modo){$('chat').dataset.modo=modo;pintarAtajos()}
+      ocupado=false;boton.disabled=false;
     });
-  });
-
-  var cab=document.getElementById('cabecera');
-  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
-  window.addEventListener('scroll',fondo,{passive:true}); fondo();
-
-  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els=document.querySelectorAll('.revela');
-  if(rm||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visto')})}
-  else{
-    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.05});
-    els.forEach(function(el){io.observe(el)});
   }
-  if(!rm&&'IntersectionObserver' in window){
-    var vo=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&v.offsetParent!==null){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.15});
-    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
-  }
+  $('redactar').addEventListener('submit',function(e){e.preventDefault();enviar(campo.value)});
+  campo.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();enviar(campo.value)}});
+  campo.addEventListener('input',function(){campo.style.height='';campo.style.height=Math.min(campo.scrollHeight,96)+'px'});
+  $('de-nuevo').addEventListener('click',function(){if(ocupado)return;historia=[];estado=nuevoEstado();caja.innerHTML='';saludo()});
+
+  var guardado=null;try{guardado=localStorage.getItem(CLAVE)}catch(e){}
+  ponerIdioma(guardado||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'),false);
+  saludo();
 })();
 </script>
-<!-- movimiento:inicio -->
-<style id="mv-css">
-/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
-   "reducir movimiento" todo se ve quieto y completo. */
-.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#8f5f26;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
-.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
-.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
-.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
-.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
-.mv-on .mv.visto{opacity:1;transform:none}
-.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
-@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
-.mv-on .mv-flota{will-change:transform}
-.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
-.mv-on .boton:active{transform:scale(.97)}
-@media (hover:hover){
-  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
-  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
-  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
-  .mv-on .mv-zoom{overflow:hidden}
-  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
-}
-@media (prefers-reduced-motion:reduce){
-  .mv-progreso{display:none}
-  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
-  .mv-on .mv-flota{transform:none!important}
-}
-</style>
-<script id="mv-js">
-(function(){
-"use strict";
-var d=document,raiz=d.documentElement;
-if(!("IntersectionObserver" in window))return;
-var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-raiz.classList.add("mv-on");
-function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
-function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
-function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
-var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
-var hero=secciones[0];
-
-/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
-if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
-  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
-
-/* 2. Revelado al entrar: todo lo que no tenía .revela */
-var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
-var lista=[];
-secciones.forEach(function(s){ if(s===hero)return;
-  $(sel,s).forEach(function(e){
-    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
-    if(fijo(e)||carrusel(e))return;
-    e.classList.add("mv");
-    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
-    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
-    lista.push(e)})});
-/* escalonado entre hermanos */
-lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
-  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
-/* fotos con zoom suave al pasar el mouse */
-$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
-
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
-function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
-lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
-/* red de seguridad: nada queda invisible */
-function soltar(){
-  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
-  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
-  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
-addEventListener("load",function(){setTimeout(soltar,400)});
-var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
-d.addEventListener("click",function(){setTimeout(soltar,60)},true);
-
-/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
-var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
-var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
-flotan.forEach(function(e){e.classList.add("mv-flota")});
-var pend=false;
-function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
-  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
-  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
-  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
-    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
-function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
-addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
-
-/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
-if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
-  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
-    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
-    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
-    requestAnimationFrame(paso)})},{threshold:.6});
-  cif.forEach(function(e){io2.observe(e)})}
-})();
-</script>
-<!-- movimiento:fin -->
-<script>/* primera pantalla limpia (Rama, 13 dic) */(function(){var h=document.documentElement;function b(){h.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}window.addEventListener('scroll',b,{passive:true});window.addEventListener('resize',b);b()})();</script>
 </body>
 </html>
