@@ -24,6 +24,12 @@
       "evento": "nota",
       "nota": "10 dic: vi su historia: reel aéreo de casas sobre el agua, 'Shoveling snow this week?'",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-13",
+      "evento": "perdio",
+      "nota": "Rama 13 dic (doc Revisión de demos): su web ya funciona y es más linda que la demo; no tiene sentido el caso. Dado de baja.",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -63,11 +69,8 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "calentando",
-  "proxima": {
-    "accion": "t2",
-    "fecha": "2026-12-10"
-  },
+  "etapa": "perdida",
+  "proxima": null,
   "dinero": {
     "cobrado": 0,
     "por_cobrar": 0,

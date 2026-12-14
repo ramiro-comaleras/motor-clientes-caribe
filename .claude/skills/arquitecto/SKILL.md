@@ -42,7 +42,7 @@ La página tiene que sentirse como pasar fotos, no como leer un documento. Rama 
 - Si la marca no tiene esa imagen, buscala en orden: 1) su Instagram o su web (sus propias fotos); 2) tomas de Rama de `biblioteca-web/` del mismo tipo (por ejemplo, arrecife o bajo el agua); 3) si no hay, la sección se resuelve con diseño (tipografía grande, color) y se anota en `diseno.md` como "falta foto de X: pedírsela a la marca". Nunca stock que finja ser del negocio.
 - Cada foto una sola vez.
 - Tapá las fugas 1 a 3 de la radiografía (por ejemplo: reserva directa visible, WhatsApp con texto precargado, inglés y español).
-- En el móvil, barra fija abajo: WhatsApp · Reservar.
+- Sin barra fija abajo (Rama, 13 dic). WhatsApp va como botón flotante redondo abajo a la derecha (`.wa-flota`), en celu y PC. El menú es de pantalla completa con la tipografía de la marca (`.abre-menu` + `.menu-pleno`); no repitas el mismo encabezado en todas.
 - Bilingüe EN/ES con selector, si el público es internacional.
 - Arriba, la franja fina: "Propuesta para <marca> · Rama Lab".
 - **No inventes nada:** ni reseñas, ni precios, ni premios, ni años. Si falta una foto, se resuelve con diseño, nunca con stock ni con personas generadas con IA.
