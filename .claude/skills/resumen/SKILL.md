@@ -41,5 +41,11 @@ python3 scripts/venta.py abrir casos/<slug>
 ```
 Lee las fechas de los tiempos que escribiste en `contacto.tiempos[].cuando` y deja `casos/<slug>/venta.json`: con eso el caso entra en la Hoja de hoy el día que le toca. Escribí las fechas siempre con día y número («Lun 14 a mié 16 de diciembre») y cada paso del tiempo 1 empezando por su día («Lun 14: seguí…»). Si el script avisa que no entendió una fecha: `python3 scripts/venta.py abrir casos/<slug> --t1 AAAA-MM-DD`.
 
-## 6. Al terminar
-Commit de `resumen.json`, `resumen.html`, `resumen-url.txt` y `venta.json`. Primera línea del mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo el link de la página.
+## 6. Sumá el caso al tablero
+```
+python3 scripts/tablero.py
+```
+Rehace `fabrica/tablero.html`: la página con todos los casos en el formato fijo de Rama (nombre, dónde es, rubro, problemática, solución) y el calendario de toques. El caso nuevo entra solo: la problemática sale de `radiologo.fugas`, la solución de `demo_web.como_tapa_las_fugas` y las fechas de `venta.json`. Por eso las fugas van con título corto y dato medido, y cada línea de `como_tapa_las_fugas` responde a una fuga. Mirá en la salida que el rubro deducido esté bien (Hotel, Tours, Surf, Buceo, Inmobiliaria, Restaurante, Wellness); si no, agregá `"rubro"` a `resumen.json` y corré de nuevo. Republicá sobre el mismo artifact: el link está en `fabrica/tablero-url.txt` (versión con `get_artifact`, después `publish_files` con `index.html` = `fabrica/tablero.html`).
+
+## 7. Al terminar
+Commit de `resumen.json`, `resumen.html`, `resumen-url.txt`, `venta.json` y `fabrica/tablero.html`. Primera línea del mensaje: `Caso <slug> listo para Rama: casos/<slug>`, y debajo el link de la página.

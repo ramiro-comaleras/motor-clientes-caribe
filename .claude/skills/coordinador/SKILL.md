@@ -49,6 +49,10 @@ La demo es la mitad. La otra mitad está en `fabrica/LEEME.md`: oferta → venta
 | Caso nuevo cerrado | Hilo `ofertador` para su propuesta. |
 | Clientes con mensualidad | Una vez por mes, hilo `cuidador` por cliente. |
 
+Todos los casos en una página (formato fijo: nombre, dónde es, rubro, problemática, solución) y el calendario de toques: `python3 scripts/tablero.py` y republicar sobre `fabrica/tablero-url.txt`. Hacelo cada vez que un caso se cierra, se pausa, se descarta o cambia de fechas, y pasale ese link a Rama cuando pida «el resumen de todo» o «el calendario».
+
+La plataforma de demos (donde Rama anota cambios, tilda el contacto y copia mensajes): `python3 scripts/plataforma.py` y republicar `fabrica/plataforma/` sobre `fabrica/plataforma-url.txt`, en los mismos momentos. Cuando Rama diga "aplicá los cambios", sus pedidos están en la colección `notas` de ese artifact: seguí `fabrica/plataforma.md`.
+
 Estado comercial: `python3 scripts/venta.py lista`. La Hoja de hoy se rehace cada mañana siguiendo `fabrica/corrida-diaria.md` y queda siempre en el mismo link (`fabrica/hoja-url.txt`).
 
 ## Cómo hablás

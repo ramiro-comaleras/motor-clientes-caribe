@@ -10,6 +10,8 @@ Escritos desde cero para correr en el entorno en la nube del proyecto (Python 3)
 | `publicar.py` | `casos/<slug>` → proyecto de Vercel `<slug>-ramalab`, URL en `url.txt`, `"publica": true` | `VERCEL_TOKEN` (y `VERCEL_TEAM_ID` si va en un equipo) |
 | `cazar.py` | `"<tipo>" "<lugar>" [--pagina N] [--salida archivo.json]` (Google Maps, cualquier país, 1 crédito por llamada) | `SERPAPI_KEY` |
 | `resumen.py` | `casos/<slug>` → `casos/<slug>/resumen.html` desde `resumen.json` (plantilla `plantilla-resumen.html`; capturas achicadas adentro) | Pillow |
+| `tablero.py` | todos los casos → `fabrica/tablero.html`: fichas con el formato fijo (nombre, dónde es, rubro, problemática, solución) y calendario de toques (plantilla `plantilla-tablero.html`) | ninguna |
+| `plataforma.py [--frescas]` | todos los casos → `fabrica/plataforma/` (index.html + miniaturas): la app donde Rama ve las demos, anota cambios, tilda el contacto y copia mensajes (plantilla `plantilla-plataforma.html`; datos guardados en `fabrica/plataforma.md`) | ninguna |
 | `toques.py` | `hoy [--fecha AAAA-MM-DD]` · `calendario` · `anotar casos/<slug> "<texto>"` (lee el Tiempo 1 de cada `contacto.md`; pausas en `toques/pausados.json`, cuentas corregidas en `toques/cuentas.json`; rutina en `toques/rutina.md`) | nada |
 | `admin.py` | `casos/<slug> [--iniciar]` → `casos/<slug>/admin.html` (panel del dueño con métricas de muestra; ver abajo) | nada |
 | `animar.py` | `casos/<slug> [--acento "#hex"]` → inserta el movimiento de Rama Lab en `index.html` (plantilla `plantilla-movimiento.html`; se puede volver a correr) | nada |
