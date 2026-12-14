@@ -304,6 +304,13 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
 .menu-pleno .boton{align-self:flex-start}
 @media (prefers-reduced-motion:reduce){.menu-pleno,.menu-pleno nav a{transition:none}}
 </style>
+<style>
+/* pedido de Rama (doc del 12 dic): hero con la foto "selva de fondo" y fotos de olas más grandes */
+.pleno .foto-hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+@media (max-width:759px){.pleno .foto-hero{object-position:74% 50%;transform:scale(1.45);transform-origin:70% 100%}.hero .sub{display:none}
+.galeria figure{flex:0 0 92%}.galeria .marco{height:auto;max-height:none;aspect-ratio:1}}
+@media (min-width:760px){.galeria .fila.seis{grid-template-columns:repeat(2,1fr);gap:18px}.galeria .marco{aspect-ratio:1}}
+</style>
 </head>
 <body>
 <div class="franja"><span data-lang="es">Propuesta para Bocas Surf Sessions · Rama Lab</span><span data-lang="en">Proposal for Bocas Surf Sessions · Rama Lab</span></div>
@@ -324,12 +331,10 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
 <main id="inicio">
   <!-- A · hero: el nombre de la marca es el título. Móvil: su reel del 5 oct fundido a la toma de Rama red-frog-bahia-aerea-alta. Escritorio: toma de Rama red-frog-costa-palmeras-seguimiento. -->
   <section class="pleno hero sobre-imagen" style="--arriba:rgba(14,58,60,.45);--abajo:var(--crema)">
-    <video class="h" data-auto muted loop playsinline preload="metadata" poster="hero-horizontal.jpg" aria-hidden="true"><source src="hero-horizontal.mp4" type="video/mp4"></video>
-    <video class="v" data-auto muted loop playsinline preload="metadata" poster="hero-vertical.jpg" aria-hidden="true"><source src="hero-vertical.mp4" type="video/mp4"></video>
+    <img class="foto-hero" src="fotos/aire-selva.jpg" alt="Surfista del crew volando sobre la ola con la selva de fondo" width="1080" height="1080" fetchpriority="high">
     <div class="velo"></div>
     <div class="contenedor">
       <div class="bloque">
-        <img class="sello entra" src="fotos/logo.jpg" alt="Logo de Bocas Surf Sessions" width="76" height="76">
         <span class="etiqueta entra" style="--i:1">Local surf guide · Bocas del Toro</span>
         <h1 aria-label="Bocas Surf Sessions"><span class="l"><span style="--i:1">Bocas Surf</span></span><span class="l"><span style="--i:2">Sessions</span></span></h1>
         <p class="lema entra" style="--i:3" data-lang="es">Surfea con los locales de&nbsp;Bocas.</p>
