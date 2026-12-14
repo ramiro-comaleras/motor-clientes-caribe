@@ -1,0 +1,49 @@
+{
+  "slug": "rebequet-boquete",
+  "marca": "Rebequet",
+  "idioma": "es",
+  "medido": "2026-12-14",
+  "titular": "La web que le falta a Rebequet",
+  "bajada": "Una web propia para Rebequet: el hotel y el Coffee Corner juntos, con tus fotos y tu marca, y cada botón de reserva abre tu mismo motor.",
+  "vimos": [
+    {
+      "titulo": "Google abre directo un formulario de fechas",
+      "dato": "El botón de sitio web de tu ficha de Google lleva al motor de reservas. Lo primero que se ve es elegir llegada y salida; las habitaciones y el café quedan después.",
+      "fuente": "Ficha de Google y us2.cloudbeds.com/reservation/yLAk3o en un celular, 14 de diciembre de 2026"
+    },
+    {
+      "titulo": "rebequetpa.com muestra anuncios de otros",
+      "dato": "El dominio de tu correo abre una página estacionada de GoDaddy con enlaces a paquetes de vacaciones y pasajes.",
+      "fuente": "rebequetpa.com en un celular, 14 de diciembre de 2026"
+    },
+    {
+      "titulo": "El Coffee Corner solo está en Instagram",
+      "dato": "Tus 6 publicaciones más nuevas son del café, pero no encontré una página con la carta, el horario ni cómo llegar, ni un enlace de WhatsApp.",
+      "fuente": "Instagram @estoesrebequet y tu motor de reservas"
+    }
+  ],
+  "propuesta": [
+    "Tu marca tal cual es: el oliva, el arco del logo y tus fotos, con el nombre grande y un solo botón en la primera pantalla.",
+    "Las dos habitaciones con carrusel de fotos, camas, capacidad y lo que incluyen, y un botón Ver precio que abre tu mismo motor de reservas.",
+    "El Coffee Corner con sección propia: croissants, empanadas, bebidas y la carta de temporada, abierto a huéspedes y al público.",
+    "Lo que hoy preguntan por mensaje, ya respondido: check-in, desayuno, traslado al aeropuerto, depósito y cancelación. Con mapa y WhatsApp con enlace.",
+    "En español y en inglés, publicada en tu dominio rebequetpa.com y lista para medir cada salida al motor."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó 'reservas': ya tienen Cloudbeds y funciona. La web manda a su motor.",
+    "El dron va como opcional a USD 250 (precio tuyo del 7-dic-2026). La marca está en Boquete: confirmá si se suma el traslado antes de mandar la propuesta.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Faltan del cliente: tarifa más baja, horario y carta del café, confirmar WhatsApp y acceso al dominio rebequetpa.com (está en GoDaddy)."
+  ],
+  "demo": "https://rebequet-boquete-ramalab.vercel.app",
+  "fecha": "2026-12-14",
+  "clave": "2f98e4"
+}

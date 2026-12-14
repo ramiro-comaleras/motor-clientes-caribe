@@ -1,0 +1,50 @@
+{
+  "slug": "rebequet-boquete",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "REBEQUET Boutique Hotel & Coffee Corner",
+  "instagram": "estoesrebequet",
+  "lugar": "Boquete, Chiriquí, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2026-12-28",
+      "hasta": "2026-12-30",
+      "pasos": [
+        {
+          "fecha": "2026-12-28",
+          "texto": "Lun 28: seguí @estoesrebequet y me gusta al posteo 2 (el reel de Navidad). https://www.instagram.com/p/DgicHSEBCWg/"
+        },
+        {
+          "fecha": "2026-12-29",
+          "texto": "Mar 29: me gusta al posteo 4 (los cuatro croissants). Mirar sus historias. https://www.instagram.com/p/DgLHjyTnArh/"
+        },
+        {
+          "fecha": "2026-12-30",
+          "texto": "Mié 30: me gusta al posteo 5 (cómo hacen el Geisha Nog). Mirar sus historias. https://www.instagram.com/p/DgGmkoBAyt7/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-02",
+      "hasta": "2027-01-05"
+    },
+    "t4": {
+      "tope": "2027-01-08"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2026-12-28"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-14"
+}

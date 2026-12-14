@@ -1,0 +1,288 @@
+{
+ "marca": "REBEQUET Boutique Hotel & Coffee Corner",
+ "tipo": "Hotel boutique con cafetería de especialidad",
+ "rubro": "Hotel",
+ "lugar": "Boquete, Chiriquí, Panamá",
+ "instagram": "estoesrebequet",
+ "demo": "https://rebequet-boquete-ramalab.vercel.app",
+ "en_una_frase": "Tienen 7.319 seguidores, 4,5 en Google y una marca cuidada, pero no tienen web: Google manda a un formulario de fechas y su dominio muestra anuncios de GoDaddy. Les armamos la web que les falta, con el hotel y el Coffee Corner, y cada botón abre su mismo motor de reservas.",
+ "ofrecer_primero": "La web en su dominio rebequetpa.com (ya está la demo). No se les vende motor de reservas: ya tienen Cloudbeds. De segundo, video con dron de Boquete y del edificio.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "7.319 seguidores y ninguna web",
+  "por_que": [
+   "Su ficha de Google abre directo el motor de Cloudbeds: lo primero que se ve es «Check-in → Check-out».",
+   "rebequetpa.com, el dominio de su correo, muestra una página estacionada de GoDaddy con anuncios.",
+   "Marca con identidad propia y dos productos en un lugar: habitaciones y un café de especialidad abierto al público."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "7.319 seguidores · último posteo 9 dic 2026 · 88 publicaciones, lo reciente es todo del café"
+   ],
+   [
+    "Web",
+    "No tiene. Google manda a us2.cloudbeds.com/reservation/yLAk3o"
+   ],
+   [
+    "Google",
+    "4,5 · 282 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Motor Cloudbeds, 1 toque desde Google. Funciona."
+   ],
+   [
+    "Quién decide",
+    "No aparece"
+   ],
+   [
+    "Contacto",
+    "+507 6381-1228 · Reservas@rebequetpa.com"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Los Establos, Firefly, Riverside Inn, Oasis, Linda Vista, Rocca Vento",
+    "Web propia con motor que anda"
+   ],
+   [
+    "The Coffee Estate Inn",
+    "Web con WhatsApp con texto precargado"
+   ],
+   [
+    "Boutique Hotel Los Abetos",
+    "Web propia y WhatsApp"
+   ],
+   [
+    "Hotel Central Boquete",
+    "Su dominio redirige a un blog ajeno; no se confirmó a fondo. Posible próximo caso."
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Lo que abre su ficha de Google en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Lo mismo en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "El que compara hoteles no tiene dónde enamorarse",
+  "fugas": [
+   [
+    "No tienen web: Google manda a un formulario",
+    "El botón «sitio web» de su ficha de Google abre el motor de Cloudbeds. Fotos, habitaciones y café quedan abajo o detrás de elegir fechas; el que compara termina en Booking o TripAdvisor."
+   ],
+   [
+    "Su dominio muestra anuncios de otros",
+    "rebequetpa.com abre «parked free, courtesy of GoDaddy.com» con enlaces a Vacation Packages y Cheap Airfare. Visto tres veces el 14 dic 2026."
+   ],
+   [
+    "El Coffee Corner no existe fuera de Instagram",
+    "Los 6 posteos más nuevos son del café (hasta 233 me gusta), pero no hay página con carta, horario ni cómo llegar, ni WhatsApp con enlace."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "14 dic 2026, 11:47, 11:50 y 12:03 UTC: el motor carga bien; el dominio propio mostró GoDaddy las tres veces"
+   ],
+   [
+    "Toques hasta reservar",
+    "1 desde Google (el motor anda: no es la fuga)"
+   ],
+   [
+    "Medición",
+    "GA4 y GTM de Cloudbeds; propios, no"
+   ],
+   [
+    "OTAs",
+    "Booking.com, TripAdvisor y Hotels.com"
+   ],
+   [
+    "Anuncios",
+    "No se pudo verificar"
+   ],
+   [
+    "Prioridad",
+    "B: el motor anda; pierden por no tener vidriera propia"
+   ]
+  ],
+  "frase": "Tu Google manda a un formulario de fechas y tu dominio rebequetpa.com muestra anuncios de GoDaddy. Te armé la web que les falta, con el hotel y el Coffee Corner, y cada botón de reserva abre tu mismo Cloudbeds.",
+  "capturas": [
+   [
+    "radiografia/dominio-propio-movil.png",
+    "rebequetpa.com hoy: página de GoDaddy con anuncios"
+   ],
+   [
+    "antes-movil.png",
+    "Lo primero que ve quien llega desde Google"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su marca hecha web, con su mismo motor al final",
+  "como_tapa_las_fugas": [
+   "Una web que primero muestra el hotel (dos habitaciones con carrusel de fotos) y después pide fechas; cada «Ver precio» abre su mismo Cloudbeds.",
+   "Pensada para vivir en rebequetpa.com, el dominio que ya usan en el correo y hoy muestra anuncios.",
+   "El Coffee Corner con sección propia (croissants, empanadas, bebidas), WhatsApp con enlace y todo en español e inglés, listo para medir."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: el edificio de noche y la marca"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Fechas que abren su Cloudbeds"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Deluxe King con carrusel y Ver precio"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "El Coffee Corner"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Antes de llegar: preguntas"
+   ],
+   [
+    "despues-escritorio.png",
+    "La portada en la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 4 cambios: en el celu la foto del hero era casi todo cielo y el texto tapaba el edificio, el arco del logo pisaba las luces, el logo del cierre dejaba un hueco y había una foto repetida."
+   ],
+   [
+    "Versión 2",
+    "APROBADA y publicada."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español y en inglés: scroll horizontal 0, errores de consola 0, nada invisible, ninguna foto repetida ni estirada. chequeo.py ok."
+ },
+ "contacto": {
+  "idioma": "español de tú (hotel panameño); si contestan en inglés, seguí en inglés",
+  "antes": "Antes de mandarlo: abrí rebequetpa.com en el celu. Tiene que seguir saliendo la página de GoDaddy con anuncios. Si ya hay una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 28 a mié 30 de diciembre",
+    "pasos": [
+     "Lun 28: seguí @estoesrebequet y me gusta al posteo 2 (el reel de Navidad). https://www.instagram.com/p/DgicHSEBCWg/",
+     "Mar 29: me gusta al posteo 4 (los cuatro croissants). Mirar sus historias. https://www.instagram.com/p/DgLHjyTnArh/",
+     "Mié 30: me gusta al posteo 5 (cómo hacen el Geisha Nog). Mirar sus historias. https://www.instagram.com/p/DgGmkoBAyt7/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Sáb 2 a mar 5 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben algo del café o una bebida",
+      "Ese Geisha Nog me dejó con curiosidad. ¿Lo hacen con geisha de Boquete?"
+     ],
+     [
+      "Si suben croissants o repostería",
+      "El de pistacho se ve tremendo. ¿Los hornean ahí mismo todos los días?"
+     ],
+     [
+      "Si suben una habitación o el edificio",
+      "Qué bien quedó el edificio. ¿Las habitaciones están arriba del café?"
+     ],
+     [
+      "Si suben el jardín o la decoración",
+      "Qué lindo se ve el jardín de noche con las luces."
+     ],
+     [
+      "Si no suben historias hasta el mar 5: comentario en el posteo 4",
+      "Cuatro croissants y no sé cuál elegir. El de pistacho primero."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar, si contestan",
+    "cuando": "Cuando contesten",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro. Hago video con dron y páginas web para hoteles y cafés del Caribe y de Chiriquí."
+     ],
+     [
+      "Algo real de ellos",
+      "Me llamó la atención que tienen hotel y café de especialidad en el mismo lugar, y lo cuidada que está la marca."
+     ],
+     [
+      "La pregunta que abre el tema",
+      "Una pregunta: la gente que reserva habitación, ¿les llega más por Booking o directo por el enlace de Google?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Mié 6 a vie 8 de enero, o antes si la charla está caliente",
+    "pasos": [
+     "Antes de mandarlo: abrí rebequetpa.com en el celu: tiene que seguir saliendo la página de GoDaddy."
+    ],
+    "mensajes": [
+     [
+      "DM del ofrecimiento",
+      "Un detalle que vi: si alguien escribe rebequetpa.com, el dominio de tu correo, sale una página de GoDaddy con anuncios, y tu ficha de Google abre directo el formulario de fechas. Te armé cómo se vería tu web con tus fotos, el hotel y el Coffee Corner juntos, y cada botón abre tu mismo motor de reservas: https://rebequet-boquete-ramalab.vercel.app ¿Te sirve una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Seguimiento a los 4 días del DM",
+    "Te lo dejo por acá por si se perdió: https://rebequet-boquete-ramalab.vercel.app Si ahora no es el momento, dime y no te escribo más por esto."
+   ],
+   [
+    "Si no contestaron nunca: un solo seguimiento el lun 11 de enero",
+    "Un detalle que vi: si alguien escribe rebequetpa.com, el dominio de tu correo, sale una página de GoDaddy con anuncios, y tu ficha de Google abre directo el formulario de fechas. Te armé cómo se vería tu web con tus fotos, el hotel y el Coffee Corner juntos, y cada botón abre tu mismo motor de reservas: https://rebequet-boquete-ramalab.vercel.app ¿Te sirve una llamada de 15 minutos?"
+   ],
+   [
+    "Si tampoco contestan",
+    "Se cierra. No insistas más por Instagram."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Abrí su motor desde el celu y anotá la tarifa más baja: la demo no tiene «desde US$X».",
+  "Probá si el botón de fechas de la demo precarga las fechas en su Cloudbeds.",
+  "Pedí horario y carta con precios del café.",
+  "Confirmá que el +507 6381 1228 tiene WhatsApp.",
+  "No aparece quién decide: todo va a la cuenta de la marca.",
+  "La demo va sin tomas tuyas (son de Bocas): es el pie para ofrecer dron en Boquete."
+ ],
+ "no_decir": [
+  "Que «no tienen web» como reproche: tienen motor y funciona.",
+  "Que pierden reservas: no se midió cuántas.",
+  "Precios tuyos por chat.",
+  "Ofrecerles motor de reservas: ya tienen Cloudbeds."
+ ],
+ "preguntas_llamada": [
+  "De cada 10 reservas, ¿cuántas entran directo y cuántas por Booking?",
+  "¿Sabían que rebequetpa.com abre una página de GoDaddy con anuncios?",
+  "¿Los huéspedes llegan sabiendo del café, y la gente del café sabe que hay habitaciones?"
+ ]
+}

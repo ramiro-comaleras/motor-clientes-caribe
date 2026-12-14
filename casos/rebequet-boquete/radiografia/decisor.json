@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "dominio": "rebequetpa.com",
+  "organizacion": null,
+  "patron_correo": null,
+  "correos_genericos": [
+    "reservas@rebequetpa.com"
+  ],
+  "probable_decisor": null,
+  "personas": [
+    {
+      "nombre": null,
+      "cargo": null,
+      "seniority": null,
+      "departamento": null,
+      "correo": "reservas@rebequetpa.com",
+      "tipo_correo": "generic",
+      "confianza": 75,
+      "verificacion": null,
+      "linkedin": null,
+      "twitter": null,
+      "fuentes": [
+        "https://dpr.com.pa/agent/hotel-rebequet-coffee-corner",
+        "https://us2.cloudbeds.com:443/es/reservation/yLAk3o"
+      ],
+      "puntaje_decisor": 0
+    }
+  ],
+  "persona_buscada": null,
+  "nota": "Datos públicos de Hunter: citá la fuente en la ficha. Si no hay personas, 'no aparece'."
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "rebequet-boquete",
+  "creado": "2026-12-14T11:48:50+00:00",
+  "actualizado": "2026-12-14T12:07:32+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "",
+  "historial": [
+    {
+      "fecha": "2026-12-14T11:48:50+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-14T11:48:50+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-14T11:53:01+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-14T11:53:01+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-14T11:53:33+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-14T11:53:33+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-14T12:04:46+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-14T12:04:46+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-14T12:04:46+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-14T12:07:32+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "",
+      "rondas": 1
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "url": "https://us2.cloudbeds.com/reservation/yLAk3o",
+  "url_final": "https://us2.cloudbeds.com/es/reservation/yLAk3o?currency=usd",
+  "estado_http": 200,
+  "nombre": "Rebequet",
+  "titulo": "Buscar disponibilidad – Hotel Boutique Rebequet",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": true,
+    "ga4_ids": [
+      "G-GDN11DGBXF",
+      "G-Z8KDVZYJ2Z"
+    ],
+    "gtm": true,
+    "gtm_ids": [
+      "GTM-5QRQZPX"
+    ],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Avanzar al contenido principal",
+      "href": "https://us2.cloudbeds.com/es/reservation/yLAk3o?currency=usd#main-content",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": true,
+      "y_px": 0
+    },
+    {
+      "texto": "Hotel Boutique Rebequet",
+      "href": "https://us2.cloudbeds.com/es/reservation/yLAk3o",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": true,
+      "y_px": 12
+    },
+    {
+      "texto": "Check-in",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": true,
+      "y_px": 185
+    },
+    {
+      "texto": "+50763811228",
+      "href": "tel:+50763811228",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 1844
+    },
+    {
+      "texto": "Reservas@rebequetpa.com",
+      "href": "mailto:Reservas@rebequetpa.com",
+      "destino": "correo",
+      "primera_pantalla": false,
+      "y_px": 1868
+    },
+    {
+      "texto": "+",
+      "href": "https://us2.cloudbeds.com/es/reservation/yLAk3o?currency=usd#",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": false,
+      "y_px": 1920
+    },
+    {
+      "texto": "−",
+      "href": "https://us2.cloudbeds.com/es/reservation/yLAk3o?currency=usd#",
+      "destino": "motor_de_reservas",
+      "primera_pantalla": false,
+      "y_px": 1950
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Avanzar al contenido principal",
+      "Hotel Boutique Rebequet",
+      "Check-in"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Rebequet&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=us2.cloudbeds.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

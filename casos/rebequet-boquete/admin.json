@@ -1,0 +1,39 @@
+{
+  "slug": "rebequet-boquete",
+  "marca": "Rebequet",
+  "acento": "#5f6648",
+  "oscuro": "#262b1d",
+  "fondo": "#f8f4ea",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Jost\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Jost:wght@400;500;600&display=swap",
+  "idioma_inicial": "es",
+  "accion": {
+    "es": "Ver precio",
+    "en": "See rates"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "Deluxe King",
+      "en": "Deluxe King"
+    },
+    {
+      "es": "Deluxe Double Queen",
+      "en": "Deluxe Double Queen"
+    },
+    {
+      "es": "Coffee Corner",
+      "en": "Coffee Corner"
+    },
+    {
+      "es": "Antes de llegar",
+      "en": "Before you arrive"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55
+}
