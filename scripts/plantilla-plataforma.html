@@ -89,6 +89,10 @@ main{padding:22px max(16px,2.4vw) 80px;display:flex;flex-direction:column;gap:18
 .btn.main{background:var(--coral);color:var(--coralk)}
 .btn.osc{background:var(--sea);color:#fff}
 .btn.chico{min-height:34px;padding:0 12px;font-size:13px}
+a.ig{box-shadow:inset 0 0 0 1.5px #c13584;background:transparent;gap:6px}
+a.ig svg{width:16px;height:16px;stroke:#c13584;fill:none;stroke-width:2}
+td a.igt{display:block;font-weight:700;font-size:12.5px;color:#c13584;text-decoration:none;margin-top:2px}
+.sin-ig{font-size:12.5px;color:var(--mute)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .filtros{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}
 .filtros button{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:700;min-height:36px}
@@ -281,6 +285,9 @@ function pendientes(slug){return S.notas.filter(function(n){return !n.hecho&&(sl
 /* ---------- piezas ---------- */
 var IC={resumen:'<path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/>',demos:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',cambios:'<path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/>',contacto:'<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>',mensajes:'<path d="M4 5h16v11H9l-5 4z"/>',calendario:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',fuera:'<circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/>'};
 var SEC=[['resumen','Resumen'],['demos','Demos'],['cambios','Cambios'],['contacto','Contacto'],['mensajes','Mensajes'],['calendario','Calendario'],['fuera','Fuera del plan']];
+var IGI='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>';
+function igUrl(c){return 'https://www.instagram.com/'+encodeURIComponent(c.instagram)+'/'}
+function ig(c,cl){return c.instagram?'<a class="btn ig '+(cl||'')+'" href="'+igUrl(c)+'" target="_blank" rel="noopener" aria-label="Instagram de '+esc(c.marca)+'">'+IGI+'@'+esc(c.instagram)+'</a>':'<span class="sin-ig">Instagram: no se pudo verificar</span>'}
 function chipsDe(c){var h='<span class="chip rubro">'+esc(c.rubro)+'</span><span class="chip">'+esc(c.zona)+'</span>';
   if(c.situacion==='fuera')h+='<span class="chip alerta">Descartada</span>';else if(c.situacion!=='activo')h+='<span class="chip alerta">'+esc(ETAPA[c.etapa]||c.etapa)+'</span>';return h}
 function etapaDe(c){var u='';PASOS.forEach(function(k){if(paso(c.slug,k).v)u=k});return u?PASO[u][0]:'Sin contactar'}
@@ -289,7 +296,7 @@ function tarjetaDemo(c){var p=pendientes(c.slug);
   return '<article class="demo"><a class="foto" href="#demo-'+c.slug+'" aria-label="Abrir '+esc(c.marca)+'">'+(c.img_pc?'<img src="'+esc(c.img_pc)+'" alt="" loading="lazy">':'')+(p?'<span class="chip alerta" style="background:var(--panel)">'+p+(p===1?' cambio pendiente':' cambios pendientes')+'</span>':'')+'</a>'+
   '<div class="cuerpo"><div class="chips">'+chipsDe(c)+'</div><h3 class="marca"><a href="#demo-'+c.slug+'">'+esc(c.marca)+'</a></h3>'+
   '<div>'+puntos(c)+'<p class="linea" style="margin-top:6px"><span>Contacto</span><b>'+esc(etapaDe(c))+'</b></p></div>'+
-  '<div class="pie"><a class="btn main chico" href="'+esc(c.demo)+'" target="_blank" rel="noopener">Ver demo</a><a class="btn chico" href="#demo-'+c.slug+'">Notas y mensajes</a></div></div></article>'}
+  '<div class="pie"><a class="btn main chico" href="'+esc(c.demo)+'" target="_blank" rel="noopener">Ver demo</a><a class="btn chico" href="#demo-'+c.slug+'">Notas y mensajes</a>'+ig(c,'chico')+'</div></div></article>'}
 function notaHtml(n,conMarca){var c=C[n.slug];
   return '<div class="nota'+(n.hecho?' hecha':'')+'"><input type="checkbox" id="n-'+esc(n.id)+'" data-nota="'+esc(n.id)+'"'+(n.hecho?' checked':'')+' aria-label="Marcar como hecho"><div class="t"><p class="txt">'+link(n.texto)+'</p>'+
   (n.respuesta?'<p class="resp">'+link(n.respuesta)+'</p>':'')+
@@ -319,7 +326,7 @@ function toquesDe(f){var ev=(EV[f]||[]).filter(function(e){return e.k!=='hecho'}
     if(e.k==='t2')txt=(e.f===e.hasta?'Último día de la ventana.':'Ventana abierta hasta el '+corta(e.hasta)+'.')+' Una sola respuesta, según lo que suban.';
     if(e.k==='t4')txt='Si no contestaron antes, hoy es el tope para mandar el ofrecimiento.';
     var ya=paso(e.s,e.k).v;
-    h+='<div class="toque" style="--c:var(--'+e.k+')"><div><b>'+esc(c.marca)+(ya?' <span class="chip ok" style="display:inline">hecho</span>':'')+'</b><span>'+TIEMPO[e.k]+'</span><span class="que">'+link(txt)+'</span></div><a class="btn chico" href="#demo-'+e.s+'">Abrir</a></div>'});
+    h+='<div class="toque" style="--c:var(--'+e.k+')"><div><b>'+esc(c.marca)+(ya?' <span class="chip ok" style="display:inline">hecho</span>':'')+'</b><span>'+TIEMPO[e.k]+'</span><span class="que">'+link(txt)+'</span></div>'+ig(c,'chico')+'<a class="btn chico" href="#demo-'+e.s+'">Abrir</a></div>'});
   return h}
 
 /* ---------- vistas ---------- */
@@ -349,7 +356,7 @@ V.demos=function(){
 V.demo=function(slug){var c=C[slug];if(!c||c.situacion!=='activo')return V.demos();
   var w=webUrl(c.web),ns=S.notas.filter(function(n){return n.slug===slug});
   var h='<a class="volver" href="#demos">‹ Todas las demos</a><div class="cab"><h1>'+esc(c.marca)+'</h1><div class="chips">'+chipsDe(c)+'<span class="chip">'+esc(etapaDe(c))+'</span></div><p>'+esc(c.frase||'')+'</p></div>';
-  h+='<div class="chips" style="gap:8px"><a class="btn main" href="'+esc(c.demo)+'" target="_blank" rel="noopener">Ver demo</a>'+(w?'<a class="btn" href="'+esc(w)+'" target="_blank" rel="noopener">Su web de hoy</a>':'')+(c.instagram?'<a class="btn" href="https://www.instagram.com/'+encodeURIComponent(c.instagram)+'/" target="_blank" rel="noopener">@'+esc(c.instagram)+'</a>':'')+(c.resumen?'<a class="btn" href="'+esc(c.resumen)+'" target="_blank" rel="noopener">Resumen del caso</a>':'')+'</div>';
+  h+='<div class="chips" style="gap:8px"><a class="btn main" href="'+esc(c.demo)+'" target="_blank" rel="noopener">Ver demo</a>'+(w?'<a class="btn" href="'+esc(w)+'" target="_blank" rel="noopener">Su web de hoy</a>':'')+ig(c)+(c.instagram?'<a class="btn ig" href="https://ig.me/m/'+encodeURIComponent(c.instagram)+'" target="_blank" rel="noopener">Escribirle por Instagram</a>':'')+(c.resumen?'<a class="btn" href="'+esc(c.resumen)+'" target="_blank" rel="noopener">Resumen del caso</a>':'')+'</div>';
   h+='<div class="dos"><div style="display:grid;gap:18px">';
   if(c.img_pc||c.img_celu)h+='<section class="tarjeta"><h3>Cómo se ve <small>primera pantalla en compu y en celu</small></h3><div class="capturas">'+(c.img_pc?'<img src="'+esc(c.img_pc)+'" alt="Demo de '+esc(c.marca)+' en la compu">':'<span></span>')+(c.img_celu?'<img src="'+esc(c.img_celu)+'" alt="Demo de '+esc(c.marca)+' en el celu">':'')+'</div></section>';
   h+='<section class="tarjeta"><h3>Cambios para esta demo <small>'+pendientes(slug)+' pendientes</small></h3>'+formNota(slug)+(ns.length?'<div class="notas">'+ns.map(function(n){return notaHtml(n,false)}).join('')+'</div>':'')+'</section>';
@@ -373,13 +380,13 @@ V.contacto=function(){
   h+='<div class="tabla" data-guardar="tabla"><table><thead><tr><th scope="col">Marca</th>'+PASOS.map(function(k){return '<th scope="col" title="'+PASO[k][0]+'">'+PASO[k][1]+'</th>'}).join('')+'<th scope="col">Cambios</th></tr></thead><tbody>';
   ZONAS.forEach(function(z){var g=ACT.filter(function(c){return c.zona===z});if(!g.length)return;
     h+='<tr class="zona"><td colspan="'+(PASOS.length+2)+'">'+esc(z)+' · '+g.length+'</td></tr>';
-    g.forEach(function(c){var p=pendientes(c.slug);h+='<tr><td><a href="#demo-'+c.slug+'">'+esc(c.marca)+'</a><small>'+esc(c.rubro)+'</small></td>'+PASOS.map(function(k){var x=paso(c.slug,k);
+    g.forEach(function(c){var p=pendientes(c.slug);h+='<tr><td><a href="#demo-'+c.slug+'">'+esc(c.marca)+'</a><small>'+esc(c.rubro)+'</small>'+(c.instagram?'<a class="igt" href="'+igUrl(c)+'" target="_blank" rel="noopener">@'+esc(c.instagram)+'</a>':'<small>Instagram: no se pudo verificar</small>')+'</td>'+PASOS.map(function(k){var x=paso(c.slug,k);
       return '<td><input type="checkbox" id="c-'+c.slug+'-'+k+'" data-paso="'+k+'" data-s="'+c.slug+'"'+(x.v?' checked':'')+' aria-label="'+PASO[k][0]+': '+esc(c.marca)+'"'+(x.v&&x.f?' title="'+esc(corta(x.f))+'"':'')+'></td>'}).join('')+'<td class="b">'+(p?p+' pend.':'')+'</td></tr>'})});
   return h+'</tbody></table></div>'};
 V.mensajes=function(){var c=C[msgDe];
   var h=cab('Mensajes','Los textos listos para cada marca. Copiá, pegá en Instagram y marcá el que ya mandaste. Desde acá no se envía nada.');
   if(!c)return h+'<p class="vacio">No hay demos activas.</p>';
-  h+='<label class="elegir"><span>Marca</span><select id="msg-de">'+ACT.map(function(x){return '<option value="'+x.slug+'"'+(x.slug===msgDe?' selected':'')+'>'+esc(x.marca)+' · '+esc(x.zona)+'</option>'}).join('')+'</select><a class="btn chico" href="#demo-'+c.slug+'">Abrir la demo</a>'+(c.instagram?'<a class="btn chico" href="https://www.instagram.com/'+encodeURIComponent(c.instagram)+'/" target="_blank" rel="noopener">@'+esc(c.instagram)+'</a>':'')+'</label>';
+  h+='<label class="elegir"><span>Marca</span><select id="msg-de">'+ACT.map(function(x){return '<option value="'+x.slug+'"'+(x.slug===msgDe?' selected':'')+'>'+esc(x.marca)+' · '+esc(x.zona)+'</option>'}).join('')+'</select><a class="btn chico" href="#demo-'+c.slug+'">Abrir la demo</a>'+ig(c,'chico')+'</label>';
   return h+'<section class="tarjeta"><h3>'+esc(c.marca)+' <small>'+esc(etapaDe(c))+'</small></h3>'+mensajesHtml(c)+'</section>'};
 V.calendario=function(){
   var h=cab('Calendario','Cada marca aparece en los días de sus toques. Tocá un día para ver qué hay.');
