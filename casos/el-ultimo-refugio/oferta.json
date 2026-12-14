@@ -1,0 +1,51 @@
+{
+  "slug": "el-ultimo-refugio",
+  "marca": "El Último Refugio",
+  "idioma": "en",
+  "medido": "2026-12-14",
+  "sin_web": true,
+  "titular": "Your 683 reviews, with a site of your own",
+  "bajada": "One page with your sunset deck, the menu, happy hour, live music and a button that opens WhatsApp with the day, time and party size already written, to put on Google and on your Instagram.",
+  "vimos": [
+    {
+      "titulo": "The Website button on Google opens your Instagram",
+      "dato": "You have 4.6 with 683 reviews on Google Maps. The Website button there opens Instagram, and without the app the profile is covered by a sign-up prompt.",
+      "fuente": "Google Maps and Instagram"
+    },
+    {
+      "titulo": "You recommend reservations, with no link to make one",
+      "dato": "The phone number is written in the bio, and on a phone it sits behind «more». There is no WhatsApp, call or booking link on the profile.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "Menu, hours and live music live in highlights and separate posts",
+      "dato": "The bio says you open at 4:30 pm and Google says 5 pm. The menu highlight does not open without an Instagram login.",
+      "fuente": "Instagram and Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Your name up front over the sunset on the bay, with one button: Book your table.",
+    "A strip that tells people if you are open today and from what time.",
+    "The menu with dishes from your own posts: whole lobster, mixed grill, orange and honey glazed pork loin and soursop sorbet, plus the bar.",
+    "Happy hour, live music nights and The Cookie Closet, each with its own place.",
+    "A form with day, time and party size that opens WhatsApp with the message ready, the map, your Google reviews, all in English and Spanish, with an owner panel (sample data in the proposal)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican precios de la carta (está en una destacada que no abre sin sesión): pedísela y se carga en la demo.",
+    "No se pudo verificar el nombre de la dueña ni que el +507 6726-9851 tenga WhatsApp: probalo antes de mandar la propuesta.",
+    "Las tomas aéreas de la demo son de Bocas Town en general: el video con dron del deck va como opcional.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp. Si lo querés, decime.",
+    "Propuesta en inglés porque la cuenta escribe en inglés; si la charla va en español, se rehace en español de tú."
+  ],
+  "demo": "https://el-ultimo-refugio-ramalab.vercel.app",
+  "fecha": "2026-12-14",
+  "clave": "3953a9"
+}

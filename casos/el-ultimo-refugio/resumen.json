@@ -1,0 +1,284 @@
+{
+ "marca": "El Último Refugio",
+ "tipo": "Restaurante frente al mar con música en vivo",
+ "rubro": "Restaurante",
+ "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+ "instagram": "ultimorefugio",
+ "en_una_frase": "Tiene 4,6 con 683 reseñas en Google y no tiene web: el botón «Sitio web» abre un Instagram que sin la app no deja ver la carta, el horario ni cómo reservar. Le armamos la página con la carta, el happy hour, la música en vivo y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web (ya está la demo; no tienen ninguna). De segundo, video con dron del deck al atardecer. Después, el asistente de WhatsApp para reservas y preguntas de siempre.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "683 reseñas de 4,6, 20 años sobre el agua y ninguna web",
+  "por_que": [
+   "El «Sitio web» de su ficha de Google es su Instagram (14 dic 2026).",
+   "El perfil no tiene ningún link: solo el teléfono escrito, y piden reservar.",
+   "La carta y el horario están en destacadas que no abren sin sesión."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "3.081 seguidores · 399 publicaciones · último posteo 10 dic 2026"
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "4,6 · 683 reseñas · 757 fotos · martes a sábado 5 a 10 p. m. (14 dic 2026)"
+   ],
+   [
+    "Reserva hoy",
+    "Por teléfono, al +507 6726-9851 escrito en la bio"
+   ],
+   [
+    "Quién decide",
+    "La dueña (el equipo la llama «Jefa»). Nombre: no aparece"
+   ],
+   [
+    "WhatsApp en ese número",
+    "No se pudo verificar"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "La elegiste vos el 14 dic del ranking de candidatas sin demo"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su Instagram abierto desde la nube: manda directo al login. En tu Mac, sin sesión, abre tapado por el cartel de la app"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien los busca en Google termina en un Instagram tapado, sin carta ni reserva",
+  "fugas": [
+   [
+    "No tienen web",
+    "Con 4,6 y 683 reseñas, el botón «Sitio web» de Google abre un Instagram que sin la app se tapa con un cartel de registro."
+   ],
+   [
+    "Piden reservar y no hay enlace",
+    "Ni WhatsApp, ni llamada, ni formulario: el número está escrito en la bio y en el celu queda escondido detrás de «más»."
+   ],
+   [
+    "Carta, horario y música en destacadas y posteos sueltos",
+    "Los datos no coinciden: la bio dice 4:30 p. m. y Google 5 p. m.; avisaron que abren los lunes en temporada alta y Google los muestra cerrados."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: Sitio web, Instagram, cerrar el cartel, tocar «más» y copiar el número a mano"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar"
+   ],
+   [
+    "TripAdvisor",
+    "No se pudo verificar"
+   ],
+   [
+    "Material aéreo",
+    "Ninguno en los 27 posteos vistos"
+   ],
+   [
+    "Probada en celu",
+    "14 dic 2026, 11:50 de Panamá, navegador de la Mac a 393 px, sin sesión"
+   ]
+  ],
+  "frase": "Tienen 683 reseñas con 4,6 en Google y el botón \"Sitio web\" lleva a un Instagram que sin la app no deja ver la carta: les armé cómo se vería su web con sus propias fotos.",
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Instagram desde la nube (login). No se usa como prueba"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "El atardecer, la carta y la mesa a un toque",
+  "como_tapa_las_fugas": [
+   "La página es la web que no tienen: carta, happy hour, música, mapa y reserva en un solo lugar, para poner en el botón «Sitio web» de Google.",
+   "Un botón «Reserva tu mesa», un formulario (día, hora, personas) que arma el mensaje y WhatsApp flotante en toda la página.",
+   "Una franja que dice si abren hoy y a qué hora, y la carta, el happy hour y la música en vivo siempre en el mismo lugar, en español e inglés."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: tu toma del atardecer sobre Bocas Town"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: 20 años sobre el agua"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta con platos de sus posteos"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Happy hour 2×1"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Música en vivo"
+   ],
+   [
+    "despues-movil-recorrido-12.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió separar dos fotos que quedaban pegadas en la PC y achicar la etiqueta del hero, que en el celu se partía en dos líneas."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Probá que el +507 6726-9851 tenga WhatsApp antes de mostrar la demo: el formulario y el botón flotante lo usan.",
+  "Pedí la carta con precios: está en una destacada que no abre sin sesión.",
+  "Preguntá el horario real (la bio dice 4:30 p. m., Google 5 p. m.) y si esta temporada abren los lunes.",
+  "Confirmá que el happy hour y el descuento Bocas Breeze siguen (salen de posteos de dic 2025 y mar 2026).",
+  "Las tomas aéreas son de Bocas Town en general, no del restaurante: ofrecé filmar el deck con el dron al atardecer.",
+  "Pedí el logo en buena resolución (solo hay 150 px)."
+ ],
+ "no_decir": [
+  "El nombre de la dueña (no aparece).",
+  "Que el +507 6726-9851 es su WhatsApp (no se pudo verificar).",
+  "Que no pagan anuncios o que no están en TripAdvisor (no se pudo verificar)."
+ ],
+ "contacto": {
+  "idioma": "inglés (la cuenta escribe casi todo en inglés). Si contestan en español, seguí en español de tú (Panamá); el ofrecimiento va en los dos idiomas.",
+  "antes": "Antes de mandarlo: buscá \"El Ultimo Refugio\" en Google desde el celu y fijate que el botón «Sitio web» siga llevando a Instagram, y que el perfil siga sin link en la bio. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 11 a mié 13 de enero",
+    "pasos": [
+     "Lun 11: seguí @ultimorefugio y me gusta al posteo 6 (la langosta). https://www.instagram.com/p/DbzJ-8JtKn3/",
+     "Mar 12: me gusta a un posteo nuevo si subieron algo; si no, al posteo 5 (Sun is finally here). Mirar sus historias. https://www.instagram.com/p/DczW667SJwe/",
+     "Mié 13: me gusta al posteo 2 (el especial de Halloween). Mirar sus historias. https://www.instagram.com/p/DfLnnJhysFB/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 13 a sáb 16 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren de martes a sábado: ahí suben historias)."
+    ],
+    "mensajes": [
+     [
+      "Si suben el atardecer o la bahía",
+      "That sunset from your deck is unreal. Is it like this every evening?"
+     ],
+     [
+      "Si suben un plato",
+      "That looks amazing. Is it on the regular menu or tonight's special?"
+     ],
+     [
+      "Si suben música en vivo",
+      "Love that you keep live music going. Who's playing this week?"
+     ],
+     [
+      "Si suben un trago",
+      "That one looks dangerous. Is it part of happy hour?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 16: comentario en el posteo 6",
+      "Whole lobster with that view. Hard to beat."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "Thanks for the reply! I'm Rama, I live here in Bocas. I shoot drone video and build websites for restaurants and hotels on the island."
+     ],
+     [
+      "Mensaje 2",
+      "Twenty years on the water is no small thing. And 683 Google reviews at 4.6, almost nobody in town has that."
+     ],
+     [
+      "Mensaje 3",
+      "Do most people book by calling, or do they message you here on Instagram?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 19 si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"El Ultimo Refugio\" en Google desde el celu y fijate que el botón «Sitio web» siga llevando a Instagram, y que el perfil siga sin link en la bio. Si ya pusieron una web, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Something I noticed: you have 683 Google reviews at 4.6, but the Website button there opens Instagram, and without the app people can't see your menu, hours or a way to book. I put together how your own site could look: https://el-ultimo-refugio-ramalab.vercel.app Could we look at it on a 15 minute call, or I can stop by?"
+     ],
+     [
+      "El mismo DM en español, si la charla fue en español",
+      "Les cuento algo que vi: tienen 683 opiniones de 4,6 en Google, pero el botón de sitio web abre Instagram, y sin la app la gente no ve la carta, el horario ni cómo reservar. Les armé cómo podría verse su página: https://el-ultimo-refugio-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos, o paso por el restaurante?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Yes, let's talk»",
+    "Great! Does tomorrow or Thursday work? 15 minutes, on a call or I can stop by before you open."
+   ],
+   [
+    "«How much is it?» (no des precio por chat)",
+    "It depends on what you need (the site, WhatsApp answering on its own, or video too). In 15 minutes we go over it and I send you a proposal with numbers."
+   ],
+   [
+    "«We already have someone» / «Instagram is enough for us»",
+    "That's great! Keep the proposal as an idea. And if you ever want drone video of the deck at sunset, I'm around."
+   ],
+   [
+    "«Who are you?»",
+    "I'm Rama, I live in Bocas and run Rama Lab: drone video, websites and WhatsApp bookings for restaurants and hotels in the area."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 23 si mandaste el mar 19)",
+    "Leaving this here again in case it got buried: https://el-ultimo-refugio-ramalab.vercel.app If it's not the right time, just tell me and I won't insist. Have a great season!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda a tu criterio pasar por el restaurante a la hora del happy hour y mostrarlo en el celu."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cómo les llegan hoy las reservas: llamadas, mensajes de Instagram o WhatsApp? ¿Quién las contesta durante el servicio?",
+  "¿Cuántos mensajes por día preguntan lo mismo (si abren hoy, la carta, si hay música esta noche)?",
+  "¿Tienen la carta en PDF o en foto, con precios, para pasarla a la web?"
+ ],
+ "demo": "https://el-ultimo-refugio-ramalab.vercel.app"
+}
