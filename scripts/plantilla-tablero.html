@@ -173,7 +173,7 @@ function ficha(c,conMensajes){
   if(c.situacion==='fuera')h+='<p class="aviso">'+link(c.nota||'No aparece el motivo.')+'</p>';
   if(c.situacion==='pausado')h+='<p class="aviso">En pausa. '+link(pausa(c))+'</p>';
   if(c.situacion==='perdido')h+='<p class="aviso">Dada de baja. '+link(pausa(c))+'</p>';
-  h+='<dl class="f"><div><dt>Dónde</dt><dd>'+esc(c.lugar)+'</dd></div><div><dt>Rubro</dt><dd>'+esc(c.tipo)+'</dd></div>';
+  h+='<dl class="f"><div><dt>Dónde</dt><dd>'+esc(c.lugar)+'</dd></div><div><dt>Rubro</dt><dd>'+esc(c.tipo)+'</dd></div><div><dt>Web hoy</dt><dd>'+link(c.web||'no aparece')+'</dd></div>';
   h+='<div><dt>Problemática</dt><dd>';
   if(c.fugas.length){h+='<ul>'+c.fugas.map(function(f){return '<li><b>'+esc(f[0])+'</b><span>'+link(f[1])+'</span></li>'}).join('')+'</ul>'}
   else h+=c.situacion==='fuera'?'No se llegó a armar la radiografía completa.':'No aparece.';
@@ -184,6 +184,7 @@ function ficha(c,conMensajes){
   if(c.ofrecer)h+='<div><dt>Qué ofrecer primero</dt><dd>'+link(c.ofrecer)+'</dd></div>';
   if(c.situacion==='activo'&&c.proxima)h+='<div><dt>Próximo paso según la ficha de venta</dt><dd>'+esc(ACCION[c.proxima.accion]||c.proxima.accion)+' · '+corta(c.proxima.fecha)+'</dd></div>';
   h+='</dl><div class="links">';
+  if(c.situacion!=='activo'){h+='</div>';return h+'</article>'}
   if(c.demo)h+='<a class="btn main" href="'+esc(c.demo)+'" target="_blank" rel="noopener">Ver demo</a>';
   if(c.resumen)h+='<a class="btn line" href="'+esc(c.resumen)+'" target="_blank" rel="noopener">Resumen del caso</a>';
   if(c.instagram)h+='<a class="btn line" href="https://www.instagram.com/'+esc(c.instagram)+'/" target="_blank" rel="noopener">@'+esc(c.instagram)+'</a>';
@@ -191,7 +192,7 @@ function ficha(c,conMensajes){
   if(conMensajes)h+=mensajes(c);
   return h+'</article>';
 }
-function pausa(c){var n='';D.eventos.forEach(function(e){if(e.s===c.slug&&(e.e==='pausa'||e.e==='perdio'))n=e.t});return n||c.nota||''}
+function pausa(c){return c.motivo||c.nota||''}
 function mensajes(c){
   var h='',m=c.mensajes||{},tit={t2:'Tiempo 2 · respuestas a una historia',t3:'Tiempo 3 · conversar',t4:'Tiempo 4 · el ofrecimiento'};
   if(c.situacion==='activo')['t2','t3','t4'].forEach(function(k){if(!(m[k]||[]).length)return;
@@ -215,12 +216,14 @@ function pintarCasos(){
   chips($('f-zona'),['Todos'].concat(zonas),fz,function(v){fz=v;pintarCasos()});
   chips($('f-rubro'),['Todos'].concat(rubros),fr,function(v){fr=v;pintarCasos()});
   var ver=D.casos.filter(function(c){return(fz==='Todos'||c.zona===fz)&&(fr==='Todos'||c.rubro===fr)});
-  var orden={activo:0,pausado:1,perdido:2,fuera:3},h='';
+  var orden={pausado:1,perdido:2,fuera:3},h='';
   zonas.forEach(function(z){
-    var g=ver.filter(function(c){return c.zona===z}).sort(function(a,b){return orden[a.situacion]-orden[b.situacion]||a.rubro.localeCompare(b.rubro)||a.marca.localeCompare(b.marca)});
+    var g=ver.filter(function(c){return c.zona===z&&c.situacion==='activo'}).sort(function(a,b){return a.rubro.localeCompare(b.rubro)||a.marca.localeCompare(b.marca)});
     if(!g.length)return;
     h+='<h2 class="zona">'+esc(z)+'<small>'+g.length+(g.length===1?' caso':' casos')+'</small></h2>'+g.map(function(c){return ficha(c,false)}).join('');
   });
+  var no=ver.filter(function(c){return c.situacion!=='activo'}).sort(function(a,b){return orden[a.situacion]-orden[b.situacion]||a.marca.localeCompare(b.marca)});
+  if(no.length)h+='<h2 class="zona">Fuera del plan<small>'+no.length+(no.length===1?' caso':' casos')+', sin toques ni demo</small></h2>'+no.map(function(c){return ficha(c,false)}).join('');
   $('lista').innerHTML=h||'<p class="vacio">No hay casos con ese filtro.</p>';
   $('cuenta').textContent='Mostrando '+ver.length+' de '+D.casos.length+'.';
 }

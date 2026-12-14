@@ -26,6 +26,12 @@
       "por": "Claude"
     },
     {
+      "fecha": "2026-12-09",
+      "evento": "t1",
+      "nota": "corrección 13 dic: el seguir y los me gusta del 8 y 9 dic estaban anotados como nota; cuenta como Tiempo 1 hecho",
+      "por": "Claude"
+    },
+    {
       "fecha": "2026-12-10",
       "evento": "nota",
       "nota": "10 dic: vi su historia: collage de fotos de surf de @klitin19, 'Bocas del Toro, Carenero'",
@@ -65,10 +71,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-08"
+    "accion": "t2",
+    "fecha": "2026-12-11"
   },
   "dinero": {
     "cobrado": 0,
@@ -77,5 +83,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-10"
+  "actualizado": "2026-12-13"
 }

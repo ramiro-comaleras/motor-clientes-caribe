@@ -108,13 +108,16 @@ def armar():
         c = {"slug": slug, "nota": estado.get("nota", "")}
         if r is None:  # no llegó a tener demo
             marca, tipo, lugar = ficha_suelta(carpeta)
-            c.update(marca=marca, tipo=tipo or "no aparece", lugar=lugar or "no aparece",
+            web = next((l[4:].strip() for l in texto(carpeta / "ficha.md").splitlines()[:6] if l.startswith("Web:")), "")
+            c.update(web=web or "no aparece", marca=marca, tipo=tipo or "no aparece", lugar=lugar or "no aparece",
                      situacion="fuera", fugas=[], solucion=[])
         else:
             tiempos = (r.get("contacto") or {}).get("tiempos") or []
             c.update(
                 marca=r.get("marca") or slug, tipo=r.get("tipo") or "no aparece",
                 lugar=r.get("lugar") or "no aparece", instagram=r.get("instagram") or "",
+                web=next((d[1] for d in (r.get("buscador") or {}).get("datos") or []
+                          if d and d[0].strip().lower() == "web"), "no aparece"),
                 frase=r.get("en_una_frase") or "", ofrecer=r.get("ofrecer_primero") or "",
                 fugas=(r.get("radiologo") or {}).get("fugas") or [],
                 solucion=(r.get("demo_web") or {}).get("como_tapa_las_fugas") or [],
@@ -135,12 +138,16 @@ def armar():
         c["zona"] = zona_de(c["lugar"])
         casos.append(c)
 
+        if c["situacion"] != "activo":
+            # en pausa, dadas de baja y descartadas: ni toques ni historial en el calendario, ni botón a la demo
+            c["motivo"] = next((h.get("nota", "") for h in reversed(v.get("hechos") or [])
+                                if h.get("evento") in ("pausa", "perdio")), "")
+            c.pop("demo", None)
+            continue
         for h in v.get("hechos") or []:
             if h.get("fecha"):
                 eventos.append({"f": h["fecha"], "s": slug, "k": "hecho", "e": h.get("evento", "nota"),
                                 "t": FECHA_NOTA.sub("", h.get("nota", ""))})
-        if c["situacion"] != "activo":
-            continue  # pausados, perdidos y descartados no tienen toques por delante
         plan = v.get("plan") or {}
         if not plan:
             avisos.append(f"{slug}: venta.json sin plan (no entra al calendario)")

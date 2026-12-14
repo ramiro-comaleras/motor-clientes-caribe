@@ -8,6 +8,12 @@
       "por": "Claude"
     },
     {
+      "fecha": "2026-12-08",
+      "evento": "t1",
+      "nota": "corrección 13 dic: el seguir y los me gusta del 8 y 9 dic estaban anotados como nota; cuenta como Tiempo 1 hecho",
+      "por": "Claude"
+    },
+    {
       "fecha": "2026-12-09",
       "evento": "nota",
       "nota": "me gusta a los posteos 6 (hotel entre palmeras, /p/Cpv2wv0uMB9/) y 1 (perezoso, /p/CzpZL-cuGIW/). Sin historia activa",
@@ -63,10 +69,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-08"
+    "accion": "t2",
+    "fecha": "2026-12-10"
   },
   "dinero": {
     "cobrado": 0,
@@ -75,5 +81,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-12"
+  "actualizado": "2026-12-13"
 }
