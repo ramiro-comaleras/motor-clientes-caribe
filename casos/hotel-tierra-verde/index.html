@@ -168,6 +168,11 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
 .barra .wa{color:var(--selva);border:1px solid var(--selva)}
 .barra .res{background:var(--teja);color:#fff}
 @media (min-width:760px){.barra{display:none}}
+/* pedido de Rama 13 dic: primera pantalla limpia. El botón de arriba y la barra de abajo aparecen recién al bajar */
+.cabecera:not(.solida) .boton.chico{display:none}
+.barra{transition:transform .35s ease}
+html:not(.bajo) .barra{transform:translateY(110%)}
+@media (prefers-reduced-motion:reduce){.barra{transition:none}}
 
 /* movimiento */
 .js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -571,7 +576,7 @@ footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-c
     p.addEventListener('click',function(){var k=Math.round(p.scrollLeft/p.clientWidth);p.scrollTo({left:((k+1)%n)*p.clientWidth,behavior:'smooth'})});
   });
   var cab=document.getElementById('cabecera');
-  function fondo(){cab.classList.toggle('solida',window.scrollY>window.innerHeight*.6)}
+  function fondo(){var bajo=window.scrollY>window.innerHeight*.6;cab.classList.toggle('solida',bajo);document.documentElement.classList.toggle('bajo',bajo)}
   window.addEventListener('scroll',fondo,{passive:true}); fondo();
 
   var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;

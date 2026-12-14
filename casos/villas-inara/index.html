@@ -170,6 +170,11 @@ footer a{text-underline-offset:3px}
 .barra .wa{color:var(--mar);border:1px solid var(--mar)}
 .barra .res{background:var(--sol);color:#fff}
 @media (min-width:760px){.barra{display:none}}
+/* pedido de Rama 13 dic: primera pantalla limpia. El botón de arriba y la barra de abajo aparecen recién al bajar */
+html:not(.bajo) header .boton.chico{display:none}
+.barra{transition:transform .35s ease}
+html:not(.bajo) .barra{transform:translateY(110%)}
+@media (prefers-reduced-motion:reduce){.barra{transition:none}}
 
 .js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .revela.visto{opacity:1;transform:none}
@@ -452,5 +457,6 @@ footer a{text-underline-offset:3px}
   }
 })();
 </script>
+<script>/* primera pantalla limpia (Rama, 13 dic) */(function(){var h=document.documentElement;function b(){h.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}window.addEventListener('scroll',b,{passive:true});window.addEventListener('resize',b);b()})();</script>
 </body>
 </html>
