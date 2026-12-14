@@ -235,7 +235,7 @@ body{padding-bottom:0}
 .wa-flota:hover{transform:scale(1.06)}
 @media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
 /* menú nuevo: pantalla completa con la tipografía de la marca */
-.abre-menu{background:none;border:0;color:inherit;width:44px;height:44px;display:grid;place-content:center;gap:7px;cursor:pointer;padding:0;margin-left:2px}
+.abre-menu{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-content:center;gap:7px;cursor:pointer;padding:0;margin-left:2px}
 .abre-menu i{display:block;width:26px;height:2px;background:currentColor;border-radius:2px}.abre-menu i+i{width:16px;justify-self:end}
 @media (max-width:899px){header .boton.chico{display:none !important}}
 .menu-pleno{position:fixed;inset:0;z-index:80;background:var(--selva);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:96px var(--margen,24px) 48px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
@@ -248,6 +248,16 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
 .menu-pleno .boton{align-self:flex-start}
 @media (prefers-reduced-motion:reduce){.menu-pleno,.menu-pleno nav a{transition:none}}
 @media (min-width:980px){.abre-menu{display:none}}
+</style>
+<style>
+/* pedido de Rama (doc del 12 dic): en el celu el título y "Spa & Wellness" van arriba, sin tapar la vela */
+@media (max-width:759px){
+.hero{align-items:stretch}
+.hero .bloque{display:flex;flex-direction:column;align-items:flex-start;padding-top:108px;padding-bottom:104px}
+.hero .bloque p:not(.bajada-hero){display:none}
+.hero .bloque .boton{margin-top:auto}
+.hero .velo{background:linear-gradient(to bottom,rgba(43,29,22,.62) 0%,rgba(43,29,22,.4) 26%,rgba(43,29,22,0) 46%),linear-gradient(to top,rgba(43,29,22,.6) 0%,rgba(43,29,22,.25) 16%,rgba(43,29,22,0) 30%)}
+}
 </style>
 </head>
 <body>
