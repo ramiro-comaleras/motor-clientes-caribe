@@ -1,0 +1,293 @@
+{
+ "marca": "Pinches Hermanos",
+ "tipo": "Taquería y bar mexicano",
+ "rubro": "Restaurante",
+ "lugar": "Calle Primera, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+ "instagram": "pincheshermanos",
+ "en_una_frase": "Tiene 4,8 con 273 reseñas en Google y reels muy bien filmados, pero no tiene web: la carta, las promos y las reseñas viven en destacadas de Instagram que piden registrarse. Le armamos la página con su propio video, la carta, las promos y la mesa por WhatsApp.",
+ "ofrecer_primero": "La página web (ya está la demo; no tienen ninguna). De segundo, el asistente de WhatsApp para la carta, el horario y las mesas. El dron, al final.",
+ "portada": {
+  "antes": "antes-escritorio.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,8 con 273 reseñas, buen contenido propio y ninguna web",
+  "por_que": [
+   "Tres búsquedas del 14 dic 2026 no encontraron ninguna web propia, solo directorios de terceros.",
+   "La parte visible de su bio no trae enlace ni teléfono.",
+   "La carta, las promos y las reseñas están en destacadas que no abren sin sesión."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "2.147 seguidores · 55 publicaciones · último posteo 20 nov 2026"
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "4,8 · 273 reseñas (14 dic 2026; eran 269 el 9 dic)"
+   ],
+   [
+    "Reserva hoy",
+    "No se ve ningún camino: ni enlace de WhatsApp, ni motor, ni formulario"
+   ],
+   [
+    "Quién decide",
+    "No aparece"
+   ],
+   [
+    "Teléfono",
+    "+507 6389-6662 (Google). WhatsApp en ese número: no se pudo verificar"
+   ],
+   [
+    "A confirmar",
+    "La Taberna Sports Bar figura con el mismo teléfono: posible mismo dueño"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "La elegiste vos el 14 dic del ranking de candidatas sin demo"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-escritorio.png",
+    "Su Instagram sin sesión, en ancho de PC: abre tapado por el cartel de registro"
+   ],
+   [
+    "antes-movil.png",
+    "En ancho de celu, desde la nube, manda directo al login. No se usa como prueba"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien los busca encuentra directorios a medias y un Instagram que pide registrarse",
+  "fugas": [
+   [
+    "No tienen web",
+    "Con 4,8 y 273 reseñas en Google, quien los busca solo encuentra Instagram y directorios de terceros con datos a medias (uno con el WhatsApp mal enlazado)."
+   ],
+   [
+    "La carta y las promos, escondidas",
+    "Están en destacadas de Instagram (Comida, Promos, Reseñas) que sin cuenta piden registrarse; los precios no se ven en ningún lado."
+   ],
+   [
+    "Sin cómo escribirles desde Instagram (a verificar)",
+    "La parte visible de la bio no trae enlace ni teléfono. Falta ver el final de la bio con sesión."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta escribirles",
+    "No se puede desde Instagram: hay que mandar un DM o buscar el teléfono en Google"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar"
+   ],
+   [
+    "TripAdvisor",
+    "No apareció en tres búsquedas (no se pudo verificar)"
+   ],
+   [
+    "Material aéreo",
+    "Ninguno en los 12 posteos vistos"
+   ],
+   [
+    "Frecuencia",
+    "9 posteos entre el 17 oct y el 20 nov; nada del 20 nov al 14 dic"
+   ],
+   [
+    "Probada en celu",
+    "14 dic 2026, dos cargas desde la nube, sin sesión. No se probó en un celular real ni en la Mac"
+   ]
+  ],
+  "frase": "Tienen 4,8 con 273 reseñas en Google y unos reels buenísimos, pero la carta solo se ve en destacadas de Instagram: les armé cómo se vería su web con su propio material.",
+  "capturas": [
+   [
+    "antes-escritorio.png",
+    "El perfil sin sesión: cartel de registro encima; detrás, la bio y las 4 destacadas"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "El neón, la plancha y la carta a un toque",
+  "como_tapa_las_fugas": [
+   "La página es la web que no tienen, armada con sus propios reels y fotos: carta, promos, la barra, el local, mapa y horario en un solo lugar.",
+   "La carta con fotos, las promos de su pizarra (happy hour 2×1, menú del día con bebida, combo de cervezas) y su nota de Google a la vista, sin registrarse, en español e inglés.",
+   "WhatsApp flotante en toda la página, «Pide la carta completa», «Pregunta por las promos» y un formulario (día, hora, personas) que arma el mensaje para guardar mesa."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: recorte de su propio reel, con el neón"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "La cocina y el arranque de la carta"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta con fotos de sus posteos"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Promos de su pizarra"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "La barra"
+   ],
+   [
+    "despues-movil-recorrido-11.png",
+    "Mesa por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió descruzar dos fotos (la cocinera y el neón), suavizar el corte entre el video de dron y las promos, actualizar las reseñas a 273 y subir el encuadre de la cocinera."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Probá que el +507 6389-6662 tenga WhatsApp antes de mostrar la demo: el formulario y el botón flotante lo usan.",
+  "Mirá desde el celu qué dice hoy el botón «Sitio web» de su ficha de Google y si el final de su bio trae un enlace: desde la nube no se pudo abrir.",
+  "Pedí la carta con precios y el horario del happy hour y del menú del día: la pizarra del reel no se lee.",
+  "Preguntá si cierran algún día: la bio dice 12:00 pm a 11:30 pm y un directorio no trae horario para el martes.",
+  "Preguntá si La Taberna Sports Bar es de los mismos dueños (mismo teléfono en Google).",
+  "Pedí fotos grandes de burrito, quesadilla y churros: no tienen foto propia."
+ ],
+ "no_decir": [
+  "Quién es el dueño (no aparece).",
+  "Que el +507 6389-6662 es su WhatsApp (no se pudo verificar de primera mano).",
+  "Que La Taberna Sports Bar es de ellos (sin confirmar).",
+  "Que no pagan anuncios o que no tienen ningún enlace en la bio (no se pudo verificar)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (la cuenta escribe en español; Panamá). Si contestan en inglés, seguí en inglés.",
+  "antes": "Antes de mandarlo: buscá \"Pinches Hermanos\" en Google desde el celu y fijate que la ficha siga sin sitio web propio, y abrí su perfil para ver si el final de la bio trae algún enlace. Si ya tienen una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 18 a mié 20 de enero",
+    "pasos": [
+     "Lun 18: seguí @pincheshermanos y me gusta al posteo 1 (la cocinera con los tacos). https://www.instagram.com/p/Df95BJnxL-8/",
+     "Mar 19: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el bartender). Mirar sus historias. https://www.instagram.com/p/Dfpyu3oRXWV/",
+     "Mié 20: me gusta al posteo 5 (cómo empezaron). Mirar sus historias. https://www.instagram.com/p/DfKpDGiEeWR/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 20 a sáb 23 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben tacos o la plancha",
+      "Esas tortillas hechas a mano se notan. ¿Cuál es el taco que más sale?"
+     ],
+     [
+      "Si suben la torta de birria",
+      "Esa torta con el consomé al lado es un peligro. ¿Está todos los días?"
+     ],
+     [
+      "Si suben margaritas o micheladas",
+      "Ese escarchado se ve tremendo. ¿A qué hora es el happy hour?"
+     ],
+     [
+      "Si suben el local lleno",
+      "Qué ambiente tienen en la Calle Primera. Se ve que la gente vuelve."
+     ],
+     [
+      "Si no suben historias hasta el sáb 23: comentario en el posteo 5",
+      "Qué bueno ver cómo empezó todo. Se nota el cariño en el local."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo aquí en Bocas. Hago video con dron y páginas web para restaurantes y hoteles de la isla."
+     ],
+     [
+      "Mensaje 2",
+      "Tienen 4,8 en Google con más de 270 opiniones, y los reels están muy bien filmados. Poca gente en el pueblo cuida tanto su contenido."
+     ],
+     [
+      "Mensaje 3",
+      "¿La gente les escribe más por Instagram o por WhatsApp para preguntar la carta y si están abiertos?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 26 si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"Pinches Hermanos\" en Google desde el celu y fijate que la ficha siga sin sitio web propio, y abrí su perfil para ver si el final de la bio trae algún enlace. Si ya tienen una web, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: tienen 4,8 en Google con más de 270 opiniones y unos reels buenísimos, pero no encontré una página propia con la carta, las promos y cómo llegar. Les armé cómo podría verse, con su mismo material: https://pinches-hermanos-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos, o paso por el local?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, por llamada o paso por el local antes de la noche."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que el WhatsApp conteste solo, o también video). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Perfecto! Quédense con la propuesta como idea. Y si algún día quieren video con dron del local y la calle, ando por aquí."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas y tengo Rama Lab: video con dron, páginas web y WhatsApp para restaurantes y hoteles de la zona."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 30 si mandaste el mar 26)",
+    "Les dejo otra vez la propuesta por si se perdió entre los mensajes: https://pinches-hermanos-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda a tu criterio pasar a comer unos tacos y mostrarla en el celu."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuántos mensajes por día les preguntan la carta, el precio o si abren hoy? ¿Quién los contesta en pleno servicio?",
+  "¿Tienen la carta con precios en foto o PDF, y el horario del menú del día y del happy hour?",
+  "¿La Taberna Sports Bar también es de ustedes?"
+ ],
+ "demo": "https://pinches-hermanos-ramalab.vercel.app"
+}
