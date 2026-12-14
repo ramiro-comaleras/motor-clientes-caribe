@@ -5,7 +5,8 @@ Uso:
   publicar.py casos/<slug>
 
 Sube index.html, los archivos locales del video (src de
-<video>/<source> y su poster) y las fotos locales de <img> al proyecto de Vercel <slug>-ramalab, en
+<video>/<source> y su poster), las fotos locales de <img> y, si existen,
+las funciones de casos/<slug>/api/*.js al proyecto de Vercel <slug>-ramalab, en
 producción. Guarda la URL pública en casos/<slug>/url.txt.
 
 Variables de entorno:
@@ -87,6 +88,12 @@ def main():
     # el panel de admin de la demo (scripts/admin.py), si el caso lo tiene
     if os.path.isfile(os.path.join(caso, "admin.html")):
         rutas["admin.html"] = os.path.join(caso, "admin.html")
+    # funciones de Vercel de la demo (casos/<slug>/api/*.js), p. ej. el cerebro de un agente de prueba
+    carpeta_api = os.path.join(caso, "api")
+    if os.path.isdir(carpeta_api):
+        for nombre in sorted(os.listdir(carpeta_api)):
+            if nombre.endswith(".js"):
+                rutas["api/" + nombre] = os.path.join(carpeta_api, nombre)
     # también las fotos locales de <img>/<source> (las URLs de Google Sites vencen, hay que servirlas desde la demo)
     for ref in sorted(lector.hero | lector.otros):
         if not es_local(ref):

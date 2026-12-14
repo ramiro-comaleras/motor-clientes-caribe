@@ -46,3 +46,16 @@ Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizonta
 - **Idioma:** ahora abre en el idioma del teléfono (antes siempre en inglés).
 - **Instagram:** revisado con `scripts/fotos_ig.py` (9 piezas de 6 posteos, 29.732 seguidores, último posteo 8 dic 2026). Las fotos son verticales de 640 a 720 px o piezas con texto: no se suman. La temporada nueva (desde el 23 nov), Lumina y el precio del sound healing (US$20 turistas, US$16 residentes) ya estaban en la demo.
 - **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados.
+
+## 13 dic 2026 · La demo pasa a ser una prueba del asistente de WhatsApp (pedido de Rama)
+
+Rama (doc «Revisión de demos web», 12 dic): la web de AYANUKA es más linda que la demo, así no la acepta. En su lugar, el mismo link de Vercel muestra **una prueba real de cómo atendería un asistente de WhatsApp**, abajo el resumen de problema y solución («sin perder el toque humano, 24 horas, en distintos idiomas») y la firma: somos un equipo, Instagram del director @ramacomaleras.
+
+- `index.html`: el chat para probar (primera pantalla), «Lo que vimos», «La solución», «Quiénes somos». Inglés y español de tú; abre en el idioma del teléfono.
+- `api/chat.js`: el cerebro. Función de Vercel sin dependencias que llama a un modelo (Claude Haiku 5.5) por Vercel AI Gateway con el token del deployment, o directo a Anthropic si el proyecto tiene `ANTHROPIC_API_KEY`. `publicar.py` ahora sube `api/*.js`.
+- **Guion local:** si el modelo no contesta, la página responde con un guion en inglés y español (objeto `KB` de `index.html`) que sabe la agenda, los precios, la dirección y arma la reserva. Al 13 dic el modelo NO está activo: Vercel pide una tarjeta cargada para usar el crédito gratis de AI Gateway (error 403 `customer_verification_required`). Apenas haya tarjeta o clave, el modelo entra solo, sin republicar.
+- **De dónde sale lo que sabe:** solo de ayanuka.com (/bookings, /schedule-1, /pricing, leídas el 7 dic). Lo que no publica (cupos, medios de pago, qué domingos hay ecstatic dance, próxima luna llena) lo deriva a Yalisa. Los datos están dos veces (`CONOCIMIENTO` en `api/chat.js` y `KB` en `index.html`): si cambia uno, cambiar el otro.
+- Nunca confirma un lugar ni habla de pagos: arma el pedido y muestra la ficha «Lo que recibe Yalisa». En la demo no se envía nada a nadie.
+- Límites: 40 mensajes cada 10 minutos por visitante, 500 caracteres por mensaje, respuestas cortas.
+- `scripts/chequeo.py` da error en lo que es propio de una web (movimiento, panel del dueño, marca como h1, mapa): no aplica a esta página. Lo medible pasa: 0 px de desborde en celu y PC, en los dos idiomas.
+- La web anterior queda en `web-anterior.html` (y su panel en `web-anterior-admin.*`), sin publicar.

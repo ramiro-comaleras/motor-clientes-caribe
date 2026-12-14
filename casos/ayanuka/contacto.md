@@ -1,7 +1,9 @@
 CONTACTO — AYANUKA · @ayanuka.panama · quién decide: Yalisa (guía las sesiones; apellido no aparece)
 
 Idioma: inglés. El Instagram ("AYANUKA • Yoga & Sound Healing • Bocas del Toro"), la web y las sesiones son en inglés. Si Yalisa contesta en español, seguí en español de tú (va la versión del DM).
-Demo: https://ayanuka-ramalab.vercel.app (abre en el móvil el 7 dic 2026, scroll horizontal 0). Hero con su estudio, la agenda de la semana en texto con un botón "Book" por sesión que arma el WhatsApp con sesión, fecha, hora y personas, y los precios en texto.
+Demo: https://ayanuka-ramalab.vercel.app (desde el 13 dic 2026 ya no es una web: es una prueba real del asistente de WhatsApp, con el resumen de problema y solución abajo y la firma del equipo con @ramacomaleras; probada en celu y PC, scroll horizontal 0).
+
+**Secuencia de este caso (pedido de Rama, 13 dic 2026, para todos los clientes a los que se les ofrece un agente de IA): primero correo, a los días Instagram, y si tampoco contesta, WhatsApp.** El Tiempo 1 ya está hecho (seguir y me gusta, 8 y 9 dic). Todo lo manda Rama a mano.
 
 ## Su Instagram (embed público, 7 dic 2026)
 29,7 mil seguidores · 66 posteos. Los 6 que se ven, de izquierda a derecha y de arriba abajo:
@@ -19,49 +21,77 @@ Los links exactos no se pudieron sacar: se reconocen por la foto.
 - Sábado 12: me gusta al posteo 2 (yoga en el estudio). Mirar sus historias.
 - Opcional, el mejor calentamiento: ir a una sesión. Según la demo, hay Sunset Sound Healing el viernes de 17:00 a 18:00 (US$20, US$16 para residentes) y Yin Yoga & Sound Healing el sábado de 12:00 a 13:00. Se reserva por WhatsApp al +507 6933-4601: eso lo decidís y lo mandás vos.
 
-## Tiempo 2 · Sábado 12 a martes 15 · Responder una historia
-Una sola respuesta, según lo que suban:
-- Si suben sound healing o los cuencos: "Those bowls sound incredible even through the phone. Is Sunset Sound Healing OK for first-timers?"
-- Si suben yoga: "Beautiful studio. Is the Yin class good for beginners?"
-- Si suben ecstatic dance o la luna llena: "That looks like a special night. Is the next one open to anyone?"
-- Si fuiste a una sesión: "Thank you for today's session, I left feeling brand new. Beautiful space."
-- Si no suben historias hasta el martes: comentario en el posteo 6: "Native flute in the jungle, what a combination."
+## Tiempo 2 · Lunes 14 a miércoles 16 de diciembre · Correo con la demo
+Para: info@ayanuka.com (el correo que publica su web). Lo mandás vos desde tu correo. Mejor el lunes 14 (el estudio cierra los lunes) o el martes 15 a la mañana.
+Antes de mandarlo: probá la demo desde el celu y fijate en ayanuka.com/bookings que siga pidiendo mandar la sesión, la fecha y las personas a mano por WhatsApp. Si cambió, avisá y se reescribe.
 
-## Tiempo 3 · Si contesta · Conversar (2 o 3 mensajes, sin vender)
-- "Thanks! I live here in Bocas and shoot drone and video for hotels, tours and wellness spaces. Your sessions would look amazing on video."
-- "How do you handle all the bookings? Is it just you on WhatsApp?"
-- "Do you have photos or video of the ecstatic dance? I couldn't find any." (sirve para conseguir las fotos que le faltan a la demo)
-Si contesta en español:
-- "¡Gracias! Vivo acá en Bocas y hago video y dron para hoteles, tours y espacios wellness. Tus sesiones se verían increíbles en video."
-Cuando la charla fluye, pasá al tiempo 4 en el mismo chat.
+Asunto: A WhatsApp assistant for AYANUKA (you can try it)
 
-## Tiempo 4 · El ofrecimiento
-Antes de mandarlo: entrá a ayanuka.com/bookings desde el celu y fijate que siga pidiendo mandar la sesión, la fecha y las personas a mano por WhatsApp. Si cambió, avisá y se reescribe el DM.
+Hi Yalisa,
 
-DM en inglés (54 palabras):
-"Quick thing I noticed: with almost 30K followers and 11 sessions a week, every spot gets booked and paid by hand on WhatsApp, and the schedule only lives in images. I put together how it could look, where each session books in one tap: https://ayanuka-ramalab.vercel.app Want to go over it on a 15-minute call?"
+We're Rama Lab, a small team based here in Bocas del Toro. We noticed that every spot at AYANUKA is booked by hand on WhatsApp: the guest sends the session, the date and the number of people, and then waits for you to confirm, even if you are in the middle of a class.
 
-DM en español (si la charla fue en español, 53 palabras):
-"Te cuento algo que vi: con casi 30 mil seguidores y 11 sesiones por semana, cada lugar se reserva y se cobra a mano por WhatsApp, y la agenda solo está en imágenes. Te armé cómo podría verse, con cada sesión a un toque: https://ayanuka-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+So we built something you can try: an assistant that already knows your weekly schedule and your prices, answers at any hour in the guest's language, and leaves each booking ready for you to confirm. The human touch stays with you.
 
-## Si no contesta nunca
-- Si para el martes 15 no contestó la historia ni el comentario: mandá igual el DM en inglés el jueves 17, sin conversación previa.
-- Seguimiento, 4 días después sin respuesta (lunes 21 si mandaste el jueves 17):
-"Sharing it again in case it got lost: https://ayanuka-ramalab.vercel.app If it's not the right time, just let me know and I won't insist. Greetings from Bocas!"
-- Si tampoco contesta: no insistas más por Instagram. Queda a tu criterio ir a una sesión y presentarte ahí, o escribir al +507 6933-4601 desde tu teléfono.
+Write to it as if you were a guest: https://ayanuka-ramalab.vercel.app
 
-## Si contesta el ofrecimiento
-- "Yes, let's talk": "Great! Does tomorrow or Thursday work, any time outside your sessions? 15 minutes, on a call or I can come by the studio."
-- "How much is it?": "It depends on what you need (the bookings on WhatsApp, the website, or video too). In 15 minutes we can go over it and I'll send you a proposal with numbers." No des precio por chat.
-- "I already have someone" / "I like doing it myself": "That's great! Keep the proposal as an idea. And if you ever want video of the sessions or the ecstatic dance, I'm around."
-- "Who are you?": "I'm Rama, I live in Bocas and run Rama Lab: drone and video, websites and WhatsApp bookings for hotels, tours and wellness spaces in the area."
+If you like it, we can go over it in 15 minutes, on a call or at the studio.
+
+Rama
+Director, Rama Lab
+Instagram: @ramacomaleras
+
+Si preferís mandarlo en español (de tú). Asunto: Un asistente de WhatsApp para AYANUKA (lo puedes probar)
+
+Hola Yalisa:
+
+Somos Rama Lab, un equipo de trabajo con base aquí en Bocas del Toro. Vimos que cada lugar en AYANUKA se reserva a mano por WhatsApp: el huésped manda la sesión, la fecha y cuántas personas son, y después espera a que le confirmes, aunque estés en medio de una clase.
+
+Por eso armamos algo que puedes probar: un asistente que ya conoce tu agenda de la semana y tus precios, responde a cualquier hora en el idioma del huésped y te deja cada reserva lista para confirmar. El toque humano sigue siendo tuyo.
+
+Escríbele como si fueras un huésped: https://ayanuka-ramalab.vercel.app
+
+Si te gusta, lo vemos en 15 minutos, por llamada o en el estudio.
+
+Rama
+Director, Rama Lab
+Instagram: @ramacomaleras
+
+## Tiempo 3 · Si contesta (por el canal que sea)
+- «Yes, let's talk»: "Great! Does tomorrow or Thursday work, any time outside your sessions? 15 minutes, on a call or I can come by the studio."
+- «How much is it?»: "It depends on what you need (the assistant on WhatsApp alone, or with the website and video too). In 15 minutes we can go over it and I'll send you a proposal with numbers." No des precio por chat ni por correo: va la propuesta con números.
+- «Is it a bot? I don't want to lose the personal side»: "It answers the questions that repeat (schedule, prices, how to book) and leaves each booking ready. You confirm every spot and anything personal goes straight to you."
+- «I already have someone» / «I like doing it myself»: "That's great! Keep it as an idea. And if you ever want video of the sessions or the ecstatic dance, we're around."
+- «Who are you?»: "We're Rama Lab, a team based in Bocas: WhatsApp assistants, websites, and drone and video for hotels, tours and wellness spaces. I'm Rama, the director: @ramacomaleras on Instagram."
+
+## Tiempo 4 · Jueves 17 de diciembre · Instagram, si no contestó el correo
+DM a @ayanuka.panama desde @ramacomaleras (ya la seguís desde el 8 dic).
+
+DM en inglés:
+"Hi Yalisa! I'm Rama, from Rama Lab here in Bocas. We emailed you a few days ago: we built a WhatsApp assistant for AYANUKA that knows your schedule and prices and leaves each booking ready for you to confirm. You can try it here: https://ayanuka-ramalab.vercel.app I'd love to hear what you think."
+
+DM en español:
+"¡Hola Yalisa! Soy Rama, de Rama Lab, aquí en Bocas. Te escribimos por correo hace unos días: armamos un asistente de WhatsApp para AYANUKA que conoce tu agenda y tus precios y te deja cada reserva lista para confirmar. Lo puedes probar aquí: https://ayanuka-ramalab.vercel.app Me encantaría saber qué te parece."
+
+## Seguimiento · Lunes 21 de diciembre · WhatsApp, si tampoco contestó por Instagram
+Al +507 6933-4601 (el WhatsApp de reservas que publica su web), desde tu teléfono.
+
+En inglés:
+"Hi! This is Rama, from Rama Lab in Bocas. I wrote to you by email and on Instagram about an assistant we built for AYANUKA's WhatsApp. You can try it here: https://ayanuka-ramalab.vercel.app If it's not the right time, just tell me and I won't insist. Greetings from Bocas!"
+
+En español:
+"¡Hola! Soy Rama, de Rama Lab, en Bocas. Te escribí por correo y por Instagram por un asistente que armamos para el WhatsApp de AYANUKA. Lo puedes probar aquí: https://ayanuka-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Saludos desde Bocas!"
+
+Si tampoco contesta: no insistas más. Queda a tu criterio ir a una sesión y presentarte ahí.
 
 ## Notas para Rama
-- No se pudo comprobar, no lo digas: el apellido de Yalisa; si atiende ella sola el WhatsApp; cuánto vende por Expedia, Wotif y Travelocity y cuánto le cobran; el link de la bio y las destacadas.
-- En el primer contacto no digas "IA" ni "agente": hablá de "reservar a un toque" y de que no tenga que contestar cada mensaje.
-- Pendiente: la demo no tiene fotos de ecstatic dance ni de Lumina (las de su web son de bancos de imágenes o no se pudo verificar que sean de ella). Pedíselas en el tiempo 3 o en la llamada, o ofrecé filmarlas.
+- No se pudo comprobar, no lo digas: el apellido de Yalisa; si atiende ella sola el WhatsApp; quién lee info@ayanuka.com; cuánto vende por Expedia, Wotif y Travelocity y cuánto le cobran; el link de la bio y las destacadas.
+- No prometas reservas ni ingresos. La demo dice lo que el asistente hace (responde a toda hora, en el idioma del huésped, y deja la reserva lista), no cuánto va a vender.
+- La demo usa solo lo que AYANUKA publica en su web (agenda, precios, descuento de residentes, dirección; leído el 7 dic 2026). Lo que no sabe (cupos, medios de pago, qué domingos hay ecstatic dance, próxima luna llena) lo deriva a Yalisa. Si ella cambia un horario o un precio, avisá y se actualiza.
+- En la demo nada le llega a AYANUKA: no se envía ningún mensaje ni se hace ninguna reserva.
+- La web anterior quedó guardada en el repo (web-anterior.html) por si después quiere también la web.
 - 3 preguntas para la llamada (con Yalisa):
   1. ¿Cuántos mensajes de WhatsApp por día te llegan pidiendo lugar, y cuántos se te quedan sin contestar mientras das clase?
-  2. ¿Cuántas reservas te llegan por Expedia y cuánto te queda después de la comisión?
-  3. ¿Quién te ayuda hoy con el Instagram y los videos?
-- Qué ofrecer primero: el agente de WhatsApp que pregunta sesión, fecha y personas, confirma el cupo y manda el link de pago. De segundo, web con agenda en texto y pago por sesión o pase. Después, video de las sesiones y retiros o eventos con Rama.
+  2. ¿Qué preguntas te repiten todos los días?
+  3. ¿Usás WhatsApp Business? ¿Quién más contesta ese número?
+- Qué ofrecer primero: el asistente de WhatsApp. De segundo, web con agenda en texto y pago por sesión o pase. Después, video de las sesiones y retiros o eventos con Rama.
