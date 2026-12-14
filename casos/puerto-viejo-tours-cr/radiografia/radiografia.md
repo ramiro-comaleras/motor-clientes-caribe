@@ -1,0 +1,22 @@
+RADIOGRAFÍA — Puerto Viejo Tours CR
+Cómo la encuentran: Instagram @puertoviejotours_cr (21.632 seguidores, último posteo 8 dic 2026), TikTok (22,8 mil seguidores), Google Maps (4,9 con 106 reseñas, ficha "Agencia de excursiones en canoa y kayak" en Playa Punta Uva) y el boca a boca: varias reseñas son de gente que ya hizo 2 o 3 tours con ellos.
+Reserva: mensaje directo de Instagram o WhatsApp, todo a mano · toques hasta reservar: no se puede contar; no hay ningún lugar donde ver tour, precio y fecha. El camino es escribir y esperar respuesta.
+OTAs: no aparece. La búsqueda web del 14 dic 2026 no devolvió fichas de la marca en TripAdvisor, Viator ni GetYourGuide (no se pudo verificar dentro de cada plataforma).
+Instagram: link en bio → 4 enlaces: Facebook, TikTok, "Correo" (abre la portada de outlook.es) y "Canal de WhatsApp" (difusión) · destacadas: sí (Clientes, Historia, Kayak Tours, Punta Mona, Aventura, Restaurantes, Punta Uva; no se pudieron abrir sin sesión) · último posteo: 8 dic 2026 · material aéreo: sí, fotos con dron de Puerto Viejo y de las puntas en varios carruseles. Los textos de los 12 posteos leídos hablan del lugar; ninguno dice qué tour es, cuánto dura ni cuánto cuesta.
+WhatsApp: tienen número (+506 8951 4609, en Google y Facebook), pero en la bio de Instagram no hay enlace al chat: solo el canal de difusión y "Info DM".
+Idiomas: web: no tiene · Instagram [ES]. En Facebook declaran que atienden en inglés, francés y español; las reseñas son de Costa Rica, España, Chile y Argentina.
+Medición: píxel de Meta no · GA4 no (no hay web donde ponerlos)
+Anuncios: no se pudo verificar (no se abrió la Biblioteca de anuncios).
+Probada en celu: 14 dic 2026, 16:29 y 16:32 UTC · dos cargas de captura.py en celu simulado más una en PC y dos pedidos con curl · http://puertoviejotours.com y con www responden "404 Not Found · The resource requested could not be found on this server" las cinco veces. Perfil de Instagram y ficha de Google abiertos en el navegador de la Mac sin sesión a las 16:27 UTC.
+Fugas (máx. 3, de más a menos plata perdida, cada una con su dato):
+1. [comprobada] Tienen la gente y no tienen dónde mandarla. 21.632 seguidores en Instagram, 22,8 mil en TikTok y 4,9 en Google, y el dominio que ellos mismos ponen en Facebook (PuertoViejoTours.com) da error 404. En Google Maps el botón "Sitio web" lleva a Instagram. Quien los busca en Google no llega a ninguna página de la marca. Captura: radiografia/dominio-404-movil.png. Como el dominio se probó el mismo día con minutos de diferencia y no con horas, hay que volver a abrirlo antes del tiempo 4.
+2. [comprobada] No se puede ver qué venden. Ni en Instagram, ni en Facebook, ni en Google hay una lista de tours con duración, qué incluye y precio: la bio dice "Info DM". Los 5 tours que se pudieron reconstruir (kayak en Punta Uva, Punta Mona en bote, Punta Mona caminando, cacao bribri y snorkel en Manzanillo) salen de leer 30 reseñas. Cada interesado tiene que escribir y esperar a que alguien conteste.
+3. [comprobada] El perfil no tiene un solo enlace para reservar. De los 4 enlaces de la bio, "Correo" abre la portada de outlook.es (no un correo a ellos) y el de WhatsApp es un canal de difusión, no el chat. El número +506 8951 4609 está en Google y en Facebook, pero no en Instagram, que es donde tienen a la gente.
+Mejoras (no son fugas): todo el contenido está solo en español aunque atienden en inglés y francés · en Google no hay descripción de los tours ni fotos ordenadas por tour · el nombre del perfil de Instagram es "Puerto Viejo Limon CR", no el de la marca · en las reseñas el nombre de la guía aparece escrito de tres formas.
+Qué le vendemos primero: web con reserva directa — sus tours contados una vez, bien, y un pedido que llega por WhatsApp con tour, fecha y personas; después se apunta el dominio que ya tienen a esa web.
+Prioridad: A (pierde consultas hoy: no hay dónde ver los tours ni un enlace para reservar)
+Para la llamada:
+- ¿Cuántos mensajes por día les llegan preguntando lo mismo: qué tours hay, cuánto cuestan y si hay lugar?
+- ¿Quién contesta esos mensajes y cuánto tardan cuando están en el agua con un grupo?
+- ¿El dominio puertoviejotours.com es de ustedes? ¿Qué pasó con la página?
+Frase: "Tienen más de veinte mil personas siguiéndolos y cuatro coma nueve en Google, pero el sitio que figura en su Facebook da error y en ningún lado se ve la lista de tours. Les armé una página con sus fotos donde eligen tour y fecha y el pedido les llega escrito por WhatsApp."

@@ -1,0 +1,50 @@
+{
+  "slug": "puerto-viejo-tours-cr",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Puerto Viejo Tours CR",
+  "instagram": "puertoviejotours_cr",
+  "lugar": "Playa Punta Uva, Puerto Viejo de Talamanca, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-01-04",
+      "hasta": "2027-01-06",
+      "pasos": [
+        {
+          "fecha": "2027-01-04",
+          "texto": "Lun 4: seguí @puertoviejotours_cr y me gusta al posteo 1 (la vida entre la playa y las montañas bribris). https://www.instagram.com/p/DgqxDSfjs6k/"
+        },
+        {
+          "fecha": "2027-01-05",
+          "texto": "Mar 5: me gusta al posteo 2 (el kayak en el río). Mirar sus historias. https://www.instagram.com/p/Dgd3y0VHYpn/"
+        },
+        {
+          "fecha": "2027-01-06",
+          "texto": "Mié 6: me gusta al posteo 5 (el reel de fauna). Mirar sus historias. https://www.instagram.com/p/De0YxbvO7rF/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-06",
+      "hasta": "2027-01-09"
+    },
+    "t4": {
+      "tope": "2027-01-13"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-01-04"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-14"
+}

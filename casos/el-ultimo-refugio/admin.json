@@ -1,0 +1,40 @@
+{
+  "slug": "el-ultimo-refugio",
+  "marca": "El Último Refugio",
+  "acento": "#e4572e",
+  "oscuro": "#0d2530",
+  "fondo": "#fbf3e4",
+  "display": "\"Outfit\",system-ui,sans-serif",
+  "texto": "\"Outfit\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Yeseva+One&family=Outfit:wght@300;400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar por WhatsApp",
+    "en": "Book on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Lo más visto de la página",
+    "en": "Most viewed on the page"
+  },
+  "items": [
+    {
+      "es": "La carta",
+      "en": "The menu"
+    },
+    {
+      "es": "Happy hour",
+      "en": "Happy hour"
+    },
+    {
+      "es": "Música en vivo",
+      "en": "Live music"
+    },
+    {
+      "es": "The Cookie Closet",
+      "en": "The Cookie Closet"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "refugio-idioma"
+}
