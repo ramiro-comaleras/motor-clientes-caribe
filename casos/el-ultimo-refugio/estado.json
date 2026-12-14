@@ -1,0 +1,76 @@
+{
+  "slug": "el-ultimo-refugio",
+  "creado": "2026-12-14T16:26:30+00:00",
+  "actualizado": "2026-12-14T16:41:57+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "contacto.md listo; Rama arranca el tiempo 1",
+  "historial": [
+    {
+      "fecha": "2026-12-14T16:26:30+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-14T16:26:30+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-14T16:30:09+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-14T16:30:09+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-14T16:31:09+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-14T16:31:09+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-14T16:38:28+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: en PC la foto de «Lo que más piden» queda pegada al video separador y la de The Cookie Closet a la franja de datos; la etiqueta del hero se parte en dos líneas en el celu",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-14T16:40:58+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-14T16:40:59+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-14T16:41:57+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1",
+      "rondas": 1
+    }
+  ]
+}

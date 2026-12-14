@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="fotos/logo-perfil.jpg">
+<title>El Último Refugio · Restaurante sobre el agua en Bocas del Toro</title>
+<meta name="description" content="El Último Refugio: cenas sobre el agua, cócteles al atardecer y música en vivo en Bocas Town, Isla Colón. Martes a sábado, de 4:30 pm a 10 pm.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d2530">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noche:#0d2530;      /* el agua de la bahía cuando cae el sol */
+  --mar:#1f6f8b;        /* el azul del sello de la marca */
+  --coral:#e4572e;      /* las heliconias de sus mesas y de su logo */
+  --sol:#f6b54c;        /* el cielo de sus atardeceres */
+  --crema:#fbf3e4;
+  --arena:#f1e3c8;
+  --tinta:#172a31;
+  --suave:#566a70;
+  --display:"Yeseva One",Georgia,serif;
+  --texto:"Outfit",system-ui,sans-serif;
+  --margen:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.005em}
+p{margin:0;text-wrap:pretty}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+
+.franja{background:#07171e;color:#d5e2e6;font-size:.6875rem;letter-spacing:.05em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+/* ---- encabezado: sello + nombre a la izquierda, idioma y menú a la derecha ---- */
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;transition:background-color .35s ease,top .35s ease}
+.cabecera.fija{top:0;background:rgba(13,37,48,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--margen)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.marca img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.55)}
+.marca span{font:400 1.08rem/1 var(--display);opacity:0;transition:opacity .3s ease}
+.cabecera.fija .marca span{opacity:1}
+@media (max-width:560px){.marca span{display:none}}
+.acciones{display:flex;align-items:center;gap:10px}
+.idioma{display:flex;gap:2px}
+.idioma button{background:none;border:0;color:#fff;font:600 .78rem/1 var(--texto);letter-spacing:.14em;padding:0 8px;min-height:44px;min-width:40px;cursor:pointer;opacity:.6;border-bottom:2px solid transparent}
+.idioma button[aria-pressed="true"]{opacity:1;border-bottom-color:var(--sol)}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:1px solid rgba(255,255,255,.55);border-radius:99px;color:#fff;min-height:44px;padding:0 16px;cursor:pointer;font:600 .72rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase}
+.abre-menu i{display:block;width:18px;height:8px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.cabecera .boton.chico{display:none}
+@media (min-width:900px){html.bajo .cabecera .boton.chico{display:inline-flex}}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;border-radius:6px 22px 6px 22px;background:var(--coral);color:#fff;font:600 .8rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--coral);cursor:pointer}
+.boton.chico{min-height:44px;padding:0 20px;font-size:.72rem}
+.boton.fantasma{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.boton.tinta{background:transparent;color:var(--noche);border-color:var(--noche)}
+.etiqueta{display:block;font:600 .72rem/1.3 var(--texto);letter-spacing:.22em;text-transform:uppercase;color:var(--coral);margin-bottom:14px}
+
+/* ---- pantallas completas ---- */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--noche);color:#fff;isolation:isolate}
+.pleno>img,.pleno>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pleno .velo{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(to top,rgba(13,37,48,.74) 0%,rgba(13,37,48,.54) 14%,rgba(13,37,48,.32) 28%,rgba(13,37,48,.14) 40%,rgba(13,37,48,.04) 50%,rgba(13,37,48,0) 56%)}
+.pleno .funde{position:absolute;left:0;right:0;bottom:-1px;height:72px;z-index:-1;background:linear-gradient(to top,var(--abajo,var(--crema)),transparent)}
+.pleno .bloque{width:100%;max-width:560px;margin:0 var(--margen);padding:0 0 clamp(96px,13vh,140px)}
+.pleno .bloque .etiqueta{color:var(--sol);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.pleno .bloque h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.12;text-shadow:0 1px 14px rgba(0,0,0,.3)}
+.pleno .bloque p{margin-top:14px;font-weight:500;font-size:1.09rem;line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.35);max-width:40ch}
+.pleno .bloque .boton{margin-top:26px}
+.pleno.centro{justify-content:center;text-align:center}
+.pleno.centro .bloque{margin:0 auto;max-width:520px;padding-left:20px;padding-right:20px}
+video.v{display:none}
+@media (max-width:759px) and (orientation:portrait){video.h{display:none}video.v{display:block}}
+
+.hero{min-height:calc(100svh - 28px)}
+.hero .techo{position:absolute;left:0;right:0;top:0;height:120px;z-index:-1;background:linear-gradient(to bottom,rgba(13,37,48,.38),transparent);pointer-events:none}
+.hero h1{font-size:clamp(2.9rem,7.4vw,5.8rem);line-height:.98;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1 span{display:block}
+.hero h1 .dos{color:var(--sol)}
+@media (max-width:759px){.hero .velo{background:linear-gradient(to top,rgba(13,37,48,.78) 0%,rgba(13,37,48,.64) 18%,rgba(13,37,48,.44) 34%,rgba(13,37,48,.22) 48%,rgba(13,37,48,.07) 58%,rgba(13,37,48,0) 64%)}}
+@media (max-width:480px){.hero .etiqueta{font-size:.64rem;letter-spacing:.14em}}
+.hero .sello{position:absolute;right:var(--margen);bottom:clamp(96px,13vh,140px);display:none;text-align:right;font:600 .72rem/1.5 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.hero .sello b{display:block;font:400 2.7rem/1 var(--display);letter-spacing:0;color:var(--sol)}
+@media (min-width:900px){.hero .sello{display:block}}
+
+/* ---- hoy: una línea que cambia según el día en Bocas ---- */
+.hoy{background:var(--noche);color:#e9f1f3;padding:18px var(--margen) 20px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:center;text-align:center;font-size:1rem}
+.hoy .punto{width:10px;height:10px;border-radius:50%;background:var(--sol);flex:none}
+.hoy.cerrado .punto{background:#8aa0a6}
+.hoy b{font-weight:600;color:#fff}
+
+/* ---- mitad y mitad ---- */
+.mitad{display:grid;grid-template-columns:1fr;background:var(--crema);max-width:2200px;margin:0 auto}
+.mitad .foto-borde{margin:0;position:relative;min-height:66svh;overflow:hidden}
+.mitad .foto-borde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto-borde::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;background:linear-gradient(to top,var(--crema),transparent)}
+.mitad .texto{padding:clamp(40px,8vw,112px) var(--margen) clamp(56px,9vw,120px)}
+.mitad h2,.cabeza h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.12}
+.mitad .texto>p{margin-top:16px;color:var(--suave);max-width:44ch}
+@media (min-width:900px){
+  .mitad{grid-template-columns:58% 42%;align-items:stretch}
+  .mitad.inversa{grid-template-columns:42% 58%}
+  .mitad.inversa .foto-borde{order:2}
+  .mitad .foto-borde{min-height:78vh}
+  .mitad .foto-borde::after{left:auto;top:0;bottom:0;right:-1px;width:14%;height:auto;background:linear-gradient(to left,var(--crema),transparent)}
+  .mitad.inversa .foto-borde::after{right:auto;left:-1px;background:linear-gradient(to right,var(--crema),transparent)}
+  .mitad .texto{align-self:center}
+  /* ronda 1: aire arriba y abajo para que la foto no quede pegada a la sección siguiente */
+  .mitad{padding-block:clamp(48px,6vw,96px)}
+  .mitad .foto-borde{min-height:72vh;border-radius:0 14px 14px 0}
+  .mitad.inversa .foto-borde{border-radius:14px 0 0 14px}
+}
+.lista{list-style:none;margin:28px 0 0;padding:0;display:grid;max-width:440px}
+.lista li{padding:14px 0 14px 22px;border-top:1px solid rgba(23,42,49,.16);display:grid;gap:2px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:23px;width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.lista li:last-child{border-bottom:1px solid rgba(23,42,49,.16)}
+.lista b{font:600 1rem/1.3 var(--texto)}
+.lista small{color:var(--suave);font-size:.94rem}
+.mitad .texto .boton{margin-top:30px}
+
+/* ---- la carta: platos en arco ---- */
+.carta{padding:clamp(72px,10vw,140px) 0 clamp(64px,9vw,120px);background:var(--crema)}
+.carta .ancho,.galeria .ancho{max-width:1500px;margin:0 auto}
+.cabeza{padding:0 var(--margen);max-width:780px}
+.cabeza p{margin-top:14px;color:var(--suave);max-width:50ch}
+.platos{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px var(--margen) 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.platos::-webkit-scrollbar{display:none}
+.plato{scroll-snap-align:center;display:flex;flex-direction:column}
+.plato .foto{aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 14px 14px;background:var(--arena)}
+.plato .foto img{width:100%;height:100%;object-fit:cover}
+.plato .de{display:block;margin-top:18px;font:600 .7rem/1.4 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--mar)}
+.plato h3{font-size:1.4rem;line-height:1.18;margin-top:6px}
+.plato p{margin-top:8px;color:var(--suave);font-size:.98rem;line-height:1.5}
+@media (min-width:760px){.platos{grid-auto-columns:40%}}
+@media (min-width:1100px){.platos{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;gap:26px}.plato:nth-child(even){margin-top:56px}}
+.bar{margin:34px var(--margen) 0;padding-top:26px;border-top:1px solid rgba(23,42,49,.16);display:grid;gap:14px}
+.bar h3{font:600 .72rem/1.3 var(--texto);letter-spacing:.22em;text-transform:uppercase;color:var(--suave)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{padding:9px 16px;border-radius:4px 14px 4px 14px;background:var(--arena);font:500 .96rem/1.25 var(--texto)}
+.chips li small{color:var(--suave);font-size:.86rem}
+.carta .pie{margin:28px var(--margen) 0;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.carta .pie p{color:var(--suave);font-size:.95rem;max-width:44ch}
+
+/* ---- happy hour ---- */
+.happy{background:var(--coral);color:#fff;padding:clamp(72px,11vw,140px) var(--margen);display:grid;gap:10px 56px;align-items:center;justify-items:center;text-align:center}
+.happy .dosxuno{font:400 clamp(6rem,22vw,13rem)/.86 var(--display);color:var(--noche)}
+.happy h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.12}
+.happy .hora{font:600 .8rem/1.4 var(--texto);letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px;display:block}
+.happy ul{list-style:none;margin:18px 0 0;padding:0;font-size:1.12rem;font-weight:500;line-height:1.7}
+.happy small{display:block;margin-top:18px;font-size:.95rem;opacity:.92}
+@media (min-width:900px){.happy{grid-template-columns:auto auto;justify-content:center;text-align:left;justify-items:start}}
+
+/* ---- música en vivo ---- */
+.musica{background:var(--noche);color:#e9f1f3;padding:clamp(72px,10vw,130px) 0}
+.musica .dentro{max-width:1500px;margin:0 auto;display:grid;gap:44px;padding:0 var(--margen)}
+.musica .etiqueta{color:var(--sol)}
+.musica .cabeza{padding:0}
+.musica .cabeza p{color:#b9cbd0}
+.musica ol{list-style:none;margin:36px 0 0;padding:0;display:grid}
+.musica li{padding:22px 0;border-top:1px solid rgba(255,255,255,.18)}
+.musica li:last-child{border-bottom:1px solid rgba(255,255,255,.18)}
+.musica li h3{font-size:1.4rem;line-height:1.2;color:#fff}
+.musica li p{color:#b9cbd0;max-width:54ch;margin-top:6px}
+.musica .marco{margin:0;justify-self:center;width:min(300px,78vw);aspect-ratio:3/4;border-radius:999px 999px 14px 14px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+.musica .marco img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+@media (min-width:900px){.musica .dentro{grid-template-columns:1fr auto;align-items:center;gap:80px}}
+
+/* ---- galería ---- */
+.galeria{background:var(--crema);padding:clamp(64px,9vw,120px) 0 clamp(72px,10vw,130px)}
+.galeria .fila{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px var(--margen) 8px;scrollbar-width:none}
+.galeria .fila::-webkit-scrollbar{display:none}
+.galeria figure{margin:0;scroll-snap-align:center;aspect-ratio:3/4;border-radius:14px;overflow:hidden;max-width:400px}
+.galeria figure:nth-child(2){border-radius:999px 999px 14px 14px}
+.galeria img{width:100%;height:100%;object-fit:cover}
+@media (min-width:900px){.galeria .fila{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,400px));justify-content:center;overflow:visible;gap:28px}.galeria figure:nth-child(2){margin-top:48px}}
+
+/* ---- datos ---- */
+.datos{background:var(--arena);display:grid;grid-template-columns:1fr;gap:34px;text-align:center;padding:clamp(72px,10vw,120px) var(--margen)}
+.datos div b{display:block;font:400 clamp(3.2rem,7vw,5rem)/1 var(--display);color:var(--mar)}
+.datos div span{display:block;margin-top:10px;font:600 .72rem/1.5 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
+@media (min-width:760px){.datos{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- reserva y mapa ---- */
+.llegar{display:grid;grid-template-columns:1fr;background:var(--crema)}
+.llegar .mapa{min-height:380px;border:0;width:100%;height:100%;filter:saturate(.9)}
+.llegar .texto{padding:clamp(48px,8vw,104px) var(--margen)}
+.llegar h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.12}
+.llegar address{font-style:normal;margin-top:16px;color:var(--tinta);font-size:1.05rem;line-height:1.7}
+.llegar address a{font-weight:600}
+.form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px}
+.form label{display:grid;gap:6px;font:600 .68rem/1.3 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.form input,.form select{width:100%;min-height:50px;border-radius:8px;border:1px solid rgba(23,42,49,.3);background:#fffaf0;padding:0 12px;font:500 1rem/1 var(--texto);color:var(--tinta)}
+.form .ancho{grid-column:1/-1}
+.form .boton{grid-column:1/-1;margin-top:6px}
+.form small{grid-column:1/-1;color:var(--suave);font-size:.9rem;line-height:1.5}
+.form .nota-dia{color:var(--coral);font-weight:500;min-height:1.4em}
+@media (min-width:900px){.llegar{grid-template-columns:1fr 1fr}.llegar .mapa{min-height:660px}.llegar .texto{order:-1}}
+
+footer{background:#07171e;color:#b5c6cb;padding:44px var(--margen) 40px;font-size:.92rem}
+footer .fila{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+footer b{color:#fff;font:400 1.2rem/1 var(--display)}
+footer a{color:#fff}
+
+/* ---- WhatsApp flotante (sin barra abajo) ---- */
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s ease}
+.wa-flota:hover{transform:scale(1.06)}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+
+/* ---- menú de pantalla completa: coral, centrado, con la letra del cartel ---- */
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--coral);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:88px 24px 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;padding:0 18px;background:none;border:1px solid rgba(255,255,255,.6);border-radius:99px;color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;gap:4px;margin-bottom:34px}
+.menu-pleno nav a{font:400 clamp(2rem,8.4vw,3.6rem)/1.25 var(--display);color:inherit;text-decoration:none;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease,color .2s ease;transition-delay:calc(var(--n)*60ms + 80ms),calc(var(--n)*60ms + 80ms),0s}
+.menu-pleno nav a:hover{color:var(--noche)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+.menu-pleno .boton{background:var(--noche);border-color:var(--noche)}
+.menu-pleno .dato{margin-top:22px;font-size:.95rem;opacity:.92}
+
+/* revelado propio (el resto lo pone scripts/animar.py) */
+.js .revela{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .revela{opacity:1;transform:none;transition:none}
+  .menu-pleno,.menu-pleno nav a{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para El Último Refugio · Rama Lab</span><span data-lang="en">Proposal for El Último Refugio · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="fila">
+    <a class="marca" href="#inicio" aria-label="El Último Refugio"><img src="fotos/logo-perfil.jpg" alt="" width="46" height="46"><span>El Último Refugio</span></a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+      <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><i aria-hidden="true"></i><span data-lang="es">Menú</span><span data-lang="en">Menu</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- A · hero: tomas de Rama del atardecer sobre Bocas Town (horizontal) y sobre los muelles (vertical) -->
+  <section class="pleno hero sobre-imagen">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-aerea-alta-horizontal.jpg" aria-hidden="true"><source src="bocas-atardecer-aerea-alta-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-atardecer-muelles-aerea-alta-vertical.jpg" aria-hidden="true"><source src="bocas-atardecer-muelles-aerea-alta-vertical.mp4" type="video/mp4"></video>
+    <div class="techo"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta">Tropical Dining Experience · Bocas del&nbsp;Toro</span>
+      <h1><span>El Último</span><span class="dos">Refugio</span></h1>
+      <p data-lang="es">Cenas sobre el agua, cócteles al atardecer y música en vivo. Martes a sábado desde las 4:30&nbsp;pm.</p>
+      <p data-lang="en">Dinner over the water, sunset cocktails and live music. Tuesday to Saturday from 4:30&nbsp;pm.</p>
+      <a class="boton" href="#reserva"><span data-lang="es">Reserva tu mesa</span><span data-lang="en">Book your table</span></a>
+    </div>
+    <div class="sello" aria-hidden="true"><b>4,6</b><span data-lang="es">en Google · 683 reseñas</span><span data-lang="en">on Google · 683 reviews</span></div>
+    <div class="funde" style="--abajo:var(--noche)"></div>
+  </section>
+
+  <!-- hoy: el horario según el día en Bocas (sin JS queda el horario fijo) -->
+  <div class="hoy" id="hoy" aria-live="polite">
+    <span class="punto" aria-hidden="true"></span>
+    <span id="hoy-texto"><span data-lang="es"><b>Martes a sábado</b> · 4:30&nbsp;pm a 10&nbsp;pm · Happy hour hasta las 6:30&nbsp;pm</span><span data-lang="en"><b>Tuesday to Saturday</b> · 4:30&nbsp;pm to 10&nbsp;pm · Happy hour until 6:30&nbsp;pm</span></span>
+  </div>
+
+  <!-- C · el lugar -->
+  <section class="mitad" id="lugar">
+    <figure class="foto-borde"><img src="fotos/spritz-marina.jpg" alt="Un spritz y una heliconia sobre la baranda del deck, con la bahía al atardecer" width="1440" height="1800" loading="lazy" style="object-position:50% 60%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">El lugar</span><span class="etiqueta" data-lang="en">The place</span>
+      <h2 data-lang="es">20 años sobre el&nbsp;agua</h2>
+      <h2 data-lang="en">20 years over the&nbsp;water</h2>
+      <p data-lang="es">Un deck de madera frente a los veleros de la bahía. Llegas con el atardecer y te quedas a&nbsp;cenar.</p>
+      <p data-lang="en">A wooden deck facing the sailboats in the bay. Come for the sunset, stay for&nbsp;dinner.</p>
+      <ul class="lista">
+        <li><b data-lang="es">Atardecer en primera fila</b><b data-lang="en">Front-row sunsets</b><small data-lang="es">Abrimos a las 4:30 pm, justo a tiempo</small><small data-lang="en">We open at 4:30 pm, right on time</small></li>
+        <li><b data-lang="es">Mejor con reserva</b><b data-lang="en">Better with a booking</b><small data-lang="es">Sobre todo en temporada alta</small><small data-lang="en">Especially in high season</small></li>
+        <li><b data-lang="es">Ojo al agua</b><b data-lang="en">Watch the water</b><small data-lang="es">Con suerte pasa una mantarraya, cuentan las reseñas</small><small data-lang="en">With luck a stingray swims by, reviews say</small></li>
+      </ul>
+      <a class="boton tinta" href="#reserva"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+    </div>
+  </section>
+
+  <!-- D' · la carta: platos de sus propios posteos -->
+  <section class="carta" id="carta">
+    <div class="ancho">
+      <div class="cabeza revela">
+        <span class="etiqueta" data-lang="es">La carta</span><span class="etiqueta" data-lang="en">The menu</span>
+        <h2 data-lang="es">Sabor caribeño, cocina de&nbsp;fusión</h2>
+        <h2 data-lang="en">Caribbean flavor, fusion&nbsp;kitchen</h2>
+        <p data-lang="es">Cuatro platos que la casa ha presentado este año.</p>
+        <p data-lang="en">Four dishes the house has shared this year.</p>
+      </div>
+      <div class="platos">
+        <article class="plato">
+          <div class="foto"><img src="fotos/langosta.jpg" alt="Langosta entera abierta, bañada en salsa criolla" width="1440" height="1440" loading="lazy" style="object-position:40% 62%"></div>
+          <span class="de" data-lang="es">Cantidades limitadas</span><span class="de" data-lang="en">Limited quantities</span>
+          <h3 data-lang="es">Langosta entera</h3><h3 data-lang="en">Whole lobster</h3>
+          <p data-lang="es">En salsa criolla caribeña, con dos acompañamientos a tu elección.</p>
+          <p data-lang="en">In Caribbean-style creole sauce, with two sides of your choice.</p>
+        </article>
+        <article class="plato">
+          <div class="foto"><img src="fotos/parrillada-mixta.jpg" alt="Parrillada mixta con yuca frita, chimichurri y alioli" width="1440" height="1440" loading="lazy"></div>
+          <span class="de" data-lang="es">Especial del chef</span><span class="de" data-lang="en">Chef’s special</span>
+          <h3 data-lang="es">Parrillada mixta</h3><h3 data-lang="en">Mixed grill</h3>
+          <p data-lang="es">Pollo, res y chorizo con yuca frita, chimichurri y alioli de chipotle.</p>
+          <p data-lang="en">Chicken, beef and chorizo with fried yucca, chimichurri and chipotle aioli.</p>
+        </article>
+        <article class="plato">
+          <div class="foto"><img src="fotos/cerdo-naranja.jpg" alt="Lomo de cerdo glaseado con gajos de naranja y puré" width="1224" height="1268" loading="lazy" style="object-position:50% 70%"></div>
+          <span class="de">Porc à l’orange</span>
+          <h3 data-lang="es">Lomo de cerdo a la naranja</h3><h3 data-lang="en">Orange-glazed pork tenderloin</h3>
+          <p data-lang="es">Glaseado con naranja y miel. Jugoso.</p>
+          <p data-lang="en">Glazed with orange and honey. Juicy.</p>
+        </article>
+        <article class="plato">
+          <div class="foto"><img src="fotos/sorbete-guanabana.jpg" alt="Sorbete sobre piña caramelizada con miel de tamarindo" width="1440" height="1440" loading="lazy" style="object-position:60% 40%"></div>
+          <span class="de" data-lang="es">Sin lácteos ni gluten</span><span class="de" data-lang="en">Dairy &amp; gluten free</span>
+          <h3 data-lang="es">Sorbete de guanábana y frutos rojos</h3><h3 data-lang="en">Soursop &amp; mixed berry sorbet</h3>
+          <p data-lang="es">Con piña caramelizada, miel de tamarindo y nibs de cacao.</p>
+          <p data-lang="en">With caramelized pineapple, tamarind honey and cacao nibs.</p>
+        </article>
+      </div>
+      <div class="bar">
+        <h3 data-lang="es">Del bar</h3><h3 data-lang="en">From the bar</h3>
+        <ul class="chips">
+          <li data-lang="es">Sangría de maracuyá</li><li data-lang="en">Passion fruit sangria</li>
+          <li>Aperol Spritz</li>
+          <li data-lang="es">Saril Sunset <small>· cachaza, saril y jarabe de jengibre casero</small></li><li data-lang="en">Saril Sunset <small>· cachaça, hibiscus and homemade ginger syrup</small></li>
+          <li data-lang="es">Cervezas Panamá y Balboa</li><li data-lang="en">Panamá &amp; Balboa beers</li>
+        </ul>
+      </div>
+      <div class="pie">
+        <a class="boton" href="#" data-wa="carta"><span data-lang="es">Pide la carta completa</span><span data-lang="en">Ask for the full menu</span></a>
+        <p data-lang="es">La carta completa y los precios de hoy, te lo confirmamos por WhatsApp.</p>
+        <p data-lang="en">Full menu and today’s prices: we’ll confirm it on WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C inversa · la cocina y lo que más nombran las reseñas -->
+  <section class="mitad inversa" id="cocina">
+    <figure class="foto-borde"><img src="fotos/cocina-langosta.jpg" alt="La cocinera entrega dos platos desde la cocina abierta" width="1440" height="1440" loading="lazy" style="object-position:50% 40%"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Los favoritos</span><span class="etiqueta" data-lang="en">Guest favorites</span>
+      <h2 data-lang="es">Lo que más piden</h2>
+      <h2 data-lang="en">What guests keep ordering</h2>
+      <p data-lang="es">Los platos que más se repiten en nuestras reseñas de&nbsp;Google.</p>
+      <p data-lang="en">The dishes our Google reviews mention the&nbsp;most.</p>
+      <ul class="lista">
+        <li><b>Ceviche</b><small data-lang="es">Nombrado en 31 reseñas</small><small data-lang="en">Named in 31 reviews</small></li>
+        <li><b data-lang="es">Tacos de pescado</b><b data-lang="en">Fish tacos</b><small data-lang="es">Nombrados en 10 reseñas</small><small data-lang="en">Named in 10 reviews</small></li>
+        <li><b data-lang="es">Risotto de camarones y atún</b><b data-lang="en">Shrimp risotto and tuna</b><small data-lang="es">«Todo buenísimo y con mucho sabor», reseña de Google</small><small data-lang="en">“All delicious and full of flavor”, Google review</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- B · toma aérea de Rama (separador) -->
+  <section class="pleno centro sobre-imagen">
+    <video class="h" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-horizontal.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-horizontal.mp4" type="video/mp4"></video>
+    <video class="v" data-auto muted loop playsinline preload="none" poster="bocas-bote-atardecer-seguimiento-vertical.jpg" aria-hidden="true"><source src="bocas-bote-atardecer-seguimiento-vertical.mp4" type="video/mp4"></video>
+    <div class="velo"></div>
+    <div class="bloque">
+      <h2 data-lang="es">Cae el sol en Bocas&nbsp;Town</h2>
+      <h2 data-lang="en">Sunset over Bocas&nbsp;Town</h2>
+    </div>
+    <div class="funde" style="--abajo:var(--coral)"></div>
+  </section>
+
+  <!-- E · happy hour (posteos del 9-dic-2025 y 25-mar-2026) -->
+  <section class="happy" id="happy">
+    <div class="dosxuno" aria-hidden="true">2×1</div>
+    <div class="revela">
+      <span class="hora" data-lang="es">Martes a sábado · 4:30 a 6:30 pm</span><span class="hora" data-lang="en">Tuesday to Saturday · 4:30 to 6:30 pm</span>
+      <h2>Happy hour</h2>
+      <ul>
+        <li data-lang="es">2×1 en cervezas Panamá y Balboa</li><li data-lang="en">2-for-1 Panamá and Balboa beers</li>
+        <li data-lang="es">2×1 en sangría de maracuyá</li><li data-lang="en">2-for-1 passion fruit sangria</li>
+      </ul>
+      <small data-lang="es">Y 20&nbsp;% en comida con la tarjeta Bocas&nbsp;Breeze.</small>
+      <small data-lang="en">Plus 20% off food for Bocas&nbsp;Breeze card holders.</small>
+    </div>
+  </section>
+
+  <!-- lista · música en vivo -->
+  <section class="musica" id="musica">
+    <div class="dentro">
+      <div>
+        <div class="cabeza revela">
+          <span class="etiqueta" data-lang="es">Música en vivo</span><span class="etiqueta" data-lang="en">Live music</span>
+          <h2 data-lang="es">Las noches suenan en&nbsp;vivo</h2>
+          <h2 data-lang="en">Nights sound better&nbsp;live</h2>
+          <p data-lang="es">La música empieza a las 7:30&nbsp;pm. Las fechas se anuncian en <a href="https://www.instagram.com/ultimorefugio/" target="_blank" rel="noopener">@ultimorefugio</a>.</p>
+          <p data-lang="en">Music starts at 7:30&nbsp;pm. Dates are announced on <a href="https://www.instagram.com/ultimorefugio/" target="_blank" rel="noopener">@ultimorefugio</a>.</p>
+        </div>
+        <ol>
+          <li><h3 data-lang="es">Lunes de música en vivo</h3><h3 data-lang="en">Live Music Mondays</h3><p data-lang="es">En temporada alta abrimos también los lunes, con banda a las 7:30&nbsp;pm.</p><p data-lang="en">In high season we open on Mondays too, with a band at 7:30&nbsp;pm.</p></li>
+          <li><h3 data-lang="es">Noches de tributo</h3><h3 data-lang="en">Tribute nights</h3><p data-lang="es">Como la del 16 de enero de 2026, dedicada a Bob Weir y Grateful Dead: un lugar abierto para tocar y contar historias.</p><p data-lang="en">Like January 16, 2026, for Bob Weir and the Grateful Dead: an open place to play music and share stories.</p></li>
+          <li><h3 data-lang="es">Fiestas de la casa</h3><h3 data-lang="en">House parties</h3><p data-lang="es">El 14 de marzo de 2026 celebramos 20 años con música en vivo, DJ y premios.</p><p data-lang="en">On March 14, 2026 we celebrated 20 years with live music, a DJ and prizes.</p></li>
+        </ol>
+      </div>
+      <figure class="marco"><img src="fotos/musica-en-vivo.jpg" alt="Una banda toca bajo el techo de zinc, con guirnaldas de luces" width="540" height="960" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- D · galería (fotos de sus reels; chicas, por eso van angostas) -->
+  <section class="galeria">
+    <div class="ancho">
+      <div class="cabeza revela">
+        <span class="etiqueta">Refugio’s Vibes</span>
+        <h2 data-lang="es">Vistas y buena&nbsp;vibra</h2>
+        <h2 data-lang="en">Views and good&nbsp;vibes</h2>
+      </div>
+      <div class="fila">
+        <figure><img src="fotos/deck-arcoiris.jpg" alt="Las mesas del deck frente a los veleros, con un arcoíris" width="540" height="960" loading="lazy" style="object-position:50% 70%"></figure>
+        <figure><img src="fotos/atardecer-veleros.jpg" alt="Atardecer naranja sobre la bahía con veleros anclados" width="540" height="960" loading="lazy"></figure>
+        <figure><img src="fotos/vista-palmas.jpg" alt="La bahía en un día de sol, detrás de las palmas del deck" width="640" height="1136" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · The Cookie Closet (posteo del 19-mar-2026) -->
+  <section class="mitad" id="cookie">
+    <figure class="foto-borde"><img src="fotos/cookie-closet.jpg" alt="Galletas recién horneadas de The Cookie Closet" width="1440" height="1440" loading="lazy"></figure>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Arriba, al frente</span><span class="etiqueta" data-lang="en">Upstairs, in the front</span>
+      <h2>The Cookie Closet</h2>
+      <p data-lang="es">Galletas, ropa de segunda mano y regalos. Abierto todos los días desde las 11&nbsp;am.</p>
+      <p data-lang="en">Sweet treats, thrift and gifts. Open daily from 11&nbsp;am.</p>
+    </div>
+  </section>
+
+  <!-- F · datos: ficha de Google (14-dic-2026) y su aniversario (14-mar-2026) -->
+  <section class="datos" aria-label="El Último Refugio en números">
+    <div><b>4,6</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+    <div><b>683</b><span data-lang="es">Reseñas</span><span data-lang="en">Reviews</span></div>
+    <div><b>20</b><span data-lang="es">Años en Bocas del Toro</span><span data-lang="en">Years in Bocas del Toro</span></div>
+  </section>
+
+  <!-- reserva por WhatsApp + cómo llegar -->
+  <section class="llegar" id="reserva">
+    <iframe class="mapa" title="Mapa: El Último Refugio" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=El+Ultimo+Refugio,+Bocas+del+Toro,+Panam%C3%A1&z=16&output=embed"></iframe>
+    <div class="texto">
+      <span class="etiqueta" data-lang="es">Reserva y cómo llegar</span><span class="etiqueta" data-lang="en">Book &amp; find us</span>
+      <h2 data-lang="es">Tu mesa sobre el&nbsp;agua</h2>
+      <h2 data-lang="en">Your table over the&nbsp;water</h2>
+      <address>
+        <span data-lang="es">Frente al mar, Bocas Town · Isla Colón, Bocas del Toro</span><span data-lang="en">On the waterfront, Bocas Town · Isla Colón, Bocas del Toro</span><br>
+        <span data-lang="es">Martes a sábado, de 4:30 pm a 10 pm</span><span data-lang="en">Tuesday to Saturday, 4:30 pm to 10 pm</span><br>
+        <a href="tel:+50767269851">+507 6726-9851</a>
+      </address>
+      <form class="form" id="form-reserva" novalidate>
+        <label><span data-lang="es">Día</span><span data-lang="en">Date</span><input type="date" id="fecha" required></label>
+        <label><span data-lang="es">Hora</span><span data-lang="en">Time</span>
+          <select id="hora"><option>4:30 pm</option><option>5:30 pm</option><option>6:30 pm</option><option selected>7:30 pm</option><option>8:30 pm</option><option>9:00 pm</option></select></label>
+        <label class="ancho"><span data-lang="es">Personas</span><span data-lang="en">Guests</span>
+          <select id="personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10+</option></select></label>
+        <small class="nota-dia" id="nota-dia" aria-live="polite"></small>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+        <small data-lang="es">Se abre WhatsApp con tu pedido ya escrito. Te confirmamos la mesa por ahí.</small>
+        <small data-lang="en">WhatsApp opens with your request already written. We’ll confirm your table there.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fila">
+    <b>El Último Refugio</b>
+    <span><a href="https://www.instagram.com/ultimorefugio/" target="_blank" rel="noopener">Instagram</a> · <a href="tel:+50767269851">+507 6726-9851</a></span>
+    <span data-lang="es">Demo de propuesta hecha por Rama Lab. No es la web oficial.</span><span data-lang="en">Proposal demo by Rama Lab. Not the official website.</span>
+    <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+  </div>
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav aria-label="Menú">
+    <a href="#carta" style="--n:0"><span data-lang="es">La carta</span><span data-lang="en">The menu</span></a>
+    <a href="#happy" style="--n:1">Happy hour</a>
+    <a href="#musica" style="--n:2"><span data-lang="es">Música en vivo</span><span data-lang="en">Live music</span></a>
+    <a href="#cookie" style="--n:3">The Cookie Closet</a>
+    <a href="#reserva" style="--n:4"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <a class="boton" href="#reserva"><span data-lang="es">Reserva tu mesa</span><span data-lang="en">Book your table</span></a>
+  <p class="dato" data-lang="es">Martes a sábado · 4:30 pm a 10 pm</p><p class="dato" data-lang="en">Tuesday to Saturday · 4:30 pm to 10 pm</p>
+</div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50767269851', CLAVE='refugio-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var MSG={
+    general:{es:'¡Hola Último Refugio! Vi su página y quiero hacerles una consulta.',en:'Hi Último Refugio! I saw your page and I have a question.'},
+    carta:{es:'¡Hola Último Refugio! Vi su página. ¿Me pasan la carta completa con precios?',en:'Hi Último Refugio! I saw your page. Could you send me the full menu with prices?'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+
+  // hoy: el día de la semana en Bocas (UTC-5), para decir si abren
+  var DIAS={es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
+  var ahora=new Date(Date.now()-5*36e5), dow=ahora.getUTCDay(), min=ahora.getUTCHours()*60+ahora.getUTCMinutes();
+  function pintarHoy(){
+    var caja=document.getElementById('hoy'),t=document.getElementById('hoy-texto'),l=lang(),dia=DIAS[l][dow],txt,cerr=false;
+    if(dow===0){cerr=true;txt=l==='es'?'<b>Hoy domingo descansamos.</b> Te esperamos el martes desde las 4:30&nbsp;pm':'<b>We rest on Sundays.</b> See you Tuesday from 4:30&nbsp;pm'}
+    else if(dow===1){cerr=true;txt=l==='es'?'<b>Los lunes abrimos en temporada alta.</b> Escríbenos y te confirmamos':'<b>We open Mondays in high season.</b> Message us to confirm'}
+    else if(min<16*60+30){txt=l==='es'?'<b>Hoy '+dia+' abrimos a las 4:30&nbsp;pm.</b> Happy hour hasta las 6:30&nbsp;pm':'<b>Today, '+dia+', we open at 4:30&nbsp;pm.</b> Happy hour until 6:30&nbsp;pm'}
+    else if(min<18*60+30){txt=l==='es'?'<b>Abierto ahora.</b> Happy hour hasta las 6:30&nbsp;pm · cocina hasta las 10&nbsp;pm':'<b>Open now.</b> Happy hour until 6:30&nbsp;pm · kitchen until 10&nbsp;pm'}
+    else if(min<22*60){txt=l==='es'?'<b>Abierto ahora,</b> hasta las 10&nbsp;pm':'<b>Open now,</b> until 10&nbsp;pm'}
+    else{cerr=true;txt=l==='es'?'<b>Ya cerramos por hoy.</b> Martes a sábado, de 4:30&nbsp;pm a 10&nbsp;pm':'<b>Closed for today.</b> Tuesday to Saturday, 4:30&nbsp;pm to 10&nbsp;pm'}
+    t.innerHTML=txt;caja.classList.toggle('cerrado',cerr)}
+
+  // idioma: abre en el del teléfono y recuerda el elegido
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}pintarHoy();notaDia()}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+
+  // reserva: arma el mensaje y abre WhatsApp. Avisa si el día elegido es domingo o lunes
+  var fecha=document.getElementById('fecha'),nota=document.getElementById('nota-dia');var hoy=ahora.toISOString().slice(0,10);fecha.min=hoy;fecha.value=hoy;
+  function diaDe(f){var p=f.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()}
+  function notaDia(){var g=diaDe(fecha.value||hoy),l=lang();nota.textContent=g===0?(l==='es'?'Los domingos descansamos: elige otro día.':'We rest on Sundays: please pick another day.'):g===1?(l==='es'?'Los lunes abrimos solo en temporada alta: te lo confirmamos.':'We open Mondays in high season only: we’ll confirm.'):''}
+  fecha.addEventListener('change',notaDia);
+  document.getElementById('form-reserva').addEventListener('submit',function(e){e.preventDefault();
+    var f=fecha.value||hoy,p=f.split('-'),dia=p[2]+'/'+p[1]+'/'+p[0],h=document.getElementById('hora').value,n=document.getElementById('personas').value;
+    abrir(lang()==='es'?'¡Hola Último Refugio! Vi su página y quiero reservar una mesa para '+n+' personas el '+dia+' a las '+h+'.':'Hi Último Refugio! I saw your page and I\'d like to book a table for '+n+' on '+dia+' at '+h+'.','reserva')});
+
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}else{pintarHoy();notaDia()}
+
+  // encabezado y primera pantalla limpia (el botón Reservar de arriba aparece recién al bajar)
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  // menú de pantalla completa
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  // videos: solo carga y reproduce el que se ve
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(rm||!IO){vids.forEach(function(v){v.removeAttribute('data-auto')})}
+  else{var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(getComputedStyle(v).display==='none')return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  // revelados propios
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});rev.forEach(function(e){or.observe(e)})}
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#f6b54c;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>
