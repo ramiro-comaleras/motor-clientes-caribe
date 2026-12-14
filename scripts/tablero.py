@@ -142,7 +142,8 @@ def armar():
             # en pausa, dadas de baja y descartadas: ni toques ni historial en el calendario, ni botón a la demo
             c["motivo"] = next((h.get("nota", "") for h in reversed(v.get("hechos") or [])
                                 if h.get("evento") in ("pausa", "perdio")), "")
-            c.pop("demo", None)
+            for k in ("demo", "resumen", "mensajes", "proxima"):
+                c.pop(k, None)
             continue
         for h in v.get("hechos") or []:
             if h.get("fecha"):
