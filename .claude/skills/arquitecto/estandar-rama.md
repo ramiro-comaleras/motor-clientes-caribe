@@ -114,6 +114,7 @@ Rama pidió el 8-dic-2026 que nadie repita un error anterior. Cada línea es un 
 | En el celu en español la página se corría 163 px de costado; en inglés no (Tierra Verde, encontrado el 9 dic: un `span:last-child` con `nowrap` agarraba el texto largo) | Se revisa en los dos idiomas y en las dos pantallas. 0 px de desborde en las cuatro combinaciones | chequeo.py |
 | Demos «aprobadas» que nadie había abierto en la otra pantalla | Sin celu Y PC no hay APROBADA | director de arte |
 | Un hero de baja resolución que a Rama le gustaba casi se cambia (Divers) | Si a Rama le gusta algo, no se cambia sin preguntarle, aunque rompa una regla | arquitecto |
+| En el celu la primera pantalla tenía tres botones de reserva (encabezado, hero y barra fija de abajo) y tapaba la imagen (Tierra Verde, 13 dic) | Primera pantalla limpia: marca, idioma y UN solo botón en el hero. El botón del encabezado y la `.barra` de abajo aparecen recién al bajar (clase `bajo` en `html` pasado el 60 % de la pantalla) | director de arte |
 
 Cuando Rama corrija algo nuevo: 1) se arregla, 2) se suma una fila acá, y 3) si se puede medir, se suma el chequeo a `scripts/chequeo.py`. Así el error no depende de la memoria de nadie.
 
