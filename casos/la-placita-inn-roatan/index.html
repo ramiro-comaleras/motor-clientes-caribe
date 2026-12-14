@@ -171,13 +171,34 @@ html:not(.bajo) .barra{transform:translateY(110%)}
 .voces cite{display:block;margin-top:12px;font:600 .72rem/1.4 var(--texto);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:var(--gris)}
 @media (max-width:859px){.voces{grid-template-columns:1fr}}
 </style>
+<style>
+/* pedido de Rama (doc del 12 dic): sin barra abajo; WhatsApp flotante abajo a la derecha */
+body{padding-bottom:0}
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s ease}
+.wa-flota:hover{transform:scale(1.06)}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+/* menú nuevo: pantalla completa con la tipografía de la marca */
+.abre-menu{background:none;border:0;color:inherit;width:44px;height:44px;display:grid;place-content:center;gap:7px;cursor:pointer;padding:0;margin-left:2px}
+.abre-menu i{display:block;width:26px;height:2px;background:currentColor;border-radius:2px}.abre-menu i+i{width:16px;justify-self:end}
+@media (max-width:899px){header .boton.chico{display:none !important}}
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--oscuro);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:96px var(--margen,24px) 48px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen,20px);width:48px;height:48px;background:none;border:1px solid rgba(255,255,255,.4);border-radius:50%;color:inherit;font:300 1.6rem/1 var(--texto);cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;margin-bottom:32px;counter-reset:m}
+.menu-pleno nav a{counter-increment:m;display:flex;align-items:baseline;gap:14px;font:400 clamp(2rem,9vw,3.4rem)/1.2 var(--display);color:inherit;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;transition-delay:calc(var(--n)*60ms + 80ms)}
+.menu-pleno nav a::before{content:"0" counter(m);font:600 .7rem/1 var(--texto);letter-spacing:.16em;opacity:.6}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+.menu-pleno .boton{align-self:flex-start}
+@media (prefers-reduced-motion:reduce){.menu-pleno,.menu-pleno nav a{transition:none}}
+@media (min-width:900px){.abre-menu{display:none}}
+</style>
 </head>
 <body>
 <div class="franja">Propuesta para La Placita Inn · Rama Lab — a proposal, not the official website</div>
 
 <header class="cabecera"><div class="fila">
   <a class="marca" href="#top">La Placita Inn</a>
-  <nav class="nav"><a class="l" href="#rooms">Rooms</a><a class="l" href="#beach">West Bay</a><a class="l" href="#plaza">La Placita</a><a class="l" href="#find">Contact</a><a class="boton chico" href="#dates">Check availability</a></nav>
+  <nav class="nav"><a class="l" href="#rooms">Rooms</a><a class="l" href="#beach">West Bay</a><a class="l" href="#plaza">La Placita</a><a class="l" href="#find">Contact</a><a class="boton chico" href="#dates">Check availability</a><button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno" aria-label="Menú"><i></i><i></i></button></nav>
 </div></header>
 
 <main id="top">
@@ -311,7 +332,7 @@ html:not(.bajo) .barra{transform:translateY(110%)}
   <p>Proposal prepared by Rama Lab for La Placita Inn. Texts and photos come from laplacitainn.com, its public booking page and @laplacitainnhn; bookings open the hotel's own Cloudbeds engine.</p>
   <p><!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px">Owner dashboard (sample)</a><!-- admin:fin --></p>
 </footer>
-<div class="barra"><a class="boton fantasma" href="https://wa.link/56fs2j" target="_blank" rel="noopener">WhatsApp</a><a class="boton" href="#dates">Check availability</a></div>
+<a class="wa-flota" href="https://wa.link/56fs2j" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 
 <script>
 document.documentElement.classList.add('js');
@@ -438,5 +459,7 @@ if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(fu
 </script>
 <!-- movimiento:fin -->
 <script>/* primera pantalla limpia (Rama, 13 dic) */(function(){var h=document.documentElement;function b(){h.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}window.addEventListener('scroll',b,{passive:true});window.addEventListener('resize',b);b()})();</script>
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true"><button class="cierra" type="button" aria-label="Cerrar">&times;</button><nav aria-label="Menú"><a href="#rooms" style="--n:0">Rooms</a><a href="#beach" style="--n:1">West Bay</a><a href="#plaza" style="--n:2">La Placita</a><a href="#find" style="--n:3">Contact</a></nav><a class="boton" href="#dates">Check availability</a></div>
+<script>/* menú de pantalla completa */(function(){var h=document.documentElement,b=document.querySelector(".abre-menu"),m=document.getElementById("menu-pleno");if(!b||!m)return;function p(a){h.classList.toggle("menu-abierto",a);b.setAttribute("aria-expanded",a);m.setAttribute("aria-hidden",!a)}b.addEventListener("click",function(){p(true)});m.addEventListener("click",function(e){if(e.target.closest("a,.cierra"))p(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")p(false)})})();</script>
 </body>
 </html>
