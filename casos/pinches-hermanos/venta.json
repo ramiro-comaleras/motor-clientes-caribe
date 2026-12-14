@@ -1,0 +1,50 @@
+{
+  "slug": "pinches-hermanos",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Pinches Hermanos",
+  "instagram": "pincheshermanos",
+  "lugar": "Calle Primera, Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2027-01-18",
+      "hasta": "2027-01-20",
+      "pasos": [
+        {
+          "fecha": "2027-01-18",
+          "texto": "Lun 18: seguí @pincheshermanos y me gusta al posteo 1 (la cocinera con los tacos). https://www.instagram.com/p/Df95BJnxL-8/"
+        },
+        {
+          "fecha": "2027-01-19",
+          "texto": "Mar 19: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el bartender). Mirar sus historias. https://www.instagram.com/p/Dfpyu3oRXWV/"
+        },
+        {
+          "fecha": "2027-01-20",
+          "texto": "Mié 20: me gusta al posteo 5 (cómo empezaron). Mirar sus historias. https://www.instagram.com/p/DfKpDGiEeWR/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-20",
+      "hasta": "2027-01-23"
+    },
+    "t4": {
+      "tope": "2027-01-26"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-01-18"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-14"
+}

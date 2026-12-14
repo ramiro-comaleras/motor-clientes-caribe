@@ -1,0 +1,40 @@
+{
+  "slug": "pinches-hermanos",
+  "marca": "Pinches Hermanos",
+  "acento": "#c4532a",
+  "oscuro": "#21110b",
+  "fondo": "#f9ecd2",
+  "display": "\"DM Sans\",system-ui,sans-serif",
+  "texto": "\"DM Sans\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Mesa por WhatsApp",
+    "en": "Table on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Lo más visto de la página",
+    "en": "Most viewed on the page"
+  },
+  "items": [
+    {
+      "es": "La carta",
+      "en": "The menu"
+    },
+    {
+      "es": "Promos de la casa",
+      "en": "House specials"
+    },
+    {
+      "es": "La barra",
+      "en": "The bar"
+    },
+    {
+      "es": "Pinche Spot",
+      "en": "Pinche Spot"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 45,
+  "clave_idioma": "pinches-idioma"
+}
