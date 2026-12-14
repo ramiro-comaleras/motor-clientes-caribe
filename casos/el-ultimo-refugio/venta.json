@@ -1,0 +1,50 @@
+{
+  "slug": "el-ultimo-refugio",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "El Último Refugio",
+  "instagram": "ultimorefugio",
+  "lugar": "Bocas Town, Isla Colón, Bocas del Toro, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2027-01-11",
+      "hasta": "2027-01-13",
+      "pasos": [
+        {
+          "fecha": "2027-01-11",
+          "texto": "Lun 11: seguí @ultimorefugio y me gusta al posteo 6 (la langosta). https://www.instagram.com/p/DbzJ-8JtKn3/"
+        },
+        {
+          "fecha": "2027-01-12",
+          "texto": "Mar 12: me gusta a un posteo nuevo si subieron algo; si no, al posteo 5 (Sun is finally here). Mirar sus historias. https://www.instagram.com/p/DczW667SJwe/"
+        },
+        {
+          "fecha": "2027-01-13",
+          "texto": "Mié 13: me gusta al posteo 2 (el especial de Halloween). Mirar sus historias. https://www.instagram.com/p/DfLnnJhysFB/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-13",
+      "hasta": "2027-01-16"
+    },
+    "t4": {
+      "tope": "2027-01-19"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-01-11"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-14"
+}
