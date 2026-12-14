@@ -1,0 +1,295 @@
+{
+ "marca": "Ride The Rainforest",
+ "tipo": "Cabalgatas guiadas por selva y playa",
+ "rubro": "Tours",
+ "lugar": "Punta Cocles, Puerto Viejo de Talamanca, Costa Rica",
+ "instagram": "ridetherainforestcostarica",
+ "demo": "https://ride-the-rainforest-ramalab.vercel.app",
+ "en_una_frase": "Tienen 4,8 en Google y caballos con nombre e historia, pero en su web el tour se compra en un carrito sin fecha y el WhatsApp no se puede tocar. Les armamos la web con sus fotos y su video, donde se elige tour, día y hora y el pedido llega escrito al WhatsApp.",
+ "ofrecer_primero": "La web con reserva por WhatsApp (ya está la demo). De segundo, video con dron de la cabalgata: el galope en la orilla y el nado en el río hoy están filmados con celular.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,8 en Google y el tour se compra sin fecha",
+  "por_que": [
+   "«Book a Tour» es una tienda de Squarespace: el tour va al carrito sin elegir día ni hora.",
+   "El número (506) 6192-8939 está escrito como texto: no hay ningún enlace de WhatsApp.",
+   "Producto con historia: 8 caballos criollos que viven en manada, riendas de cuerda sin freno, galope en la orilla y nado en el río."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "484 seguidores · último posteo 11 dic 2026 · 134 publicaciones, casi todo reels"
+   ],
+   [
+    "Web",
+    "ridetherainforest.com (Squarespace, solo inglés)"
+   ],
+   [
+    "Google",
+    "4,8 · 166 reseñas"
+   ],
+   [
+    "Reserva hoy",
+    "Carrito de Squarespace sin fecha; después hay que escribirles"
+   ],
+   [
+    "Quién decide",
+    "No aparece"
+   ],
+   [
+    "Contacto",
+    "(506) 6192-8939 (texto en el pie) · ridetherainforest@gmail.com"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Terraventuras",
+    "No enlaza Instagram: no se pudo verificar que esté activo"
+   ],
+   [
+    "Gandoca Tours",
+    "3,6 en Google"
+   ],
+   [
+    "Caribe Sur Puerto Viejo Tours",
+    "Motor Bókun, WhatsApp con texto y GA4: web que anda"
+   ],
+   [
+    "Mistery Jungle",
+    "Web nueva de agencia con WhatsApp precargado por tour"
+   ],
+   [
+    "Caribe Fun Tours",
+    "4,2 en Google y ya mide con GA4, GTM y píxel"
+   ],
+   [
+    "Bribri Cultural Tours",
+    "Web nueva con WhatsApp en la primera pantalla"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su portada hoy en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su portada en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "El que quiere montar mañana paga sin saber cuándo",
+  "fugas": [
+   [
+    "El tour se compra sin fecha",
+    "«Book a Tour» es un carrito: se elige una variante y «Add To Cart», sin día ni hora. La misma página dice «email or whatsapp us for info about scheduling»."
+   ],
+   [
+    "El WhatsApp no se puede tocar",
+    "El número es texto en el pie: 0 enlaces de WhatsApp o de llamada, y 0 botones en la primera pantalla del celu."
+   ],
+   [
+    "Solo en inglés y sin medición",
+    "No hay versión en español, ni GA4 ni píxel de Meta."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "14 dic 2026, 11:15 y 11:31 UTC: dos cargas de captura.py y una carga propia a 393 px"
+   ],
+   [
+    "Toques hasta el carrito",
+    "4 (menú, Book a Tour, tour, Add To Cart) y falta escribir para coordinar"
+   ],
+   [
+    "Medición",
+    "GA4 no · píxel de Meta no"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar"
+   ],
+   [
+    "TripAdvisor",
+    "Enlazado desde su web; nota: no se pudo verificar"
+   ],
+   [
+    "Prioridad",
+    "A: pierde reservas hoy"
+   ]
+  ],
+  "frase": "On your site a tour goes into a cart with no date, and your WhatsApp number is written but can't be tapped. I built a version where people pick the tour, day and time and it lands in your WhatsApp already written.",
+  "capturas": [
+   [
+    "radiografia/paso-1-book-now.png",
+    "Lo que abre «Book a Tour»"
+   ],
+   [
+    "radiografia/paso-2-producto.png",
+    "La ficha del tour: variante y carrito, sin fecha"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su video en el hero y la reserva en 5 campos",
+  "como_tapa_las_fugas": [
+   "Armador de reserva: tour, fecha, hora preferida, jinetes y experiencia, con el precio publicado y el mensaje de WhatsApp ya escrito.",
+   "WhatsApp con enlace en el hero, en un botón flotante y en Cómo llegar, siempre con texto precargado.",
+   "Español de tú e inglés con selector, y los botones de WhatsApp listos para medir con GA4 y el píxel."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su video del galope y el nombre"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "El tour más pedido con precio"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "La reserva que arma el WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Los caballos con su historia"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Tu primera vez y el nado en el río"
+   ],
+   [
+    "despues-escritorio.png",
+    "La portada en la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 3 cambios: el cierre en blanco sobre arena clara no se leía, el texto quedaba debajo del botón de WhatsApp en el celu y en la PC pisaba el cartel."
+   ],
+   [
+    "Versión 2",
+    "APROBADA y publicada."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español y en inglés: scroll horizontal 0, errores de consola 0, nada invisible, ninguna foto repetida ni estirada. chequeo.py ok."
+ },
+ "contacto": {
+  "idioma": "inglés (su web y su cuenta son en inglés)",
+  "antes": "Antes de mandarlo: abrí ridetherainforest.com en el celu, tocá el menú y «Book a Tour», y entrá a un tour: tiene que seguir siendo «Add To Cart» sin fecha. Si lo cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 21 a mié 23 de diciembre",
+    "pasos": [
+     "Lun 21: seguí @ridetherainforestcostarica y me gusta al posteo 1 (el reel del tour). https://www.instagram.com/p/DgzlSk8zI76/",
+     "Mar 22: me gusta al posteo 5 (el galope en la playa). Mirar sus historias. https://www.instagram.com/p/Dc9bVCazijV/",
+     "Mié 23: me gusta al posteo 3 (Are you ready?). Mirar sus historias. https://www.instagram.com/p/DgcX9oVzsx4/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 23 a sáb 26 de diciembre",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben un galope en la playa",
+      "That stretch of beach looks unreal for a gallop. Is that towards Punta Uva?"
+     ],
+     [
+      "Si suben el nado con los caballos",
+      "Swimming with the horses looks like the best part. Do they really enjoy the water that much?"
+     ],
+     [
+      "Si suben a uno de los caballos",
+      "Which one is that? I read Alonso is the boss of the herd."
+     ],
+     [
+      "Si suben niños o familias",
+      "Love that even two-year-olds get to ride. Is that the Kiddie Ride?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 26: comentario en el posteo 5",
+      "That gallop at the water's edge looks like pure freedom."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar, si contestan",
+    "cuando": "Cuando contesten",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "Thanks for answering! I'm Rama, I live in Bocas del Toro, just across the border in Panama. I shoot drone video and build websites for tour operators and small hotels around the Caribbean."
+     ],
+     [
+      "Algo real de ellos",
+      "What caught my eye is that you ride with rope bridles, no bits, and that each horse has its own story on your site."
+     ],
+     [
+      "La pregunta que abre el tema",
+      "When people want to ride, do most of them buy the tour on your site or do they just WhatsApp you?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Lun 28 a mié 30 de diciembre, o antes si la charla está caliente",
+    "pasos": [
+     "Antes de mandarlo: abrí ridetherainforest.com en el celu y entrá a un tour desde «Book a Tour»: tiene que seguir siendo «Add To Cart» sin fecha."
+    ],
+    "mensajes": [
+     [
+      "DM del ofrecimiento",
+      "One thing I noticed: on your site a tour goes into a cart with no date, and people still have to message you to schedule. I put together how it could look with your own photos and video: they pick the tour, day and time, see your price and it lands in your WhatsApp already written. https://ride-the-rainforest-ramalab.vercel.app Worth a 15-minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Seguimiento a los 4 días del DM",
+    "Leaving this here in case it got buried: https://ride-the-rainforest-ramalab.vercel.app If now isn't the time, just tell me and I won't bring it up again."
+   ],
+   [
+    "Si no contestaron nunca: un solo seguimiento el lun 4 de enero",
+    "One thing I noticed: on your site a tour goes into a cart with no date, and people still have to message you to schedule. I put together how it could look with your own photos and video: they pick the tour, day and time, see your price and it lands in your WhatsApp already written. https://ride-the-rainforest-ramalab.vercel.app Worth a 15-minute call?"
+   ],
+   [
+    "Si tampoco contestan",
+    "Se cierra. No insistas más por Instagram."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Pedí el precio en efectivo del Kiddie Ride: solo publican US$45,20 online.",
+  "Preguntá si el nado de US$40 es por jinete: la web no lo aclara.",
+  "Pedí los horarios de salida: no los publican; la demo pide «hora que prefieres».",
+  "No aparece quién decide: todo va a la cuenta de la marca.",
+  "La demo va sin tomas tuyas (son de Bocas): es el pie para ofrecer dron en Punta Cocles."
+ ],
+ "no_decir": [
+  "Que su web «está mal» o que es «de plantilla».",
+  "Que pierden reservas: no se midió cuántas.",
+  "Precios tuyos por chat.",
+  "Quién maneja la cuenta: no se sabe."
+ ],
+ "preguntas_llamada": [
+  "When someone buys a tour on your site, how many messages does it take to settle the day and time?",
+  "How many people WhatsApp you compared to those who buy through the cart?",
+  "Do guests ask for the tour in Spanish?"
+ ]
+}

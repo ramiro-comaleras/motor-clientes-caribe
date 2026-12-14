@@ -1,0 +1,49 @@
+{
+  "slug": "ride-the-rainforest",
+  "marca": "Ride The Rainforest",
+  "idioma": "en",
+  "medido": "2026-12-14",
+  "titular": "Riders pick the tour, day and time",
+  "bajada": "A new website for Ride The Rainforest: your beach gallop video up top, every tour with its price, and a booking request that lands in your WhatsApp already written.",
+  "vimos": [
+    {
+      "titulo": "A tour goes into a cart with no date",
+      "dato": "On Book a Tour each ride is added to a cart by choosing a package. There is no day or time to pick, and the page asks people to email or WhatsApp for scheduling.",
+      "fuente": "ridetherainforest.com/book-now on a phone, 14 December 2026"
+    },
+    {
+      "titulo": "The WhatsApp number cannot be tapped",
+      "dato": "(506) 6192-8939 is written as text in the footer. There is no WhatsApp or call link on the site, and no button on the first screen of the home page on a phone.",
+      "fuente": "ridetherainforest.com on a phone"
+    },
+    {
+      "titulo": "English only, and visits are not recorded",
+      "dato": "The site has no Spanish version, and I found no Google Analytics or Meta pixel on it.",
+      "fuente": "ridetherainforest.com"
+    }
+  ],
+  "propuesta": [
+    "Your own gallop video on the first screen of the phone, your name large and one button: Book your ride.",
+    "All five tours with your published prices, the solo, swim and private options, the deposit and the cancellation and rain policy.",
+    "A booking request in five fields (tour, date, preferred time, riders, experience) that opens WhatsApp with everything written out.",
+    "Your seven horses with their stories, what to bring, a map, and the whole site in English and Spanish.",
+    "Ready to measure: every tap on WhatsApp is recorded once Analytics is connected."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó 'reservas con seña': ya cobran online con el carrito de Squarespace. Si quieren cobrar la seña de US$20 desde la web nueva, se suma.",
+    "El dron va como opcional a USD 250 (precio tuyo del 7-dic-2026). La marca está en Puerto Viejo, Costa Rica: confirmá si se suma el traslado antes de mandar la propuesta.",
+    "Propuesta en inglés, como el plan de contacto.",
+    "Faltan del cliente: precio en efectivo del Kiddie Ride, si el nado es por jinete y los horarios."
+  ],
+  "demo": "https://ride-the-rainforest-ramalab.vercel.app",
+  "fecha": "2026-12-14",
+  "clave": "84778d"
+}

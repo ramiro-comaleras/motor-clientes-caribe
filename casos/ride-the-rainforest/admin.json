@@ -1,0 +1,48 @@
+{
+  "slug": "ride-the-rainforest",
+  "marca": "Ride The Rainforest",
+  "acento": "#b4532a",
+  "oscuro": "#10241b",
+  "fondo": "#f8f1e1",
+  "display": "\"Zilla Slab\",Georgia,serif",
+  "texto": "\"Karla\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Karla:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedidos por WhatsApp",
+    "en": "WhatsApp requests"
+  },
+  "items_titulo": {
+    "es": "Tours más vistos",
+    "en": "Most viewed tours"
+  },
+  "items": [
+    {
+      "es": "Playa y selva, 1,5 horas",
+      "en": "Beach and jungle, 1.5 hours"
+    },
+    {
+      "es": "Selva y playa, 2,5 horas",
+      "en": "Rainforest and beach, 2.5 hours"
+    },
+    {
+      "es": "Cabalgata privada en pareja",
+      "en": "Private couple ride"
+    },
+    {
+      "es": "Aventura de selva y montaña",
+      "en": "Jungle mountain adventure"
+    },
+    {
+      "es": "Paseo para niños",
+      "en": "Kiddie Ride"
+    },
+    {
+      "es": "Nado con el caballo",
+      "en": "Swim with a horse"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "rtr-idioma"
+}

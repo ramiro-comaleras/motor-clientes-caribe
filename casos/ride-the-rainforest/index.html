@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ride The Rainforest · Cabalgatas en Puerto Viejo, Costa Rica</title>
+<meta name="description" content="Cabalgatas guiadas por la selva y la playa en Punta Cocles, Puerto Viejo. Elige tu tour, la fecha y la hora, y resérvalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10241b">
+<script>(function(){var l=null;try{l=localStorage.getItem('rtr-idioma')}catch(e){}if(!l)l=(navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en';document.documentElement.lang=l})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--acento:#b4532a;--acento-osc:#8f3f1e;--luz:#f1c768;--oscuro:#10241b;--oscuro2:#1a3527;--fondo:#f5efe2;--arena:#eadfc8;--crema:#f8f1e1;--tinta:#1b2620;--gris:#5d665f;
+--display:"Zilla Slab",Georgia,serif;--texto:"Karla",system-ui,sans-serif;--margen:clamp(20px,5vw,72px);--ancho:1280px;--rgb:16,36,27;
+--velo:linear-gradient(0deg,rgba(var(--rgb),.74) 0%,rgba(var(--rgb),.54) 12%,rgba(var(--rgb),.34) 24%,rgba(var(--rgb),.17) 36%,rgba(var(--rgb),.05) 46%,rgba(var(--rgb),0) 54%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--fondo);font-size:clamp(1rem,.97rem + .15vw,1.0625rem);line-height:1.62;overflow-x:hidden;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3vw,2.75rem)}
+h3{font-size:clamp(1.25rem,1.6vw,1.5rem)}
+p{text-wrap:pretty}
+.contenedor{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:var(--margen)}
+.etiqueta{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento)}
+.sobre .etiqueta{color:var(--luz);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.franja{background:#111;color:#e9e4da;font-size:.6875rem;letter-spacing:.04em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+.cabecera{position:fixed;left:0;right:0;top:28px;z-index:50;color:var(--crema);transition:background-color .35s ease,top .35s ease}
+.cabecera.solida{top:0;background:rgba(var(--rgb),.82);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--margen)}
+.marca{text-decoration:none;font-family:var(--display);font-size:clamp(1rem,.95rem + .4vw,1.25rem);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.nav{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.nav a.l{font:600 .72rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.nav a.l:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media (max-width:899px){.nav a.l{display:none}}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acento);color:#fff;text-decoration:none;font:700 .76rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;padding:17px 30px;border-radius:99px;border:1px solid var(--acento);cursor:pointer;transition:background-color .25s ease,color .25s ease,border-color .25s ease;min-height:50px;text-align:center}
+.boton:hover{background:var(--acento-osc);border-color:var(--acento-osc)}
+.boton.chico{padding:11px 16px;min-height:40px;font-size:.6875rem;letter-spacing:.14em}
+.fantasma{background:transparent;color:var(--crema);border-color:rgba(255,255,255,.8)}
+.fantasma:hover{background:var(--crema);color:var(--oscuro);border-color:var(--crema)}
+.fantasma.tinta{color:var(--tinta);border-color:var(--tinta)}
+.fantasma.tinta:hover{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.enlace{color:var(--acento);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-decoration:none}
+.enlace:hover{text-decoration:underline}
+/* A: pantalla completa */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);overflow:hidden;background:var(--oscuro)}
+.pleno>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pleno::after{content:"";position:absolute;inset:0;background:var(--velo);pointer-events:none}
+.pleno:not(.centro)::before{content:"";position:absolute;z-index:1;left:0;bottom:0;width:min(760px,100%);height:62%;background:radial-gradient(120% 100% at 0% 100%,rgba(var(--rgb),.55) 0%,rgba(var(--rgb),.3) 38%,rgba(var(--rgb),0) 72%);pointer-events:none}
+.pleno .bloque{position:relative;z-index:2;width:100%;padding:0 var(--margen) clamp(40px,7vh,84px)}
+.pleno .bloque>*{max-width:min(560px,100%)}
+.pleno h2,.pleno h1{text-shadow:0 1px 14px rgba(0,0,0,.3)}
+.pleno p{margin-top:14px;font-weight:500;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.pleno .boton{margin-top:24px}
+.pleno.centro .bloque{text-align:center}.pleno.centro .bloque>*{margin-inline:auto}
+.hero{min-height:calc(100svh - 28px)}
+.hero>img{animation:zoom 22s ease-out both}
+@keyframes zoom{from{transform:scale(1.09)}to{transform:scale(1)}}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.2rem);margin-top:12px}
+.hero .bajada{font-size:clamp(1.05rem,1.3vw,1.19rem);max-width:30em}
+/* C: mitad y mitad */
+.mitad{display:grid;grid-template-columns:58fr 42fr;min-height:72vh;background:var(--fondo)}
+.mitad.inv{grid-template-columns:42fr 58fr}
+.mitad .foto{position:relative;min-height:60svh;overflow:hidden}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;top:0;bottom:0;right:0;width:14%;background:linear-gradient(90deg,transparent,var(--fondo));pointer-events:none}
+.mitad.inv .foto{order:2}.mitad.inv .foto::after{right:auto;left:0;background:linear-gradient(270deg,transparent,var(--fondo))}
+.mitad .txt{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(40px,6vw,88px) var(--margen)}
+.mitad .txt>*{max-width:30rem}
+.mitad.osc{background:var(--oscuro);color:var(--crema)}.mitad.osc .foto::after{background:linear-gradient(90deg,transparent,var(--oscuro))}.mitad.osc.inv .foto::after{background:linear-gradient(270deg,transparent,var(--oscuro))}
+.mitad.osc .etiqueta{color:var(--luz)}
+@media (max-width:859px){.mitad,.mitad.inv{grid-template-columns:1fr;min-height:0}.mitad .foto{min-height:64svh;order:0 !important}.mitad .foto::after,.mitad.inv .foto::after{top:auto;left:0;right:0;bottom:0;width:auto;height:56px;background:linear-gradient(180deg,transparent,var(--fondo))}.mitad.osc .foto::after,.mitad.osc.inv .foto::after{background:linear-gradient(180deg,transparent,var(--oscuro))}}
+.lista{list-style:none;display:grid;gap:9px;font-size:.96rem}
+.lista li{padding-left:20px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--acento)}
+.osc .lista li::before,.sobre .lista li::before{background:var(--luz)}
+.precio{font-family:var(--display);font-size:1.5rem;line-height:1.1}
+.precio small{display:block;font:500 .78rem/1.4 var(--texto);color:var(--gris);margin-top:4px;letter-spacing:0}
+.osc .precio small{color:rgba(255,255,255,.72)}
+/* secciones lisas */
+.seccion{padding:clamp(64px,9vw,128px) 0}
+.seccion.osc{background:var(--oscuro);color:var(--crema)}.seccion.osc .etiqueta{color:var(--luz)}
+.seccion.arena{background:var(--arena)}
+.cab{display:grid;gap:14px;max-width:44rem;margin-bottom:clamp(28px,4vw,52px)}
+/* D: galería / tarjetas */
+.fila3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.fila2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.6vw,24px)}
+.tarjeta{display:flex;flex-direction:column;background:var(--fondo);color:var(--tinta);border-radius:14px;overflow:hidden}
+.osc .tarjeta{background:var(--oscuro2);color:var(--crema)}
+.tarjeta .img{aspect-ratio:4/3;overflow:hidden;background:var(--oscuro2)}
+.tarjeta .img img{width:100%;height:100%;object-fit:cover}
+.tarjeta .c{padding:22px 22px 26px;display:grid;gap:10px;align-content:start;flex:1}
+.tarjeta .c p{font-size:.95rem}
+.tarjeta .meta{font:600 .72rem/1.5 var(--texto);letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
+.osc .tarjeta .meta{color:rgba(255,255,255,.7)}
+.gal figure{border-radius:14px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--oscuro2)}
+.gal.ancha figure{aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:#fff;font-weight:600;font-size:.9rem;background:linear-gradient(0deg,rgba(var(--rgb),.7),rgba(var(--rgb),0))}
+@media (max-width:859px){.carr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--margen)*-1);padding-inline:var(--margen);scrollbar-width:none;-webkit-overflow-scrolling:touch}.carr::-webkit-scrollbar{display:none}.carr>*{flex:0 0 84%;scroll-snap-align:center}.fila2:not(.carr),.fila3:not(.carr){grid-template-columns:1fr}}
+/* E: respiro */
+.respiro{background:var(--acento);color:#fff;text-align:center;padding:clamp(72px,11vw,150px) var(--margen)}
+.respiro blockquote{font-family:var(--display);font-size:clamp(1.7rem,3.4vw,2.9rem);line-height:1.18;max-width:20em;margin:0 auto;text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;font-style:normal;opacity:.9}
+/* F: datos */
+.datos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);text-align:left}
+.dato b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,4.4vw,3.8rem);line-height:1;color:var(--acento)}
+.osc .dato b{color:var(--luz)}
+.dato span{display:block;margin-top:10px;font-size:.9rem;max-width:15em}
+@media (max-width:859px){.datos{grid-template-columns:repeat(2,1fr)}}
+/* tablas de precios */
+.tabla{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla td{padding:11px 0;border-bottom:1px solid rgba(128,128,128,.28);vertical-align:top}
+.tabla td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:16px}
+.nota{font-size:.8rem;color:var(--gris)}
+.osc .nota{color:rgba(255,255,255,.7)}
+/* preguntas */
+details{border-bottom:1px solid rgba(128,128,128,.3);padding:18px 0}
+summary{cursor:pointer;font-family:var(--display);font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--texto);color:var(--acento)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;max-width:46rem;font-size:.96rem}
+/* contacto */
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:stretch}
+.contacto iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:14px}
+.contacto dl{display:grid;gap:18px}
+.contacto dt{font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-bottom:4px}
+@media (max-width:859px){.contacto{grid-template-columns:1fr}}
+.pie{background:#0b1711;color:#cfc9bd;padding:36px var(--margen) 96px;font-size:.8rem;text-align:center;display:grid;gap:10px}
+.pie a{color:#fff}
+/* pedido de Rama 13 dic: primera pantalla limpia. El botón de arriba y la barra de abajo aparecen recién al bajar */
+html:not(.bajo) header .boton.chico{display:none}
+.js .revela{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (max-width:859px){.js .carr>.revela{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .revela{opacity:1;transform:none;transition:none}.hero>img{animation:none}.cabecera{transition:none}}
+
+
+h1,h2,h3{font-weight:500;letter-spacing:0}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !important}
+.idioma{display:inline-flex;border:1px solid rgba(255,255,255,.55);border-radius:99px;overflow:hidden}
+.idioma button{background:none;border:0;color:inherit;font:700 .6875rem/1 var(--texto);letter-spacing:.14em;padding:0 12px;min-height:40px;min-width:44px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--oscuro)}
+.marca{letter-spacing:.04em;text-transform:none;font-weight:600;font-size:clamp(1.05rem,1rem + .4vw,1.3rem)}
+.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero video{display:none}
+.hero>img{object-position:50% 58%}
+@media (max-width:859px){.hero video{display:block}.hero>img.fijo{display:none}}
+@media (prefers-reduced-motion:reduce){.hero video{display:none !important}.hero>img.fijo{display:block !important}}
+.hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1;margin-top:12px;font-weight:600}
+.mitad .foto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tour .foto img{object-position:50% 60%}
+.precio b{font-weight:500}
+.tarjeta .img.alta{aspect-ratio:4/5}
+.caballos .tarjeta .img{aspect-ratio:4/5}
+.caballos{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px) and (min-width:860px){.caballos{grid-template-columns:repeat(3,1fr)}}
+.caballos .c{padding:18px 18px 22px}
+.caballos .c p{font-size:.92rem}
+.respiro{background:var(--oscuro2);color:var(--crema)}
+.respiro blockquote{font-weight:500}
+.respiro cite{color:var(--luz)}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 18px;align-items:end}
+.plan label{display:grid;gap:8px;font:700 .72rem/1.2 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--luz);min-width:0}
+.plan select,.plan input{width:100%;min-width:0;min-height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:var(--oscuro2);color:#fff;font:500 1rem var(--texto);padding:0 14px;letter-spacing:0;text-transform:none;color-scheme:dark;-webkit-appearance:none;appearance:none}
+.plan label.ancho{grid-column:span 2}
+.plan .total{grid-column:1/-1;margin-top:10px;padding:26px;border-radius:16px;background:var(--oscuro2);display:grid;gap:10px;justify-items:start}
+.plan .total .precio{font-size:clamp(1.6rem,3vw,2.3rem);color:#fff}
+.plan .oculto{display:none}
+@media (max-width:859px){.plan{grid-template-columns:1fr 1fr}.plan label.ancho{grid-column:1/-1}.plan .total .boton{width:100%}}
+.menu-pleno{background:var(--arena);color:var(--oscuro)}
+.menu-pleno .cierra{border-color:rgba(16,36,27,.4)}
+.menu-pleno nav a{border-bottom-color:rgba(16,36,27,.16);font-weight:500}
+.cierre>img{object-position:50% 80%}
+@media (max-width:859px){.cierre{min-height:96svh !important}.cierre>img{object-position:50% 30%;height:74%}.cierre::after{background:linear-gradient(0deg,rgba(var(--rgb),1) 0%,rgba(var(--rgb),1) 26%,rgba(var(--rgb),0) 44%)}}
+@media (min-width:860px){.fila4{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:859px){.pleno:not(.hero) .bloque{padding-bottom:92px}.pleno .bloque>*{max-width:calc(100% - 8px)}}
+.manada>img{object-position:50% 55%}
+.pie a{text-underline-offset:3px}
+</style>
+<style>
+/* pedido de Rama (doc del 12 dic): sin barra abajo; WhatsApp flotante abajo a la derecha */
+body{padding-bottom:0}
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s ease}
+.wa-flota:hover{transform:scale(1.06)}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+/* menú nuevo: pantalla completa con la tipografía de la marca */
+.abre-menu{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-content:center;gap:7px;cursor:pointer;padding:0;margin-left:2px}
+.abre-menu i{display:block;width:26px;height:2px;background:currentColor;border-radius:2px}.abre-menu i+i{width:16px;justify-self:end}
+@media (max-width:899px){header .boton.chico{display:none !important}}
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--oscuro);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:96px var(--margen,24px) 48px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen,20px);width:48px;height:48px;background:none;border:1px solid rgba(255,255,255,.4);border-radius:50%;color:inherit;font:300 1.6rem/1 var(--texto);cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;margin-bottom:32px;counter-reset:m}
+.menu-pleno nav a{counter-increment:m;display:flex;align-items:baseline;gap:14px;font:400 clamp(2rem,9vw,3.4rem)/1.2 var(--display);color:inherit;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14);opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;transition-delay:calc(var(--n)*60ms + 80ms)}
+.menu-pleno nav a::before{content:"0" counter(m);font:600 .7rem/1 var(--texto);letter-spacing:.16em;opacity:.6}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+.menu-pleno .boton{align-self:flex-start}
+@media (prefers-reduced-motion:reduce){.menu-pleno,.menu-pleno nav a{transition:none}}
+@media (min-width:900px){.abre-menu{display:none}}
+</style>
+</head>
+<body>
+<div class="franja">Propuesta para Ride The Rainforest · Rama Lab</div>
+
+<header class="cabecera"><div class="fila">
+  <a class="marca" href="#top">Ride The Rainforest</a>
+  <nav class="nav"><a class="l" href="#tours">Tours</a><a class="l" href="#caballos"><span data-lang="es">Caballos</span><span data-lang="en">Horses</span></a><a class="l" href="#primera"><span data-lang="es">Tu primera vez</span><span data-lang="en">First time</span></a><a class="l" href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+  <a class="boton chico" href="#reservar"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a><button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno" aria-label="Menú"><i></i><i></i></button></nav>
+</div></header>
+
+<main id="top">
+<section class="pleno hero sobre" aria-labelledby="h1">
+  <img class="fijo" src="hero-orilla.jpg" alt="Una jinete camina con su caballo por la orilla, con palmeras y bruma al fondo" data-alt-en="A rider walks her horse along the shore, with palm trees and mist behind" width="2339" height="2276" fetchpriority="high">
+  <video autoplay muted loop playsinline preload="metadata" poster="hero-vertical.jpg" aria-hidden="true"><source src="hero-vertical.mp4" type="video/mp4"></video>
+  <div class="bloque">
+    <p class="etiqueta"><span data-lang="es">Cabalgatas · Puerto Viejo, Costa Rica</span><span data-lang="en">Horse tours · Puerto Viejo, Costa Rica</span></p>
+    <h1 id="h1">Ride The Rainforest</h1>
+    <p class="bajada"><span data-lang="es">Selva y playa a caballo en Punta Cocles. Si nunca montaste, te enseñamos; si ya sabes, galopas en la&nbsp;arena.</span><span data-lang="en">Jungle and beach on horseback in Punta Cocles. Beginners are taught how to ride; experienced riders gallop in the&nbsp;sand.</span></p>
+    <a class="boton" href="#reservar"><span data-lang="es">Reserva tu cabalgata</span><span data-lang="en">Book your ride</span></a>
+  </div>
+</section>
+
+<section class="seccion" aria-label="Ride The Rainforest"><div class="contenedor">
+  <div class="datos">
+    <div class="dato revela"><b>8</b><span><span data-lang="es">Caballos criollos que viven en manada, cada uno con su nombre y su&nbsp;historia.</span><span data-lang="en">Criollo horses living as a herd, each with a name and a&nbsp;story.</span></span></div>
+    <div class="dato revela"><b>0</b><span><span data-lang="es">Frenos en la boca: montamos con riendas de&nbsp;cuerda.</span><span data-lang="en">Bits: we ride with rope&nbsp;bridles.</span></span></div>
+    <div class="dato revela"><b>2</b><span><span data-lang="es">Años es la edad mínima del paseo para&nbsp;niños.</span><span data-lang="en">Years old is the minimum age for the Kiddie&nbsp;Ride.</span></span></div>
+    <div class="dato revela"><b>4,8</b><span><span data-lang="es">En Google, con 166 reseñas (diciembre de&nbsp;2026).</span><span data-lang="en">On Google, from 166 reviews (December&nbsp;2026).</span></span></div>
+  </div>
+</div></section>
+
+<section class="mitad tour" id="tours" aria-labelledby="t-15">
+  <div class="foto"><img src="tour-playa-selva.jpg" alt="Cuatro jinetes y sus caballos en la playa, con la selva detrás" data-alt-en="Four riders and their horses on the beach, with the jungle behind" width="2400" height="1800" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela"><span data-lang="es">El más pedido</span><span data-lang="en">Most popular</span></p>
+    <h2 id="t-15" class="revela"><span data-lang="es">Playa y selva, 1,5&nbsp;horas</span><span data-lang="en">Beach and jungle, 1.5&nbsp;hours</span></h2>
+    <p class="revela"><span data-lang="es">Semiprivado y pensado para familias y para quien monta por primera vez. Tu guía te muestra plantas y animales mientras el sendero entra y sale de la selva hacia la&nbsp;playa.</span><span data-lang="en">Semi-private and great for families and first-time riders. Your guide explains the flora and fauna as the trail weaves in and out of the jungle to the&nbsp;beach.</span></p>
+    <ul class="lista revela"><li><span data-lang="es">Máximo 8 jinetes</span><span data-lang="en">Max 8 riders</span></li><li><span data-lang="es">Perezosos, monos, iguanas y aves casi asegurados</span><span data-lang="en">Sloths, monkeys, iguanas and birds almost guaranteed</span></li><li><span data-lang="es">Opción privada para una sola persona: US$140 en total</span><span data-lang="en">Private option for a solo rider: US$140 total</span></li></ul>
+    <p class="precio revela"><span data-lang="es">US$75 por jinete</span><span data-lang="en">US$75 per rider</span><small><span data-lang="es">pagando en efectivo · con tarjeta online desde US$84,75 (suma 13&nbsp;% de IVA) · precios de su web, diciembre de&nbsp;2026</span><span data-lang="en">paying cash · online by card from US$84.75 (13% VAT added) · prices from their website, December&nbsp;2026</span></small></p>
+    <p class="revela"><a class="boton fantasma tinta" href="#reservar" data-exp="t15"><span data-lang="es">Reservar este tour</span><span data-lang="en">Book this tour</span></a></p>
+  </div>
+</section>
+
+<section class="mitad inv osc tour" aria-labelledby="t-25">
+  <div class="foto"><img src="tour-largo.jpg" alt="Tres jinetes en caballos claros caminan por la arena mojada" data-alt-en="Three riders on light-coloured horses walk across the wet sand" width="2400" height="1800" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela"><span data-lang="es">La misma ruta, más larga</span><span data-lang="en">Same route, longer</span></p>
+    <h2 id="t-25" class="revela"><span data-lang="es">Selva y playa, 2,5&nbsp;horas</span><span data-lang="en">Rainforest and beach, 2.5&nbsp;hours</span></h2>
+    <p class="revela"><span data-lang="es">Otro tour guiado semiprivado. Los principiantes aprenden a montar y quienes tienen experiencia pueden galopar en la arena. Nuestros caballos son buenos&nbsp;maestros.</span><span data-lang="en">Another semi-private guided tour. Beginners are taught how to ride and those with experience can gallop in the sand. Our horses make good&nbsp;teachers.</span></p>
+    <ul class="lista revela"><li><span data-lang="es">Nado con el caballo: +US$40 y el tour pasa a 3 horas</span><span data-lang="en">Swim with a horse: +US$40, making it a 3-hour tour</span></li><li><span data-lang="es">Privado para 2 jinetes: +US$50</span><span data-lang="en">Keep it private for 2 riders: +US$50</span></li></ul>
+    <p class="precio revela"><span data-lang="es">US$110 por jinete</span><span data-lang="en">US$110 per rider</span><small><span data-lang="es">pagando en efectivo · con tarjeta online desde US$124,30</span><span data-lang="en">paying cash · online by card from US$124.30</span></small></p>
+    <p class="revela"><a class="boton fantasma" href="#reservar" data-exp="t25"><span data-lang="es">Reservar este tour</span><span data-lang="en">Book this tour</span></a></p>
+  </div>
+</section>
+
+<section class="seccion arena" aria-labelledby="t-mas"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela"><span data-lang="es">Más formas de montar</span><span data-lang="en">More ways to ride</span></p><h2 id="t-mas" class="revela"><span data-lang="es">En pareja, a la montaña o con los&nbsp;niños</span><span data-lang="en">As a couple, up the mountain or with the&nbsp;kids</span></h2></div>
+  <div class="fila3 carr">
+    <article class="tarjeta revela"><div class="img alta"><img src="tour-pareja.jpg" alt="Una pareja a caballo en la orilla" data-alt-en="A couple on horseback at the water's edge" width="2400" height="1800" loading="lazy" decoding="async"></div><div class="c"><p class="meta"><span data-lang="es">1,5 horas · solo ustedes dos y el guía</span><span data-lang="en">1.5 hours · just the two of you and your guide</span></p><h3><span data-lang="es">Cabalgata privada en pareja</span><span data-lang="en">Private couple ride</span></h3><p><span data-lang="es">Linda al atardecer, aunque puedes elegir la hora que quieras. Hacia Punta Uva o hacia playa Cocles.</span><span data-lang="en">Nice at sunset, but you can pick any time you like. Towards Punta Uva or in the direction of Cocles beach.</span></p><p class="precio">US$195<small><span data-lang="es">por las 2 personas, en efectivo · online US$220,35</span><span data-lang="en">for 2 people, paying cash · online US$220.35</span></small></p><p><a class="enlace" href="#reservar" data-exp="par"><span data-lang="es">Reservar →</span><span data-lang="en">Book →</span></a></p></div></article>
+    <article class="tarjeta revela"><div class="img alta"><img src="tour-montana.jpg" alt="Vista desde la montura: el caballo frente a un río de aguas claras en la selva" data-alt-en="View from the saddle: the horse facing a clear stream in the jungle" width="960" height="1280" loading="lazy" decoding="async"></div><div class="c"><p class="meta"><span data-lang="es">Selva, río y finca</span><span data-lang="en">Jungle, river and ranch</span></p><h3><span data-lang="es">Aventura de selva y montaña</span><span data-lang="en">Jungle mountain adventure</span></h3><p><span data-lang="es">Cruzas un río pequeño, subes a la montaña y ayudas a arrear terneros: vida de campo costarricense de verdad.</span><span data-lang="en">Cross a small river, ride up the mountain and help move young calves across the land: genuine Costa Rican farm life.</span></p><p class="precio">US$65<small><span data-lang="es">por jinete, en efectivo · online US$73,45</span><span data-lang="en">per rider, paying cash · online US$73.45</span></small></p><p><a class="enlace" href="#reservar" data-exp="mon"><span data-lang="es">Reservar →</span><span data-lang="en">Book →</span></a></p></div></article>
+    <article class="tarjeta revela"><div class="img alta"><img src="tour-ninos.jpg" alt="Dos niños pequeños sobre un caballo blanco en la selva" data-alt-en="Two small children on a white horse in the jungle" width="960" height="1280" loading="lazy" decoding="async"></div><div class="c"><p class="meta"><span data-lang="es">Unos 50 minutos · desde 2 años</span><span data-lang="en">About 50 minutes · from age 2</span></p><h3><span data-lang="es">Paseo para niños</span><span data-lang="en">Kiddie Ride</span></h3><p><span data-lang="es">Llevado de la mano en un poni muy manso: cepillar al caballo, una vuelta por el establo y la selva, y un premio o un baño al final.</span><span data-lang="en">Hand-led on a very gentle pony: brushing the horse, a little ride around the stables and jungle, then a treat or a bath at the end.</span></p><p class="precio">US$45,20<small><span data-lang="es">pagando online · el precio en efectivo te lo confirmamos por WhatsApp</span><span data-lang="en">paying online · we confirm the cash price on WhatsApp</span></small></p><p><a class="enlace" href="#reservar" data-exp="kid"><span data-lang="es">Reservar →</span><span data-lang="en">Book →</span></a></p></div></article>
+  </div>
+  <p class="nota revela" style="margin-top:22px;max-width:46rem"><span data-lang="es">También damos clases de equitación y armamos cabalgatas a medida para tu grupo: caminar tranquilo por la orilla, montar a pelo o aprender a galopar.</span><span data-lang="en">We also teach riding lessons and design custom rides for your group: a calm walk at the water's edge, bareback, or learning how to run.</span></p>
+</div></section>
+
+<section class="seccion osc" id="reservar" aria-labelledby="t-res"><div class="contenedor">
+  <div class="cab">
+    <p class="etiqueta revela"><span data-lang="es">Reserva en un minuto</span><span data-lang="en">Book in a minute</span></p>
+    <h2 id="t-res" class="revela"><span data-lang="es">Elige tour, día y&nbsp;hora</span><span data-lang="en">Pick your tour, day and&nbsp;time</span></h2>
+    <p class="revela"><span data-lang="es">Ves el precio publicado y el pedido nos llega por WhatsApp ya escrito. Te confirmamos el horario y los caballos. Pagas al llegar, en&nbsp;efectivo.</span><span data-lang="en">You see the published price and your request lands on our WhatsApp already written. We confirm the time and the horses. Pay when you ride, in&nbsp;cash.</span></p>
+  </div>
+  <form class="plan revela" id="plan" onsubmit="return false">
+    <label class="ancho"><span data-lang="es">Tour</span><span data-lang="en">Tour</span><select id="p-exp"></select></label>
+    <label><span data-lang="es">Fecha</span><span data-lang="en">Date</span><input type="date" id="p-fecha"></label>
+    <label><span data-lang="es">Hora que prefieres</span><span data-lang="en">Preferred time</span><select id="p-hora"><option data-es="Por la mañana" data-en="Morning">Por la mañana</option><option data-es="Por la tarde" data-en="Afternoon">Por la tarde</option><option data-es="Al atardecer" data-en="Sunset">Al atardecer</option></select></label>
+    <label id="l-n"><span data-lang="es">Jinetes</span><span data-lang="en">Riders</span><select id="p-n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+    <label><span data-lang="es">Experiencia</span><span data-lang="en">Experience</span><select id="p-niv"><option data-es="Nunca monté" data-en="Never ridden">Nunca monté</option><option data-es="Monté algunas veces" data-en="Ridden a few times">Monté algunas veces</option><option data-es="Monto seguido" data-en="Experienced rider">Monto seguido</option></select></label>
+    <label id="l-priv" class="ancho"><span data-lang="es">Privado para una persona</span><span data-lang="en">Private solo ride</span><select id="p-priv"><option value="0" data-es="No, semiprivado" data-en="No, semi-private">No, semiprivado</option><option value="1" data-es="Sí, privado (US$140 en total)" data-en="Yes, private (US$140 total)">Sí, privado (US$140 en total)</option></select></label>
+    <label id="l-nado" class="ancho"><span data-lang="es">Nado con el caballo</span><span data-lang="en">Swim with a horse</span><select id="p-nado"><option value="0" data-es="No" data-en="No">No</option><option value="1" data-es="Sí (+US$40, 3 horas)" data-en="Yes (+US$40, 3 hours)">Sí (+US$40, 3 horas)</option></select></label>
+    <div class="total"><p class="etiqueta"><span data-lang="es">Tu cabalgata</span><span data-lang="en">Your ride</span></p><p class="precio" id="p-total"></p><p class="nota" id="p-nota"></p>
+      <a class="boton" id="p-wa" href="https://wa.me/50661928939" target="_blank" rel="noopener"><span data-lang="es">Enviar por WhatsApp</span><span data-lang="en">Send on WhatsApp</span></a>
+      <p class="nota"><span data-lang="es">Abre WhatsApp con tu pedido escrito. Aquí no se cobra nada.</span><span data-lang="en">Opens WhatsApp with your request written out. Nothing is charged here.</span></p></div>
+  </form>
+</div></section>
+
+<section class="pleno sobre manada" id="caballos" aria-labelledby="t-cab">
+  <img src="manada-playa.jpg" alt="Un grupo de jinetes repartidos por la playa con el mar detrás" data-alt-en="A group of riders spread across the beach with the sea behind" width="2390" height="1792" loading="lazy" decoding="async">
+  <div class="bloque">
+    <p class="etiqueta revela"><span data-lang="es">Caballos criollos de Costa Rica</span><span data-lang="en">Criollo horses of Costa Rica</span></p>
+    <h2 id="t-cab" class="revela"><span data-lang="es">Una manada, no una&nbsp;flota</span><span data-lang="en">A herd, not a&nbsp;fleet</span></h2>
+    <p class="revela"><span data-lang="es">Duermen y pastan juntos en un terreno de 14 acres. Cada mañana abrimos el portón y nos siguen 200 metros por la selva hasta el&nbsp;establo.</span><span data-lang="en">They sleep and graze together on a 14-acre plot. Every morning we open the gate and they follow us 200 metres through the jungle to the&nbsp;stables.</span></p>
+  </div>
+</section>
+
+<section class="seccion" aria-label="Los caballos"><div class="contenedor">
+  <div class="fila3 carr caballos">
+    <article class="tarjeta revela"><div class="img"><img src="caballo-morro.jpg" alt="Morro, un caballo claro, con su jinete bajo los árboles frente al mar" data-alt-en="Morro, a light-coloured horse, with a rider under the trees by the sea" loading="lazy" decoding="async"></div><div class="c"><h3>Morro</h3><p><span data-lang="es">Fue caballo de tope. Llegó en 2024, con casi 15 años. Un gigante manso al que le encanta nadar.</span><span data-lang="en">A former Costa Rican “tope” dancing horse who joined us in 2024 at close to 15. A gentle giant who loves to swim.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-alonso.jpg" alt="Alonso, palomino, junto a una palmera en la playa" data-alt-en="Alonso, a palomino, beside a palm tree on the beach" loading="lazy" decoding="async"></div><div class="c"><h3>Alonso</h3><p><span data-lang="es">Nació en 2017 y fue rescatado del matadero. Suave, inteligente y el líder de la manada.</span><span data-lang="en">Born in 2017 and rescued from the kill pen. Smooth, intelligent and the alpha of our herd.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-zyphyr.jpg" alt="Zyphyr, caballo negro, caminando por la orilla" data-alt-en="Zyphyr, a black horse, walking along the shore" loading="lazy" decoding="async"></div><div class="c"><h3>Zyphyr</h3><p><span data-lang="es">Llegó en 2025. Elegante y muy sensible a lo que le pides: nuestro “black beauty”.</span><span data-lang="en">Came to us in 2025. Elegant and extremely responsive: our black beauty.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-lucero.jpg" alt="Lucero al frente de un grupo de jinetes en la playa" data-alt-en="Lucero leading a group of riders on the beach" loading="lazy" decoding="async"></div><div class="c"><h3>Lucero</h3><p><span data-lang="es">Nació en 2008 y lleva una estrella en la frente. Predecible y confiable para todos los niveles.</span><span data-lang="en">Born in 2008, named for the star on his face. Predictable and reliable for every level.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-lulu.jpg" alt="Lulu, yegua pinta, con su jinete en el sendero" data-alt-en="Lulu, a paint mare, with her rider on the trail" loading="lazy" decoding="async"></div><div class="c"><h3>Lulu</h3><p><span data-lang="es">Pinta, pequeña y con chispa. Nació en 2014 y arreaba vacas en la montaña. Le encanta nadar.</span><span data-lang="en">A small, spunky paint born in 2014 who used to herd cows in the mountains. Loves to swim.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-namaria.jpg" alt="Namaria, yegua blanca, frente al mar" data-alt-en="Namaria, a white mare, facing the sea" loading="lazy" decoding="async"></div><div class="c"><h3>Namaria</h3><p><span data-lang="es">Nació en 2008. La más tranquila de la manada: ideal para niños pequeños y jinetes con nervios.</span><span data-lang="en">Born in 2008. The calmest of our horses: very safe for young children and nervous riders.</span></p></div></article><article class="tarjeta revela"><div class="img"><img src="caballo-yarar.jpg" alt="Yarar, caballo oscuro, de cerca en la playa" data-alt-en="Yarar, a dark horse, up close on the beach" loading="lazy" decoding="async"></div><div class="c"><h3>Yarar</h3><p><span data-lang="es">El bromista del grupo. Nació en 2013; hoy está casi retirado y solo lleva a niños muy livianos.</span><span data-lang="en">The joker of the herd, born in 2013. Mostly retired now and only ridden by very light children.</span></p></div></article>
+  </div>
+  <p class="nota revela" style="margin-top:22px;max-width:46rem"><span data-lang="es">El más fuerte lleva hasta unas 250 libras. Cuéntanos tu peso y tu experiencia al reservar y elegimos el caballo para ti.</span><span data-lang="en">Our strongest horse carries up to around 250 lbs. Tell us your weight and experience when you book and we match you with the right horse.</span></p>
+</div></section>
+
+<section class="respiro" aria-label="Cómo montamos">
+  <blockquote class="revela"><span data-lang="es">«Riendas de cuerda, sin freno en la boca. Así el caballo se conecta contigo con&nbsp;comodidad.»</span><span data-lang="en">“We use rope bridles, so no bits. This is a comfortable way for the horse to connect with&nbsp;you.”</span><cite>Ride The Rainforest</cite></blockquote>
+</section>
+
+<section class="mitad" id="primera" aria-labelledby="t-pri">
+  <div class="foto"><img src="primera-vez.jpg" alt="Dos jinetes detenidos en la arena frente al mar turquesa" data-alt-en="Two riders paused on the sand facing the turquoise sea" width="1718" height="1289" loading="lazy" decoding="async"></div>
+  <div class="txt">
+    <p class="etiqueta revela"><span data-lang="es">Tu primera vez</span><span data-lang="en">Your first time</span></p>
+    <h2 id="t-pri" class="revela"><span data-lang="es">Qué traer y cómo es la&nbsp;ruta</span><span data-lang="en">What to bring and how it&nbsp;goes</span></h2>
+    <p class="revela"><span data-lang="es">Todos los tours salen del establo. Son unos 400 metros de selva hasta la playa y después un viejo camino de cocos que entra y sale del monte. En los tramos abiertos puedes trotar o galopar junto al&nbsp;agua.</span><span data-lang="en">Every tour starts at the stables. It is about 400 metres through the jungle to the beach, then an old coconut-hauling path that weaves in and out of the forest. On the open stretches you can trot or gallop at the water's&nbsp;edge.</span></p>
+    <ul class="lista revela"><li><span data-lang="es">Ropa cómoda; pantalón largo o leggings si quieres galopar</span><span data-lang="en">Comfortable clothes; long pants or leggings if you want to gallop</span></li><li><span data-lang="es">Descalzo o con zapatos; los niños, mejor con zapato cerrado</span><span data-lang="en">Barefoot or shoes; kids are usually happier in closed-toe shoes</span></li><li><span data-lang="es">Sin mochila: llevamos tus cosas en las alforjas</span><span data-lang="en">No backpack: small saddle pockets carry your belongings</span></li><li><span data-lang="es">Trae el celular: tu guía te toma las fotos</span><span data-lang="en">Bring your phone: your guide is happy to take photos</span></li></ul>
+  </div>
+</section>
+
+<section class="mitad inv osc" aria-labelledby="t-rio">
+  <div class="foto"><video data-auto muted loop playsinline preload="none" poster="rio.jpg" aria-label="Video: jinetes entran al río con sus caballos"><source src="rio.mp4" type="video/mp4"></video></div>
+  <div class="txt">
+    <p class="etiqueta revela"><span data-lang="es">Si el clima lo permite</span><span data-lang="en">If the weather allows</span></p>
+    <h2 id="t-rio" class="revela"><span data-lang="es">Al agua con tu&nbsp;caballo</span><span data-lang="en">Into the water with your&nbsp;horse</span></h2>
+    <p class="revela"><span data-lang="es">Cabalgamos hasta el río de Punta Uva y quitamos las monturas. A pelo, entras al agua mientras los caballos juegan y a veces nadan unos metros. Con el mar calmo, también hay fotos en la&nbsp;orilla.</span><span data-lang="en">We ride to the Punta Uva river and remove the saddles. Bareback, you wade in while the horses play around and sometimes swim a few strides. If the ocean is calm we also go into the sea for some&nbsp;photos.</span></p>
+    <p class="revela"><a class="boton fantasma" href="#reservar" data-exp="t25" data-nado="1"><span data-lang="es">Sumar el nado</span><span data-lang="en">Add the swim</span></a></p>
+  </div>
+</section>
+
+<section class="seccion" aria-label="Fotos"><div class="contenedor">
+  <div class="fila3 fila4 carr gal ancha">
+    <figure class="revela"><img src="nado-rio.jpg" alt="Una jinete nada junto a su caballo blanco en el mar" data-alt-en="A rider swims beside her white horse in the sea" width="1356" height="627" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="camino-playa.jpg" alt="Jinetes llegan a la playa entre palmeras" data-alt-en="Riders reach the beach between palm trees" width="1529" height="1147" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="cierre-familia.jpg" alt="Una familia a caballo en la playa" data-alt-en="A family on horseback on the beach" width="2400" height="1800" loading="lazy" decoding="async"></figure>
+    <figure class="revela"><img src="establo.jpg" alt="La entrada del establo en la selva, con un caballo blanco y su guía" data-alt-en="The stables entrance in the jungle, with a white horse and guide" width="2400" height="1800" loading="lazy" decoding="async"></figure>
+  </div>
+</div></section>
+
+<section class="seccion arena" aria-labelledby="t-faq"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela"><span data-lang="es">Antes de reservar</span><span data-lang="en">Before you book</span></p><h2 id="t-faq" class="revela"><span data-lang="es">Lo que siempre nos&nbsp;preguntan</span><span data-lang="en">What riders always&nbsp;ask</span></h2></div>
+  <details class="revela"><summary><span data-lang="es">¿Cómo se paga?</span><span data-lang="en">How do I pay?</span></summary><p><span data-lang="es">Puedes reservar y pagar en efectivo al llegar. Los precios en efectivo son los que ves aquí; con tarjeta online se suma el 13&nbsp;% de IVA.</span><span data-lang="en">You can book and pay cash when you ride. Cash prices are the ones shown here; paying online by credit card adds 13% VAT.</span></p></details>
+  <details class="revela"><summary><span data-lang="es">¿Hay que dejar una seña?</span><span data-lang="en">Is there a deposit?</span></summary><p><span data-lang="es">Pedimos US$20 por persona para guardar tu lugar. Puedes cancelar hasta 24 horas antes.</span><span data-lang="en">We require a US$20 deposit per person to hold your tour. You can cancel up to 24 hours before.</span></p></details>
+  <details class="revela"><summary><span data-lang="es">¿Y si tengo que cancelar?</span><span data-lang="en">What if I need to cancel?</span></summary><p><span data-lang="es">Avísanos por correo o WhatsApp al menos 24 horas antes y devolvemos el total de lo pagado online. Si reservaste sin pagar, avísanos igual para no preparar caballos de más.</span><span data-lang="en">Email or WhatsApp us at least 24 hours before and online bookings get a full refund. If you booked without paying, please let us know so we do not prepare horses that will not go out.</span></p></details>
+  <details class="revela"><summary><span data-lang="es">¿Qué pasa si llueve?</span><span data-lang="en">What about rain?</span></summary><p><span data-lang="es">Con lluvia suave salimos igual. Con tormenta o aguacero fuerte no es seguro ni se disfruta: reprogramamos y no cobramos, si nos avisas 2 horas antes.</span><span data-lang="en">We are happy to ride in light rain. In heavy rain it is neither safe nor enjoyable: we reschedule and do not charge, as long as you tell us 2 hours before.</span></p></details>
+  <details class="revela"><summary><span data-lang="es">Nunca monté, ¿puedo ir?</span><span data-lang="en">I have never ridden. Can I come?</span></summary><p><span data-lang="es">Sí. Te enseñamos de forma segura y, si te animas, puedes probar un trote o unos segundos de galope junto al agua. No hacemos filas nariz con cola.</span><span data-lang="en">Yes. We teach you in a very safe way and, if you feel like it, you can try a trot or a few seconds of canter at the water's edge. We are not a strict nose-to-tail tour.</span></p></details>
+</div></section>
+
+<section class="seccion" id="llegar" aria-labelledby="t-lle"><div class="contenedor">
+  <div class="cab"><p class="etiqueta revela"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></p><h2 id="t-lle" class="revela">Punta Cocles, Puerto&nbsp;Viejo</h2></div>
+  <div class="contacto">
+    <dl class="revela">
+      <div><dt><span data-lang="es">Dirección</span><span data-lang="en">Address</span></dt><dd>Ride The Rainforest, Punta Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica</dd></div>
+      <div><dt><span data-lang="es">Busca el cartel</span><span data-lang="en">Look for the sign</span></dt><dd><span data-lang="es">«Ride The Rainforest · Horse tour a caballo», pintado a mano junto al camino.</span><span data-lang="en">“Ride The Rainforest · Horse tour a caballo”, hand-painted by the road.</span></dd></div>
+      <div><dt>WhatsApp</dt><dd><a class="" data-wa-es="¡Hola Ride The Rainforest! Tengo una consulta sobre las cabalgatas." data-wa-en="Hi Ride The Rainforest! I have a question about your horse tours." href="https://wa.me/50661928939" target="_blank" rel="noopener">+506 6192 8939</a></dd></div>
+      <div><dt><span data-lang="es">Correo</span><span data-lang="en">Email</span></dt><dd><a href="mailto:ridetherainforest@gmail.com">ridetherainforest@gmail.com</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ridetherainforestcostarica/" target="_blank" rel="noopener">@ridetherainforestcostarica</a></dd></div>
+      <div><a class="boton" data-wa-es="¡Hola Ride The Rainforest! Tengo una consulta sobre las cabalgatas." data-wa-en="Hi Ride The Rainforest! I have a question about your horse tours." href="https://wa.me/50661928939" target="_blank" rel="noopener"><span data-lang="es">Escríbenos por WhatsApp</span><span data-lang="en">Message us on WhatsApp</span></a></div>
+    </dl>
+    <iframe class="revela" title="Mapa: Ride The Rainforest, Punta Cocles" loading="lazy" src="https://www.google.com/maps?q=Ride+The+Rainforest+Costa+Rica+Punta+Cocles&output=embed"></iframe>
+  </div>
+</div></section>
+
+<section class="pleno sobre cierre" aria-labelledby="t-fin" style="min-height:80svh">
+  <img src="cartel.jpg" alt="El cartel pintado a mano de Ride The Rainforest entre plantas de la selva" data-alt-en="The hand-painted Ride The Rainforest sign among jungle plants" width="2306" height="2400" loading="lazy" decoding="async">
+  <div class="bloque"><h2 id="t-fin" class="revela"><span data-lang="es">Nos vemos en el&nbsp;establo</span><span data-lang="en">See you at the&nbsp;stables</span></h2><p class="revela"><span data-lang="es">Busca el cartel en Punta Cocles. Los caballos ya te&nbsp;esperan.</span><span data-lang="en">Look for the sign in Punta Cocles. The horses are&nbsp;waiting.</span></p><a class="boton" href="#reservar"><span data-lang="es">Reserva tu cabalgata</span><span data-lang="en">Book your ride</span></a></div>
+</section>
+</main>
+
+<footer class="pie">
+  <p><span data-lang="es">Propuesta preparada por Rama Lab para Ride The Rainforest. Textos, precios, fotos y video salen de ridetherainforest.com (diciembre de 2026); en esta página no se cobra nada.</span><span data-lang="en">Proposal prepared by Rama Lab for Ride The Rainforest. Texts, prices, photos and video come from ridetherainforest.com (December 2026); nothing is charged on this page.</span></p>
+  <p><!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin --></p>
+</footer>
+<a class="wa-flota" data-wa-es="¡Hola Ride The Rainforest! Tengo una consulta sobre las cabalgatas." data-wa-en="Hi Ride The Rainforest! I have a question about your horse tours." href="https://wa.me/50661928939" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true"><button class="cierra" type="button" aria-label="Cerrar">&times;</button><nav aria-label="Menú"><a href="#tours" style="--n:0">Tours</a><a href="#caballos" style="--n:1"><span data-lang="es">Caballos</span><span data-lang="en">Horses</span></a><a href="#primera" style="--n:2"><span data-lang="es">Tu primera vez</span><span data-lang="en">First time</span></a><a href="#llegar" style="--n:3"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a></nav><a class="boton" href="#reservar"><span data-lang="es">Reserva tu cabalgata</span><span data-lang="en">Book your ride</span></a></div>
+
+<script>
+document.documentElement.classList.add('js');
+var EXP=[{"k": "t15", "es": "Playa y selva, 1,5 horas (el más pedido)", "en": "Beach and jungle, 1.5 hours (most popular)", "u": 75, "priv": 1, "nes": "US$75 por jinete pagando en efectivo. Con tarjeta online, desde US$84,75 (suma 13 % de IVA).", "nen": "US$75 per rider paying cash. Online by card from US$84.75 (13% VAT added)."}, {"k": "t25", "es": "Selva y playa, 2,5 horas", "en": "Rainforest and beach, 2.5 hours", "u": 110, "nado": 1, "nes": "US$110 por jinete en efectivo. Con tarjeta online, desde US$124,30. Privado para 2: +US$50.", "nen": "US$110 per rider paying cash. Online by card from US$124.30. Private for 2: +US$50."}, {"k": "par", "es": "Cabalgata privada en pareja, 1,5 horas", "en": "Private couple ride, 1.5 hours", "f": 195, "fijo2": 1, "nes": "US$195 por las dos personas en efectivo. Con tarjeta online, US$220,35.", "nen": "US$195 for the two of you paying cash. Online by card US$220.35."}, {"k": "mon", "es": "Aventura de selva y montaña", "en": "Jungle mountain adventure", "u": 65, "nes": "US$65 por jinete en efectivo. Con tarjeta online, US$73,45.", "nen": "US$65 per rider paying cash. Online by card US$73.45."}, {"k": "kid", "es": "Paseo para niños (Kiddie Ride)", "en": "Kiddie Ride", "u": 45.2, "online": 1, "nes": "US$45,20 por niño pagando online. El precio en efectivo te lo confirmamos por WhatsApp.", "nen": "US$45.20 per child paying online. We confirm the cash price on WhatsApp."}, {"k": "med", "es": "Clase o cabalgata a medida", "en": "Lesson or custom ride", "nes": "Cuéntanos qué quieres hacer y te pasamos el precio por WhatsApp.", "nen": "Tell us what you have in mind and we send the price on WhatsApp."}];
+(function(){
+  var d=document,h=d.documentElement,TEL='50661928939';
+  function L(){return h.lang==='en'?'en':'es'}
+  function $(i){return d.getElementById(i)}
+  /* cabecera, primera pantalla limpia y revelado */
+  var c=d.querySelector('.cabecera');
+  function s(){c.classList.toggle('solida',scrollY>60);h.classList.toggle('bajo',scrollY>innerHeight*.6)}
+  s();addEventListener('scroll',s,{passive:true});addEventListener('resize',s);
+  var els=[].slice.call(d.querySelectorAll('.revela'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('visto')})},1500);
+    /* el video del río arranca al entrar en pantalla */
+    var quieto=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var iv=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(x.isIntersecting&&!quieto){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.25});
+    [].forEach.call(d.querySelectorAll('video[data-auto]'),function(v){iv.observe(v)});
+  }else els.forEach(function(e){e.classList.add('visto')});
+  /* menú de pantalla completa */
+  var b=d.querySelector('.abre-menu'),m=$('menu-pleno');
+  function menu(a){h.classList.toggle('menu-abierto',a);b.setAttribute('aria-expanded',a);m.setAttribute('aria-hidden',!a)}
+  b.addEventListener('click',function(){menu(true)});
+  m.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+  /* medición: con GA4 y el píxel de Meta puestos, cada pedido por WhatsApp cuenta como conversión */
+  function medir(t){try{if(window.gtag)gtag('event','consulta_whatsapp',{tour:t});if(window.fbq)fbq('track','Contact',{content_name:t})}catch(e){}}
+  /* armador de reserva */
+  var sel=$('p-exp'),f=$('p-fecha'),hoy=new Date(Date.now()-6*36e5);hoy.setDate(hoy.getDate()+1);f.min=hoy.toISOString().slice(0,10);
+  EXP.forEach(function(e){var o=d.createElement('option');o.value=e.k;o.setAttribute('data-es',e.es);o.setAttribute('data-en',e.en);sel.appendChild(o)});
+  function plata(x,l){var t=(Math.round(x*100)/100).toFixed(x%1?2:0);return 'US$'+(l==='es'?t.replace('.',','):t)}
+  function opt(i){var x=$(i);return x.options[x.selectedIndex].textContent}
+  function calc(){
+    var l=L(),e=EXP.filter(function(x){return x.k===sel.value})[0]||EXP[0],n=parseInt($('p-n').value,10)||1;
+    $('l-priv').classList.toggle('oculto',!(e.priv&&n===1));$('l-nado').classList.toggle('oculto',!e.nado);$('l-n').classList.toggle('oculto',!!e.fijo2);
+    var priv=e.priv&&n===1&&$('p-priv').value==='1',nado=e.nado&&$('p-nado').value==='1',tot=null,txt;
+    if(e.f)tot=e.f;else if(priv)tot=140;else if(e.u)tot=e.u*n;
+    var quien=e.fijo2?(l==='es'?'2 personas':'2 people'):(n+' '+(l==='es'?(n>1?'jinetes':'jinete'):(n>1?'riders':'rider')));
+    if(tot){txt=plata(tot,l)+(nado?' + US$40':'')+' · '+quien+(e.online?'':(l==='es'?' · en efectivo':' · cash'))}else txt=e[l];
+    $('p-total').textContent=txt;
+    $('p-nota').textContent=(priv?(l==='es'?'Privado para una persona: US$140 en total, en efectivo.':'Private solo ride: US$140 total, paying cash.'):e['n'+l])+(nado?(l==='es'?' Nado con el caballo: +US$40 (te confirmamos si es por jinete).':' Swim with a horse: +US$40 (we confirm whether it is per rider).'):'');
+    function fecha(v){return v?v.split('-').reverse().join('/'):(l==='es'?'a convenir':'to be agreed')}
+    var msg=l==='es'
+      ?'¡Hola Ride The Rainforest! Quiero reservar: '+e.es+(priv?' (privado para una persona)':'')+(nado?' con nado con el caballo':'')+'. Fecha: '+fecha(f.value)+'. Hora: '+opt('p-hora').toLowerCase()+'. '+(e.fijo2?'Somos 2':'Jinetes: '+n)+'. Experiencia: '+opt('p-niv').toLowerCase()+'.'+(tot?' Precio publicado: '+plata(tot,l)+(nado?' + US$40':'')+(e.online?' online.':' en efectivo.'):'')+' Mi nombre es '
+      :'Hi Ride The Rainforest! I would like to book: '+e.en+(priv?' (private solo ride)':'')+(nado?' with the horse swim':'')+'. Date: '+fecha(f.value)+'. Time: '+opt('p-hora').toLowerCase()+'. '+(e.fijo2?'Two of us':'Riders: '+n)+'. Experience: '+opt('p-niv').toLowerCase()+'.'+(tot?' Published price: '+plata(tot,l)+(nado?' + US$40':'')+(e.online?' online.':' cash.'):'')+' My name is ';
+    $('p-wa').href='https://wa.me/'+TEL+'?text='+encodeURIComponent(msg);
+  }
+  [].forEach.call(d.querySelectorAll('#plan select,#plan input'),function(x){x.addEventListener('change',calc);x.addEventListener('input',calc)});
+  [].forEach.call(d.querySelectorAll('[data-exp]'),function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-exp');if(a.getAttribute('data-nado'))$('p-nado').value='1';calc()})});
+  $('p-wa').addEventListener('click',function(){medir(sel.value)});
+  /* idioma: español de tú e inglés; abre en el idioma del teléfono */
+  function poner(l,guardar){
+    h.lang=l;
+    [].forEach.call(d.querySelectorAll('.idioma button'),function(x){x.setAttribute('aria-pressed',x.getAttribute('data-set')===l?'true':'false')});
+    [].forEach.call(d.querySelectorAll('option[data-es]'),function(o){o.textContent=o.getAttribute('data-'+l)});
+    [].forEach.call(d.querySelectorAll('img[data-alt-en]'),function(i){if(!i.getAttribute('data-alt-es'))i.setAttribute('data-alt-es',i.alt);i.alt=i.getAttribute('data-alt-'+l)});
+    [].forEach.call(d.querySelectorAll('[data-wa-es]'),function(a){a.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(a.getAttribute('data-wa-'+l))});
+    d.title=l==='es'?'Ride The Rainforest · Cabalgatas en Puerto Viejo, Costa Rica':'Ride The Rainforest · Horse tours in Puerto Viejo, Costa Rica';
+    if(guardar)try{localStorage.setItem('rtr-idioma',l)}catch(e){}
+    calc();
+  }
+  [].forEach.call(d.querySelectorAll('.idioma button'),function(x){x.addEventListener('click',function(){poner(x.getAttribute('data-set'),true)})});
+  [].forEach.call(d.querySelectorAll('[data-wa-es]'),function(a){a.addEventListener('click',function(){medir('general')})});
+  poner(L(),false);
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#f1c768;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>
