@@ -1,6 +1,13 @@
 {
   "slug": "la-placita-inn-roatan",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-15",
+      "evento": "t1",
+      "nota": "@laplacitainnhn ya figuraba como Siguiendo; me gusta al posteo 5 (pileta, playa y tiendas)",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "La Placita Inn",
@@ -34,10 +41,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-15"
+    "accion": "t2",
+    "fecha": "2026-12-17"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-12"
+  "actualizado": "2026-12-15"
 }

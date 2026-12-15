@@ -1,6 +1,13 @@
 {
   "slug": "west-end-divers-roatan",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-15",
+      "evento": "nota",
+      "nota": "@westenddivers ya figuraba como Siguiendo; el me gusta al posteo 1 queda para mañana 16 dic (tope de 15 me gusta por día alcanzado)",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "West End Divers",
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-12"
+  "actualizado": "2026-12-15"
 }

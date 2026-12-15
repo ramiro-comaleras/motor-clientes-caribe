@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "seguí @wildlife_lodge_cahuita (los me gusta van mañana 15 dic, según toques/plan.json)",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "t1",
+      "nota": "seguí @wildlife_lodge_cahuita el 14 y hoy me gusta a los posteos 1 (caminata nocturna) y 3 (monos aulladores); historia: chocolate moliéndose en la máquina",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -47,10 +53,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-14"
+    "accion": "t2",
+    "fecha": "2026-12-17"
   },
   "dinero": {
     "cobrado": 0,
@@ -59,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-14"
+  "actualizado": "2026-12-15"
 }

@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "seguí @umamihotel (los me gusta van mañana 15 dic, según toques/plan.json)",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "t1",
+      "nota": "seguí @umamihotel el 14 y hoy me gusta a los posteos 1 (carrusel del 5 dic) y 3 (video de la playa); sin historia activa",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -47,10 +53,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-14"
+    "accion": "t2",
+    "fecha": "2026-12-17"
   },
   "dinero": {
     "cobrado": 0,
@@ -59,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-14"
+  "actualizado": "2026-12-15"
 }

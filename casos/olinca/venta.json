@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "seguí @olincaboutiquehotel (los me gusta van mañana 15 dic, según toques/plan.json)",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "t1",
+      "nota": "seguí @olincaboutiquehotel el 14 y hoy me gusta a los posteos 1 (reel de la piscina) y 4 (Day Pass); historia: reel de una habitación, 'Somos Olinca Boutique Hotel, Puerto Viejo Limón'",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -51,10 +57,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-14"
+    "accion": "t2",
+    "fecha": "2026-12-17"
   },
   "dinero": {
     "cobrado": 0,
@@ -63,5 +69,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-14"
+  "actualizado": "2026-12-15"
 }
