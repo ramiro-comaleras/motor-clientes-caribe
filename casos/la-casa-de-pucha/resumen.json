@@ -1,0 +1,295 @@
+{
+ "marca": "La Casa de Pucha",
+ "tipo": "Cabañas boutique con historia de surf",
+ "rubro": "Hotel",
+ "lugar": "Pedasí, Los Santos, Panamá",
+ "instagram": "lacasadepucha",
+ "demo": "https://la-casa-de-pucha-ramalab.vercel.app",
+ "en_una_frase": "Tiene 9,4 en Booking, 4,8 en Google, 7.697 seguidores y nueve años recibiendo gente, pero no tiene web: quien la busca termina en Booking. Le armamos su página, con las tres cabañas y fechas que abren su WhatsApp con el mensaje ya escrito.",
+ "ofrecer_primero": "La web con reserva directa por WhatsApp (ya está la demo). De segundo, video con dron: ya usa tomas aéreas en Booking.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "9,4 en Booking y ninguna web propia",
+  "por_que": [
+   "Google Maps no le muestra sitio web y su nombre en el buscador devuelve Booking y sus revendedores.",
+   "Tiene lo difícil: 9 años, 133 comentarios en Booking, 94 reseñas en Google y una historia propia de surf.",
+   "Su paquete con Isla Iguana y la cabaña remodelada solo viven en flyers de Instagram."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "7.697 seguidores · último posteo 29 nov 2026 · 393 publicaciones"
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "4,8 · 94 reseñas"
+   ],
+   [
+    "Booking",
+    "9,4 · 133 comentarios"
+   ],
+   [
+    "Reserva hoy",
+    "Booking, o escribiendo al WhatsApp y al correo de los posteos"
+   ],
+   [
+    "Quién decide",
+    "«Pucha», dueña y anfitriona (nombre completo no aparece)"
+   ],
+   [
+    "Contacto",
+    "+507 6672-1502 · puchasurf@gmail.com"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Casa Lajagua",
+    "Tiene web propia en Wix con reservas"
+   ],
+   [
+    "Hotel Posada Los Destiladeros",
+    "Google abre su motor Cloudbeds; Instagram no se pudo verificar"
+   ],
+   [
+    "Pacific Pearl Hotel",
+    "Instagram parado desde dic 2024"
+   ],
+   [
+    "Pedasí Nature Paradise, Villa Marina, Punta Franca, El Sitio, Dos Mares, Ocean Properties, Pocrí",
+    "Tienen web propia"
+   ],
+   [
+    "Selina Playa Venao",
+    "Cadena"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Lo que encuentra quien la busca: su ficha de Booking"
+   ],
+   [
+    "antes-escritorio.png",
+    "Lo mismo en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien la descubre termina reservando en Booking",
+  "fugas": [
+   [
+    "No tiene web: para ver fechas hay que ir a Booking",
+    "Google Maps no muestra sitio y la búsqueda de su nombre devuelve Booking (9,4 · 133 comentarios) y sus revendedores. Booking cobra comisión y el pago igual lo arregla ella a mano."
+   ],
+   [
+    "Su paquete de Isla Iguana no se puede reservar en ningún lado",
+    "«2 noches + tour a Isla Iguana + entrada» (US$70 por persona) y la Kalani remodelada viven en flyers de Instagram, con el WhatsApp escrito dentro de la imagen. En Booking no existen."
+   ],
+   [
+    "Su historia de surf no está contada (a verificar)",
+    "Es lo que la diferencia de los otros alojamientos de Pedasí y no está en ningún lugar que Google encuentre. Falta ver su bio y sus destacadas con sesión."
+   ]
+  ],
+  "datos": [
+   [
+    "Probada en celu",
+    "21 dic 2026, 6:30 y 6:45 de Panamá: su ficha de Booking carga bien; web propia no existe (tres dominios posibles no resuelven)"
+   ],
+   [
+    "Toques hasta reservar",
+    "3 en Booking y después esperar el mensaje para pagar; directo no hay camino"
+   ],
+   [
+    "Medición",
+    "No hay web donde poner píxel ni GA4"
+   ],
+   [
+    "OTAs",
+    "Booking 9,4; HotelsCombined «desde US$62»; Airbnb y Expedia no aparece"
+   ],
+   [
+    "Anuncios",
+    "0 activos, contados el 21 dic 2026 a las 6:45 de Panamá"
+   ],
+   [
+    "Prioridad",
+    "A: depende de Booking para mostrar fechas y precio"
+   ]
+  ],
+  "frase": "Busqué La Casa de Pucha en Google y lo primero que sale para reservar es Booking; con 9,4 y nueve años, mucha de esa gente te escribiría directo si tuviera dónde.",
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su ficha de Booking en el celu"
+   ],
+   [
+    "radiografia/anuncios.png",
+    "Biblioteca de anuncios de Meta: 0 activos"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su casa hecha web, con su WhatsApp al final",
+  "como_tapa_las_fugas": [
+   "Una web propia con las tres cabañas (carrusel de fotos, camas y m²) donde «Ver precio» abre su WhatsApp con fechas, personas y cabaña ya escritas.",
+   "El paquete de Isla Iguana y la Kalani tienen sección propia, con texto que Google puede leer y botón de WhatsApp con el mensaje armado.",
+   "Sección «Una casa de surf», preguntas frecuentes y mapa; todo en español e inglés y listo para medir."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: el jardín y la marca"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Fechas que abren su WhatsApp"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "Bungalow Familiar con carrusel y Ver precio"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "El lugar desde el aire (foto de ella)"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "El paquete de Isla Iguana"
+   ],
+   [
+    "despues-escritorio.png",
+    "La portada en la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 2 cambios: el menú y el selector de idioma no se leían sobre el cielo claro del hero, y dos frases atribuían tablas y medallas a Pucha sin fuente."
+   ],
+   [
+    "Versión 2",
+    "APROBADA y publicada."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español y en inglés: scroll horizontal 0, errores de consola 0, nada invisible, ninguna foto repetida ni estirada. chequeo.py ok."
+ },
+ "contacto": {
+  "idioma": "español de tú (Panamá)",
+  "antes": "Antes de mandarlo: buscá «La Casa de Pucha Pedasí» en Google desde el celu. Lo primero para reservar tiene que seguir siendo Booking y la ficha de Google tiene que seguir sin sitio web. Si ya tiene web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 25 a mié 27 de enero",
+    "pasos": [
+     "Lun 25: seguí @lacasadepucha y me gusta al posteo 1 (el reel de Pedasí). https://www.instagram.com/p/DgVC2SfhfXY/",
+     "Mar 26: me gusta al posteo 6 (la Kalani remodelada). Mirar sus historias. https://www.instagram.com/p/DdZL7qIFFez/",
+     "Mié 27: me gusta al posteo 2 (los 9 años). Mirar sus historias. https://www.instagram.com/p/Dd-e9e6t4pS/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 27 a sáb 30 de enero",
+    "pasos": [
+     "Una sola respuesta, según lo que suba."
+    ],
+    "mensajes": [
+     [
+      "Si sube olas o una sesión de surf",
+      "Qué buena se ve esa ola. ¿Es en El Toro o en Venao?"
+     ],
+     [
+      "Si sube una cabaña o el jardín",
+      "Qué lindo tienes ese jardín. ¿La hamaca del árbol sigue ahí?"
+     ],
+     [
+      "Si sube huéspedes o una reseña",
+      "Nueve años recibiendo gente, se nota el cariño."
+     ],
+     [
+      "Si sube algo de Isla Iguana",
+      "Tengo pendiente Isla Iguana. ¿En qué meses está mejor el mar?"
+     ],
+     [
+      "Si no sube historias hasta el sáb 30: comentario en el posteo 6",
+      "Quedó preciosa la Kalani con la cocinita nueva."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar, si contesta",
+    "cuando": "Cuando conteste",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Para presentarte",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro. Hago video con dron y páginas web para hoteles y cabañas de Panamá."
+     ],
+     [
+      "Algo real de ella",
+      "Me gustó que la casa tenga historia propia, con las tablas y las medallas en la pared. Eso no lo tiene nadie más en Pedasí."
+     ],
+     [
+      "La pregunta que abre el tema",
+      "Una pregunta: la gente que te reserva, ¿te llega más por Booking o te escribe directo al WhatsApp?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Lun 1 a mié 3 de febrero, o antes si la charla está caliente",
+    "pasos": [
+     "Antes de mandarlo: buscá «La Casa de Pucha Pedasí» en Google desde el celu: tiene que seguir saliendo Booking primero y la ficha sin sitio web."
+    ],
+    "mensajes": [
+     [
+      "DM del ofrecimiento",
+      "Busqué La Casa de Pucha en Google y lo primero que sale para reservar es Booking. Con 9,4 y nueve años, mucha de esa gente te escribiría directo. Te armé cómo se vería tu página, con tus cabañas y fechas que abren tu WhatsApp con el mensaje ya escrito: https://la-casa-de-pucha-ramalab.vercel.app ¿Te sirve una llamada de 15 minutos?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Seguimiento a los 4 días del DM",
+    "Te lo dejo por acá por si se perdió: https://la-casa-de-pucha-ramalab.vercel.app Si ahora no es el momento, dime y no te escribo más por esto."
+   ],
+   [
+    "Si no contestó nunca: un solo seguimiento el lun 8 de febrero",
+    "Busqué La Casa de Pucha en Google y lo primero que sale para reservar es Booking. Con 9,4 y nueve años, mucha de esa gente te escribiría directo. Te armé cómo se vería tu página, con tus cabañas y fechas que abren tu WhatsApp con el mensaje ya escrito: https://la-casa-de-pucha-ramalab.vercel.app ¿Te sirve una llamada de 15 minutos?"
+   ],
+   [
+    "Si tampoco contesta",
+    "Se cierra. No insistas más por Instagram."
+   ]
+  ]
+ },
+ "pendientes": [
+  "Pedile su tarifa más baja: la demo cita «desde US$62» de HotelsCombined.",
+  "Preguntá los nombres y las camas de las tres cabañas (no se confirmó cuál unidad de Booking es la Kalani).",
+  "Preguntá si mantiene el paquete de Isla Iguana de US$70.",
+  "Mirá su bio y sus destacadas desde tu celu: no se pudieron ver sin sesión.",
+  "Su nombre completo no aparece: en la charla es «Pucha».",
+  "La demo va sin tomas tuyas (son de Bocas): es el pie para ofrecer dron en Pedasí; avisá si el traslado va aparte."
+ ],
+ "no_decir": [
+  "Que Booking le saca tal porcentaje o tal plata: no se midió.",
+  "Que «no tiene web» como reproche.",
+  "Precios tuyos por chat."
+ ],
+ "preguntas_llamada": [
+  "De cada 10 reservas, ¿cuántas te entran por Booking y cuántas por WhatsApp?",
+  "Cuando alguien ve el flyer de Isla Iguana, ¿cómo te reserva?",
+  "¿Las tres cabañas tienen nombre propio como la Kalani?"
+ ]
+}

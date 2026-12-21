@@ -1,0 +1,12 @@
+FICHA — La Casa de Pucha
+Tipo: cabañas boutique con historia de surf (3 unidades) · Lugar: Pedasí, Los Santos · País: Panamá
+Web: no tiene (Google Maps no muestra sitio web; lacasadepucha.com, casadepucha.com y lacasadepuchapedasi.com no existen; la búsqueda solo devuelve Booking, HotelsCombined, Trip.com y afiliados · 21 dic 2026)
+Instagram: @lacasadepucha · seguidores: 7.697 · último posteo: 29 nov 2026 · link en bio: no se pudo verificar (el perfil pide sesión desde la nube; se leyó el embed público)
+Reserva hoy: Booking ("La Casa de Pucha Surf History & Tropical Stay", 9,4 · 133 comentarios) o escribiendo al WhatsApp y al correo que ponen en los posteos
+Quién decide: "Pucha", la dueña y anfitriona, surfista (apodo; nombre completo no aparece · sale de sus posteos en primera persona: "quiero dar las gracias de corazón a cada persona que se ha hospedado con nosotros", y de las reseñas de Booking que nombran a la anfitriona)
+Contacto público: WhatsApp +507 6672-1502 (flyer del 19 sep 2026, cartel de la entrada y Google Maps) · correo puchasurf@gmail.com (posteo del 20 sep 2026)
+Google: 4,8 · 94 reseñas (Google Maps vía SerpAPI, 21 dic 2026)
+Qué vende: 3 cabañas con jardín, aire, baño privado, nevera y cafetera (en Booking: Bungalow Familiar y dos Cuádruples Clásicas; en Instagram una se llama Kalani Room, remodelada en sep 2026 con cocina equipada) · paquete aniversario "2 noches + tour a Isla Iguana + entrada" a US$70 por persona, mínimo 3 y máximo 5 por cabaña (flyer de Instagram, 19 sep 2026) · precio por noche: Google muestra US$70 y HotelsCombined "desde US$62" (21 dic 2026); ella no publica tarifa
+Por qué la frena: no tiene web propia: quien la busca en Google termina en Booking, que le cobra comisión, y después el pago igual se arregla a mano por transferencia (lo dice su ficha de Booking). Su paquete con Isla Iguana y la cabaña remodelada solo existen en flyers de Instagram. Tiene lo más difícil: 9 años, 9,4 en Booking, 4,8 en Google y una historia propia (surf)
+Oportunidad para Rama Lab: web con reserva directa (por WhatsApp con fechas ya escritas) · después video con dron (ya usan tomas aéreas en Booking: les gusta el recurso)
+Descartadas: Casa Lajagua: tiene web propia en Wix con reservas (casalajagua.com) · Hotel Posada Los Destiladeros: Google abre su motor Cloudbeds y su Instagram no se pudo verificar · Pacific Pearl Hotel: Instagram parado desde dic 2024 · Hotel Pedasí Nature Paradise, Villa Marina, Punta Franca, El Sitio, Dos Mares, Ocean Properties, Pocrí: tienen web propia · Selina: cadena
