@@ -1,0 +1,935 @@
+[
+ {
+  "position": 1,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25FeVpVaHJVRXhYYVhSelRVRk1ja3BXTnpSWGJtYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnEyZUhrUExXaXRzTUFMckpWNzRXbmc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 6 días",
+  "iso_date": "2026-12-08T01:25:13Z",
+  "iso_date_of_last_edit": "2026-12-08T01:25:13Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeOkSqLLA5axC3BlOau8-IsYYDpUT-Z2eT28qkMkv0E3Ejqi0ta6AhZoVNBPPLroXEvACpOR-ctji2LDo52kQkt8CveJXXYGOMkc7szBrucYhK9PVXrouLgHzGrC_RLryhsBihV5_lgTdk=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLflmzUTXNNITfKDtuuiDVU43Eu6_mOENMAWdCByvzvNIXVH4HQ1KMBjmnW5PeY5vh_CPKmwhd0emz-Z1fXq29WR1bmNFHkSbqLsvLB9uv8Mi1Fk4-obBf-UZpL2HiSKnQGgZnP1cQ6xLku_=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcjMj9gOcRnNB5FBhC7oCFau4UMsCjLlsupSlo9yVNP6RaJ-2tRMQZSHo5mtiA27GkOvk2XtwXNzbpNGS3t89Tn2i8Y2YDqssM15ZshUaSsdvQGj_rQIZ1lYCvKmW5gYzzrnEdmy929zYSA=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLc-2lFZKslwO_aVWgGkzjxNtSYBOSk1MnXwyOB2RVZKZDNtcyt17f1fbgvCKmOoKczYE1vcxmzG138bBRyDde8p4ZVPsK7JoB_c8--ij5FI-iebdEPyvYYboOIH_9hhdUf4bTFLNXjna0y3=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfpqJbqk1KJyp8p1-3NyH2jIASijgNxgewr7wgwmwqtF4cEaKsOba-dUSdzK3F2rJp7WPGsP7Sf84-CD-x-GZiLidMPQbCe5ifmgz5lplShBeBOhsnuX2ogwLVihCuhbeS3FjusAEChGgs=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfkgB7usEenV8AhCMEzi1bCtA0MuLKJ_GP6K3jDz4vZEq1qcuR8qpnV6yYOCHmKfVl-l53FxRe0zLFSNHiTEVT2mOV0OGZ8KYrRe4nWObJSNFnpwZJObpFVYgkEO7v6p9tYrS3SLtSSBNZD=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ_qTCaPWXTzCcnii1v_7Yofyp_Wnr1HSJ1iOo39E5QgIynTcuh0hBEIrNDFU0cKfOnyXZHnV75Em2BXhHuixv330DcSiZ5Y7ys4nSi_nJXb3MQc0jLzTBfmpMP_-cDcBZomZrXcYOfSA=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U8qhFKrHVZN4WarLz8-vt3n2jNv-02zR9K5-KaKGEVPanAsIhRudqtGoaUIYUBMIZGDWKQRN56z9nnq7ilvRpqhdTegxQU5521dpGIiPAFMRSICG7W9lvzeuIZEvsoLjiN7Q5NKetUh6dw=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25FeVpVaHJVRXhYYVhSelRVRk1ja3BXTnpSWGJtYxAB",
+  "user": {
+   "name": "Valentina Alfaro",
+   "link": "https://www.google.com/maps/contrib/111331279669921242491/reviews?hl=es-US",
+   "contributor_id": "111331279669921242491",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXzuEXa1oHGHr8YznjlBYWfUD0xH_X8XAj0UkMmG9MDtfKWxfGo=s64-c-rp-mo-br100",
+   "reviews": 5,
+   "photos": 6
+  },
+  "snippet": "Hicimos el tour de kayak en punta uva con Keilyn y estuvo súper lindo. Ella tiene precio para locales, y al ser de la zona tiene mucha información valiosa sobre las especies que hay ahí, lugares, comida, etc. Nosotras lo disfrutamos mucho, se siente mucha paz en el río y para quienes nos gusta la naturaleza, los anímales y observar es un excelente lugar, después nos dio una pequeña caminata en punta y nos contó sobre la historia y enseñó el mirador. Se ven monos, perezosos, aves, tortugas, insectos y reptiles (no cocodrilos) Keilyn es muyyy buen ride y súper buena encontrando perezosos, nos gustó poder hablar un ratico con ella y que nos diera el tour, la recomendamos un montón",
+  "extracted_snippet": {
+   "original": "Hicimos el tour de kayak en punta uva con Keilyn y estuvo súper lindo. Ella tiene precio para locales, y al ser de la zona tiene mucha información valiosa sobre las especies que hay ahí, lugares, comida, etc. Nosotras lo disfrutamos mucho, se siente mucha paz en el río y para quienes nos gusta la naturaleza, los anímales y observar es un excelente lugar, después nos dio una pequeña caminata en punta y nos contó sobre la historia y enseñó el mirador. Se ven monos, perezosos, aves, tortugas, insectos y reptiles (no cocodrilos) Keilyn es muyyy buen ride y súper buena encontrando perezosos, nos gustó poder hablar un ratico con ella y que nos diera el tour, la recomendamos un montón"
+  },
+  "details": {
+   "grupo_de_viaje": "Pareja",
+   "calidad_del_agua": "Visibilidad limitada",
+   "duración_del_recorrido": "2 a 3 h",
+   "proceso_de_reserva": "Muy fácil"
+  },
+  "likes": 0,
+  "response": {
+   "date": "Hace 4 días",
+   "iso_date_of_last_edit": "2026-12-10T01:23:55Z",
+   "snippet": "Gracias Vale 🤩 nos volveremos a ver ✨♥️",
+   "extracted_snippet": {
+    "original": "Gracias Vale 🤩 nos volveremos a ver ✨♥️"
+   }
+  }
+ },
+ {
+  "position": 2,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sS1p6RkxObWhVZFdGdWMwVkNSSGt3WW5vMGJuYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnlKZzFLNmhUdWFuc0VCRHkwYno0bnc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 meses",
+  "iso_date": "2026-08-20T20:33:09Z",
+  "iso_date_of_last_edit": "2026-08-20T20:33:09Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfo58pcNlemYANxg5Po4n02FwJ2gCvFjaRxFk1OixSzTPTAJi4KE8ff5F5xOnf1heM3BfHRb3lOSqn6lUREOAl_WdmxR3Jtbqv97XNFTtQS5XyVisYCYZh00xtd_jUKxdE22opPUhKC8MkJ=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfQEOJ9u5J8iTTz128zVYcvKF9kWPTUbGuGgUj71FX2NfscXXEdspB2AqgsDsXgHQMC6yfrX5YC7SLuVX6QXMwIgUO8yYw5QEP4gZJU6vzD4Yzoohombc4T9aiTLnhR7wdB1oll3Yf5-vj=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U9aMWkhILtkdj8H6hptvNcHIU6hzbAzG9N7Y9qzp0dGgx7U2ENRLsV8rAM1QT8sVG_4lvvb2Kv9G_cBQUiACZxgnGxUQ-aQ15E9265gG3wHrYQpg7A2fr2ZiYQTyFiCvUONPgS_JMVraU9p=m18"
+   },
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeL_yCiM0v4vtXiXhln7NLmmHXTBhXLH2JUxWLGGMw5_lHOS6VNEMYEvfGaJ-T8TptLsd7J5E-S6bmEztDQF6Z4GCi8ybxNEhDwbmFFZ8wMJz5RMPB_hqR69Y2V4wE-RvGGWHGeaFj86K84=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U-ya6iAS377I2gDT2QZkJzn8KmNOkeG2JnpAya0l8tQHzC4kl0b0ez2-s1Kbupq10dp2jDLr_4a1-ekeOtGWbal6o2ktMYbHltUDYoBpYPBAaSSggWTjtT50X3qIarABO28bUiU_v__GGFt=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sS1p6RkxObWhVZFdGdWMwVkNSSGt3WW5vMGJuYxAB",
+  "user": {
+   "name": "Miguel",
+   "link": "https://www.google.com/maps/contrib/110631195483960981408/reviews?hl=es-US",
+   "contributor_id": "110631195483960981408",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUru736Uml5vjiT88yj_oxlmT4MAa2410-go1vE29DZuO9jDnVE=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 18,
+   "photos": 11
+  },
+  "snippet": "Hicimos dos tours con Keylin esta semana. El tour de Kayak y el tour en bote a Punta Mona y avistamiento de delfines. La verdad es que la experiencia fue genial ya que gracias a la compañía de Keylin y lo que nos iba contando fue súper interesante. Además, ella sabe cómo ver los animales y te guía hasta ellos para verlo mejor. 100% recomendable hacer cualquiera de los tour que ofrecen",
+  "extracted_snippet": {
+   "original": "Hicimos dos tours con Keylin esta semana. El tour de Kayak y el tour en bote a Punta Mona y avistamiento de delfines. La verdad es que la experiencia fue genial ya que gracias a la compañía de Keylin y lo que nos iba contando fue súper interesante. Además, ella sabe cómo ver los animales y te guía hasta ellos para verlo mejor. 100% recomendable hacer cualquiera de los tour que ofrecen"
+  },
+  "likes": 0
+ },
+ {
+  "position": 3,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CNU0xVkdaVkZpVlZGd1lraFZaMWhGUjFWak4xRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnB5M1VGZVFiVVFwYkhVZ1hFR1VjN1E%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 meses",
+  "iso_date": "2026-08-28T05:38:43Z",
+  "iso_date_of_last_edit": "2026-08-28T05:38:43Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfM_nKRk9UX9dMKdCoWs40TmSGDd0ifyw8mysod_a7TvZi2B6GvGF7Whom4DC1QQuplA8vIhRgDURG8AwDo-ePi2Pt214P7tB_BAIAjCGf0TA_JwM3c7TGOtOTvgWsp3IGopEkAcOiIHN6k=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgihu2Dw_-TAU-Olhq7iYtUeqRXe54x6LkGj0koFgk0T-X7_YxYl0IWjR83L0Cp8DY9fuo2vMb8n111cKUDldisKtuhuLy42k3lv3Of8j-GjEL0rMLEWaqnfHjzjFIugDs3FSRMlaByERR=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U-Q_DQavML2BQLcupSQ-JchVEP5AW8wXvCsTt7NPlVTNEos_-UpqRl_ZlcLygEk0ppIwZI5mX8fngBNEsOZSx1iellrvIXaOy9FHrqAxV-YKnkpbb3qtOuypzZ2YnJycSwNXqyambgapJg4=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CNU0xVkdaVkZpVlZGd1lraFZaMWhGUjFWak4xRRAB",
+  "user": {
+   "name": "Daniela CS",
+   "link": "https://www.google.com/maps/contrib/116941229061019627336/reviews?hl=es-US",
+   "contributor_id": "116941229061019627336",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLcjBblnqp37_nRK68Ze9x017_FTh2ASV6mlKMCsyroXQTUwA=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 9,
+   "photos": 2
+  },
+  "snippet": "Hicimos el tour a Punta Mona en bote y no podemos recomendarlo suficiente! Una experiencia increíble y después de haber visitado muchas veces Puerto Viejo, solo lamentamos no haber hecho el tour con Keilyn antes! Desde el inicio ella y los muchachos del bote son muy amables y pacientes, luego Keilyn nos explicó varias curiosidades que desde el barco te dan una perspectiva diferente y en la visita a Punta Mona nos llevamos muchas sorpresas muy lindas que no nos imaginábamos que eran parte del tour… también reconocimiento al capitán Greivin y Nahuel que a pesar de que el mar estaba un poco picado, nos sentimos en todo momento sumamente seguros (llevábamos un niño y él disfrutó mucho el viaje). En resumen, 100% recomendados los tour de Keilyn, una muchacha local que se nota su pasión y cómo no si vive en el lugar más lindo de CR, el Caribe Sur!",
+  "extracted_snippet": {
+   "original": "Hicimos el tour a Punta Mona en bote y no podemos recomendarlo suficiente! Una experiencia increíble y después de haber visitado muchas veces Puerto Viejo, solo lamentamos no haber hecho el tour con Keilyn antes! Desde el inicio ella y los muchachos del bote son muy amables y pacientes, luego Keilyn nos explicó varias curiosidades que desde el barco te dan una perspectiva diferente y en la visita a Punta Mona nos llevamos muchas sorpresas muy lindas que no nos imaginábamos que eran parte del tour… también reconocimiento al capitán Greivin y Nahuel que a pesar de que el mar estaba un poco picado, nos sentimos en todo momento sumamente seguros (llevábamos un niño y él disfrutó mucho el viaje). En resumen, 100% recomendados los tour de Keilyn, una muchacha local que se nota su pasión y cómo no si vive en el lugar más lindo de CR, el Caribe Sur!"
+  },
+  "likes": 0
+ },
+ {
+  "position": 4,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKMFdWWXhRMFIxTUZwNFoyWk5OMDFQT1ZoM1ZsRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOjJ0WVYxQ0R1MFp4Z2ZNN01POVh3VlE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un mes",
+  "iso_date": "2026-10-16T19:34:40Z",
+  "iso_date_of_last_edit": "2026-10-16T19:34:40Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe1aJdyPZ-1s-aZLF4Pq3v6_XgIOIbD8lUplA13eHfWEHgMkvuus7guVwE790cdZ8YaiM5J5M75yTBVfO7rfFXpv3_e3Egu4XVOw4AC00jKs3UgKeRVxO9m9FccLNW2oQOsmflGn0T36Qe_=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeLNiLQhbUaKul3OagR03mSJlrqAUBgvK9DZt7iWn-IgZOOSrU9NQvF8bSPILMxTDvfWeX-EQemeTNghQFLSZlnXcNqrQzGuHMbEnUzuxtMUn7amZ-cp4eFCxjgXADxigrN1lRNM_MjlOI=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLehmt2uhl73AVB7x2kKFCDfhsQgKt8IMtXebh9oywKQ0fufYzjd0BujqnBQcPfh93_xyF7lxRfIDfJ_HxAWiVwJuuNFWpm1mSFWj7EBB7qeZbSIJrfkT9-UZLgcPD7GCeBnPpvuP3fXr1Q=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U_AfipzdbI0AMdHA16a3xlsg1SkNDso7MF8w_2-IM3tXVvpEIk5Nxr3IpPwrXqONcjH98ZNTqJT9ZG4ZFqKQMRQLcU2N4LaDnXqqDWuNbx72LQEep8SSdDp2J6wlcwaIHQO_Sf9cTy5m9E=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKMFdWWXhRMFIxTUZwNFoyWk5OMDFQT1ZoM1ZsRRAB",
+  "user": {
+   "name": "Josué Muñoz.",
+   "link": "https://www.google.com/maps/contrib/116354994795951817437/reviews?hl=es-US",
+   "contributor_id": "116354994795951817437",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLwPoXj7xd0DFMflRpli4enEtdnKrVzMSCh-yKU0C-jQUcPFQ=s64-c-rp-mo-br100",
+   "reviews": 1,
+   "photos": 2
+  },
+  "snippet": "100% recomendados, hice el tour a Punta Mona y Kayak en Punta Uva y fueron increíbles, Keilyn súper buena nota y tiene una facilidad para encontrar animales, viajaba solo pero siempre me sentí acompañado y a gusto en todo momento, experiencia que no se puede perder si van por esos lados!\nTendré que volver de fijo.",
+  "extracted_snippet": {
+   "original": "100% recomendados, hice el tour a Punta Mona y Kayak en Punta Uva y fueron increíbles, Keilyn súper buena nota y tiene una facilidad para encontrar animales, viajaba solo pero siempre me sentí acompañado y a gusto en todo momento, experiencia que no se puede perder si van por esos lados!\nTendré que volver de fijo."
+  },
+  "likes": 0
+ },
+ {
+  "position": 5,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSSVdsZ3pRblJTV0Y5ekxVb3lOMDh6WmxaV1RGRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOkRIWlgzQnRSWF9zLUoyN08zZlZWTFE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Editado Hace 10 meses",
+  "iso_date": "2026-01-27T12:23:14Z",
+  "iso_date_of_last_edit": "2026-01-27T12:23:14Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLegAIJPDNaZXOvHShvshki7t7Zoo8YeBV9DplLB4FEKpFM27JLK2TofuBzJLk-wNzywvltvMZEU9nI_lZqjma7Ba_sBjaRHieLfEJ24ragcEtdPZlzeFLU6eln7R6dqG9-AheP33Syo33Q=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcCJxrX2-mkmvIqZKNL9XhzYacpXDk-fZfcPZRnNDIMLRRzE3OlfoBTuzIpF2xxcjLG0RwDHhK_sa021Jg4Cx9zgt92W397GWyr3j5gUgiQk7he9KuTi5kB5YwS9lapyqaTiZt0X921ZNQa=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcu-M70YzG9ID5YGwf09J1fJXFogqvNE809jFOyhJ96_8p6kCWkfxADSD-3PGS-VLEvGiaJZ4tiVVDsSLlX8l-ZaU4HOpPXSz33SrTfctgp1JMQ6Jtk-XE0UYZ1cfatz6cqc9NinRyRTgJm=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcrluNAbohz-OV_uy9BQ8zf52oBxlSWJkiGZBPkJoWbA6WQBfgDk2ziyUWjEHF16jSaMDzHPTD-WKqiCytLzYMj1MGR2qyIUWCID3ZXoNeRObdvEBy4QNg6zUdkNdyB6-hnl_MrhiS76VE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfrYmeI8HTLRpxOva3sFxjKqAUfYW0UA02R1JYK96vVcVPF5TH7kD3CAePBKWidUENokRbuWUtRv2aDRM0ad3t147T1RqcFSGFlfgJa2c0hZJ1v8RDTtYmXUqwoCVNSSpFHEKsJtUNfFH6x=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe5vAAaAszFmjLMZJonQYpdLSOFVnrqBrY9V5d_VXZkuXApjm_0Ug11MhfEvjHj4wxX9eiGya7B4qqr0Z7BBo1NbktiqPk0aUu_uwqDn4DEkZObYCrbmvDY1YEq-yKc1mHdhB-XrUn0W1kf=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLd0fVU-xUstgckUEXvvTjeV_0XMeZwKH9oJAREG1swPQO5DvIZ_-qoLd9bKIvb4nH460SEmTBJyxh__hHZG8oDfTAWKlCRY0ypOjbhPDYZNdnFpLt7-3GTqANcwrEToKO2UvISe5akTqMeB=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcR8TNhnzqMQEBGfXb1XhP9kBEygH0BXVcIRv3GhhUTeXIMm50eQ_JCZjGAj4GU1j6pqzBgOFkXk3u2NFtDKngNjxx2obQrsE1MpxLWJTzK1D52x4ceec_6q3GVJzXgnYIryAOVWX3-LaE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLerteyUWwzq44PB6VgTtrqw4oMCt_f4UnfwHzIUB41cPAXhYRiFPdt4LtLMfoxdfeU-GXCEtFQlOJ3FbmZPgC-qmDP8B0VlfZTydnOeSq_iZ22pH6a5FwTEYuqkfOkXVAe_fU59vXrAwaI=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfy2c9HjziqDDPDexi_1PxLGt8IpEuHO_s6NrnNVQnECq8HX1RNdnQ2WN46raMHtvGLJvEOx7ZRgc0EtgNmWHExD16cwbtJMRAkLnXVY8nkuzmTOlaouBauqr3BbyLtRn6P91y0_BlTIvGi=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U-dQkEZF3tmRYPc9JaEfgFWAPd7iE2xTlP5Hm0HYuRVRf5l4bFogGlltfHVdpclCb_hjCgW4kmeHKYMRHEc0Wj6ZKwS0T1gL7XWTEOW7yrsIk83JxrA-G99IbgA0nXrJb_X9t6BFDdH_TTi=m18"
+   },
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGAiml_sHdZBaERDUnZuX3hvGXp7lhd3YGzZB_0uLjr1OQe4WEEAs86KGscDQL5a-D-gDcESQob9OD4xNz7c28SJWnORcRBNYVxydANzoCpSsYUE2Gc2-cA5BcFAiQERc4O7MGOb5maqXW=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U9FAm8JroHsIBzvKoeRgHODI5iQy5b0kNGsavMocEvJTozCzsBse95vDKyL4hilcA2-yCDV3RSCYtqZl6EKMZiyfxl0aI-sQmMUqwpkdSaIbiZkhatA15RcRV_B_HYv5Tqt8AfF_NaP9b1F=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSSVdsZ3pRblJTV0Y5ekxVb3lOMDh6WmxaV1RGRRAB",
+  "user": {
+   "name": "Rebeca Stephens",
+   "link": "https://www.google.com/maps/contrib/116283530548622869525/reviews?hl=es-US",
+   "contributor_id": "116283530548622869525",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLX5KlGHrzOxNqnxAUjkVZcvc26GHUQNtNLBA4I9dF24bMN4A=s64-c-rp-mo-br100",
+   "reviews": 10,
+   "photos": 9
+  },
+  "snippet": "Si te gusta la aventura, la naturaleza y lo autentico Punta Mona Tour  de Puerto Viejo Tours CR queda super recomendado. Senderos entre selva y playas escondidas, casas de habitantes del refugio y toda clase de animales hacen el recorrido único!\nDurante todo el trayecto vimos: morphos llenando el camino de buena vibra, monitos araña y hasta una oropel durmiendo en una mata.\nLa guía del tour, Keylin, es excelente. Ella es lugareña de Puerto Viejo, muy conocedora de su pueblo y de su gente. Algo que me encantó es que el tema de conservación no solo se habla, ¡se vive! Incluso recogimos basura durante el camino.\n¿Bueno, qué espera? Vaya y haga la reserva, ¡no se va a arrepentir!",
+  "extracted_snippet": {
+   "original": "Si te gusta la aventura, la naturaleza y lo autentico Punta Mona Tour  de Puerto Viejo Tours CR queda super recomendado. Senderos entre selva y playas escondidas, casas de habitantes del refugio y toda clase de animales hacen el recorrido único!\nDurante todo el trayecto vimos: morphos llenando el camino de buena vibra, monitos araña y hasta una oropel durmiendo en una mata.\nLa guía del tour, Keylin, es excelente. Ella es lugareña de Puerto Viejo, muy conocedora de su pueblo y de su gente. Algo que me encantó es que el tema de conservación no solo se habla, ¡se vive! Incluso recogimos basura durante el camino.\n¿Bueno, qué espera? Vaya y haga la reserva, ¡no se va a arrepentir!"
+  },
+  "likes": 0,
+  "response": {
+   "date": "Hace 10 meses",
+   "iso_date_of_last_edit": "2026-01-22T22:39:13Z",
+   "snippet": "Pura vida 😍 Que tour más hermoso 🌴🥥",
+   "extracted_snippet": {
+    "original": "Pura vida 😍 Que tour más hermoso 🌴🥥"
+   }
+  }
+ },
+ {
+  "position": 6,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WWmFsVnpUbTAwWmtWS2RIaG1UV3huTUVaR1RrRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOmVZalVzTm00ZkVKdHhmTWxnMEZGTkE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un mes",
+  "iso_date": "2026-10-30T20:05:43Z",
+  "iso_date_of_last_edit": "2026-10-30T20:05:43Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WWmFsVnpUbTAwWmtWS2RIaG1UV3huTUVaR1RrRRAB",
+  "user": {
+   "name": "Paula Orge",
+   "link": "https://www.google.com/maps/contrib/105803506616637317857/reviews?hl=es-US",
+   "contributor_id": "105803506616637317857",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocI3B0T8SDeI3nQN7hxw1JtsF4EDXE1TaVgz9celDd-VFA_nnw=s64-c-rp-mo-br100",
+   "reviews": 2,
+   "photos": 0
+  },
+  "snippet": "Hicimos dos tours, en el de kayak en punta uva  el guía fantástico, vimos muchos animales, navegar por el rio es una gozada e incluye una caminata super interensante. El otro fue el tour a Punta Mona con Keylin y vale muchísimo la pena . Recomiendo hacerlo con Keylin porque fue mucho mas de lo que esperábamos y ella es un encanto, super alegre y explica todo genial.",
+  "extracted_snippet": {
+   "original": "Hicimos dos tours, en el de kayak en punta uva  el guía fantástico, vimos muchos animales, navegar por el rio es una gozada e incluye una caminata super interensante. El otro fue el tour a Punta Mona con Keylin y vale muchísimo la pena . Recomiendo hacerlo con Keylin porque fue mucho mas de lo que esperábamos y ella es un encanto, super alegre y explica todo genial."
+  },
+  "likes": 0
+ },
+ {
+  "position": 7,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoaVdVaERRbFJ4YzJkQ2IwMWFPUzFPUkd0d05tYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOlhiWUhDQlRxc2dCb01aOS1ORGtwNmc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un año",
+  "iso_date": "2025-09-24T22:39:43Z",
+  "iso_date_of_last_edit": "2025-09-24T22:39:43Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcv7N0IK94slZo1eUx4-LCL-1bQ5vFogXNoNbQ908mKUeKHls8JZ0p0s6p_cE7psneK12O1OCyTgfMQpnfI25wE6MJkNy6WIxDIKhFVbmqsbzkTtsIaueoh1-PoaJ9hl53Bzh0dQPJtqe1g=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdf-8e5IUIzp38x9vlP_rqDsgoUW6hrhZ2tOtyfANeg5EUq53d2JAbb7UgB5ZkdpfeZV4420laq2432byNfIjQECa_98f8Ry180gGlhyTE_Z6o5Q-o8Zn_hySxdFHhzj8fi4mIBPT3Ff0pJ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf7hnJMfeOLrTXelVeQWXFLUjyA6iJ9nXa1nZTCyMyir4pQ86YPmzvS0Bi6xZOJJ_Jtc3tUg7irDYWkdnrviYk0lBsbHGoyrmiEZTjNlosr6CSw34HciemmT84IN5vkMN0TGpg880JK2nnl=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfQvq4ladkK64eF5sGDJXZvEMxeY6Qpo0Zdbwq7tBaRGrT4amj6U2l9ZgsjQDfHH596RFP8Efvx6Q_vPSjQ_KW8B5zXmKC1e8inB0Ll31yutRW7oyCz7aXx4pvVs6vF6-oQ1PxDe-yBu4Tt=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcAKFnJko7riyP1_2njA2WvoYDBjyHLfhRmOncmzuOPh6OkxZjIyfyBKaJ1ROQ9DX4eIx13q045t27xuP4Dj_a77nN25WMod0LpQdHcGuFocCKUKM4D1bYu6_UX5oCv4AZB5V3iYgZTkaE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe-RbplLuiUZcW1fwTBVzETpmT3mZFIwhb8q2P_H64rX0k2pjinyS1wgCEAvXGCdL1WXqCItIRGPepvU-R52l-k1xNVWysZp86y09CYYPe3u_ftZ-tsHi3DXh6qm8MJYQtSaFX-hWrmjdY=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfOkK034KcuZZJPuDViUThEgmmpHKWHavuDkXcFS0VCrlTsYUkNBZv3IJSL_3VjTMO_A-pDYkUqGxPEzAEFUwrgF6G3nYmY58SNwgT0L8jWMdBJ-d16UEP4H3JBzU5pBN5rWdiFUF7zD5U=k-no"
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaVdVaERRbFJ4YzJkQ2IwMWFPUzFPUkd0d05tYxAB",
+  "user": {
+   "name": "Majo Zuñiga",
+   "link": "https://www.google.com/maps/contrib/105642192183085191014/reviews?hl=es-US",
+   "contributor_id": "105642192183085191014",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV5hsWEnjUfut-X2WBj_eD-GWn-7bInFAtLXGXbZx4Ig9ue413wCA=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 3,
+   "photos": 43
+  },
+  "snippet": "Nuestra visita a Punta Mona con Puertoviejotours fue maravillosa. Keilyn nos guió con una energía y amabilidad única, explicando cada detalle del camino y haciéndonos sentir cómodos en todo momento. El recorrido fue tranquilo, bien organizado y lleno de paisajes que enamoran. Gracias a ella pudimos disfrutar de la naturaleza, aprender del lugar y vivir una experiencia auténtica y especial.\n¡Fue increíble!\nTotalmente recomendado, Kei es una chuza en lo que hace. Que Dios la siga bendiciendo así de grande ¡agradecidos con puertoviejotours!",
+  "extracted_snippet": {
+   "original": "Nuestra visita a Punta Mona con Puertoviejotours fue maravillosa. Keilyn nos guió con una energía y amabilidad única, explicando cada detalle del camino y haciéndonos sentir cómodos en todo momento. El recorrido fue tranquilo, bien organizado y lleno de paisajes que enamoran. Gracias a ella pudimos disfrutar de la naturaleza, aprender del lugar y vivir una experiencia auténtica y especial.\n¡Fue increíble!\nTotalmente recomendado, Kei es una chuza en lo que hace. Que Dios la siga bendiciendo así de grande ¡agradecidos con puertoviejotours!"
+  },
+  "likes": 0
+ },
+ {
+  "position": 8,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twRlpVdEJjbHBxY1haSFduaG9aek5vWTJRelVtYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOkpFZUtBclpqcXZHWnhoZzNoY2QzUmc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un año",
+  "iso_date": "2025-09-24T13:06:04Z",
+  "iso_date_of_last_edit": "2025-09-24T13:06:04Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfI8ruJ1ZwBiDT_MAGeKu6ea2UCdmXYJ7NpesDDONCR9U9DNU17HoKy5P5id_Je_LQZBHgVfr3Tmjiy1Ivzicv1-HefXgpi02G5CFsLastR2-FSa5YxdUBYSpe9Cpzapj1vL_L4zWF-QFVt=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfesH3rnHO3V9WGPgJuVs2CP-ENdMu59L6qNQnYWY5baviGFO4G3oXBIa4RZKnmuaj35mKudMk0EzNZfdyy7hnfjb07FZpi6klq5IT9HNFMdn9x1MMrrPSwt5AojybY_V2tN49ymIGEQVEm=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdz9lxqBPRaWAsy4_zYcaEbs-TxlnuBjQgdKEQnG6r8tLs3xyfl7sqpHLMHGOb1W3rcjurr0bNn-8FSNPU89O7XfgTTEJRyXM6Z1vwO7yHv5TIw0F9Jzf03G-9UO1J_HP-GFbGXh_MyRK1g=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLefmdzRiKIEqc53mQnNmp6h3CjMaTFpVwVmpPpKaOX4iOpyp3Z3db1QXA20kl_Wxu9bQNaUlO9ATt99IYRr9TYE6TgI45Yb6Mun9NQXy5uBjDhjwhGfFa3C7xJOsTUG_jznxEHmfy6AvZ4y=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTvFyNp-cvb41MU82NmF-8dQftsQJr3GtKQN8yvGK05UCgG05cLczru7Igqa3XZMuDM73whaHVw9WTZNSq85Pfyt6RRzVJCtA1IRGHh8Y0BFq6bv4M_B93VZnO8t-_4RFbfpqT2zYIxw4x=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U_e9QTqgP7HztSX9SFHqd1PZhE3qtcohoiqmlNYlm-alKBhz7a6zYxpgOc1pMV1VlLPkQhoUMla4ethVM2lW0Arikl_82cj8bfy6GUfGLga4GfkSxy8dx_QJYwAAg6xM5NdmHsjgYLOvXSe=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twRlpVdEJjbHBxY1haSFduaG9aek5vWTJRelVtYxAB",
+  "user": {
+   "name": "Agus Clementz",
+   "link": "https://www.google.com/maps/contrib/108772506090706074263/reviews?hl=es-US",
+   "contributor_id": "108772506090706074263",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXsfcqAAft22ZWUZBpVsFkPwrNGNq7sQdNijrFBY5p-KRVIVzVw=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 157,
+   "photos": 194
+  },
+  "snippet": "Excelente tour. Keylin súper buena onda, gracias a ella pudimos ver unos 10 perezosos y muchos animales. Comenzamos haciendo Kayak en el mar bordeando la costa y observamos el arrecife gracias al agua cristalina del mar. Luego utilizamos un río para introducirnos en la selva, muy divertido ir esquivando troncos caídos por cierto. Y finalizamos el tour con una caminata por lugares con vistas impresionantes.",
+  "extracted_snippet": {
+   "original": "Excelente tour. Keylin súper buena onda, gracias a ella pudimos ver unos 10 perezosos y muchos animales. Comenzamos haciendo Kayak en el mar bordeando la costa y observamos el arrecife gracias al agua cristalina del mar. Luego utilizamos un río para introducirnos en la selva, muy divertido ir esquivando troncos caídos por cierto. Y finalizamos el tour con una caminata por lugares con vistas impresionantes."
+  },
+  "likes": 0
+ },
+ {
+  "position": 9,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pka01HbElZbVozU0hFd1lreDZUVWROUkdzMGRWRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOjdkMGlIYmZ3SHEwYkx6TUdNRGs0dVE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "una semana atrás",
+  "iso_date": "2026-12-01T02:50:47Z",
+  "iso_date_of_last_edit": "2026-12-01T02:50:47Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pka01HbElZbVozU0hFd1lreDZUVWROUkdzMGRWRRAB",
+  "user": {
+   "name": "María José Ramirez Carvajal",
+   "link": "https://www.google.com/maps/contrib/114475525746364739592/reviews?hl=es-US",
+   "contributor_id": "114475525746364739592",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXQta1-iWLVOHLXIVFR6PpbPDEjCGzeTCS72FLQ4EU9HHBVNg-hOQ=s64-c-rp-mo-br100",
+   "reviews": 4,
+   "photos": 2
+  },
+  "snippet": "La mejor guía de Puerto Viejo, ya he hecho 3 tours con Keilyn y siempre es excelente, super amable y atenta y con mucha experiencia. Les recomiendo muchísimo el tour de cacao con la comunidad indígena bribi, me encantó lo íntimo y personal que se siente todo, un honor de haber sido invitada a su comunidad y de probar el mejor chocolate del mundo!",
+  "extracted_snippet": {
+   "original": "La mejor guía de Puerto Viejo, ya he hecho 3 tours con Keilyn y siempre es excelente, super amable y atenta y con mucha experiencia. Les recomiendo muchísimo el tour de cacao con la comunidad indígena bribi, me encantó lo íntimo y personal que se siente todo, un honor de haber sido invitada a su comunidad y de probar el mejor chocolate del mundo!"
+  },
+  "likes": 0
+ },
+ {
+  "position": 10,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJNGIza3RhVGwzVFMxUWJtWmZNbkp2WWtwSlJYYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOlI4b3ktaTl3TS1QbmZfMnJvYkpJRXc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 9 meses",
+  "iso_date": "2026-02-28T21:34:13Z",
+  "iso_date_of_last_edit": "2026-02-28T21:34:13Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeIhVDoVS0t8RmtKHELhktCdYl_1EBxwPphrGRryuGCYJRRoHndhq09f2M4_t9SR0owbbwSSrmD7WPPPE_IAD_mndc4vQZ5ahtk-Bq5qW8Oknq2242Tz0WpA7BVbIsBNp5f3fC_Us104VjT=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcLCT1lll9CGT_vbjb5-ZrosXeUVgukcD1yFSFDBxMSDYAeCVmkhkkpbEIIvAy1yhxIj96mWQRBZdGCIGxm0JWUB1fDBtRpUuCGVBppHS0mNMq8GOXEFZsbuYARH2qeXW1cIf8Ml3mCh-I=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeVudtrdbAGr_DjsYN31pPWCfIoYnxW3TJ4sXSGSwpSYNuHcerES0w31DE7Tw2REX3UWQQYDqERs6hF3sZl8AxoJTWlIY9VUCNe6xEmp3HIbHwY3CCXJYMvBkKTDCiLu6i9upQQPV7zs46t=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcXk73u3I1J2bpf9wBDimaaTnHBssbrx_qyWopMF2IRF9vwl5Lw_Cs6AkOMn6VTGXDkEmPG1758BQU-RNm4vEo3yy3QUReHkocZgIm98CTsm1xBfpWaCYTwVrxwgZ-iSoyqPwlJFpwHXLrV=k-no"
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJNGIza3RhVGwzVFMxUWJtWmZNbkp2WWtwSlJYYxAB",
+  "user": {
+   "name": "Analia Panzardi",
+   "link": "https://www.google.com/maps/contrib/106959265651806504333/reviews?hl=es-US",
+   "contributor_id": "106959265651806504333",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUfeTazFTi7l_SEDRaadYn9aWkMxGhr4lme627UJtUsJ8B3Crj2mQ=s64-c-rp-mo-br100",
+   "reviews": 8,
+   "photos": 8
+  },
+  "snippet": "Hicimos el tour en kayak Punta Uva, super recomendable ☺️ Vimos perezosos, monos, murciélagos, entre otros animalitos! Nuestra guía Ximena una genia! Estuvo en todos los detalles informándonos, contándonos la historia de la zona! Pura Vida 💜",
+  "extracted_snippet": {
+   "original": "Hicimos el tour en kayak Punta Uva, super recomendable ☺️ Vimos perezosos, monos, murciélagos, entre otros animalitos! Nuestra guía Ximena una genia! Estuvo en todos los detalles informándonos, contándonos la historia de la zona! Pura Vida 💜"
+  },
+  "likes": 1
+ },
+ {
+  "position": 1,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tzdFgxWlBZV2N6UVd4MFpFWlJNbGR2VW5OeVoxRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOkstX1ZPYWczQWx0ZEZRMldvUnNyZ1E%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 10 meses",
+  "iso_date": "2026-01-17T22:00:16Z",
+  "iso_date_of_last_edit": "2026-01-17T22:00:16Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe0U6lS3WYcb3zaRWEBXwHcM3GM9Z8neLF0l6-41O2OkidWVZI-rKOKj4X9gxE9ffiWlbuAqAtWgKDDaivnUThKD1BMjDGHfVQOHRSHUBlCRnRaBndycFZSCwV7Cm8aN-4Zt9Q5doJeb1_r=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdYW5Ciwr8Iq64VkMOKBjDFyoj1qxyy8stNvcvxQu-hLiR4qiqxgAx6pDHGig2ejAepH49fBEC-nnEkFTcF5qizCH2ZDlZx7AJtxv2PbhuQdKZ0bPunQB0DBrdNHUYI3jg5tMXorpctZBY=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcNx-6ICAaVmgfnhgFMnalJj_G-y0F2twVWndPXVX1ZeYzNIfEfXYEUGyfYq9AskZcC3m7GsTx3UWqgj_tFLCW-xHMA3Htebdw9TAHtXhbpa0s7zBh2E6utWLKK1fCcbOqmLE-ZeE9yE34=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcqR_BQsqwQ_fNKIU5bqhiXnypPC8fkfaSfz2gKOL90XjMY_RmTxkn-LsBVK15rri1Q9pP701MfvvLhV0cbozIlzwj1Q_k2ElE1Dy2TMSTQhy5DzFTSerrubhZRPxrYGjf39iI5tiSaTkPs=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf2cB5yGGznuKqpvtmH8vmnr5Qp4h4MDBSQLODoVCbRSyXIiGqKoFekdARaaygNS0F5k6-ks80j5Lnb_BOwaqKpV1nl_-cYKLoLftyrXuErChtDmtX5IXdz754iXkJuBy1in0m0n4dLiBJz=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdn_e7enpqVvTicBwwyEEK1ZSg1nar2XL3cGbl-VdtUOobxHM74i_8b0rGBzJDZBw-FAaz6h_S52Sfi3HfdD3hyMC9iT8W1e-uYzWYqojT90bZQ8KhMTR11nLBWLPv-HwfYdOtVBUVa0UM=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U8rMoP8fVu5WMyqVcEFbtYNznxUuiMuwfTHHUE29FGxug5Guf4wImajHx8XfucALy_eV3bY7KSQ0StSgLCzvOXj2mAQqwipeRmD3FgQiet8PfmvJWqP8x7DRcAWcEE4lbl8cAFam6odEqg=m18"
+   },
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTn_AD4D0g4RmKVo26Xly6rfnSmxKWMOsBHNdARqXNNG_jbQpNVXUUDLi5vf8nt_Fy-lSHkfNc0yMty5U_HRopsUGmT-eC7j671DasNI329teltzEbDdxN49eXvGat7n8d1FwhjlZXVqVJ=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U919lDhdnVv4g_9BT94xvJc0oxLFAi5XEYWaWGryVqG6iIxpOcf_N7yy5E9URXXzaDGRxues8hELRaYAzLDXohoTlza9E9KMEN3H_Rb70CpD3fH-N8dFzupjjX85eMkjnqeA3-9MKJTUXze=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzdFgxWlBZV2N6UVd4MFpFWlJNbGR2VW5OeVoxRRAB",
+  "user": {
+   "name": "Marisol Stephens",
+   "link": "https://www.google.com/maps/contrib/106869627422651688661/reviews?hl=es-US",
+   "contributor_id": "106869627422651688661",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIiJ47Zd52FlNtnxbBEtLDtOLAWZVATRlvXcdAozqE9iv4K9A=s64-c-rp-mo-br100",
+   "reviews": 2,
+   "photos": 5
+  },
+  "snippet": "Hicimos dos tours el de aventura a Punta Mona y kayak en punta uva. Siempre en todo momento buscaron que estuviéramos bien y que la pasáramos bien.\n\nPunta mona da espectacular y hacerlo con una persona local es lo mejor de lo mejor, si tienen la oportunidad no lo piensen y háganlo, solo se preparan para una buena embárrealada pero es parte de la aventura.\n\nLa pasamos súper bien, definitivamente recomendamos.",
+  "extracted_snippet": {
+   "original": "Hicimos dos tours el de aventura a Punta Mona y kayak en punta uva. Siempre en todo momento buscaron que estuviéramos bien y que la pasáramos bien.\n\nPunta mona da espectacular y hacerlo con una persona local es lo mejor de lo mejor, si tienen la oportunidad no lo piensen y háganlo, solo se preparan para una buena embárrealada pero es parte de la aventura.\n\nLa pasamos súper bien, definitivamente recomendamos."
+  },
+  "likes": 0,
+  "response": {
+   "date": "Hace 10 meses",
+   "iso_date_of_last_edit": "2026-01-22T22:48:27Z",
+   "snippet": "Lo más bonito ❤️ muchas gracias \nLa pasé increíble \n",
+   "extracted_snippet": {
+    "original": "Lo más bonito ❤️ muchas gracias \nLa pasé increíble \n"
+   }
+  }
+ },
+ {
+  "position": 2,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Wb2NuZDJYMlZETUdOblNEUlJjbGhPZW05NGVrRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnVocnd2X2VDMGNnSDRRclhOem94ekE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 meses",
+  "iso_date": "2026-08-19T00:46:20Z",
+  "iso_date_of_last_edit": "2026-08-19T00:46:20Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Wb2NuZDJYMlZETUdOblNEUlJjbGhPZW05NGVrRRAB",
+  "user": {
+   "name": "Daniela Caraveo",
+   "link": "https://www.google.com/maps/contrib/100764101369045462787/reviews?hl=es-US",
+   "contributor_id": "100764101369045462787",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXWLHF9kndEUbh--hgPvdjdSsJPAKclzDLA8lC8fkjDi2I-jyEH=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 21,
+   "photos": 1
+  },
+  "snippet": "Una experiencia increíble con Key. 🌿✨ Súper recomendada. Conoce Puerto Viejo como la palma de su mano y se nota que disfruta muchísimo compartir cada rincón.\n\nHicimos su tour de kayak, vimos muchísimos animales y nos llevó a un mirador con unas vistas espectaculares. Ese día las condiciones del agua no eran las mejores y no era seguro hacer todo el recorrido, pero Key se adaptó y buscó la manera de enseñarnos todo lo posible de forma segura. Incluso nos llevó fruta para compartir a mitad del camino. 🛶\n\nMás allá del tour, es una persona súper atenta, amable y cercana. Hizo que la experiencia se sintiera muy especial y auténtica. Sin duda, de esas experiencias que recuerdas del viaje. ¡100% recomendada si vienen a Puerto Viejo!",
+  "extracted_snippet": {
+   "original": "Una experiencia increíble con Key. 🌿✨ Súper recomendada. Conoce Puerto Viejo como la palma de su mano y se nota que disfruta muchísimo compartir cada rincón.\n\nHicimos su tour de kayak, vimos muchísimos animales y nos llevó a un mirador con unas vistas espectaculares. Ese día las condiciones del agua no eran las mejores y no era seguro hacer todo el recorrido, pero Key se adaptó y buscó la manera de enseñarnos todo lo posible de forma segura. Incluso nos llevó fruta para compartir a mitad del camino. 🛶\n\nMás allá del tour, es una persona súper atenta, amable y cercana. Hizo que la experiencia se sintiera muy especial y auténtica. Sin duda, de esas experiencias que recuerdas del viaje. ¡100% recomendada si vienen a Puerto Viejo!"
+  },
+  "likes": 0
+ },
+ {
+  "position": 3,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ1MEt6VTNRRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgID50KzU3QE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 años",
+  "iso_date": "2023-10-18T21:58:18Z",
+  "iso_date_of_last_edit": "2023-10-18T21:58:18Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeyErycOEIry0ME9xpifumg4G2w3FMo0rqoWvbYcaqgZZS1dbHNVwAH3fBarq7f3NkkO4254CTHPWB_ZqC9o5BUUa-wpg6AiBsV7vV-txych3_YrKUmvSQYG9y9pU4m6hjM35hD=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcopwlAGNLxRlbWepyKypVfCcXbcQx259SXFB8QCVzGdonkEiKaSI9a63ruLNvvCir8gwJM_5IE7DX-9sxuQT3Z97zoNm4pGcOYVpwfYnLBHZcsSXlQNluJjACxdHCj7_7X7vwG=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdhxOGzpMZ0A2rNv_wsKSxNRrIOan8zAGiu8JHN6kRFmWkf9okY-gQ11Gar1JYS7AX6OjwAP3hOxLb3oeEDz6Kthpf9JDjGVABniGtAhIQMNM0IYPHxtwL29yNWw6y2gqTtPIVTWQ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf_OKxmxtbIEl5sVSgSE6E95Uyo1EAkz1ks1zGu_aVgQ4MFD5vacMuzoqA2LlCsJwAoWsUk9qdmjq9C3X6RJ_5DAmhijHk6RhD4G1OOB79oyoQ5hnBZWUYPHCABz_gRSM21uE3e=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcFQDCb0R6AyRDYfBnqrbSOhkDY37cBZyBUSxNvw5ulinTgaomGbtelrt27ZAp1VE6U5_0f6r9OF5u6LIBVehyYoFyu1MHnB3-oWUQ82LIHyyP6O4kyMFaZKL9FND7tRt6_X9vzNQ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeYWDN9z3Q_m9EXW_7gEFYhzvcBxmLwYslU2fF2U3C2xGwhNC-33qw2li5LFJH6XnXSunRpw0nzx9OK7_8WkgFfmRPMt-siXboXL9SJe3LXcjiRaMY6fWRbbIwgK8hUO9Xdvs_C=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe_YEXIPwXXEKqI63GK20cAVTIJGlhGUH1002Dw1X4yaFOEE7hzommce9kjcnizT180ZC6j0kUc_HvjNFHsNweF68TRKLDL98Gm1YYpukHj9WM0gQcg-OIRIGu4tOiezQxw32Fjrg=k-no"
+  ],
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ1MEt6VTNRRRAB",
+  "user": {
+   "name": "francisco sabino molina",
+   "link": "https://www.google.com/maps/contrib/106326283577861541615/reviews?hl=es-US",
+   "contributor_id": "106326283577861541615",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLv44EwBn9esO1CmPujR5lS54Yzlccjbdy1zmol0IbTsiWs_Q=s64-c-rp-mo-br100",
+   "reviews": 8,
+   "photos": 8
+  },
+  "snippet": "Keylin hizo que nuestra ruta en Kayak fuera inolvidable. Tanto por mar como por el río fue genial. Gracias a ella pudimos ver muchos perezosos, monos y tortugas. Luego nos obsequió con fruta y terminamos con una caminata hacia Puntauva muy agradable. Además Keylin es muy simpatica, lo cual hace todo más ameno. Recomendable 100%",
+  "extracted_snippet": {
+   "original": "Keylin hizo que nuestra ruta en Kayak fuera inolvidable. Tanto por mar como por el río fue genial. Gracias a ella pudimos ver muchos perezosos, monos y tortugas. Luego nos obsequió con fruta y terminamos con una caminata hacia Puntauva muy agradable. Además Keylin es muy simpatica, lo cual hace todo más ameno. Recomendable 100%"
+  },
+  "likes": 0
+ },
+ {
+  "position": 4,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CRk1EYzBVbUZ2TVdwTFMzTjZXRWh0V1ZOVE5YYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnBFMDc0UmFvMWpLS3N6WEhtWVNTNXc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 9 meses",
+  "iso_date": "2026-02-17T17:32:03Z",
+  "iso_date_of_last_edit": "2026-02-17T17:32:03Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeGlKxlB6AbjTGAsOD0OTmezh8v1n8Ukz4nR5JQpkqkfJTZmCFSRa1-XJUZx3QgwORI0I7wTWzpSUfMQ3-g6V2j_DSvH60ZVeXAke_v6CF4mnNHZPE9tYgJn_3SNHxtRDMIRzo0OR6uMZE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcMU5wDY4pfQmxTajs4Gsb_NrI0NPAc4j9iTL0zwBE8STiQKx3G9Qi7leU05vDAiVvJfQ4e9kEg8FMjifNtGdps4o-HEGRpu8RZBpMytm-xGkXqTl3Ix1EGa_A_E5Gsn3nDjdz7xB7gDbDZ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdyiQAOmu1DJWQoP0oT5VzwaoNMWzVmPZWGqpsmBSaIe-30skNDrO6KsJEERl9xPlpduhcJikgbt6RuoNsn72qHx2kMm66Pitm_QzwUlopE6l2ZEo6UWjSB36p9OQKyuIQkUqozDShzYXlb=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLetzAuzfbtf3dQnDpH5cjRI9P8rxsnSNxzHzkAThG1B-u_kWSgBnxOudQQl4UdtOhhv-VOfDK3xTW7RE89enVLxElgnWyfSOlXHIfoAhs2cuh46jQm2-924lQrHWKcFPTbVksUCk2CBZp0=k-no"
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CRk1EYzBVbUZ2TVdwTFMzTjZXRWh0V1ZOVE5YYxAB",
+  "user": {
+   "name": "Omilen Escudero",
+   "link": "https://www.google.com/maps/contrib/109880760470201440000/reviews?hl=es-US",
+   "contributor_id": "109880760470201440000",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLgn2W9Nh8jIM0ovivpKsCvcj0XnRwTgDt42zDPuB0-kQAU-w=s64-c-rp-mo-br100",
+   "reviews": 1,
+   "photos": 4
+  },
+  "snippet": "Hicimos el tour de snorkel manzanillo y fue una experiencia única, no es solamente algo turístico, sino también llena de historia y amor por la naturaleza. Este tour sirve para relajarse, conocer, aprender nuevas culturas y también las risas que jamás faltaron en el camino",
+  "extracted_snippet": {
+   "original": "Hicimos el tour de snorkel manzanillo y fue una experiencia única, no es solamente algo turístico, sino también llena de historia y amor por la naturaleza. Este tour sirve para relajarse, conocer, aprender nuevas culturas y también las risas que jamás faltaron en el camino"
+  },
+  "likes": 0
+ },
+ {
+  "position": 5,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sdE5XTlNka0Z2Y1dOc1pscFlObkZ1VjNFMFZFRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnltNWNSdkFvcWNsZlpYNnFuV3E0VEE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 2 meses",
+  "iso_date": "2026-09-29T21:27:58Z",
+  "iso_date_of_last_edit": "2026-09-29T21:27:58Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sdE5XTlNka0Z2Y1dOc1pscFlObkZ1VjNFMFZFRRAB",
+  "user": {
+   "name": "Marianela Alvarado",
+   "link": "https://www.google.com/maps/contrib/101880715776366490855/reviews?hl=es-US",
+   "contributor_id": "101880715776366490855",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVYv-sNYp_AJjeRbCX4TZcjj9luDmm279nslBsibxi7iPTjXWBy=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 12,
+   "photos": 0
+  },
+  "snippet": "¡Excelente experiencia! Nos encantó el tour a Punta Mona. Keylin nos brindó un excelente servicio, lo disfrutamos mucho. Fuimos un grupo de 12, la pasamos súper bien, nos sentimos cómodos, aprendimos mucho del lugar y las vistas son espectaculares. Recomendamos mucho la experiencia. Muchas gracias.",
+  "extracted_snippet": {
+   "original": "¡Excelente experiencia! Nos encantó el tour a Punta Mona. Keylin nos brindó un excelente servicio, lo disfrutamos mucho. Fuimos un grupo de 12, la pasamos súper bien, nos sentimos cómodos, aprendimos mucho del lugar y las vistas son espectaculares. Recomendamos mucho la experiencia. Muchas gracias."
+  },
+  "likes": 0
+ },
+ {
+  "position": 6,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toelVuVXRaRTFIT0hwTVJuaFVjbGRPVW1adGNGRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOkhzUnUtZE1HOHpMRnhUcldOUmZtcFE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un año",
+  "iso_date": "2025-07-03T01:36:09Z",
+  "iso_date_of_last_edit": "2025-07-03T01:36:09Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeq7BmeTlQ3aBgfuxxZjs8d6BRv3C2RQOFYYb8tdosB0DpughimB0oIxTBmXjLoAGoLlfcKZi-Bg3EZSlm-RYZ_5py6EeQG64od6YJfBQWWMk1JBnx_FusfosyUCbNVSV-BN7tMGUKXA5xB=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdZiPJvZ1zOSWRAq6JheCWTutUio1KBHmEMTQANiiwFO5TFj8gJKY3TVVNEYwxaQsnokVItC-VE2_Up9v_erWPn_DRCzWID7QJDX9Xl6QEao9y0u2maaYNxquSOypvymP57s9cBLyENATo=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfVihwPok-rPEUKeOgSGO3keXPjwagWYUdsdgV4tdKnpbYwsnGF3SqZSYy2TlxYsnQoIId8sG3wwAa8ake3UEwPV5WQ_t0Nuc_N3yALT4cWt9hJVO18gpwZdc48ERmn9MGGPQ40Qm_icJLG=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdJnIo5xLweyBZaBBroMdU7_vhZUX3Ps7uGRkT08yOBPRjbgFtgAUrDzelXdfUYsvewjBRBbNvstIe0-HSI358217pd4ofjTnyIl6WpUDjnf1JjPCUG2WEQopfM5qw7LJjf3zzOIi5Ywzr4=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdh98y4dJL-gYxwVY_jaDloeQY75ST6bW5k5tD8Qzgen72u1NbvmLHfKqconYSezhgIT4VgdeShvfazA0Yksfg6t5-DCcUC1zfCoKdgG7-YkiFVRFVf-wYjPVfZZQr37r6FECbiFYyrFHk=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfxOIgS-tNt5MG_pFDSWiETAiDa04-sBkFx5bhd1TSW1GICNL3bObfohaWqrhANotcx_CgqMq_GApG3GxTkzUBc8iptcJLpfzoqU0kwJgSdQKlMjiovNdj0aBsS2Kao4YTzuileLMRa-R1C=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLd-LDdLuT1EQ_-2cS5AINOr8Gm0rTeYHRck47VUAXOusL3tUbrFCRvZWOXvNmc3MoPhzXQTnhCKWWj8Jtlk7Xta8AKFIY4AZXTnDce5E8srvNpMozb_-IesPBbKszWOWRZC7gdoo2_jI5FU=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdxQDka4wkevscj6nIaf3uwDPn-Hgtt9pTHzyOD-P8SiRdWXysTqXZy42ZJnnAvdU-ta7XPIiBot9syAB0dstIaReG_vthSk7FD_QSbWtofd241007_jZxMpZqw1-pKdPhVDRi0MK4clCs=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfNLueZveO2KuqVMseuZpLvyZ9TAdzfaNMQ7BiZYsg3BiYtsdKDpUMimdJbkHq8our0u6kYa9_G9w0DXji5pmZVxMdCYFCbE0aSJe_P1arsrlVag6LAlFRRC20DGGjD_HiU3gv6-rS8Jh3v=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeqezuNL6bPw4I3_wmEihyh4o_ZdBD-qDIIzpNN7KJa_5z_L4Qcd1nCa0aMVpeepK7JozOIhBPMCi9chW3RqxDvkwml9ZJH_0D-eAE9zRyclTA0mHLlGLBLMdVr93HSChbHpIkpusasVBw=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdTwvGMiYIGjwhg_SROLMBV9OJjt2nCqQ5BhRR2xbTt9K79BQ4RrGpiQJ76no-spz45ZquIQ_1ZCS6XL4GYJHQUj5JVnKoVBl5t-t6HcbApCfpaIhC6yI9ErwFM_uqJ8gF5FaH_pYpttD6p=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKQ1gdzn567G12GnE-NqfsdrIZQbvtHWHw09os6tL5Kcwmcs8g27veYC_FweHlkPyebgb4OqUuxF7Dr1tyy2gynWTvTtFihBc4-D9Sh1NeG4DudDwUQy28wU5iiMSm8hzPtKAWUe4C0Cw=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U_2HJTWtNo7AKMg7nDSHZoSm8F2omrXHacsFQbEwrUmU-W26cmamn0Hxi3YpN0aU0NsQbM5zNo4UAkMiPk9nRysg36fhjweF8QhY17oUdk41k5O_VKkAsDOq0vt3H_l28mTzFxW5IRFxxY=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toelVuVXRaRTFIT0hwTVJuaFVjbGRPVW1adGNGRRAB",
+  "user": {
+   "name": "Luz Patricia Uribe",
+   "link": "https://www.google.com/maps/contrib/113340330342322713178/reviews?hl=es-US",
+   "contributor_id": "113340330342322713178",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX_9C9eJL52BzLxihIKK7D9Jy5O83PgYF7qqPIyanNtF9J5bWMU=s64-c-rp-mo-br100",
+   "reviews": 6,
+   "photos": 16
+  },
+  "snippet": "Un tour súper bonito, quedé enamorada de la selva. Nos tocó un poco de lluvia, pero eso no evitó que nos la pasáramos increíble. Es un tour para quien no raja y le encante conectar con la naturaleza, caminar, ver animales en su hábitat natural, hay un sin fin de plantas. Key, nuestra guía nos explicó un montón de cosas interesantes, y su vibra es súper linda. Cuando volvamos, tomaremos sin duda el resto de los tours.",
+  "extracted_snippet": {
+   "original": "Un tour súper bonito, quedé enamorada de la selva. Nos tocó un poco de lluvia, pero eso no evitó que nos la pasáramos increíble. Es un tour para quien no raja y le encante conectar con la naturaleza, caminar, ver animales en su hábitat natural, hay un sin fin de plantas. Key, nuestra guía nos explicó un montón de cosas interesantes, y su vibra es súper linda. Cuando volvamos, tomaremos sin duda el resto de los tours."
+  },
+  "likes": 0
+ },
+ {
+  "position": 7,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNqLUpTWnlnRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgICj-JSZygE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 2 años",
+  "iso_date": "2024-04-17T22:15:19Z",
+  "iso_date_of_last_edit": "2024-04-17T22:15:19Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfvrzHyZ8aqi_kJr0YzeTXXCDSnFKtx0o8Z5MfLFGGnovwH7nWpWKMd_NpcvhvGKrcL-ZsNNDuUfl4jqbxVeZFJLBavQmB3KP-5wDVoThZ6YyqUNG9XGeEp0onn3LVcI7TRFgn8=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfnmyJO2B2sUlyGitXrtayrTrY4Vbiyb-biPPWTSZ7ZNB9UldWNdhPoXv-wflNU5dAUyI7c1JtI7uChpJ-kNgrdWVO3wYEj5I6DFcHfiigPi0HF7nmuQXUZ_-yD8iy4CZq7k4qb7A=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdl_tNUoWrZbyYvb8asV5wuDe1T-b5l-D26obSDM0-PTF6DNzKQyzmoymqj3axGfTACT0oBr6T5oZ3IZZ_kwx79LD6apTCvizRvU4SnZRVirOr5WoWZQPGkdqQfGDkJQI2SG7NU=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfuWQc0uRMpsiJrAKiXramYyqcSpsjVkByeC20KP9OziGOuxAFFs4YOxTFUcvsQOkmTl5ZoJgEFilGGPkK3lXQOSUPZi6WL78aIHsV_3_UnguX5mixj42usne262IM4sgUUSfU-=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeYO-fbk7J8DK2d3N0D6Kg2jeAFMPQ07e84EvbYtDhbYEu-7VTUHXg4tn7bi9pNbBrwa6Kjrph8D6NGCFmjm6d8Y8KEzGeG4UFnBHYyk61GgfYook2DvcAxJwDHxdnGvqTvikt5=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfwZa5Sj1ufXvz7fF2YHRiXFm3HYUMgFeg0PJJbsnlI0k144pq2cj4rlbr6b5wu_UrgUjx3owhmGjJERrMjLLZ_tGzG5eNwvmvUK5urXyXe40lGKN5-vzpVxCu6XAalXkipO2OAeA=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdJKqYF9lLiSaYMJRRhug62i8DMmzWRMBYwU9Fi0sdD_mrLIvbOPB6jQLz05ClkyRdJSfkxP3Mvimo3X5bcyS_y5GIJoZ2Pc-wsQuGlkDxE9APv4MfuIBUIh4kodS3rUQaJrs0=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdjzRSfrEuFaPAhBWRLzWXG3mPmDWo_7lA_tnBTSM1jg30oKB6e9jPwzTrhhbje3zL6U5qmugJct3p-5h7_1NJ8rG8Ck9o1dI3ykKimnKSb_DZphRypuUFdOy-R3LReWgGb36LT=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdWs_YasAE-MSryeUkq-t3wG6I-6Y45BDZfqJgvEw6GMtVw7oTkQi3zrp5V64pUx5MzoyRJ6uamD43a7UJfbDWXX75r1JCmpPzON_3-4do-wSjqDhxMxxAExrrOt2q1SYkOBudO=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1j-IxZ6DPunBpna5cO-xX0lVrMXXfHgjRO3Oti9Noh5Ol6tU7Wu3JCl0_2mUX7C2aahZycnfRTT9ChgGG1g53tIsxJRsFsYsMmeNxTZSr96oRRhrkdf6tVGsfHjGrrG96ubJt=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U9WLF30yKa9y4ULcHN808vjaOdUFOlNdltneJvPVE4mpOcVSD6Vb5R1gbyxzRLvcz_dAFYlZrylnKQgdzreS_uo5VKWmsq5WIota1oZj9160oXOirvwRt_9z-Sn1oJodWTDrD2_=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNqLUpTWnlnRRAB",
+  "user": {
+   "name": "Camila Astorga",
+   "link": "https://www.google.com/maps/contrib/110478272839553882419/reviews?hl=es-US",
+   "contributor_id": "110478272839553882419",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWEOpgNr8XlitCHqggzKTXN9Ft_IkCW1zJU3vhyTosCYXpLJlHA=s64-c-rp-mo-br100",
+   "reviews": 2,
+   "photos": 23
+  },
+  "snippet": "Visitamos en febrero CR Desde Chile y tomamos el ansiado tour con key que teníamos agendado desde octubre! Fue una tarde maravillosa, caminamos por punta uva nos topamos con  muchos animalitos ,continuamos en kayak y luego nos lanzamos al mar con un sunset para no olvidar 🌊 🌅fue una experiencia 100/100 recomendamos a puerto viejo tours si visitas el caribe.\n💌Les dejo algunas postales de nuestro día",
+  "extracted_snippet": {
+   "original": "Visitamos en febrero CR Desde Chile y tomamos el ansiado tour con key que teníamos agendado desde octubre! Fue una tarde maravillosa, caminamos por punta uva nos topamos con  muchos animalitos ,continuamos en kayak y luego nos lanzamos al mar con un sunset para no olvidar 🌊 🌅fue una experiencia 100/100 recomendamos a puerto viejo tours si visitas el caribe.\n💌Les dejo algunas postales de nuestro día"
+  },
+  "likes": 0
+ },
+ {
+  "position": 8,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR4c3E2WElnEAE!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgIDxsq6XIg%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 años",
+  "iso_date": "2023-06-05T12:20:28Z",
+  "iso_date_of_last_edit": "2023-06-05T12:20:28Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdUVC8qM2-XjoD6GYc0AnSQ_d0OFj7oB3XwWZMc7acDfQ-W6SSmimsKIL97B8mEdHxmkBUqtV6Cs7p6Xz93rxzShJ5C-Nq10po4Zke5Ht9NTi5BoNy8bxsg-ENUbklVGNZSjgUPNA=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdv86o0ipTuGlWJIEATc3o5Mc7uGF9r_3rKkhiiu6-VZuvrfPmJixOrydzD-QN5a99GPBd2JJQ1CVqGrO7PHQrwawXzJ0AHcTbIbVDUDxxQO59SeFJXT2oK27E75OHG8SGVNvhy=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdx2pbnjP0rVQOG-TPG-mmQdXIN_UnEF4OrPUHfFkn4JTWIw2vDfUPGvBsKBgcBlchs0MTYyLP-crkJkaKVdCrjVw6QOY0XkQU7dbFEgjLvMRp4RpZs9Y7i1-EGq12UMuxjum5dOA=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdrEvu6DK9C5KU21j5DHaIoSX0huujmDcndoR-ubfCCf28ZGeXhV5dRUwQkPLYTa-Iv-19-L1B9JfbNpi-0aRp78an4pbIekSWqLzKHNiqfJKa9t88Q7ml0TI-y7QkLS-v8ddgJ=k-no"
+  ],
+  "source": "Google",
+  "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4c3E2WElnEAE",
+  "user": {
+   "name": "Camila Fuentes Ortiz",
+   "link": "https://www.google.com/maps/contrib/102069004599714686996/reviews?hl=es-US",
+   "contributor_id": "102069004599714686996",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjW8tdaZWkjc6jp7_HDdzycVWWQqAAVZTHlcfl62-fZQs7Ep-Dd2=s64-c-rp-mo-br100",
+   "reviews": 4,
+   "photos": 4
+  },
+  "snippet": "Recomendado al 100%. Con keylin se logra ver perezosos, tortugas, tucanes, gallinas del monte. Ella es una excelente guía  y muy cuidadosa con el medio ambiente y con los turistas. Además económico y personalizado el tour",
+  "extracted_snippet": {
+   "original": "Recomendado al 100%. Con keylin se logra ver perezosos, tortugas, tucanes, gallinas del monte. Ella es una excelente guía  y muy cuidadosa con el medio ambiente y con los turistas. Además económico y personalizado el tour"
+  },
+  "likes": 0
+ },
+ {
+  "position": 9,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OdVV6UkNSRGN0WWtwbk5EZHZVMkpaT0RGUGVXYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnNuUzRCRDctYkpnNDdvU2JZODFPeWc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un año",
+  "iso_date": "2025-10-27T22:47:59Z",
+  "iso_date_of_last_edit": "2025-10-27T22:47:59Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeKGTqtZbcf9NuUzkMApMJjbZPDm8kZktOydBRMYvA7Uyl4GD5jBqhCtJO6WQ8tNwuD9gcmRF8H83_ySldbHL7My5edVqSVBKhvUsUBHkCW82-M6dFBeCr9DkfC5YbbcWyLxeGT0LJqtSQ=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdZ8Bjt8ErpcpSSsz_P-67pslB_C2v8pIMnN3x7_Fdk8gNz1mN6T6qBZhN4pzKqf2Q_oqp1nWjq335v73iFPizuob1HlB9jF6Y-NsFyIVY73Bvh4CGNxhdhG_bXMOIfT7ci-4f0Pb8EUK72=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfKbVS4ixPsihAKmXGMuU3CNGN3f3oZseYO-WWquzgnPmORtyIHGQRQc2rpyxwXExft81zT1EX_ZXLrz-XvWm5vtXa4Xu_WdPhMqq_aqPQBWdUHsbmkf4qLK8-DULKa5D_PPJihfLoBM6M2=k-no"
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OdVV6UkNSRGN0WWtwbk5EZHZVMkpaT0RGUGVXYxAB",
+  "user": {
+   "name": "Darian Lobo",
+   "link": "https://www.google.com/maps/contrib/108842798258967756974/reviews?hl=es-US",
+   "contributor_id": "108842798258967756974",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXYhnhSqbbkzMPWhv4zYgq87IW3sPFbYQDAZ3XbQTic1KyM-4pL=s64-c-rp-mo-br100",
+   "reviews": 1,
+   "photos": 3
+  },
+  "snippet": "Ale nos dio un servicio y una confianza increíble. Fuimos bien temprano al tour de kayak y vimos muchos perezosos, mono araña, tortugas, mono cara blanca y demás. Sin duda alguna volvería hacer todo con Puerto Viejo Tours 🩵",
+  "extracted_snippet": {
+   "original": "Ale nos dio un servicio y una confianza increíble. Fuimos bien temprano al tour de kayak y vimos muchos perezosos, mono araña, tortugas, mono cara blanca y demás. Sin duda alguna volvería hacer todo con Puerto Viejo Tours 🩵"
+  },
+  "likes": 0
+ },
+ {
+  "position": 10,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KVldIZE1MVFV3Y3pKYU1XWTFSMUowU1hsc2QyYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOnJVWHdMLTUwczJaMWY1R1J0SXlsd2c%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 9 meses",
+  "iso_date": "2026-03-09T14:31:11Z",
+  "iso_date_of_last_edit": "2026-03-09T14:31:11Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfeC7qzQp2hjDcu9v3Cbs9YsYnvNxEnlMcnp4BpQEhUg1EzhHTbD4c4zmdh0FqmZNtpGIZmXYE3TJVmroa66Xef3KNnos_VyLgXsQbw9LUU5BXyNeSvwt6bqX7hMJsn053rYz_MsciptPmE=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfIk1wlfEmMGgSEa98KI0-aVEPOZgcGemmb91ga0ggfePNErMCZrgsJWOGRrXlQLIOO6bjU1gQWWH5PoQsfMJOlizlHG8y1AUhs1uSSUl7Oe-0aTknsdVzxLNXvyOu4SGhcPNJKH3Wv1G54=k-no"
+  ],
+  "videos": [
+   {
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-LmJyt7wTVANZNAfav4uO1vUf1zH8dnNXR8A6TmSmwX_fseCyi1okFL-vm7mWEVkFhbSz9eCn-lIWz97kWYs2TW1qzsqT60nGhrn1zzbVHrixunJjw9MUtsOJ5kOpRhrzHz2i2xMPxX35=k-no",
+    "video": "https://lh3.googleusercontent.com/gpms-cs-s/AM4Q-U-k18V8qmpzyNEPg3OE0nVCCvf3Sw6-lhbfpa64NNv1VHYag1O9MU_QaRsJKU2pQt87IXOgmOJgyjblzhr0eevEfc7_7mCliEmQwb7zFHvuyiTX8pCIazzjD-R1Y0oQXGbKXyh6wh6Yq3pQ=m18"
+   }
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KVldIZE1MVFV3Y3pKYU1XWTFSMUowU1hsc2QyYxAB",
+  "user": {
+   "name": "Diego Funes",
+   "link": "https://www.google.com/maps/contrib/118333463920240520523/reviews?hl=es-US",
+   "contributor_id": "118333463920240520523",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKJ5wRgMyYK9QUqFWJQV0AD6PMNyd3acnX3ukZvZTBRUJG5Xg=s64-c-rp-mo-br100",
+   "reviews": 1,
+   "photos": 2
+  },
+  "snippet": "La experiencia fue excelente una genia ,vimos de toooodo perezoso tortugas iguanas . El trato fue muy bueno . Totalmente recomendable\nGracias por todo ! Pura vida",
+  "extracted_snippet": {
+   "original": "La experiencia fue excelente una genia ,vimos de toooodo perezoso tortugas iguanas . El trato fue muy bueno . Totalmente recomendable\nGracias por todo ! Pura vida"
+  },
+  "likes": 0
+ },
+ {
+  "position": 11,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT210Q1FtUTNhVVZoVWtaSVkwVkRkelo2ZDNoM1VsRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOmtCQmQ3aUVhUkZIY0VDdzZ6d3h3UlE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 8 meses",
+  "iso_date": "2026-04-08T01:33:04Z",
+  "iso_date_of_last_edit": "2026-04-08T01:33:04Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210Q1FtUTNhVVZoVWtaSVkwVkRkelo2ZDNoM1VsRRAB",
+  "user": {
+   "name": "Belén Vega",
+   "link": "https://www.google.com/maps/contrib/102495785213365468248/reviews?hl=es-US",
+   "contributor_id": "102495785213365468248",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXsvMz407DnHRoJRDk2RT-1qCozN1Pf8cOPYJQVoaQp3zWuaSY=s64-c-rp-mo-br100",
+   "reviews": 2,
+   "photos": 0
+  },
+  "snippet": "Tuvimos la oportunidad de hacer el tour de Kayak en Punta Uva, vimos mono aullador, mono araña, varios basílicos (hermosos), tortugas (mis favoritas), perezosos y tucán pico Iris. Keilyn no solo nos hizo el tour por el río, sino también nos llevó al mirador y un tourcito por la montaña. Nos contó sobre la fauna y flora del sitio y algunos datos curiosos que siempre son importantes para mi, Keilyn no solo te ofrece un tour, te ofrece una experiencia y cultura del lugar, gracias a su simpatía y desembolvimiento. Obvio, ya es mi tour operadora por siempre, cada vez que vaya a Puerto Viejo, súper recomendada al 10000%",
+  "extracted_snippet": {
+   "original": "Tuvimos la oportunidad de hacer el tour de Kayak en Punta Uva, vimos mono aullador, mono araña, varios basílicos (hermosos), tortugas (mis favoritas), perezosos y tucán pico Iris. Keilyn no solo nos hizo el tour por el río, sino también nos llevó al mirador y un tourcito por la montaña. Nos contó sobre la fauna y flora del sitio y algunos datos curiosos que siempre son importantes para mi, Keilyn no solo te ofrece un tour, te ofrece una experiencia y cultura del lugar, gracias a su simpatía y desembolvimiento. Obvio, ya es mi tour operadora por siempre, cada vez que vaya a Puerto Viejo, súper recomendada al 10000%"
+  },
+  "likes": 0
+ },
+ {
+  "position": 12,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ3ek9QZzJBRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgID7zOPg2AE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 2 años",
+  "iso_date": "2024-08-22T03:02:54Z",
+  "iso_date_of_last_edit": "2024-08-22T03:02:54Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLdgSdHz__hnB8O9aFAao0HfVXSzE5ulg-JF_JMPPQCDFVeVK3qqUGuN7I_mPLqgnGGHsBfBzKMJLnSSsV3NvmwJf36tyCDyh3suBCm8BYjTtNEIYch8552m0XmES4LamA-y3CrY=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeY-26lwZqAtISWNSp8-OIArYtPh0iLcgpFAmfIPKCJBMHOIHgMRDq-7P7NuodpM1afqOx1YQ04kHPXjgehppzK0XlP9vRIobgkYNDlAKvKmWpKmbu4v6gJYN3kp8Ok8WBxkxXfOw=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcU_bIVV9UO2s5RREw4ocHVKUJIzgUKqcv7LCgn0vMsW74Xh_PvZga8VVGW5UbfznHglZ2x8RbXKPMW9948Omvx0PwEB622kkMP5JZAnzDMX3Z0e5HC6wkCDFS0YLgCBA57Clo=k-no"
+  ],
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ3ek9QZzJBRRAB",
+  "user": {
+   "name": "Fernanda Martinez",
+   "link": "https://www.google.com/maps/contrib/109307467138154637051/reviews?hl=es-US",
+   "contributor_id": "109307467138154637051",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXPeRkFJieo1ENMliJ_sDBtxSU4iU7-sH6rSEhG3dREEPahkpU=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 12,
+   "photos": 14
+  },
+  "snippet": "El tour a Punta Mona con Key es súper lindo, se aprende muchísimo, el paisaje es espectacular y se comen muchas frutas 😋😋",
+  "extracted_snippet": {
+   "original": "El tour a Punta Mona con Key es súper lindo, se aprende muchísimo, el paisaje es espectacular y se comen muchas frutas 😋😋"
+  },
+  "likes": 0
+ },
+ {
+  "position": 13,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21zeFdGcDZUM2g1VG05Qk9GQnlkaTFxUjBOd1ZGRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOmsxWFp6T3h5Tm9BOFBydi1qR0NwVFE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 11 meses",
+  "iso_date": "2026-01-10T13:02:58Z",
+  "iso_date_of_last_edit": "2026-01-10T13:02:58Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21zeFdGcDZUM2g1VG05Qk9GQnlkaTFxUjBOd1ZGRRAB",
+  "user": {
+   "name": "Oscar Plazola",
+   "link": "https://www.google.com/maps/contrib/103234976083031385929/reviews?hl=es-US",
+   "contributor_id": "103234976083031385929",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocK8A1oW1LLFdzser8nqXtFMDnC2SRFcSKhgHD-Fzsg2KKnlJg=s64-c-rp-mo-br100",
+   "reviews": 7,
+   "photos": 7
+  },
+  "snippet": "⭐️⭐️⭐️⭐️⭐️\nUna experiencia completamente  inolvidable en Puerto Viejo\n\nHacer el tour en Puerto Viejo fue una de las mejores experiencias de todo mi viaje a Costa Rica. Desde el primer momento se nota la pasión, el conocimiento y el amor con el que se hace cada recorrido. Todo estuvo perfectamente organizado, pero al mismo tiempo fue relajado, divertido y muy auténtico.\n\nEl tour no solo muestra los lugares más hermosos de la zona, sino también su historia, cultura y naturaleza de una forma cercana y real. Se siente como recorrer Puerto Viejo con una amiga local que realmente quiere que disfrutes y te lleves los mejores recuerdos.\n\nTotalmente recomendado para cualquiera que quiera vivir Puerto Viejo de verdad, más allá de lo turístico. Sin duda lo volvería a hacer y lo recomendaría a todos. ¡Gracias por una experiencia tan especial!\n\nMil gracias Key",
+  "extracted_snippet": {
+   "original": "⭐️⭐️⭐️⭐️⭐️\nUna experiencia completamente  inolvidable en Puerto Viejo\n\nHacer el tour en Puerto Viejo fue una de las mejores experiencias de todo mi viaje a Costa Rica. Desde el primer momento se nota la pasión, el conocimiento y el amor con el que se hace cada recorrido. Todo estuvo perfectamente organizado, pero al mismo tiempo fue relajado, divertido y muy auténtico.\n\nEl tour no solo muestra los lugares más hermosos de la zona, sino también su historia, cultura y naturaleza de una forma cercana y real. Se siente como recorrer Puerto Viejo con una amiga local que realmente quiere que disfrutes y te lleves los mejores recuerdos.\n\nTotalmente recomendado para cualquiera que quiera vivir Puerto Viejo de verdad, más allá de lo turístico. Sin duda lo volvería a hacer y lo recomendaría a todos. ¡Gracias por una experiencia tan especial!\n\nMil gracias Key"
+  },
+  "likes": 0
+ },
+ {
+  "position": 14,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xobk0wcE9iRWRaYVdWUk1uZFdNVVZ5ZFRaWk1FRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOlhnM0pObEdZaWVRMndWMUVydTZZMEE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 9 meses",
+  "iso_date": "2026-03-03T14:41:40Z",
+  "iso_date_of_last_edit": "2026-03-03T14:41:40Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLe-ZYZt_l-j7H0GZ9TCeiNbszlmtdOVlzrW4wwNoaLIN-hM1d_TJR4QTE698fcRDusVj3xFeXkkCydWuKkHsUvCYnesuKbSo9HE9O8nvaKZN48NDA-lM8LZupKKHl5JYpZpEitO5RljidZM=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLeHhv1uScaKK40vCNH2mRnR-GLZFyK1r118Z7mE4PfkEvbD7rb25J54NPEMHpHQpP5DLAZYXB4C98Y4LjSUZ_SYagUJu90Zdomub4RtNUGjf_RmUAMaI-WDqZfOjGaFIREqD9zRzrU-JW0=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcLOyrtc16VlicD15s0CzQS-KPehBADRig6_GGMuCIPcF6_gt_AlDefWZIntOUNUXLnRbXhkeFhTzaTp-AS3-xydUi11LU8uVA80mFNnJN1OA85ZrzrzebgcURslWEMjJCUShwHOtVRGMc=k-no"
+  ],
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobk0wcE9iRWRaYVdWUk1uZFdNVVZ5ZFRaWk1FRRAB",
+  "user": {
+   "name": "Natalia Garcia torres",
+   "link": "https://www.google.com/maps/contrib/106363885272778110177/reviews?hl=es-US",
+   "contributor_id": "106363885272778110177",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXdFO1F9awdTn-ls4_PozkcZkbDDXhhRcwr-L-rt22XTr-3pHZk=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 17,
+   "photos": 12
+  },
+  "snippet": "Tour maravilloso de kayak en punta uva, súper recomendable, Esteban el guía un genio y la rápida respuesta vía WhatsApp lo mismo, 💪🏼💪🏼💪🏼",
+  "extracted_snippet": {
+   "original": "Tour maravilloso de kayak en punta uva, súper recomendable, Esteban el guía un genio y la rápida respuesta vía WhatsApp lo mismo, 💪🏼💪🏼💪🏼"
+  },
+  "likes": 0
+ },
+ {
+  "position": 15,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNwaDVyWVlnEAE!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgICph5rYYg%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 años",
+  "iso_date": "2023-08-11T13:17:58Z",
+  "iso_date_of_last_edit": "2023-08-11T13:17:58Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLfV69uzDO1z_w-6Z1hFFAjj8rG6nijmh0TK32EVfil1sGNm5uj_t9YdIV0wm5PY-wwHS-9F_lr-jnQO8ruu2Ao9TjGQjSMNOqO0XQaXckALd6MI71ydfgen3d0Zfn6YK7cuS0mZzA=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLc5wvkN5m-52ll7vGypjf8tH0A1_szlDYuYRihDr9qSwkpI2UvujvxJE6a2_yp04lOgiFG73AnBm_bz-u1QCxOLDI81_dzqzyk07cNELbwvHDXzcTc1ASAEoueZH8Vf23GeQkYP=k-no"
+  ],
+  "source": "Google",
+  "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNwaDVyWVlnEAE",
+  "user": {
+   "name": "Josean Vizcay",
+   "link": "https://www.google.com/maps/contrib/108593558744455878979/reviews?hl=es-US",
+   "contributor_id": "108593558744455878979",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKDrroWz3FWB6J4bDS_PF_NOjfVnfO8lazpvs2QpYcK7k2JqQ=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 25,
+   "photos": 5
+  },
+  "snippet": "Un tour precioso, en que Keylin nos guió y explicó con todo detalle, sobre los numerosos animales que vimos. Totalmente recomendable.",
+  "extracted_snippet": {
+   "original": "Un tour precioso, en que Keylin nos guió y explicó con todo detalle, sobre los numerosos animales que vimos. Totalmente recomendable."
+  },
+  "likes": 0
+ },
+ {
+  "position": 16,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psUFFVNUVka1V5VUY5b1JXWjNPV3RtZVRBMWEyYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOjlPQU5EdkUyUF9oRWZ3OWtmeTA1a2c%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace un año",
+  "iso_date": "2025-10-02T00:04:41Z",
+  "iso_date_of_last_edit": "2025-10-02T00:04:41Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psUFFVNUVka1V5VUY5b1JXWjNPV3RtZVRBMWEyYxAB",
+  "user": {
+   "name": "Geraldin Castaing",
+   "link": "https://www.google.com/maps/contrib/116776353166562110913/reviews?hl=es-US",
+   "contributor_id": "116776353166562110913",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIFNftgusAToU7_IMfD0VdmGeKM0kXGV_rUzVRnnBJCq2z7XChE=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 64,
+   "photos": 98
+  },
+  "snippet": "Ya hemos hecho un par de tours. Punta Uva con caminata y Kayak (fue mágico) y Punta Mona, paisajes hermosos como de otro mundo y Keylin nos dio a probar frutas exóticas. Súper recomendada.",
+  "extracted_snippet": {
+   "original": "Ya hemos hecho un par de tours. Punta Uva con caminata y Kayak (fue mágico) y Punta Mona, paisajes hermosos como de otro mundo y Keylin nos dio a probar frutas exóticas. Súper recomendada."
+  },
+  "likes": 0
+ },
+ {
+  "position": 17,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5bU1uYzVWR3RpVEZWaGJFbHVRMkZHY0RWc2FYYxAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CAIQACodChtycF9oOk9mMnc5VGtiTFVhbEluQ2FGcDVsaXc%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 4 meses",
+  "iso_date": "2026-08-03T03:44:54Z",
+  "iso_date_of_last_edit": "2026-08-03T03:44:54Z",
+  "source": "Google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5bU1uYzVWR3RpVEZWaGJFbHVRMkZHY0RWc2FYYxAB",
+  "user": {
+   "name": "Samantha Montoya Mora",
+   "link": "https://www.google.com/maps/contrib/103246575333703637463/reviews?hl=es-US",
+   "contributor_id": "103246575333703637463",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWgAP0nDPdAI04OJxVUHkUHiaAE-pRwCzWuMItOQaYm__tamTqh=s64-c-rp-mo-br100",
+   "reviews": 1,
+   "photos": 0
+  },
+  "snippet": "Key es una excelente guía!, su pasión se traduce a una experiencia súper linda y cercana! Repetiremos!!",
+  "extracted_snippet": {
+   "original": "Key es una excelente guía!, su pasión se traduce a una experiencia súper linda y cercana! Repetiremos!!"
+  },
+  "likes": 0
+ },
+ {
+  "position": 18,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN2NlA2dS1BRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgICv6P6u-AE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 2 años",
+  "iso_date": "2024-12-07T17:28:32Z",
+  "iso_date_of_last_edit": "2024-12-07T17:28:32Z",
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN2NlA2dS1BRRAB",
+  "user": {
+   "name": "Ferry Montobbio Borrell",
+   "link": "https://www.google.com/maps/contrib/109351049657526339871/reviews?hl=es-US",
+   "contributor_id": "109351049657526339871",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJyzJW8HkgaFYlnXNRmqohHj0e72OYFSsqqTrjra6iukEqqnQ=s64-c-rp-mo-br100",
+   "reviews": 13,
+   "photos": 1
+  },
+  "snippet": "Muy buen tour con Key! En el paseo en kayak pudimos ver dos caimanes, uno bastante grande, a tan solo unos cm de ti! Además de mucha otra fauna como tortugas, basiliscos, perezosos y demás! Luego en la caminata pudimos seguir viendo más flora y fauna conocer un poco más sobre la historia de Punta Uva y visitar su mirador! Finalmente acabamos brindando con unos cocos y degustando fruta local! Genial, repetiríamos seguro!💪🏿🥰",
+  "extracted_snippet": {
+   "original": "Muy buen tour con Key! En el paseo en kayak pudimos ver dos caimanes, uno bastante grande, a tan solo unos cm de ti! Además de mucha otra fauna como tortugas, basiliscos, perezosos y demás! Luego en la caminata pudimos seguir viendo más flora y fauna conocer un poco más sobre la historia de Punta Uva y visitar su mirador! Finalmente acabamos brindando con unos cocos y degustando fruta local! Genial, repetiríamos seguro!💪🏿🥰"
+  },
+  "likes": 0
+ },
+ {
+  "position": 19,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNsc2IySHJRRRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgIClsb2HrQE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 años",
+  "iso_date": "2023-11-21T01:29:46Z",
+  "iso_date_of_last_edit": "2023-11-21T01:29:46Z",
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNsc2IySHJRRRAB",
+  "user": {
+   "name": "Olga Vellido Pelechà",
+   "link": "https://www.google.com/maps/contrib/115059167613399015596/reviews?hl=es-US",
+   "contributor_id": "115059167613399015596",
+   "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXZWRM1y_Y6DZOFN1s0UPgogCFBnfOYqp_-uAn0fNkCvhZKUVNT=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 41,
+   "photos": 0
+  },
+  "snippet": "Ha sido uno de los mejores tours que hemos hecho nunca. Hemos hecho el tour con kayak por Punta Uva y ha sido maravilloso. Keylin se conoce la zona a la perfección y hemos podido ver muchos animales. También hemos podido entender un poco más la cultura caribeña de Costa Rica. En definitiva es un tour 100% recomendable. Muchas gracias Keylin!!",
+  "extracted_snippet": {
+   "original": "Ha sido uno de los mejores tours que hemos hecho nunca. Hemos hecho el tour con kayak por Punta Uva y ha sido maravilloso. Keylin se conoce la zona a la perfección y hemos podido ver muchos animales. También hemos podido entender un poco más la cultura caribeña de Costa Rica. En definitiva es un tour 100% recomendable. Muchas gracias Keylin!!"
+  },
+  "likes": 1
+ },
+ {
+  "position": 20,
+  "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR4bk1IQ2d3RRAB!2m1!1s0x0:0x2db6f0e86273406a!3m1!1s2@1:CIHM0ogKEICAgIDxnMHCgwE%7C%7C?hl=es-419",
+  "rating": 5.0,
+  "date": "Hace 3 años",
+  "iso_date": "2023-06-03T18:32:42Z",
+  "iso_date_of_last_edit": "2023-06-03T18:32:42Z",
+  "images": [
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLf9j-MDMm0YlK2ofZGIj869QOFdccI6eP43QPMHCQ-1sZjyR1KpIaH-FSJbpcCA0QmPm-uqIQZp09yCIe4VJw4eNrzqxvh1pe61VUTzrGs0dQyJYrjGUtWhFzqG6-65OAdB0kAR=k-no",
+   "https://lh3.googleusercontent.com/grass-cs/AABkmLcOSs94skfuDIYWxtda-jrAhEbgODL5AcnkYmUS8Pw4dbWj-MTSXh7r6sECbtkz63ElFUkta3Z3abhg9nc5nbMjGitvZZIRaVnd_0jbRjKJWCQKITzwEtj0El9rZuECA1liGiJB=k-no"
+  ],
+  "source": "Google",
+  "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR4bk1IQ2d3RRAB",
+  "user": {
+   "name": "Gabriel A",
+   "link": "https://www.google.com/maps/contrib/114562404741808826296/reviews?hl=es-US",
+   "contributor_id": "114562404741808826296",
+   "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLlygh58lXvTInSm4E8I4QP2lUB_j0btgKE2HRj-qtSOeqhmw=s64-c-rp-mo-ba12-br100",
+   "local_guide": true,
+   "reviews": 15,
+   "photos": 12
+  },
+  "snippet": "Excelente muy recomendable visita en kayak keylin gran guía. Vimos perezoso bañandose lo mejor Costa Rica",
+  "extracted_snippet": {
+   "original": "Excelente muy recomendable visita en kayak keylin gran guía. Vimos perezoso bañandose lo mejor Costa Rica"
+  },
+  "likes": 0
+ }
+]

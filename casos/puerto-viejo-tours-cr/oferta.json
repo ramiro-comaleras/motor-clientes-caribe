@@ -1,0 +1,51 @@
+{
+  "slug": "puerto-viejo-tours-cr",
+  "marca": "Puerto Viejo Tours CR",
+  "idioma": "es",
+  "medido": "2026-12-14",
+  "titular": "Tus tours en una página, con reserva por WhatsApp",
+  "bajada": "Una web para Puerto Viejo Tours: tu video del Caribe arriba, cada tour contado una vez y bien, y un pedido de reserva que te llega por WhatsApp ya escrito.",
+  "vimos": [
+    {
+      "titulo": "El sitio que figura en tu Facebook da error",
+      "dato": "PuertoViejoTours.com responde «404 Not Found», y en Google Maps el botón de sitio web lleva a tu Instagram.",
+      "fuente": "puertoviejotours.com en un celular y tu ficha de Google, 14 de diciembre de 2026"
+    },
+    {
+      "titulo": "Los tours no están publicados en ningún lado",
+      "dato": "Ni en Instagram, ni en Facebook, ni en Google hay una lista de tours con duración, qué incluye y precio. La bio dice «Info DM».",
+      "fuente": "tu Instagram, tu Facebook y tu ficha de Google"
+    },
+    {
+      "titulo": "La bio no tiene un enlace para reservar",
+      "dato": "De los 4 enlaces, «Correo» abre la portada de outlook.es y el de WhatsApp es un canal de difusión, no el chat.",
+      "fuente": "instagram.com/puertoviejotours_cr"
+    }
+  ],
+  "propuesta": [
+    "Tu video de Playa Arrecife en la primera pantalla del celular, tu nombre en grande y un botón: Arma tu tour.",
+    "Los cinco tours contados: kayak en Punta Uva, Punta Mona en bote y caminando, cacao con la comunidad bribri y snorkel en Manzanillo.",
+    "Un pedido de reserva con tour, fecha, hora, personas e idioma del guía que abre WhatsApp con todo escrito.",
+    "Qué animales se ven, las preguntas de siempre, el mapa y toda la página en español y en inglés.",
+    "Lista para medir: cada toque en WhatsApp queda registrado cuando se conecte Analytics."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "agente-instagram",
+    "video-dron"
+  ],
+  "portada": {
+    "sin_web": true,
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó «reservas con seña»: hoy cobran en persona y no publican precios; si quieren cobrar una seña en línea, se suma.",
+    "Opcionales: el asistente en Instagram y Messenger (reciben las consultas por DM) y el dron a USD 250 (precio tuyo del 7-dic-2026). La marca está en Punta Uva, Costa Rica: confirmá si se suma el traslado antes de mandar la propuesta. Ellos ya publican fotos con dron, así que puede no interesarles.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Faltan del cliente: lista de tours con duración, qué incluye y precio; horarios y punto de encuentro; fotos de fauna, del bote y de los guías.",
+    "Si dicen que sí, hay que apuntar el dominio puertoviejotours.com a la web nueva: preguntá si sigue siendo de ellos."
+  ],
+  "demo": "https://puerto-viejo-tours-cr-ramalab.vercel.app",
+  "fecha": "2026-12-14",
+  "clave": "c798e1"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "puerto-viejo-tours-cr",
+  "marca": "Puerto Viejo Tours CR",
+  "acento": "#d5611a",
+  "oscuro": "#0f2a33",
+  "fondo": "#fff8ea",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedidos por WhatsApp",
+    "en": "WhatsApp requests"
+  },
+  "items_titulo": {
+    "es": "Tours más vistos",
+    "en": "Most viewed tours"
+  },
+  "items": [
+    {
+      "es": "Kayak en Punta Uva",
+      "en": "Kayaking at Punta Uva"
+    },
+    {
+      "es": "Punta Mona en bote",
+      "en": "Punta Mona by boat"
+    },
+    {
+      "es": "Punta Mona caminando",
+      "en": "Punta Mona on foot"
+    },
+    {
+      "es": "Cacao con la comunidad bribri",
+      "en": "Cacao with the Bribri community"
+    },
+    {
+      "es": "Snorkel en Manzanillo",
+      "en": "Snorkelling in Manzanillo"
+    },
+    {
+      "es": "Un plan a tu medida",
+      "en": "A plan made for you"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 35,
+  "clave_idioma": "pvt-idioma"
+}
