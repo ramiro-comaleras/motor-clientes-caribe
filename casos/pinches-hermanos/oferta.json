@@ -1,0 +1,47 @@
+{
+  "slug": "pinches-hermanos",
+  "marca": "Pinches Hermanos",
+  "idioma": "es",
+  "medido": "2026-12-14",
+  "sin_web": true,
+  "titular": "Tus tacos y tu neón, con página propia",
+  "bajada": "Una página con tu video, la carta, las promos de la pizarra y un botón que abre WhatsApp con el día, la hora y las personas ya escritos, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "No encontramos una página propia",
+      "dato": "Tienes 4,8 con 273 reseñas en Google Maps. Al buscarte aparecen tu Instagram y directorios de terceros; uno de ellos enlaza tu WhatsApp sin el código de país.",
+      "fuente": "Google Maps y búsquedas en Google"
+    },
+    {
+      "titulo": "La carta y las promos están en destacadas de Instagram",
+      "dato": "Comida, Promos y Reseñas son destacadas: quien no tiene cuenta de Instagram ve un cartel de registro. El menú del día y el happy hour 2×1 se leen en la pizarra de la vereda y en reels sueltos.",
+      "fuente": "Instagram"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre en grande sobre tu propio video (el neón, el fuego de la cocina, las tortillas en la plancha), con un solo botón: Ver la carta.",
+    "Una franja que dice si están abiertos ahora y hasta qué hora.",
+    "La carta con fotos de tus posteos: tacos, torta de birria, totopos y salsas, menú del día, y también burritos, quesadillas y churros.",
+    "Las promos de tu pizarra (happy hour 2×1 en margaritas, menú del día con bebida, combo de cervezas), la barra y el local de noche.",
+    "Un formulario con día, hora y personas que abre WhatsApp con el mensaje listo, el mapa y tu nota de Google, en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican precios ni el horario del happy hour (están en destacadas que no abren sin sesión y la pizarra no se lee): pedíselos y se cargan en la demo.",
+    "No se pudo verificar quién decide ni que el +507 6389-6662 tenga WhatsApp: probalo antes de mandar la propuesta.",
+    "Antes de mandarla, mirá desde el celu que su ficha de Google siga sin sitio web: desde la nube no se pudo abrir la ficha completa.",
+    "No puse «reservas» (cobro en línea): para una taquería alcanza con el WhatsApp. Si lo querés, decime.",
+    "El dron va como opcional y sin apuro: el local está en la calle y sus reels ya son buenos.",
+    "La propuesta no se subió al sitio de propuestas: hay otros dos casos (El Último Refugio y Puerto Viejo Tours) sin mergear y publicar desde esta rama los sacaría del sitio. Se publica cuando estén los tres en main."
+  ],
+  "demo": "https://pinches-hermanos-ramalab.vercel.app",
+  "fecha": "2026-12-14",
+  "clave": "016b7d"
+}
