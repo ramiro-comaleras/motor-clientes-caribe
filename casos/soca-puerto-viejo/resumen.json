@@ -1,0 +1,298 @@
+{
+ "marca": "SOCA Restaurant",
+ "tipo": "Restaurante con experiencia frente al mar",
+ "rubro": "Restaurante",
+ "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "socarestaurant",
+ "en_una_frase": "Tiene 4,8 con 872 reseñas en Google y no tiene web: no hay dónde ver la carta ni reservar una noche como la de fin de año. Le armamos la página con la carta, el bar, las noches especiales y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web de SOCA (ya está la demo). De segundo, la misma web para KOKi Beach. Después, el asistente de WhatsApp para reservas y el video con dron.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "872 reseñas de 4,8 frente al mar y ninguna web",
+  "por_que": [
+   "Google Maps no le muestra sitio web y no existe dominio propio (24 dic 2026).",
+   "Es de los mismos dueños que KOKi Beach (2.258 reseñas): un sí son dos locales.",
+   "Vende noches de ₡85.000 por persona con un carrusel de Instagram, sin enlace."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "2.327 seguidores · 22 publicaciones · último posteo 4 dic 2026"
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "4,8 · 872 reseñas (24 dic 2026) · martes a domingo de 5 a 11 p. m."
+   ],
+   [
+    "TripAdvisor",
+    "4,8 · 103 (dato de Wanderlog; TripAdvisor no se abrió)"
+   ],
+   [
+    "Reserva hoy",
+    "Por teléfono o mensaje al +506 8505 1414"
+   ],
+   [
+    "Quién decide",
+    "Jorge, uno de los propietarios (reel del 24 nov 2026). Apellido: no aparece"
+   ],
+   [
+    "WhatsApp en ese número",
+    "No se pudo verificar"
+   ]
+  ],
+  "descartadas": [
+   [
+    "KOKi Beach",
+    "Mismos dueños: queda dentro de este caso como segundo local"
+   ],
+   [
+    "Amici Beach Restaurant",
+    "Tampoco tiene web y sus reels son buenos, pero tiene 102 reseñas: queda como candidata"
+   ],
+   [
+    "NUM, GigiO, Bread & Chocolate, Café Viejo",
+    "Tienen web"
+   ],
+   [
+    "Wellness en Puerto Viejo (búsqueda anterior del día)",
+    "Seca: las webs andan; KONA Wellness Shala es parte de Playa 506, que ya tiene caso"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su Instagram abierto desde la nube: manda directo al login. No se usa como prueba"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien los busca en Google solo puede llamar",
+  "fugas": [
+   [
+    "No tienen web",
+    "Con 4,8 y 872 reseñas en Google, no hay ningún lugar donde ver la carta, los precios ni cómo reservar."
+   ],
+   [
+    "Las noches especiales se venden con un posteo",
+    "La cena de fin de año (₡85.000 por persona) es un carrusel del 4 dic con 14 me gusta, sin enlace ni número para reservar."
+   ],
+   [
+    "El dominio viejo de KOKi Beach abre una casa de apuestas",
+    "kokibeach.com, que Foursquare y Pura Vida Guide siguen dando como su web, hoy muestra una página de apuestas en chino."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: llamar o copiar el número desde Google"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar (la Biblioteca respondió 403)"
+   ],
+   [
+    "Material aéreo",
+    "Ninguno en los 6 posteos vistos"
+   ],
+   [
+    "Probada en celu",
+    "24 dic 2026, dos cargas de captura.py a 390 px, sin sesión"
+   ]
+  ],
+  "frase": "Tienen 872 reseñas con 4,8 en Google y no hay ningún lugar donde ver la carta ni reservar la cena de fin de año: les armé cómo se vería la web de SOCA con su propio material.",
+  "capturas": [
+   [
+    "radiografia/kokibeach-com-movil.png",
+    "kokibeach.com el 24 dic 2026: una casa de apuestas en chino"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "El plato, el salón y la mesa a un toque",
+  "como_tapa_las_fugas": [
+   "La página es la web que no tienen: carta, bar, horario, mapa y reserva en un solo lugar, para poner en la ficha de Google.",
+   "Las noches especiales tienen su sección, con el menú, el precio y un botón que abre WhatsApp con el mensaje escrito.",
+   "La sección «La casa hermana» deja el lugar para KOKi Beach: es el pie para ofrecerles su web y recuperar lo que hoy cae en el dominio perdido."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su video del corbata steak"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: el salón de noche"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta en renglones"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Noches especiales"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Cata de mezcal y Día de Muertos"
+   ],
+   [
+    "despues-movil-recorrido-12.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió sacar el plato repetido (hero y carta), correr la nota de Google que quedaba bajo el botón de WhatsApp y pasar la cena de fin de año a «Así recibimos el 2027»."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Probá que el +506 8505 1414 tenga WhatsApp antes de mostrar la demo: el formulario y el botón flotante lo usan.",
+  "Pedí la carta con precios: no la publican en ningún lado.",
+  "Abrí kokibeach.com desde el celu antes de la llamada y fijate si sigue mostrando la casa de apuestas.",
+  "Pedí fotos propias de pulpo, langosta, tomahawk y postres, y el video de la Ruta Gastronómica sin subtítulos.",
+  "La toma aérea es tuya y es de Bocas, no de Puerto Viejo: ofrecé filmar el frente de mar de SOCA y KOKi.",
+  "Si para febrero anuncian otra noche especial (San Valentín), avisá y se cambia esa tarjeta antes del DM.",
+  "Confirmá si el dron de USD 250 vale igual en Puerto Viejo o se suma el traslado."
+ ],
+ "no_decir": [
+  "El apellido de Jorge o que él maneja la cuenta (no aparece).",
+  "Que el +506 8505 1414 es su WhatsApp (no se pudo verificar).",
+  "Que no pagan anuncios (no se pudo verificar).",
+  "La nota de TripAdvisor como dato propio (sale de Wanderlog)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá \"SOCA Restaurant Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 1 a mié 3 de febrero",
+    "pasos": [
+     "Lun 1: seguí @socarestaurant y me gusta al posteo 3 (el corbata steak). https://www.instagram.com/p/DgBctgnvfWu/",
+     "Mar 2: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (Ruta Gastronómica). Mirar sus historias. https://www.instagram.com/p/DgGoQhQNgSy/",
+     "Mié 3: me gusta al posteo 6 (Día de Muertos). Mirar sus historias. https://www.instagram.com/p/DfMECXKNkN4/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 3 a sáb 6 de febrero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren de martes a domingo desde las 5 pm: ahí suben historias)."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué buena pinta. ¿Está en la carta de siempre o es de esta semana?"
+     ],
+     [
+      "Si suben el salón o una mesa armada",
+      "Ese salón de noche es otra cosa. ¿Se llena todos los fines de semana?"
+     ],
+     [
+      "Si suben un trago",
+      "Ese se ve peligroso. ¿Es la mezcalita de tamarindo?"
+     ],
+     [
+      "Si anuncian un evento (cata, música, DJ)",
+      "Qué buen plan. ¿Cómo se reserva para esa noche?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 6: comentario en el posteo 3",
+      "Chocolate y naranja con plátano maduro. Eso hay que probarlo."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago video con dron y páginas web para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "872 reseñas con 4,8 en Google no las tiene casi nadie en el Caribe Sur. Se nota el trabajo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por llamada o por mensajes acá en Instagram?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 9 de febrero si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"SOCA Restaurant Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web. Si ya pusieron una web, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: tienen 872 opiniones de 4,8 en Google, pero no hay ningún lugar donde ver la carta ni reservar una noche como la de fin de año, solo el teléfono. Les armé cómo podría verse la página de SOCA: https://soca-puerto-viejo-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have 872 Google reviews at 4.8, but there's nowhere to see the menu or book a night like New Year's Eve, only the phone number. I put together how SOCA's own site could look: https://soca-puerto-viejo-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, antes de que abran."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Y si algún día quieren video con dron del frente de mar, me avisan."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para restaurantes y hoteles del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 13 si mandaste el mar 9)",
+    "Les dejo esto de nuevo por si se perdió: https://soca-puerto-viejo-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cómo les llegan hoy las reservas de una noche como la de fin de año: llamadas, Instagram o WhatsApp? ¿Quién las anota?",
+  "¿Sabían que kokibeach.com hoy abre una página de apuestas? ¿El dominio venció o lo siguen teniendo?",
+  "¿Tienen la carta de SOCA en PDF o en foto, con precios, para pasarla a la web?"
+ ],
+ "demo": "https://soca-puerto-viejo-ramalab.vercel.app"
+}

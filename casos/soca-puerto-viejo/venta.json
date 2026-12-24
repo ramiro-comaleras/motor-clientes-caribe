@@ -1,0 +1,50 @@
+{
+  "slug": "soca-puerto-viejo",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "SOCA Restaurant",
+  "instagram": "socarestaurant",
+  "lugar": "Puerto Viejo de Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-02-01",
+      "hasta": "2027-02-03",
+      "pasos": [
+        {
+          "fecha": "2027-02-01",
+          "texto": "Lun 1: seguí @socarestaurant y me gusta al posteo 3 (el corbata steak). https://www.instagram.com/p/DgBctgnvfWu/"
+        },
+        {
+          "fecha": "2027-02-02",
+          "texto": "Mar 2: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (Ruta Gastronómica). Mirar sus historias. https://www.instagram.com/p/DgGoQhQNgSy/"
+        },
+        {
+          "fecha": "2027-02-03",
+          "texto": "Mié 3: me gusta al posteo 6 (Día de Muertos). Mirar sus historias. https://www.instagram.com/p/DfMECXKNkN4/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-02-03",
+      "hasta": "2027-02-06"
+    },
+    "t4": {
+      "tope": "2027-02-09"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-02-01"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-24"
+}

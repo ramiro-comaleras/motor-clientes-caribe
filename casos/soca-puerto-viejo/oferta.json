@@ -1,0 +1,52 @@
+{
+  "slug": "soca-puerto-viejo",
+  "marca": "SOCA Restaurant",
+  "idioma": "es",
+  "medido": "2026-12-24",
+  "sin_web": true,
+  "titular": "Tus 872 reseñas, con una página propia",
+  "bajada": "Una página con tu plato en video, el salón, la carta, las noches especiales y un botón que abre WhatsApp con el día, la hora y las personas ya escritos, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no tiene sitio web",
+      "dato": "Tienes 4,8 con 872 reseñas en Google Maps. La ficha no muestra sitio web y no encontramos un dominio de SOCA: para reservar hay que llamar.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "La cena de fin de año se anunció en un carrusel",
+      "dato": "El menú de tres tiempos y el precio por persona están en dos placas del 4 de diciembre. El texto del posteo no trae enlace ni número para reservar.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "kokibeach.com abre otra cosa",
+      "dato": "Foursquare y Pura Vida Guide dan kokibeach.com como la web de KOKi Beach. El 24 de diciembre esa dirección abría una página de apuestas en chino.",
+      "fuente": "kokibeach.com, Foursquare y Pura Vida Guide"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre tu video del corbata steak, con un solo botón: Reserva tu mesa.",
+    "Una franja que dice si abren hoy y desde qué hora.",
+    "La carta en renglones, con el plato nuevo y lo que más nombran tus reseñas, más el bar.",
+    "Las noches especiales con su menú y su precio, y un botón para preguntar por la próxima.",
+    "Un formulario con día, hora y personas que abre WhatsApp con el mensaje listo, el mapa, todo en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican la carta con precios: pedísela y se carga en la demo.",
+    "No se pudo verificar que el +506 8505 1414 tenga WhatsApp: probalo antes de mandar la propuesta.",
+    "Abrí kokibeach.com antes de mandarla: si ya no muestra la casa de apuestas, se saca ese punto.",
+    "El dron va como opcional. Puerto Viejo queda fuera de Bocas: confirmá si los USD 250 valen igual o se suma el traslado.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp. Si lo querés, decime.",
+    "La web de KOKi Beach sería un segundo sistema: no está en esta propuesta. Decime si la ofrecés junta y cómo."
+  ],
+  "demo": "https://soca-puerto-viejo-ramalab.vercel.app",
+  "fecha": "2026-12-24",
+  "clave": "968049"
+}

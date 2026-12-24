@@ -1,0 +1,40 @@
+{
+  "slug": "soca-puerto-viejo",
+  "marca": "SOCA Restaurant",
+  "acento": "#b9522b",
+  "oscuro": "#1d1412",
+  "fondo": "#f7f0e3",
+  "display": "\"Cormorant Garamond\",Georgia,serif",
+  "texto": "\"Jost\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas por WhatsApp",
+    "en": "WhatsApp bookings"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "La carta",
+      "en": "The menu"
+    },
+    {
+      "es": "El bar",
+      "en": "The bar"
+    },
+    {
+      "es": "Noches especiales",
+      "en": "Special nights"
+    },
+    {
+      "es": "Reserva y cómo llegar",
+      "en": "Book & find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "soca-idioma"
+}
