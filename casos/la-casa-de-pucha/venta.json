@@ -1,0 +1,50 @@
+{
+  "slug": "la-casa-de-pucha",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "La Casa de Pucha",
+  "instagram": "lacasadepucha",
+  "lugar": "Pedasí, Los Santos, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2027-01-25",
+      "hasta": "2027-01-27",
+      "pasos": [
+        {
+          "fecha": "2027-01-25",
+          "texto": "Lun 25: seguí @lacasadepucha y me gusta al posteo 1 (el reel de Pedasí). https://www.instagram.com/p/DgVC2SfhfXY/"
+        },
+        {
+          "fecha": "2027-01-26",
+          "texto": "Mar 26: me gusta al posteo 6 (la Kalani remodelada). Mirar sus historias. https://www.instagram.com/p/DdZL7qIFFez/"
+        },
+        {
+          "fecha": "2027-01-27",
+          "texto": "Mié 27: me gusta al posteo 2 (los 9 años). Mirar sus historias. https://www.instagram.com/p/Dd-e9e6t4pS/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-01-27",
+      "hasta": "2027-01-30"
+    },
+    "t4": {
+      "tope": "2027-02-03"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-01-25"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-21"
+}

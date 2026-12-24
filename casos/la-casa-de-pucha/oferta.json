@@ -1,0 +1,46 @@
+{
+  "slug": "la-casa-de-pucha",
+  "marca": "La Casa de Pucha",
+  "idioma": "es",
+  "medido": "2026-12-21",
+  "titular": "Que te reserven directo, sin pasar por Booking",
+  "bajada": "Una web propia para La Casa de Pucha: tus tres cabañas, tu historia y un botón que abre tu WhatsApp con las fechas ya escritas.",
+  "vimos": [
+    {
+      "titulo": "Para ver fechas hay que ir a Booking",
+      "dato": "Tu ficha de Google no tiene sitio web y al buscar tu nombre aparecen Booking y páginas que revenden Booking.",
+      "fuente": "Google Maps y búsqueda de «La Casa de Pucha Pedasí», 21 de diciembre de 2026"
+    },
+    {
+      "titulo": "El paquete de Isla Iguana solo está en un flyer",
+      "dato": "Las 2 noches con tour a Isla Iguana y la Kalani remodelada están en imágenes de Instagram, con el WhatsApp escrito dentro de la imagen. En Booking no figuran.",
+      "fuente": "Instagram @lacasadepucha (publicaciones del 17 al 20 de septiembre de 2026) y tu ficha de Booking"
+    }
+  ],
+  "propuesta": [
+    "Tu casa como es: el jardín, los techos de teja y tus fotos, con el nombre grande y un solo botón en la primera pantalla.",
+    "Las tres cabañas con carrusel de fotos, camas y lo que incluyen, y un botón Ver precio que abre tu WhatsApp con fechas, personas y cabaña ya escritas.",
+    "El paquete de Isla Iguana con sección propia y botón para preguntarte por WhatsApp.",
+    "Lo que hoy te preguntan por mensaje, ya respondido: check-in, pago, niños, mascotas y qué hay cerca. Con mapa.",
+    "En español y en inglés, y lista para medir cada consulta."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "reservas",
+    "video-dron"
+  ],
+  "portada": {
+    "sin_web": true,
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó «reservas» en el número: hoy cobra por transferencia y en efectivo y la demo cierra por WhatsApp. Va como opcional por si quiere cobrar la seña en línea.",
+    "El dron va como opcional a USD 250 (precio tuyo del 7-dic-2026). La marca está en Pedasí: confirmá si se suma el traslado antes de mandar la propuesta.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Solo van las dos fugas comprobadas. No se habla de comisiones ni de plata perdida.",
+    "Faltan del cliente: tarifa más baja, nombres y camas de las cabañas, si mantiene el paquete de Isla Iguana."
+  ],
+  "demo": "https://la-casa-de-pucha-ramalab.vercel.app",
+  "fecha": "2026-12-21",
+  "clave": "37f6cd"
+}

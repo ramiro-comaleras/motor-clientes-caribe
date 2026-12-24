@@ -1,0 +1,44 @@
+{
+  "slug": "la-casa-de-pucha",
+  "marca": "La Casa de Pucha",
+  "acento": "#b4512c",
+  "oscuro": "#17301f",
+  "fondo": "#fdf8ec",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "es",
+  "accion": {
+    "es": "Ver precio",
+    "en": "See rates"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "Bungalow Familiar",
+      "en": "Bungalow Familiar"
+    },
+    {
+      "es": "Cuádruple Clásica",
+      "en": "Classic Quadruple"
+    },
+    {
+      "es": "Kalani",
+      "en": "Kalani"
+    },
+    {
+      "es": "Dos noches e Isla Iguana",
+      "en": "Two nights and Isla Iguana"
+    },
+    {
+      "es": "Antes de llegar",
+      "en": "Before you arrive"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 35,
+  "clave_idioma": "pucha-idioma"
+}
