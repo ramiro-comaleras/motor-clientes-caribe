@@ -1,6 +1,13 @@
 {
   "slug": "rebequet-boquete",
-  "hechos": [],
+  "hechos": [
+    {
+      "fecha": "2026-12-28",
+      "evento": "t1",
+      "nota": "@estoesrebequet ya figuraba como Siguiendo y el posteo 2 (el reel de Navidad) ya tenía el me gusta de Rama; no toqué nada",
+      "por": "Claude"
+    }
+  ],
   "trato": null,
   "borradores": [],
   "marca": "REBEQUET Boutique Hotel & Coffee Corner",
@@ -34,10 +41,10 @@
     }
   },
   "plan_revisar": [],
-  "etapa": "lista",
+  "etapa": "calentando",
   "proxima": {
-    "accion": "t1",
-    "fecha": "2026-12-28"
+    "accion": "t2",
+    "fecha": "2027-01-02"
   },
   "dinero": {
     "cobrado": 0,
@@ -46,5 +53,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-14"
+  "actualizado": "2026-12-28"
 }
