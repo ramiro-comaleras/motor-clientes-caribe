@@ -1,0 +1,81 @@
+{
+  "slug": "la-morada-de-la-bruja",
+  "creado": "2026-12-28T11:44:37+00:00",
+  "actualizado": "2026-12-28T12:03:08+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (lun 15 feb)",
+  "historial": [
+    {
+      "fecha": "2026-12-28T11:44:37+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-28T11:44:37+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-28T11:52:33+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "ficha lista: sin web, 4 casas solo en Airbnb",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-28T11:52:33+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-28T11:52:33+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "radiografia lista: sin web, 4 anuncios sueltos en Airbnb",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-28T11:52:33+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-28T12:00:43+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: foto repetida en el cierre, casilla del formulario, pie con color ajeno y recorte del mural (aplicados)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-28T12:00:43+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-28T12:02:29+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-28T12:02:29+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-28T12:03:08+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (lun 15 feb)",
+      "rondas": 1
+    }
+  ]
+}

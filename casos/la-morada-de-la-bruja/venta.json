@@ -1,0 +1,50 @@
+{
+  "slug": "la-morada-de-la-bruja",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "La Morada de la Bruja",
+  "instagram": "lamoradadelabruja",
+  "lugar": "Portobelo, Colón, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2027-02-15",
+      "hasta": "2027-02-17",
+      "pasos": [
+        {
+          "fecha": "2027-02-15",
+          "texto": "Lun 15: seguí @lamoradadelabruja y me gusta al posteo 5 (el arte de Sandra Eleta). https://www.instagram.com/p/DeHuQD2kSko/"
+        },
+        {
+          "fecha": "2027-02-16",
+          "texto": "Mar 16: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (las experiencias). Mirar sus historias. https://www.instagram.com/p/DgvIRGDiK56/"
+        },
+        {
+          "fecha": "2027-02-17",
+          "texto": "Mié 17: me gusta al posteo 1 (El Guardián de Portobelo). Mirar sus historias. https://www.instagram.com/p/DhBHbWtABPE/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-02-17",
+      "hasta": "2027-02-20"
+    },
+    "t4": {
+      "tope": "2027-02-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-02-15"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-28"
+}

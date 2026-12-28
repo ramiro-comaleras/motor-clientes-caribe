@@ -1,0 +1,305 @@
+{
+ "marca": "La Morada de la Bruja",
+ "tipo": "Hotel boutique: 4 casas de arte frente a la bahía",
+ "rubro": "Hotel",
+ "lugar": "Portobelo, Colón, Panamá",
+ "instagram": "lamoradadelabruja",
+ "en_una_frase": "Tiene 4 casas únicas con arte en cada pared, 4,7 en Google y Superanfitrión en Airbnb, y ningún lugar propio donde mostrarlas: el que quiere reservar termina en Airbnb o copiando un teléfono. Le armamos la página con las 4 casas juntas y el pedido de fechas que sale escrito por WhatsApp.",
+ "ofrecer_primero": "La página web de La Morada con las 4 casas y pedido por WhatsApp (ya está la demo). Después, video con dron de la bahía y el asistente de WhatsApp.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "Cuatro casas de arte y ninguna web",
+  "por_que": [
+   "La ficha de Google (4,7 · 54) no tiene sitio web y lamoradadelabruja.com es una página estacionada (28 dic 2026).",
+   "Las 4 casas solo se pueden reservar con fechas y precio dentro de Airbnb, en 4 anuncios sueltos.",
+   "El producto y las fotos ya están: casas que fueron de la fotógrafa Sandra Eleta, muelle propio y fotos profesionales."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "2.425 seguidores · 89 publicaciones · último posteo 16 dic 2026"
+   ],
+   [
+    "Web",
+    "No tiene"
+   ],
+   [
+    "Google",
+    "4,7 · 54 reseñas (28 dic 2026) · ficha «Casa rural»"
+   ],
+   [
+    "Airbnb",
+    "Anfitrión «La Morada», Superanfitrión, 4 años, 54 evaluaciones, 4,74"
+   ],
+   [
+    "Reserva hoy",
+    "Airbnb o mensaje al +507 6528-0679"
+   ],
+   [
+    "Quién decide",
+    "No aparece (las reseñas nombran a don Juan, Efraín y Lourdes)"
+   ],
+   [
+    "Contacto",
+    "+507 6528-0679 (WhatsApp según su Instagram)"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Santa Catalina, Panamá (la búsqueda paga del caso)",
+    "Seca: los hoteles con buena nota ya tienen web con motor o reserva. Detalle en busquedas/2026-12-28-hotel-santa-catalina-pa/descartes.md"
+   ],
+   [
+    "Ranchos de Chalia (Colón)",
+    "4,8 · 93 y 48 mil seguidores, pero Instagram parado desde nov 2025"
+   ],
+   [
+    "Vista Caribe, Bambu Hotel, Macolla Beach (Colón)",
+    "Instagram mínimo o no encontrado"
+   ],
+   [
+    "Ciel y Miel, Ordovician, Candy Rose, Basi (Colón)",
+    "Tienen web"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Hoy se reserva acá: su anuncio de Airbnb (Casa Amarilla) en el celu"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su perfil de anfitrión en Airbnb, donde están las 4 casas"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "El que la busca termina en Airbnb",
+  "fugas": [
+   [
+    "No tiene web: todo termina en Airbnb",
+    "La ficha de Google (4,7 · 54) no lleva a ningún sitio y las 4 casas solo se reservan con fechas y precio dentro de Airbnb, que cobra su comisión y se queda con el contacto del huésped."
+   ],
+   [
+    "Las 4 casas no se ven juntas en ningún lado",
+    "En Airbnb son 4 anuncios sueltos y en Instagram no hay una ficha por casa con capacidad, camas y precio."
+   ],
+   [
+    "Instagram manda a copiar un teléfono",
+    "Cada posteo dice «Reservas: +507 6528-0679» como texto, sin enlace ni precio. Probable: falta ver qué hay en el link de la bio."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: Airbnb o escribir al teléfono"
+   ],
+   [
+    "Anuncios en Meta",
+    "No aparecen (28 dic 2026)"
+   ],
+   [
+    "Precio de muestra en Airbnb",
+    "2 noches, 16 al 18 feb, 2 personas, con cargos: US$176 (Turquesa), US$286 (La Bruja), US$556 (Roja), US$562 (Amarilla)"
+   ],
+   [
+    "Precio directo",
+    "No existe publicado"
+   ],
+   [
+    "Probada en celu",
+    "No hay web; se abrieron la ficha de Google, el dominio estacionado y el anuncio de Airbnb en celu simulado de 390 px"
+   ]
+  ],
+  "frase": "Tus cuatro casas tienen 4,7 en Google y hoy no hay una sola página donde verlas juntas: el que quiere reservar termina en Airbnb.",
+  "capturas": [
+   [
+    "radiografia/google-maps-sin-web.png",
+    "Su ficha de Google, sin sitio web"
+   ],
+   [
+    "radiografia/dominio-estacionado.png",
+    "lamoradadelabruja.com: página estacionada"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Las cuatro casas juntas, con pedido directo por WhatsApp",
+  "como_tapa_las_fugas": [
+   "Una página propia para el botón de sitio web de Google y el link de la bio, con reserva directa por WhatsApp, sin pasar por Airbnb.",
+   "Las cuatro casas en una sola página, cada una con sus fotos, capacidad, camas y baños, y la opción de pedir varias para un grupo.",
+   "Un formulario (casa, llegada, salida, huéspedes, excursiones) que abre WhatsApp con el mensaje ya escrito, y un botón de WhatsApp flotante en toda la página."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: el nombre sobre la hamaca y la bahía"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "La Casa Amarilla con su ficha"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Los lofts"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "El pedido de fechas"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Casas que son una galería"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 5 cambios: foto repetida en el cierre, la casilla del formulario, el color del pie, el recorte del mural y un tope para la foto del cierre."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, chequeo.py ok sin avisos. Formulario y carruseles probados."
+ },
+ "pendientes": [
+  "Abrí el link de la bio de su Instagram desde tu celu: no se pudo leer desde la nube. Si ya lleva a una página propia, avisá antes del DM.",
+  "Pedile los precios directos por casa: la demo no muestra precios.",
+  "Pedile las fotos originales y clips de video: la demo no tiene video en el hero.",
+  "Confirmá cuántos entran en el Loft La Turquesa (el anuncio dice 2 camas) y si todas las casas admiten mascotas y tienen estacionamiento.",
+  "No hay toma de dron tuya de Portobelo: es la excusa para ofrecer filmar la bahía y el muelle.",
+  "El dominio lamoradadelabruja.com está a la venta: buen dato para la llamada."
+ ],
+ "no_decir": [
+  "Quién es el dueño o quién maneja la cuenta (no aparece).",
+  "Cuánto les cobra Airbnb ni qué parte de las reservas entra por ahí (no se sabe).",
+  "Que el dominio lamoradadelabruja.com fue de ellos (no se pudo verificar).",
+  "Que no están en Booking (no se pudo verificar)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Panamá). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá «La Morada de la Bruja Portobelo» en Google desde el celu y fijate que la ficha siga sin botón de sitio web. Abrí también el link de su bio: si ya lleva a una página propia con las casas, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 15 a mié 17 de febrero",
+    "pasos": [
+     "Lun 15: seguí @lamoradadelabruja y me gusta al posteo 5 (el arte de Sandra Eleta). https://www.instagram.com/p/DeHuQD2kSko/",
+     "Mar 16: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (las experiencias). Mirar sus historias. https://www.instagram.com/p/DgvIRGDiK56/",
+     "Mié 17: me gusta al posteo 1 (El Guardián de Portobelo). Mirar sus historias. https://www.instagram.com/p/DhBHbWtABPE/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 17 a sáb 20 de febrero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben una de las casas o una habitación",
+      "Qué casa. ¿Las piezas de las paredes son todas de artistas de Portobelo?"
+     ],
+     [
+      "Si suben la bahía o el muelle",
+      "Qué calma esa bahía. ¿Eso es desde el balcón de la Casa Roja?"
+     ],
+     [
+      "Si suben la lancha morada",
+      "Me encanta que la lancha también sea morada. ¿A qué playa salen con ella?"
+     ],
+     [
+      "Si suben tambores, congo o el pueblo",
+      "Qué fuerza tiene eso. ¿Pasa seguido en la calle de la casa?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 20: comentario en el posteo 5",
+      "Dormir rodeado de las fotos de Sandra Eleta. No hay otro lugar así en Panamá."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, del otro lado del Caribe panameño. Hago video con dron y páginas web para hoteles y casas con personalidad."
+     ],
+     [
+      "Mensaje 2",
+      "Lo que tienen ahí no se parece a nada: cuatro casas con arte en cada pared y muelle propio. Se nota en las reseñas."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por Airbnb o por mensaje directo?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 23 de febrero si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: fijate que la ficha de Google siga sin sitio web y abrí el link de su bio."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Te cuento algo que vi: tienen 4,7 en Google y cuatro casas únicas, pero no hay una página donde verlas juntas. El que quiere reservar termina en Airbnb o copiando el teléfono. Te armé cómo podría verse la de La Morada: https://la-morada-de-la-bruja-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have 4.7 on Google and four one-of-a-kind houses, but there is no page where people can see them together. Anyone who wants to book ends up on Airbnb or copying the phone number. I put together how La Morada's own site could look: https://la-morada-de-la-bruja-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Te queda bien mañana o el jueves? Son 15 minutos, a la hora que te sirva."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video). En 15 minutos lo vemos y te mando una propuesta con números."
+   ],
+   [
+    "«Con Airbnb nos alcanza»",
+    "¡Perfecto! Quédate con la propuesta como idea. Y si algún día quieren un video con dron de las casas y la bahía, me avisas."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para hoteles y operadores del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 27 si mandaste el mar 23)",
+    "Te dejo esto de nuevo por si se perdió: https://la-morada-de-la-bruja-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Qué parte de las reservas entra por Airbnb y cuál por mensaje directo?",
+  "¿Qué hay hoy en el link de la bio de Instagram?",
+  "¿Quién contesta el WhatsApp y cuánto tarda un fin de semana largo?"
+ ],
+ "demo": "https://la-morada-de-la-bruja-ramalab.vercel.app"
+}

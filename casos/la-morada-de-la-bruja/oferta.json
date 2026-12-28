@@ -1,0 +1,51 @@
+{
+  "slug": "la-morada-de-la-bruja",
+  "marca": "La Morada de la Bruja",
+  "idioma": "es",
+  "medido": "2026-12-28",
+  "titular": "Tus cuatro casas en una página propia",
+  "bajada": "Una web para La Morada de la Bruja: las cuatro casas juntas, cada una con sus fotos y su ficha, y un pedido de fechas que te llega por WhatsApp ya escrito.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no lleva a ninguna web",
+      "dato": "La Morada de la Bruja tiene 4,7 con 54 reseñas en Google y la ficha no tiene sitio web. Quien quiere ver fechas y precio termina en Airbnb.",
+      "fuente": "Google Maps, 28 de diciembre de 2026"
+    },
+    {
+      "titulo": "Las cuatro casas no se ven juntas",
+      "dato": "En Airbnb la Casa Amarilla, la Casa Roja, el Loft La Bruja y el Loft La Turquesa son cuatro anuncios separados. Hay que entrar al perfil del anfitrión para encontrarlas todas.",
+      "fuente": "tus anuncios de Airbnb, 28 de diciembre de 2026"
+    },
+    {
+      "titulo": "En Instagram el teléfono va como texto",
+      "dato": "Tus publicaciones dicen «Reservas: +507 6528-0679» sin enlace ni precio: hay que copiar el número y preguntar todo desde cero.",
+      "fuente": "tu Instagram @lamoradadelabruja, publicaciones de octubre a diciembre de 2026"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre en grande sobre la foto de las casas desde el muelle y un botón: Consultar fechas.",
+    "La Casa Amarilla, la Casa Roja y los dos lofts, cada uno con sus fotos, capacidad, camas, baños y servicios.",
+    "Un pedido con casa, llegada, salida y huéspedes que abre WhatsApp con todo escrito, también para grupos que piden varias casas.",
+    "El arte de las casas, la bahía y el pueblo, las preguntas de siempre, el mapa y toda la página en español y en inglés.",
+    "Lista para poner en el botón de sitio web de Google y en el enlace de la bio de Instagram."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "agente-instagram"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó «reservas con seña»: no sabemos cómo cobran hoy las reservas directas; si quieren calendario y seña en línea, se suma.",
+    "Opcionales: el dron a USD 250 (la bahía, el muelle y las casas desde el aire; Portobelo queda en Panamá, confirmá el traslado) y el asistente en Instagram.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Faltan del cliente: precios directos por casa, fotos originales, clips de video y confirmar quién decide.",
+    "No tiene dominio propio: lamoradadelabruja.com está estacionado y a la venta; si dice que sí, conviene comprarlo."
+  ],
+  "demo": "https://la-morada-de-la-bruja-ramalab.vercel.app",
+  "fecha": "2026-12-28",
+  "clave": "a41dfe"
+}
