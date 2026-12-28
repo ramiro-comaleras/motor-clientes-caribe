@@ -1,0 +1,51 @@
+{
+  "slug": "airwolf-buceo-san-andres",
+  "marca": "Airwolf",
+  "idioma": "es",
+  "medido": "2026-12-28",
+  "titular": "Tu página propia, con reservas por WhatsApp",
+  "bajada": "Una web para Airwolf: tus fotos bajo el agua arriba, cada experiencia con un solo precio y un pedido de reserva que te llega por WhatsApp ya escrito.",
+  "vimos": [
+    {
+      "titulo": "Tu página muestra el cartel de Wix",
+      "dato": "La web que enlaza tu ficha de Google es airwolfsaiproducti.wixsite.com y abre con la franja «Este sitio web fue creado con Wix. Crea el tuyo». No tiene Analytics ni píxel de Meta, y hay un anuncio tuyo activo en Meta desde el 22 de julio de 2026.",
+      "fuente": "tu web en un celular y la Biblioteca de anuncios de Meta, 28 de diciembre de 2026"
+    },
+    {
+      "titulo": "No hay un botón de WhatsApp para reservar",
+      "dato": "El botón principal abre una llamada telefónica, y «Reservar online» lista dos servicios llamados «Nombre del servicio» a US$ 19,99.",
+      "fuente": "tu web, páginas de inicio y «Reservar online»"
+    },
+    {
+      "titulo": "El mismo buceo aparece con tres precios",
+      "dato": "El buceo por primera vez figura a $180.000 en la portada, $140.000 en «Reservar online» y 120 mil dentro del combo.",
+      "fuente": "tu web, 28 de diciembre de 2026"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre en grande sobre una foto tuya bajo el agua y un botón: Arma tu plan.",
+    "El buceo por primera vez, parasail, paddle board, el tour a las islas, Noche Blanca y el combo, cada uno con lo que incluye y un solo precio.",
+    "Un pedido de reserva con plan, fecha, personas, hora y hotel que abre WhatsApp con todo escrito y el total calculado.",
+    "Las preguntas de siempre (pagos, cambios de fecha, impuestos), el mapa y toda la página en español y en inglés.",
+    "Lista para medir: cada pedido por WhatsApp queda registrado cuando se conecten Analytics y el píxel de tu anuncio."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "agente-instagram",
+    "video-dron"
+  ],
+  "portada": {
+    "hoy": "antes-movil.png",
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó «reservas con seña»: hoy cobran el adelanto por Nequi, Bold, Bancolombia y DaviPlata; si quieren cobrarlo en línea desde la web, se suma.",
+    "Opcionales: el asistente en Instagram y Messenger (su anuncio manda a Messenger y tienen 31 mil seguidores) y el dron a USD 250 (precio tuyo del 7-dic-2026). La marca está en San Andrés, Colombia: confirmá el traslado antes de mandar la propuesta.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Faltan del cliente: el precio vigente del buceo y del combo, clips de video, foto de la Noche Blanca y confirmar que el +57 320 209 9879 tiene WhatsApp.",
+    "No tiene dominio propio: si dice que sí, hay que comprarle uno."
+  ],
+  "demo": "https://airwolf-buceo-san-andres-ramalab.vercel.app",
+  "fecha": "2026-12-28",
+  "clave": "f9591f"
+}

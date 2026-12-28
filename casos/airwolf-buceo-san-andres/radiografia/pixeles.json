@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "url": "https://airwolfsaiproducti.wixsite.com/airwolfsaiproducti-1",
+  "url_final": "https://airwolfsaiproducti.wixsite.com/airwolfsaiproducti-1",
+  "estado_http": 200,
+  "nombre": "Airwolf buceo San Andrés",
+  "titulo": "Inicio | Air Wolf sai production",
+  "idioma_html": "es",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [
+    "https://instagram.com/airwolf.buceo.sanandres?utm_source=qr"
+  ],
+  "botones_principales": [
+    {
+      "texto": "Conozca más",
+      "href": "tel:+573202099879",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 962
+    },
+    {
+      "texto": "Parasail tour Precio $ 230.000",
+      "href": "https://airwolfsaiproducti.wixsite.com/airwolfsaiproducti-1/product-page/parasail-tour",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1425
+    },
+    {
+      "texto": "(57) 320 209 9879",
+      "href": "tel:(57) 320 209 9879",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 7788
+    },
+    {
+      "texto": "(123) 4567-8910",
+      "href": "tel:(123) 4567-8910",
+      "destino": "telefono",
+      "primera_pantalla": false,
+      "y_px": 7834
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": false,
+    "botones": []
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "instagram": "https://instagram.com/airwolf.buceo.sanandres?utm_source=qr"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Airwolf+buceo+San+Andr%C3%A9s&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=airwolfsaiproducti.wixsite.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

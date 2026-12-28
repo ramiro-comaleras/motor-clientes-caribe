@@ -1,0 +1,306 @@
+{
+ "marca": "Airwolf",
+ "tipo": "Operador de turismo: buceo por primera vez, parasail y tours",
+ "rubro": "Buceo",
+ "lugar": "San Andrés isla, Colombia",
+ "instagram": "airwolf.buceo.sanandres",
+ "en_una_frase": "Tiene 5,0 con 461 reseñas en Google, 31 mil seguidores y un anuncio pago en Meta, y su única web es un Wix gratis con el cartel de Wix arriba y sin botón de WhatsApp. Le armamos la página propia con un precio por experiencia y el pedido que sale escrito por WhatsApp.",
+ "ofrecer_primero": "La página web de Airwolf con pedido por WhatsApp y medición (ya está la demo). Después, el asistente de WhatsApp para precios y horarios, y video con dron.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "5,0 con 461 reseñas y una web gratis de Wix",
+  "por_que": [
+   "Su única web es airwolfsaiproducti.wixsite.com, con el cartel «Este sitio web fue creado con Wix» arriba (28 dic 2026).",
+   "Paga un anuncio en Meta desde el 22 jul 2026: ya invierte en conseguir clientes.",
+   "31.099 seguidores y posteo casi diario en diciembre: tiene con qué llenar una web."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "31.099 seguidores · 312 publicaciones · último posteo 27 dic 2026"
+   ],
+   [
+    "Web",
+    "Wix gratis, sin dominio propio, pie «©2021»"
+   ],
+   [
+    "Google",
+    "5,0 · 461 reseñas (28 dic 2026) · ficha «Centro de buceo»"
+   ],
+   [
+    "Reserva hoy",
+    "Teléfono, formulario, chat de Wix o mensaje de Instagram"
+   ],
+   [
+    "Quién decide",
+    "Michael, guía y cara de la marca (su web). Apellido: no aparece"
+   ],
+   [
+    "Contacto",
+    "+57 320 209 9879 · airwolfsaiproduction@gmail.com"
+   ],
+   [
+    "WhatsApp en ese número",
+    "No se pudo verificar"
+   ]
+  ],
+  "descartadas": [
+   [
+    "San Andres Divers",
+    "Sin web, 4,3 · 379 y 11.390 seguidores: buena segunda opción, no medida a fondo"
+   ],
+   [
+    "Eliecerdive",
+    "Sin web, 5,0 · 334; Instagram chico (2.118), último posteo 2 nov"
+   ],
+   [
+    "Banda Dive y Sea Pride",
+    "Tienen web que anda, con WhatsApp"
+   ],
+   [
+    "Hoteles de Santa Catalina, Panamá (búsqueda del caso 2)",
+    "Seca: ver busquedas/2026-12-28-hotel-santa-catalina-pa/descartes.md"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web hoy en el celu: el cartel de Wix arriba de todo"
+   ],
+   [
+    "antes-escritorio.png",
+    "Su web hoy en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Paga un anuncio y manda a la gente a un Wix gratis",
+  "fugas": [
+   [
+    "Paga anuncio y no tiene web propia ni medición",
+    "Anuncio activo en Meta desde el 22 jul 2026; la única web es un Wix gratis con el cartel de Wix, sin píxel ni Analytics."
+   ],
+   [
+    "No hay botón de WhatsApp para reservar",
+    "El botón principal abre una llamada y «Reservar online» lista servicios de plantilla («Nombre del servicio US$ 19,99»)."
+   ],
+   [
+    "Tres precios para el mismo buceo",
+    "El buceo por primera vez figura a $180.000, $140.000 y 120 mil según la página; el combo a $350.000 y «300 mil»."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino: llamar o llenar un formulario"
+   ],
+   [
+    "Anuncios en Meta",
+    "1 activo de «airwolfsaiproduction», con botón a Messenger (28 dic 2026)"
+   ],
+   [
+    "Idiomas",
+    "Web en español, con precios también en dólares"
+   ],
+   [
+    "OTAs",
+    "No aparece (una búsqueda, 28 dic)"
+   ],
+   [
+    "Probada en celu",
+    "28 dic 2026, tres cargas en celu simulado de 390 px; la web anda, lo marcado es lo que se lee en ella"
+   ]
+  ],
+  "frase": "Tienes 5,0 con 461 reseñas en Google y la página que te representa todavía tiene el cartel de Wix y un servicio de plantilla a 19,99 dólares.",
+  "capturas": [
+   [
+    "radiografia/reservar-online-movil.png",
+    "«Reservar online» en su web: servicios de plantilla"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Airwolf bajo el agua, con precio y pedido por WhatsApp",
+  "como_tapa_las_fugas": [
+   "Página propia sin cartel de Wix, lista para medir: cada pedido por WhatsApp queda marcado para Analytics y el píxel de Meta, y hay un panel del dueño de muestra.",
+   "Un armador de reserva (plan, fecha, personas, hora y hotel) manda el pedido escrito por WhatsApp, y hay un botón de WhatsApp flotante en toda la página.",
+   "Un solo precio por experiencia, con el total calculado según cuántos son y la aclaración de que se confirma por WhatsApp."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: el nombre sobre una foto suya bajo el agua"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Datos y buceo por primera vez"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Los tours en tarjetas"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "La promoción del combo"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "El armador de reserva"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Quién te lleva: Michael"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió un degradado detrás del encabezado en el celu (el selector de idioma se perdía sobre el agua clara) y un tope para la foto del hero a 2560 px."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, chequeo.py ok sin avisos."
+ },
+ "pendientes": [
+  "Probá que el +57 320 209 9879 tenga WhatsApp antes de mostrar la demo: todos los botones lo usan.",
+  "Preguntale cuál es el precio del buceo (180, 140 o 120 mil) y del combo (350 o 300 mil); la demo usa 180 y 350.",
+  "Pedile clips de video de buceo y parasail: la demo no tiene video en el hero.",
+  "Pedile una foto de la Noche Blanca: esa tarjeta va sin foto.",
+  "En la foto de parasail se ven caras de clientas: pedí el ok de la marca antes de la web real.",
+  "No hay toma de dron tuya de San Andrés: es la excusa para ofrecer filmar.",
+  "Mirá en la Biblioteca de anuncios de Meta que el anuncio siga activo antes de la llamada."
+ ],
+ "no_decir": [
+  "El apellido de Michael o que él maneja la cuenta (no aparece).",
+  "Que el +57 320 209 9879 es su WhatsApp (no se pudo verificar).",
+  "A dónde manda el anuncio ni cuánto gasta (no se sabe).",
+  "Que no están en TripAdvisor o Viator (solo se hizo una búsqueda)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Colombia). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: abrí su web desde el celu (el botón de sitio web de su ficha de Google) y fijate que siga siendo la de Wix con el cartel arriba. Si la cambiaron, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 8 a mié 10 de febrero",
+    "pasos": [
+     "Lun 8: seguí @airwolf.buceo.sanandres y me gusta al posteo 4 (la tortuga). https://www.instagram.com/p/Dg5PD72AXoN/",
+     "Mar 9: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (el primer buceo). Mirar sus historias. https://www.instagram.com/p/Dg_Y1Wnlub1/",
+     "Mié 10: me gusta al posteo 2 (el reel de Cousteau). Mirar sus historias. https://www.instagram.com/p/DhGHKyNuVPF/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 10 a sáb 13 de febrero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben un buceo",
+      "Qué visibilidad. ¿A cuántos metros están ahí?"
+     ],
+     [
+      "Si suben la estatua de Poseidón o el ancla",
+      "Ese punto es una postal. ¿Se llega en el buceo de primera vez?"
+     ],
+     [
+      "Si suben parasail",
+      "Qué vista del mar de los siete colores. ¿Cuánto dura el vuelo?"
+     ],
+     [
+      "Si suben una tortuga o un cardumen",
+      "Tremendo. ¿Eso lo ven seguido o fue día de suerte?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 13: comentario en el posteo 4",
+      "Mirar sin invadir. Así da gusto ver bucear."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, Panamá, otro pedazo de Caribe. Hago video con dron y páginas web para operadores de buceo y tours."
+     ],
+     [
+      "Mensaje 2",
+      "5,0 con 461 reseñas en Google no lo tiene casi nadie. Se nota cómo cuidan a la gente en su primer buceo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por Instagram o por llamada?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 16 de febrero si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: abrí su web desde el celu (el botón de sitio web de su ficha de Google) y fijate que siga siendo la de Wix con el cartel arriba. Si la cambiaron, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Te cuento algo que vi: tienen 5,0 en Google con 461 opiniones y 31 mil seguidores, pero la página de hoy todavía muestra el cartel de Wix y no tiene botón de WhatsApp para reservar. Te armé cómo podría verse la de Airwolf: https://airwolf-buceo-san-andres-ramalab.vercel.app ¿La vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have 5.0 on Google from 461 reviews and 31k followers, but today's site still shows the Wix banner and has no WhatsApp button to book. I put together how Airwolf's own site could look: https://airwolf-buceo-san-andres-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Te queda bien mañana o el jueves? Son 15 minutos, a la hora que no estés en el agua."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video). En 15 minutos lo vemos y te mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos página» / «Con Instagram nos alcanza»",
+    "¡Perfecto! Quédate con la propuesta como idea. Y si algún día quieren video con dron del parasail, me avisas."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para operadores de turismo del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 20 si mandaste el mar 16)",
+    "Te dejo esto de nuevo por si se perdió: https://airwolf-buceo-san-andres-ramalab.vercel.app Si no es el momento, me dices y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuál es hoy el precio del buceo por primera vez: 180, 140 o 120 mil?",
+  "¿A dónde manda el anuncio de Meta y cuántos mensajes les trae por semana?",
+  "¿Quién contesta los mensajes y cuánto tarda en temporada alta?"
+ ],
+ "demo": "https://airwolf-buceo-san-andres-ramalab.vercel.app"
+}

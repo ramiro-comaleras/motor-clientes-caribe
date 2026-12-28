@@ -1,0 +1,48 @@
+{
+  "slug": "airwolf-buceo-san-andres",
+  "marca": "Airwolf",
+  "acento": "#e2552b",
+  "oscuro": "#062a3f",
+  "fondo": "#f6fbfc",
+  "display": "\"DM Serif Display\",Georgia,serif",
+  "texto": "\"Manrope\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedidos por WhatsApp",
+    "en": "WhatsApp requests"
+  },
+  "items_titulo": {
+    "es": "Planes más vistos",
+    "en": "Most viewed plans"
+  },
+  "items": [
+    {
+      "es": "Buceo por primera vez",
+      "en": "First dive"
+    },
+    {
+      "es": "Parasail",
+      "en": "Parasail"
+    },
+    {
+      "es": "Súper combo: buceo + parasail",
+      "en": "Super combo: dive + parasail"
+    },
+    {
+      "es": "Tour Paddle Board",
+      "en": "Paddle Board Tour"
+    },
+    {
+      "es": "Tour VIP a las islas",
+      "en": "VIP islands tour"
+    },
+    {
+      "es": "Tour Noche Blanca",
+      "en": "White Night tour"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 30,
+  "clave_idioma": "aw-idioma"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "airwolf-buceo-san-andres",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Airwolf",
+  "instagram": "airwolf.buceo.sanandres",
+  "lugar": "San Andrés isla, Colombia",
+  "plan": {
+    "t1": {
+      "desde": "2027-02-08",
+      "hasta": "2027-02-10",
+      "pasos": [
+        {
+          "fecha": "2027-02-08",
+          "texto": "Lun 8: seguí @airwolf.buceo.sanandres y me gusta al posteo 4 (la tortuga). https://www.instagram.com/p/Dg5PD72AXoN/"
+        },
+        {
+          "fecha": "2027-02-09",
+          "texto": "Mar 9: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (el primer buceo). Mirar sus historias. https://www.instagram.com/p/Dg_Y1Wnlub1/"
+        },
+        {
+          "fecha": "2027-02-10",
+          "texto": "Mié 10: me gusta al posteo 2 (el reel de Cousteau). Mirar sus historias. https://www.instagram.com/p/DhGHKyNuVPF/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-02-10",
+      "hasta": "2027-02-13"
+    },
+    "t4": {
+      "tope": "2027-02-16"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-02-08"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-28"
+}
