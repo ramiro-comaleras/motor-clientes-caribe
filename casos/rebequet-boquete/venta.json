@@ -12,6 +12,12 @@
       "evento": "nota",
       "nota": "me gusta al posteo 4 (los cuatro croissants); historia: dos perros en la terraza, 'We love our four-legged visitors'",
       "por": "Claude"
+    },
+    {
+      "fecha": "2026-12-30",
+      "evento": "nota",
+      "nota": "me gusta al posteo 5 (cómo hacen el Geisha Nog); historias: repost de un chai en vaso navideño y de un cumpleaños 'entre montañas y café'",
+      "por": "Claude"
     }
   ],
   "trato": null,
@@ -59,5 +65,5 @@
     "mrr": 0,
     "mensualidades_cobradas": 0
   },
-  "actualizado": "2026-12-29"
+  "actualizado": "2026-12-30"
 }
