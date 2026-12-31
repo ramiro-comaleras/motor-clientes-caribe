@@ -1,11 +1,11 @@
 {
   "slug": "monkey-point-tours",
   "creado": "2026-12-31T00:11:12+00:00",
-  "actualizado": "2026-12-31T00:52:14+00:00",
-  "siguiente": "comunicador",
-  "en_curso": "comunicador",
+  "actualizado": "2026-12-31T00:53:24+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
   "rondas": 1,
-  "nota": "APROBADA; URL en url.txt",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias)",
   "historial": [
     {
       "fecha": "2026-12-31T00:11:12+00:00",
@@ -63,6 +63,14 @@
       "fecha": "2026-12-31T00:52:14+00:00",
       "accion": "tomar",
       "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-31T00:53:24+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias)",
+      "rondas": 1
     }
   ]
 }
