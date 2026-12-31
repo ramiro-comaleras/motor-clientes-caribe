@@ -28,7 +28,7 @@
 - No hubo hilo de buscador: la ficha se armó con la lista del viaje y lo medido el 30 dic.
 - Se bajó el PDF de la carta de su Drive público (533 MB) para leerla: de ahí salen los 36 precios y las fotos de plato de la demo. El PDF no quedó en el repo.
 - Los botones de WhatsApp de la demo no llevan número (no publican ninguno): abren WhatsApp con el mensaje escrito y la persona elige el contacto.
-- La demo no ofrece reserva de mesa, porque no consta que las tomen: ofrece pedido para llevar (Google lo muestra) y «preguntar si hay mesa».
+- La demo no ofrece reserva de mesa: la bio que leyó el buscador dice «servicio sin reservación previa». Por eso ofrece pedido para llevar (Google lo muestra) y «preguntar si hay mesa».
 - Tipografía pesada (Fugaz One) a propósito: es la de su carta, y la distingue de Sol del Caribe, que queda a 4 km.
 - Tiempo 1 en la semana del 15 de marzo: las tres anteriores son de Sol del Caribe, Monkey Point Tours y Lidia's Place.
 - Gasto: 0 créditos de SerpAPI y de Hunter.
