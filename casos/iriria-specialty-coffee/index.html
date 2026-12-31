@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2316130f'/%3E%3Cellipse cx='50' cy='54' rx='15' ry='22' fill='none' stroke='%23c9a23a' stroke-width='5'/%3E%3Cpath d='M50 12v12M28 18l6 10M72 18l-6 10' stroke='%23c9a23a' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Iriria Specialty Coffee · Puerto Viejo y Playa Cocles</title>
+<meta name="description" content="Iriria Specialty Coffee: la primera cafetería de especialidad del Caribe de Costa Rica. Coffee House en Puerto Viejo centro y Coffee Truck en Playa Cocles. La carta explicada, horarios, ropa y eventos.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16130f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#16130f;      /* el negro de su cartel y de sus camisetas */
+  --carbon:#201c17;
+  --oro:#c9a23a;        /* el dorado de su logo y de las bandas de la carta */
+  --oro-claro:#e4c466;
+  --papel:#f5f0e4;      /* el papel de su carta impresa */
+  --verde:#2c4239;      /* los azulejos verdes de la barra */
+  --suave:#6a6257;
+  --display:"Josefin Sans","Century Gothic",sans-serif;
+  --texto:"DM Sans",system-ui,sans-serif;
+  --margen:clamp(20px,5vw,72px);
+  --ancho:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:110px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;text-transform:uppercase;letter-spacing:.08em}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+
+.franja{background:#0c0a08;color:#e6dcc8;font-size:.6875rem;letter-spacing:.05em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+.etiqueta{display:block;font:600 .72rem/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;color:var(--oro)}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;background:var(--oro);color:var(--tinta);font:700 .76rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.boton:hover{background:var(--oro-claro)}
+.boton.linea{background:none;border:1px solid currentColor;color:inherit}
+.boton.linea:hover{background:rgba(127,127,127,.12)}
+.boton.chico{min-height:42px;padding:0 20px;font-size:.7rem}
+.boton svg{width:18px;height:18px}
+
+.cabecera{position:fixed;top:28px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px var(--margen);color:#fff;transition:background .3s ease,top .3s ease}
+.cabecera.fija{top:0;background:rgba(22,19,15,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sello{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.sello .bicho{width:38px;height:38px;color:var(--oro-claro)}
+.sello b{font:400 1.05rem/1 var(--display);letter-spacing:.3em;text-transform:uppercase;padding-top:3px;opacity:0;transition:opacity .3s ease}
+.cabecera.fija .sello b{opacity:1}
+.cabecera .lado{display:flex;align-items:center;gap:8px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:#fff;font:600 .7rem/1 var(--texto);letter-spacing:.12em;min-height:40px;padding:0 12px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--oro);color:var(--tinta)}
+.cabecera .boton.chico{display:none}
+@media (min-width:900px){html.bajo .cabecera .boton.chico{display:inline-flex}}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;min-height:44px;padding:0 0 0 10px;cursor:pointer;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase}
+.abre-menu i{display:block;width:26px;height:11px;border-top:1.5px solid var(--oro-claro);border-bottom:1.5px solid var(--oro-claro)}
+
+.hero{position:relative;height:calc(100svh - 28px);min-height:560px;background:var(--tinta);color:#fff;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .v-pc{display:none}
+@media (min-width:760px){.hero .v-movil{display:none}.hero .v-pc{display:block}}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(22,19,15,.8) 0%,rgba(22,19,15,.6) 14%,rgba(22,19,15,.38) 28%,rgba(22,19,15,.16) 40%,rgba(22,19,15,.05) 50%,rgba(22,19,15,0) 58%),linear-gradient(to bottom,rgba(22,19,15,.4) 0,rgba(22,19,15,0) 16%)}
+.hero .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(34px,7vh,72px);max-width:540px;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.hero .etiqueta{color:var(--oro-claro)}
+.hero h1{font-size:clamp(3.4rem,8.4vw,6rem);font-weight:300;line-height:.95;letter-spacing:.2em;margin:0 0 6px -.04em}
+.hero .sub{font:400 .78rem/1 var(--display);letter-spacing:.52em;text-transform:uppercase;margin-bottom:18px;color:#fff}
+.hero p{font-size:1.0625rem;line-height:1.5;font-weight:500;max-width:27em;margin-bottom:24px}
+
+.hoy{background:var(--oro);color:var(--tinta);text-align:center;padding:13px var(--margen);font-size:.92rem;font-weight:500}
+.hoy b{font-weight:700}
+
+section{position:relative}
+.dentro{max-width:var(--ancho);margin:0 auto;padding:0 var(--margen)}
+.aire{padding:clamp(72px,10vw,140px) 0}
+h2{font-size:clamp(1.7rem,3vw,2.6rem);font-weight:300;line-height:1.15;margin-bottom:18px}
+.texto p{color:var(--suave);max-width:34em}
+.texto p+p{margin-top:12px}
+.lista{list-style:none;margin:26px 0 30px;padding:0;border-top:1px solid rgba(22,19,15,.16)}
+.lista li{padding:13px 0;border-bottom:1px solid rgba(22,19,15,.16);display:flex;flex-direction:column;gap:2px}
+.lista b{font-weight:600}
+.lista small{font-size:.92rem;color:var(--suave)}
+
+/* C · mitad y mitad al borde */
+.mitad{display:grid;background:var(--papel)}
+.mitad .foto{position:relative;min-height:66svh;overflow:hidden}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:linear-gradient(to top,var(--papel),rgba(245,240,228,0))}
+.mitad .texto{padding:48px var(--margen) 80px}
+@media (min-width:900px){
+  .mitad{grid-template-columns:56% 44%;min-height:80vh;max-width:1800px;margin:0 auto}
+  .mitad.alreves{grid-template-columns:44% 56%}
+  .mitad.alreves .foto{order:2}
+  .mitad .foto{min-height:0}
+  .mitad .foto::after{left:auto;top:0;bottom:0;right:0;width:14%;height:auto;background:linear-gradient(to left,var(--papel),rgba(245,240,228,0))}
+  .mitad.alreves .foto::after{right:auto;left:0;background:linear-gradient(to right,var(--papel),rgba(245,240,228,0))}
+  .mitad .texto{align-self:center;padding:72px clamp(40px,6vw,110px)}
+}
+.mitad.oscura{background:var(--tinta);color:var(--papel)}
+.mitad.oscura .texto p{color:#cfc5b3}
+.mitad.oscura .foto::after{background:linear-gradient(to top,var(--tinta),rgba(22,19,15,0))}
+@media (min-width:900px){.mitad.oscura .foto::after{background:linear-gradient(to left,var(--tinta),rgba(22,19,15,0))}}
+.mitad.oscura .lista,.mitad.oscura .lista li{border-color:rgba(245,240,228,.18)}
+.mitad.oscura .lista small{color:#cfc5b3}
+
+/* la carta: el papel de su carta, con las bandas doradas */
+.carta{background:var(--tinta);color:var(--papel)}
+.carta .cabeza{text-align:center;max-width:44em;margin:0 auto clamp(40px,5vw,64px)}
+.carta .cabeza .bicho{width:70px;height:70px;color:var(--oro);margin:0 auto 14px}
+.carta .cabeza p{color:#cfc5b3;margin:0 auto}
+.chips{position:sticky;top:60px;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:12px var(--margen);margin:0 0 40px;background:rgba(22,19,15,.95);scrollbar-width:none;border-top:1px solid rgba(201,162,58,.35);border-bottom:1px solid rgba(201,162,58,.35)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;color:var(--oro-claro);font:600 .74rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.chips a:hover{background:var(--oro);color:var(--tinta)}
+@media (min-width:1000px){.chips{justify-content:center}}
+.columnas{display:grid;gap:48px clamp(40px,6vw,90px)}
+@media (min-width:900px){.columnas{grid-template-columns:1fr 1fr;align-items:start}}
+.columna{display:grid;gap:48px;min-width:0}
+.grupo{scroll-margin-top:130px;min-width:0}
+.grupo h3{font-size:1.02rem;font-weight:600;letter-spacing:.2em;background:var(--oro);color:var(--tinta);padding:10px 14px 7px;margin-bottom:12px}
+.grupo .gnota{font-size:.9rem;color:#cfc5b3;margin-bottom:6px;max-width:38em}
+.cab-precio{display:flex;justify-content:flex-end;gap:0;font:600 .66rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--oro-claro);margin-top:12px}
+.cab-precio>span,.precio{flex:none;width:74px;text-align:right}
+.grupo ul{list-style:none;margin:4px 0 0;padding:0}
+.grupo li{padding:11px 0;border-bottom:1px solid rgba(245,240,228,.13)}
+.fila{display:flex;align-items:baseline;gap:8px}
+.plato{font-weight:600;font-size:1rem;min-width:0;letter-spacing:.02em}
+.puntos{flex:1;min-width:12px;border-bottom:1px dotted rgba(245,240,228,.3);transform:translateY(-4px)}
+.precio{font-weight:600;color:var(--oro-claro);font-variant-numeric:tabular-nums}
+.precio.sin{font-weight:500;font-size:.82rem;color:#b9ae9a;width:auto}
+.grupo li small{display:block;font-size:.88rem;color:#cfc5b3;margin-top:2px;max-width:34em;padding-right:20px}
+.carta .pie{margin-top:48px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.carta .pie p{color:#b9ae9a;font-size:.86rem;max-width:40em}
+
+/* D · galería de bebidas */
+.tira{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--margen) 18px;margin:64px 0 0;scrollbar-width:thin;scrollbar-color:rgba(201,162,58,.6) transparent}
+.tira img{flex:0 0 min(74vw,340px);width:min(74vw,340px);aspect-ratio:4/5;object-fit:cover;border-radius:14px;scroll-snap-align:center}
+@media (min-width:1500px){.tira{justify-content:center}}
+
+/* B · toma de Rama */
+.toma{height:88svh;min-height:520px;background:#0e2a2b;color:#fff;overflow:hidden}
+.toma video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.toma .t-movil{display:block}.toma .t-pc{display:none}
+@media (min-width:760px){.toma .t-movil{display:none}.toma .t-pc{display:block}}
+.toma::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:72px;background:linear-gradient(to bottom,var(--tinta),rgba(22,19,15,0))}
+.toma::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,30,28,.74) 0%,rgba(14,30,28,.52) 14%,rgba(14,30,28,.3) 26%,rgba(14,30,28,.1) 38%,rgba(14,30,28,0) 48%)}
+.toma .funde{position:absolute;z-index:1;left:0;right:0;bottom:0;height:64px;background:linear-gradient(to top,var(--papel),rgba(245,240,228,0))}
+.toma .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(84px,12vh,120px);text-align:center;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.toma h2{margin-bottom:10px}
+.toma p{font-weight:500}
+.toma small{display:block;margin-top:14px;font-size:.74rem;letter-spacing:.06em;opacity:.9}
+
+/* dos locales */
+.locales{background:var(--papel)}
+.locales .cabeza{max-width:40em;margin-bottom:clamp(36px,5vw,60px)}
+.par{display:grid;gap:56px}
+@media (min-width:900px){.par{grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,64px);align-items:start}}
+.local{min-width:0}
+.local .foto{border-radius:16px;overflow:hidden;aspect-ratio:4/5;margin-bottom:26px}
+.local .foto img{width:100%;height:100%;object-fit:cover}
+.local h3{font-size:1.5rem;font-weight:300;margin-bottom:6px}
+.local>p{color:var(--suave);max-width:32em}
+.horario{list-style:none;margin:18px 0 0;padding:6px 18px;background:#fff;border-radius:14px}
+.horario li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(22,19,15,.1);font-size:.95rem}
+.horario li:last-child{border-bottom:0}
+.horario li.es-hoy{font-weight:700}
+.mapa{border-radius:16px;overflow:hidden;margin-top:14px;background:#ddd}
+.mapa iframe{display:block;width:100%;height:260px;border:0}
+.direccion{background:#fff;color:var(--tinta);border-radius:14px;padding:16px 18px;margin-top:14px}
+.direccion b{display:block}
+.direccion span{color:var(--suave);font-size:.95rem}
+.local .otros{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+
+/* E · respiro */
+.respiro{background:var(--verde);color:var(--papel);text-align:center}
+.respiro .bicho{width:64px;height:64px;margin:0 auto 22px;color:var(--oro-claro)}
+.respiro blockquote{margin:0 auto;max-width:17em;font:300 clamp(1.6rem,3.6vw,2.6rem)/1.3 var(--display);letter-spacing:.06em;text-transform:uppercase;text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .72rem/1.4 var(--texto);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--oro-claro)}
+
+/* F · datos */
+.datos{background:var(--papel);text-align:center}
+.cifras{display:grid;gap:34px;margin-bottom:44px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(4,1fr)}}
+.cifras b{display:block;font:300 clamp(3rem,5.6vw,4.4rem)/1 var(--display);color:var(--tinta);letter-spacing:.04em}
+.cifras span{display:block;margin-top:8px;font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.nombran{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;padding:0;margin:18px auto 0;max-width:760px}
+.nombran li{background:var(--tinta);color:var(--papel);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:500}
+.nombran li b{color:var(--oro-claro);margin-left:6px}
+.datos .fuente{margin-top:22px;font-size:.8rem;color:var(--suave)}
+
+/* ronda 1 del director de arte: el cartel luminoso entero y las cerezas sin estirar */
+#eventos .foto{background:#060806;min-height:46svh}
+#eventos .foto img{object-fit:contain}
+#eventos .foto::after{background:linear-gradient(to top,var(--tinta),rgba(22,19,15,0))}
+@media (min-width:900px){#eventos .foto{min-height:0}#eventos .foto::after{background:linear-gradient(to left,var(--tinta),rgba(22,19,15,0))}
+  #origen{min-height:0;max-width:1500px}#origen .foto{align-self:center;aspect-ratio:991/591;max-width:991px}}
+#origen .foto{min-height:44svh}
+@media (min-width:900px){#origen .foto{min-height:0}}
+#origen{background:var(--tinta)}
+/* en pantallas muy anchas el fondo oscuro llega a los bordes */
+.mitad.oscura{box-shadow:0 0 0 100vmax var(--tinta);clip-path:inset(0 -100vmax)}
+/* ropa */
+.ropa .dentro{display:grid;gap:44px;align-items:center}
+.postales{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.postales img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.postales img:last-child{margin-top:40px}
+@media (min-width:900px){.ropa .dentro{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(48px,6vw,96px)}.postales{gap:22px;max-width:620px}}
+.ropa{background:#fff}
+
+/* eventos */
+form{display:grid;gap:14px;margin-top:26px;max-width:460px}
+label{display:grid;gap:6px;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cfc5b3}
+input,select{width:100%;min-height:50px;border-radius:12px;border:1px solid rgba(245,240,228,.3);background:rgba(245,240,228,.06);color:#fff;font:500 1rem var(--texto);padding:0 14px;color-scheme:dark}
+select option{color:#111}
+
+footer{background:#0c0a08;color:#cfc5b3;padding:48px var(--margen) 110px;font-size:.88rem;text-align:center}
+footer .sello{justify-content:center;margin-bottom:14px}
+footer .sello b{opacity:1;font-size:1.3rem}
+footer a{color:#f1e7d2}
+footer p{margin-top:8px}
+
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .25s ease}
+.wa-flota:hover{transform:scale(1.06)}
+.wa-flota svg{width:30px;height:30px}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+
+/* menú de pantalla completa: su cartel, negro con rayos dorados */
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--tinta);color:var(--papel);display:flex;flex-direction:column;justify-content:center;padding:88px var(--margen) 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s;overflow:hidden}
+.menu-pleno .bicho{position:absolute;right:-70px;bottom:-60px;width:min(78vw,520px);height:min(78vw,520px);color:var(--oro);opacity:.22}
+.menu-pleno>*{position:relative;z-index:1}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;padding:0 4px;background:none;border:0;border-bottom:1px solid var(--oro);color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;gap:4px;margin-bottom:30px}
+.menu-pleno nav a{display:block;padding:7px 0;font:300 clamp(1.7rem,6.6vw,2.8rem)/1.15 var(--display);letter-spacing:.16em;text-decoration:none;text-transform:uppercase;opacity:0;transform:translateX(-18px);transition:opacity .45s ease,transform .45s ease,color .2s ease}
+.menu-pleno nav a:hover{color:var(--oro-claro)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+html.menu-abierto .menu-pleno nav a:nth-child(2){transition-delay:.05s}html.menu-abierto .menu-pleno nav a:nth-child(3){transition-delay:.1s}html.menu-abierto .menu-pleno nav a:nth-child(4){transition-delay:.15s}html.menu-abierto .menu-pleno nav a:nth-child(5){transition-delay:.2s}
+.menu-pleno .boton{align-self:flex-start}
+.menu-pleno .dato{margin-top:20px;font-size:.95rem;color:#cfc5b3}
+
+.js .revela{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .revela{opacity:1;transform:none;transition:none}
+  .menu-pleno nav a{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="franja">Propuesta para Iriria Specialty Coffee · Rama Lab</div>
+
+<header class="cabecera" id="cabecera">
+  <a class="sello" href="#inicio" aria-label="Iriria"><svg class="bicho" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="32" cy="35" rx="8.5" ry="12"/><path d="M32 24c-3 5-3 17 0 23"/><path d="M27 23c0-4 10-4 10 0"/><path d="M24 30l-6-3M24 36h-7M25 42l-6 4M40 30l6-3M40 36h7M39 42l6 4"/><path d="M32 6v7M20 9l3 6M44 9l-3 6M10 17l6 4M54 17l-6 4M5 29l7 1M59 29l-7 1"/></g></svg><b>Iriria</b></a>
+  <div class="lado">
+    <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+    <a class="boton chico" href="#carta"><span data-lang="es">La carta</span><span data-lang="en">Menu</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><span data-lang="es">Menú</span><span data-lang="en">Menu</span><i></i></button>
+  </div>
+</header>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <svg class="bicho" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="32" cy="35" rx="8.5" ry="12"/><path d="M32 24c-3 5-3 17 0 23"/><path d="M27 23c0-4 10-4 10 0"/><path d="M24 30l-6-3M24 36h-7M25 42l-6 4M40 30l6-3M40 36h7M39 42l6 4"/><path d="M32 6v7M20 9l3 6M44 9l-3 6M10 17l6 4M54 17l-6 4M5 29l7 1M59 29l-7 1"/></g></svg>
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav>
+    <a href="#carta"><span data-lang="es">La carta</span><span data-lang="en">The menu</span></a>
+    <a href="#locales"><span data-lang="es">Dos locales</span><span data-lang="en">Two spots</span></a>
+    <a href="#origen"><span data-lang="es">El café</span><span data-lang="en">The coffee</span></a>
+    <a href="#ropa"><span data-lang="es">Ropa</span><span data-lang="en">Apparel</span></a>
+    <a href="#eventos"><span data-lang="es">Eventos</span><span data-lang="en">Events</span></a>
+  </nav>
+  <a class="boton" href="#" data-wa="general"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3.5 29l6.600-1.700c1.8 1 3.8 1.5 5.900 1.5 7.2 0 13-5.700 13-12.8S23.2 3 16 3zm0 23.400c-1.900 0-3.700-.5-5.300-1.5l-.4-.2-3.900 1 1-3.8-.2-.4a10.300 10.300 0 0 1-1.700-5.700C5.5 10 10.2 5.400 16 5.400S26.5 10 26.5 15.8 21.8 26.400 16 26.400zm5.8-7.8c-.3-.2-1.900-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.600 8.600 0 0 1-2.5-1.600 9.5 9.5 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.300-.5s.1-.4 0-.6-.7-1.700-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.400s-1.1 1.1-1.1 2.700 1.2 3.1 1.300 3.300c.2.2 2.300 3.5 5.600 4.900.8.300 1.400.5 1.900.7.8.2 1.5.2 2 .1.600-.1 1.900-.8 2.2-1.5.3-.7.300-1.400.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg><span data-lang="es">Escríbenos</span><span data-lang="en">Message us</span></a>
+  <p class="dato"><span data-lang="es">Coffee House: todos los días, 8 a. m. a 7 p. m.</span><span data-lang="en">Coffee House: every day, 8 am to 7 pm.</span></p>
+</div>
+
+<main>
+<section class="hero" id="inicio">
+  <video class="v-movil" data-hero autoplay muted loop playsinline preload="metadata" poster="hero-vertical.jpg"><source src="hero-vertical.mp4" type="video/mp4"></video>
+  <video class="v-pc" data-hero autoplay muted loop playsinline preload="metadata" poster="hero-horizontal.jpg"><source src="hero-horizontal.mp4" type="video/mp4"></video>
+  <div class="caja">
+    <span class="etiqueta"><span data-lang="es">Puerto Viejo centro · Playa Cocles</span><span data-lang="en">Puerto Viejo town · Playa Cocles</span></span>
+    <h1>Iriria</h1>
+    <div class="sub">Specialty Coffee</div>
+    <p><span data-lang="es">La primera cafetería de especialidad del Caribe. Una casa en el pueblo y un truck a unos pasos del mar.</span><span data-lang="en">The first specialty coffee shop on the Caribbean coast. A house in town and a truck steps from the sea.</span></p>
+    <a class="boton" href="#carta"><span data-lang="es">Ver la carta</span><span data-lang="en">See the menu</span></a>
+  </div>
+</section>
+
+<div class="hoy"><span data-lang="es" id="hoy-es">Coffee House: 8 a. m. a 7 p. m. · Truck en Cocles: 9:30 a. m. a 6 p. m.</span><span data-lang="en" id="hoy-en">Coffee House: 8 am to 7 pm · Cocles truck: 9:30 am to 6 pm</span></div>
+
+<!-- C · la historia -->
+<section class="mitad" id="historia">
+  <div class="foto revela"><img src="fotos/cartel-equipo.jpg" width="1800" height="2400" loading="lazy" alt="" data-alt-es="El cartel de Iriria Specialty Coffee en la entrada de la Coffee House" data-alt-en="The Iriria Specialty Coffee sign at the Coffee House entrance" style="object-position:50% 22%"></div>
+  <div class="texto">
+    <span class="etiqueta revela"><span data-lang="es">Desde 2022</span><span data-lang="en">Since 2022</span></span>
+    <h2 class="revela"><span data-lang="es">Cuatro años de cafecitos</span><span data-lang="en">Four years of cafecitos</span></h2>
+    <p class="revela"><span data-lang="es">Algo que empezó como un sueño en Playa Cocles hoy son dos cafeterías. Trajimos el café de especialidad a una provincia y abrimos el camino para otros.</span><span data-lang="en">What began as a dream on Playa Cocles is now two coffee shops. We brought specialty coffee to a whole province and opened the way for others.</span></p>
+    <ul class="lista revela">
+      <li><b><span data-lang="es">Café con origen</span><span data-lang="en">Coffee with an origin</span></b><small><span data-lang="es">Directo de los productores de La Joya, en San Pablo de León Cortés.</span><span data-lang="en">Straight from the growers at La Joya, San Pablo de León Cortés.</span></small></li>
+      <li><b><span data-lang="es">Especias de Talamanca</span><span data-lang="en">Talamanca spices</span></b><small><span data-lang="es">Chai, golden milk y cacao hechos en casa.</span><span data-lang="en">Homemade chai, golden milk and cacao.</span></small></li>
+      <li><b><span data-lang="es">Brunch todo el día</span><span data-lang="en">All-day brunch</span></b><small><span data-lang="es">En la Coffee House, todos los días.</span><span data-lang="en">At the Coffee House, every day.</span></small></li>
+    </ul>
+    <a class="boton linea revela" href="#locales"><span data-lang="es">Dónde estamos</span><span data-lang="en">Where to find us</span></a>
+  </div>
+</section>
+
+<!-- la carta -->
+<section class="carta aire" id="carta">
+  <div class="dentro">
+    <div class="cabeza">
+      <svg class="bicho" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="32" cy="35" rx="8.5" ry="12"/><path d="M32 24c-3 5-3 17 0 23"/><path d="M27 23c0-4 10-4 10 0"/><path d="M24 30l-6-3M24 36h-7M25 42l-6 4M40 30l6-3M40 36h7M39 42l6 4"/><path d="M32 6v7M20 9l3 6M44 9l-3 6M10 17l6 4M54 17l-6 4M5 29l7 1M59 29l-7 1"/></g></svg>
+      <span class="etiqueta revela"><span data-lang="es">La carta, explicada</span><span data-lang="en">The menu, explained</span></span>
+      <h2 class="revela"><span data-lang="es">¿El menú de café está en chino?</span><span data-lang="en">Does the coffee menu read like code?</span></h2>
+      <p class="revela"><span data-lang="es">Tranqui, a todos nos ha pasado. Aquí cada bebida dice qué lleva. Y si todavía no sabes qué pedir, pregúntanos: nos encanta ayudarte a encontrar tu cafecito.</span><span data-lang="en">Relax, it happens to everyone. Here every drink says what's in it. And if you still don't know what to order, ask us: we love helping you find your cafecito.</span></p>
+    </div>
+  </div>
+  <nav class="chips" aria-label="Secciones de la carta">
+    <a href="#cortos"><span data-lang="es">Cortos</span><span data-lang="en">Short</span></a>
+    <a href="#medianos"><span data-lang="es">Medianos</span><span data-lang="en">Medium</span></a>
+    <a href="#largos"><span data-lang="es">Largos</span><span data-lang="en">Long</span></a>
+    <a href="#especiales"><span data-lang="es">Lattes especiales</span><span data-lang="en">Special lattes</span></a>
+    <a href="#filtrados"><span data-lang="es">Filtrados y fríos</span><span data-lang="en">Filter &amp; cold</span></a>
+  </nav>
+  <div class="dentro">
+    <div class="columnas">
+      <div class="columna"><div class="grupo revela" id="cortos"><h3><span data-lang="es">Cafés cortos</span><span data-lang="en">Short coffees</span></h3><p class="gnota" data-lang="es">Poquito y con carácter. Un espresso es pequeño y potente, y eso no quiere decir que tenga más cafeína.</p><p class="gnota" data-lang="en">Small and full of character. An espresso is short and intense, which doesn't mean it has more caffeine.</p><div class="cab-precio"><span><span data-lang="es">Caliente</span><span data-lang="en">Hot</span></span><span><span data-lang="es">Frío</span><span data-lang="en">Iced</span></span></div><ul><li><div class="fila"><span class="plato">Espresso sencillo</span><span class="puntos"></span><span class="precio">₡1.600</span><span class="precio sin">—</span></div><small data-lang="es">Un shot de espresso.</small><small data-lang="en">A single shot of espresso.</small></li><li><div class="fila"><span class="plato">Espresso doble</span><span class="puntos"></span><span class="precio">₡1.800</span><span class="precio">₡2.100</span></div><small data-lang="es">Dos shots.</small><small data-lang="en">Two shots.</small></li><li><div class="fila"><span class="plato">Cortado · 4 oz</span><span class="puntos"></span><span class="precio">₡2.100</span><span class="precio">₡2.500</span></div><small data-lang="es">Espresso + leche espumada.</small><small data-lang="en">Espresso + steamed milk.</small></li><li><div class="fila"><span class="plato">Macchiato · 4 oz</span><span class="puntos"></span><span class="precio">₡2.100</span><span class="precio">₡2.500</span></div><small data-lang="es">Espresso + espuma de leche.</small><small data-lang="en">Espresso + milk foam.</small></li></ul></div><div class="grupo revela" id="medianos"><h3><span data-lang="es">Cafés medianos</span><span data-lang="en">Medium coffees</span></h3><div class="cab-precio"><span><span data-lang="es">Caliente</span><span data-lang="en">Hot</span></span><span><span data-lang="es">Frío</span><span data-lang="en">Iced</span></span></div><ul><li><div class="fila"><span class="plato">Short black · 5 oz</span><span class="puntos"></span><span class="precio">₡2.000</span><span class="precio sin">—</span></div><small data-lang="es">Espresso doble + agua.</small><small data-lang="en">Double espresso + water.</small></li><li><div class="fila"><span class="plato">Flat white · 6 oz</span><span class="puntos"></span><span class="precio">₡2.600</span><span class="precio">₡2.800</span></div><small data-lang="es">Espresso doble + leche en microespuma. Menos leche que un latte y el café más presente.</small><small data-lang="en">Double espresso + microfoam milk. Less milk than a latte, more coffee up front.</small></li></ul></div><div class="grupo revela" id="especiales"><h3><span data-lang="es">Lattes especiales</span><span data-lang="en">Special lattes</span></h3><p class="gnota" data-lang="es">Sin café. Hechos en casa con especias locales orgánicas de la montaña de Talamanca. Caliente 9&nbsp;oz, frío 16&nbsp;oz.</p><p class="gnota" data-lang="en">No coffee. Homemade with local organic spices from the Talamanca mountains. Hot 9&nbsp;oz, iced 16&nbsp;oz.</p><div class="cab-precio"><span><span data-lang="es">Caliente</span><span data-lang="en">Hot</span></span><span><span data-lang="es">Frío</span><span data-lang="en">Iced</span></span></div><ul><li><div class="fila"><span class="plato">Cacao</span><span class="puntos"></span><span class="precio">₡2.800</span><span class="precio">₡3.100</span></div><small data-lang="es">Cacao oscuro 100&nbsp;%.</small><small data-lang="en">100% dark cacao.</small></li><li><div class="fila"><span class="plato">Golden milk</span><span class="puntos"></span><span class="precio">₡2.800</span><span class="precio">₡3.100</span></div><small data-lang="es">Cúrcuma, canela y jengibre.</small><small data-lang="en">Turmeric, cinnamon and ginger.</small></li><li><div class="fila"><span class="plato">Chai tea</span><span class="puntos"></span><span class="precio">₡2.800</span><span class="precio">₡3.100</span></div><small data-lang="es">Nuez moscada, canela y jengibre.</small><small data-lang="en">Nutmeg, cinnamon and ginger.</small></li><li><div class="fila"><span class="plato">Sagrado spice</span><span class="puntos"></span><span class="precio">₡2.800</span><span class="precio">₡3.100</span></div><small data-lang="es">Cacao 100&nbsp;% + mezcla chai.</small><small data-lang="en">100% cacao + chai mix.</small></li></ul></div></div>
+      <div class="columna"><div class="grupo revela" id="largos"><h3><span data-lang="es">Cafés largos</span><span data-lang="en">Long coffees</span></h3><p class="gnota" data-lang="es">Latte, cappuccino y flat white llevan espresso y leche; cambian las proporciones.</p><p class="gnota" data-lang="en">Latte, cappuccino and flat white all have espresso and milk; the proportions change.</p><ul><li><div class="fila"><span class="plato">Americano</span><span class="puntos"></span><span class="precio">₡2.200</span><span class="precio">₡2.500</span></div><small data-lang="es">Espresso doble + agua.</small><small data-lang="en">Double espresso + water.</small></li><li><div class="fila"><span class="plato">Cappuccino</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Más espuma y una textura más aireada.</small><small data-lang="en">More foam and an airier texture.</small></li><li><div class="fila"><span class="plato">Latte</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Más leche, sabor más suave.</small><small data-lang="en">More milk, a softer taste.</small></li><li><div class="fila"><span class="plato">Café con leche</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Espresso + agua + leche.</small><small data-lang="en">Espresso + water + milk.</small></li><li><div class="fila"><span class="plato">Mocachino</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Con chocolate. El consentido del grupo.</small><small data-lang="en">With chocolate. The treat of the group.</small></li><li><div class="fila"><span class="plato">Dirty chai</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Espresso + chai + leche espumada, con especias de Talamanca.</small><small data-lang="en">Espresso + chai + steamed milk, with Talamanca spices.</small></li><li><div class="fila"><span class="plato">Black gold</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Espresso + mezcla de cúrcuma + leche espumada.</small><small data-lang="en">Espresso + turmeric mix + steamed milk.</small></li></ul></div><div class="grupo revela" id="filtrados"><h3><span data-lang="es">Filtrados y fríos</span><span data-lang="en">Filter and cold</span></h3><ul><li><div class="fila"><span class="plato">V60 · Chemex · AeroPress</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Métodos de café filtrado; cada uno resalta sabores y aromas distintos. Pruébalo negro y sin azúcar.</small><small data-lang="en">Filter brewing methods; each one brings out different flavors and aromas. Try it black, no sugar.</small></li><li><div class="fila"><span class="plato">Cold brew</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Café extraído en frío durante varias horas: suave, refrescante y con bastante cafeína. Solo, con agua de pipa o con tónica.</small><small data-lang="en">Coffee brewed cold for several hours: smooth, refreshing and with plenty of caffeine. Straight, with coconut water or with tonic.</small></li><li><div class="fila"><span class="plato">Matcha</span><span class="puntos"></span><span class="precio sin"><span data-lang="es">en barra</span><span data-lang="en">at the bar</span></span></div><small data-lang="es">Té verde japonés en polvo, caliente o frío, con leche o solo. Pregunta por el Matcha Pipa Cloud.</small><small data-lang="en">Japanese green tea powder, hot or iced, with milk or straight. Ask for the Matcha Pipa Cloud.</small></li></ul></div></div>
+    </div>
+    <div class="pie revela">
+      <a class="boton" href="#" data-wa="carta"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3.5 29l6.600-1.700c1.8 1 3.8 1.5 5.900 1.5 7.2 0 13-5.700 13-12.8S23.2 3 16 3zm0 23.400c-1.900 0-3.700-.5-5.300-1.5l-.4-.2-3.900 1 1-3.8-.2-.4a10.300 10.300 0 0 1-1.700-5.700C5.5 10 10.2 5.400 16 5.400S26.5 10 26.5 15.8 21.8 26.400 16 26.400zm5.8-7.8c-.3-.2-1.900-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.600 8.600 0 0 1-2.5-1.600 9.5 9.5 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.300-.5s.1-.4 0-.6-.7-1.700-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.400s-1.1 1.1-1.1 2.700 1.2 3.1 1.300 3.300c.2.2 2.300 3.5 5.600 4.900.8.300 1.400.5 1.900.7.8.2 1.5.2 2 .1.600-.1 1.900-.8 2.2-1.5.3-.7.300-1.400.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg><span data-lang="es">Preguntar por WhatsApp</span><span data-lang="en">Ask on WhatsApp</span></a>
+      <p><span data-lang="es">Precios en colones; 10&nbsp;% de servicio no incluido. Leche de almendra hecha en casa disponible. «En barra» y «—»: precio por confirmar con Iriria.</span><span data-lang="en">Prices in colones; 10% service not included. Homemade almond milk available. “At the bar” and “—”: price to be confirmed with Iriria.</span></p>
+    </div>
+  </div>
+  <div class="tira revela">
+    <img src="fotos/cappuccino.jpg" width="1440" height="1305" loading="lazy" alt="" data-alt-es="Cappuccino con arte latte" data-alt-en="Cappuccino with latte art">
+    <img src="fotos/matcha-flores.jpg" width="1290" height="810" loading="lazy" alt="" data-alt-es="Matcha frío con flores y naranja" data-alt-en="Iced matcha with flowers and orange">
+    <img src="fotos/cafe-frio.jpg" width="1440" height="1460" loading="lazy" alt="" data-alt-es="Café frío con flores" data-alt-en="Iced coffee with flowers">
+    <img src="fotos/latte-bolsas.jpg" width="1440" height="1267" loading="lazy" alt="" data-alt-es="Latte junto a las bolsas de café" data-alt-en="Latte next to the coffee bags">
+    <img src="fotos/frios-mesa.jpg" width="1290" height="724" loading="lazy" alt="" data-alt-es="Dos cafés fríos en la mesa" data-alt-en="Two iced coffees on the table">
+    <img src="fotos/matcha-pipa.jpg" width="1440" height="864" loading="lazy" alt="" data-alt-es="Matcha Pipa" data-alt-en="Matcha Pipa">
+  </div>
+</section>
+
+<!-- B · toma de Rama -->
+<section class="toma">
+  <video class="t-movil" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg"><source src="red-frog-costa-palmeras-seguimiento-vertical.mp4" type="video/mp4"></video>
+  <video class="t-pc" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg"><source src="red-frog-costa-palmeras-seguimiento-horizontal.mp4" type="video/mp4"></video>
+  <div class="caja">
+    <h2 class="revela"><span data-lang="es">Cafecito y mar</span><span data-lang="en">Coffee by the sea</span></h2>
+    <p class="revela"><span data-lang="es">Hay lugares que se sienten como casita.</span><span data-lang="en">Some places just feel like home.</span></p>
+    <small><span data-lang="es">Toma aérea de muestra de Rama Lab. La de Cocles se filma en la visita.</span><span data-lang="en">Sample aerial by Rama Lab. The Cocles one gets filmed on site.</span></small>
+  </div>
+  <div class="funde"></div>
+</section>
+
+<!-- dos locales -->
+<section class="locales aire" id="locales">
+  <div class="dentro">
+    <div class="cabeza">
+      <span class="etiqueta revela"><span data-lang="es">Dos locales</span><span data-lang="en">Two spots</span></span>
+      <h2 class="revela"><span data-lang="es">En el pueblo o en la playa</span><span data-lang="en">In town or on the beach</span></h2>
+    </div>
+    <div class="par">
+      <article class="local revela">
+        <div class="foto"><img src="fotos/barra-noche.jpg" width="2000" height="2666" loading="lazy" alt="" data-alt-es="La barra de la Coffee House iluminada al atardecer" data-alt-en="The Coffee House bar lit up at dusk"></div>
+        <h3>Coffee House</h3>
+        <p><span data-lang="es">Puerto Viejo centro, el edificio blanco. Barra, jardín bajo los árboles, brunch todo el día y la ropa de Iriria.</span><span data-lang="en">Puerto Viejo town, the white building. Bar, garden under the trees, all-day brunch and Iriria apparel.</span></p>
+        <ul class="horario"><li><span><span data-lang="es">Todos los días</span><span data-lang="en">Every day</span></span><span><span data-lang="es">8 a. m. a 7 p. m.</span><span data-lang="en">8 am to 7 pm</span></span></li></ul>
+        <div class="mapa"><iframe title="Iriria Specialty Coffee House" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Iriria+Specialty+Coffee+House+Puerto+Viejo+de+Talamanca&output=embed"></iframe></div>
+        <div class="direccion"><b>Iriria Specialty Coffee House</b><span>Puerto Viejo de Talamanca, Limón · M752+G5</span></div>
+        <div class="otros"><a class="boton linea chico" href="https://maps.app.goo.gl/AviComVAEyCEaiQw8" target="_blank" rel="noopener"><span data-lang="es">Cómo llegar</span><span data-lang="en">Directions</span></a></div>
+      </article>
+      <article class="local revela">
+        <div class="foto"><img src="fotos/truck-cocles.jpg" width="1290" height="1720" loading="lazy" alt="" data-alt-es="El Coffee Truck de Iriria frente a Playa Cocles" data-alt-en="The Iriria Coffee Truck facing Playa Cocles"></div>
+        <h3>Coffee Truck</h3>
+        <p><span data-lang="es">Playa Cocles, a unos pasos del mar. Espresso, filtrados y café frío con buena música para después de la playa.</span><span data-lang="en">Playa Cocles, steps from the sea. Espresso, filter and iced coffee with good music for after the beach.</span></p>
+        <ul class="horario" id="horario-truck">
+          <li data-dias="1,2,3,4,5"><span><span data-lang="es">Lunes a viernes</span><span data-lang="en">Monday to Friday</span></span><span><span data-lang="es">9:30 a. m. a 6 p. m.</span><span data-lang="en">9:30 am to 6 pm</span></span></li>
+          <li data-dias="6,0"><span><span data-lang="es">Sábado y domingo</span><span data-lang="en">Saturday and Sunday</span></span><span><span data-lang="es">9:30 a. m. a 6:30 p. m.</span><span data-lang="en">9:30 am to 6:30 pm</span></span></li>
+        </ul>
+        <div class="mapa"><iframe title="Iriria Specialty Coffee Truck" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Iriria+Specialty+Coffee+Truck+Playa+Cocles&output=embed"></iframe></div>
+        <div class="direccion"><b>Iriria Specialty Coffee Truck</b><span>Playa Cocles, Limón · M726+3Q9</span></div>
+        <div class="otros"><a class="boton linea chico" href="https://maps.app.goo.gl/TkCYgQjXjPUFgfzRA" target="_blank" rel="noopener"><span data-lang="es">Cómo llegar</span><span data-lang="en">Directions</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- E · respiro -->
+<section class="respiro aire">
+  <div class="dentro">
+    <svg class="bicho" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="32" cy="35" rx="8.5" ry="12"/><path d="M32 24c-3 5-3 17 0 23"/><path d="M27 23c0-4 10-4 10 0"/><path d="M24 30l-6-3M24 36h-7M25 42l-6 4M40 30l6-3M40 36h7M39 42l6 4"/><path d="M32 6v7M20 9l3 6M44 9l-3 6M10 17l6 4M54 17l-6 4M5 29l7 1M59 29l-7 1"/></g></svg>
+    <blockquote class="revela"><span data-lang="es">De sus manos, a las nuestras, a tu cafecito.</span><span data-lang="en">From their hands, to ours, to your cup.</span></blockquote>
+    <cite class="revela">Iriria · La Joya, León Cortés</cite>
+  </div>
+</section>
+
+<!-- C · origen -->
+<section class="mitad oscura alreves" id="origen">
+  <div class="foto revela"><img src="fotos/cerezas.jpg" width="991" height="591" loading="lazy" alt="" data-alt-es="Cerezas de café recién cosechadas" data-alt-en="Freshly picked coffee cherries"></div>
+  <div class="texto">
+    <span class="etiqueta revela"><span data-lang="es">De dónde viene</span><span data-lang="en">Where it comes from</span></span>
+    <h2 class="revela"><span data-lang="es">El café es una fruta</span><span data-lang="en">Coffee is a fruit</span></h2>
+    <p class="revela"><span data-lang="es">Detrás de cada cafecito hay una historia, una familia y muchísimas manos. Trabajamos directo con los productores de La Joya, una familia con más de cinco generaciones dedicadas al café.</span><span data-lang="en">Behind every cup there's a story, a family and many, many hands. We work directly with the growers at La Joya, a family with more than five generations in coffee.</span></p>
+    <ul class="lista revela">
+      <li><b><span data-lang="es">80 puntos o más</span><span data-lang="en">80 points or more</span></b><small><span data-lang="es">Eso necesita un café, sobre 100, para ser de especialidad.</span><span data-lang="en">That's what a coffee needs, out of 100, to be specialty.</span></small></li>
+      <li><b><span data-lang="es">Chocolate, frutas, flores</span><span data-lang="en">Chocolate, fruit, flowers</span></b><small><span data-lang="es">No le agregamos nada: todo eso ya estaba en el grano.</span><span data-lang="en">We add nothing: it was all in the bean already.</span></small></li>
+      <li><b><span data-lang="es">Pasaporte del Café de Especialidad</span><span data-lang="en">Specialty Coffee Passport</span></b><small><span data-lang="es">Somos punto de venta en Limón. ₡8.000.</span><span data-lang="en">We're a point of sale in Limón. ₡8,000.</span></small></li>
+    </ul>
+  </div>
+</section>
+
+<!-- F · datos -->
+<section class="datos aire">
+  <div class="dentro">
+    <div class="cifras revela">
+      <div><b>4,8</b><span><span data-lang="es">Coffee Truck en Google · 150 reseñas</span><span data-lang="en">Coffee Truck on Google · 150 reviews</span></span></div>
+      <div><b>4,6</b><span><span data-lang="es">Coffee House en Google · 179 reseñas</span><span data-lang="en">Coffee House on Google · 179 reviews</span></span></div>
+      <div><b>4</b><span><span data-lang="es">años de café en el Caribe</span><span data-lang="en">years of coffee on the Caribbean</span></span></div>
+      <div><b>2</b><span><span data-lang="es">locales, todos los días</span><span data-lang="en">spots, open every day</span></span></div>
+    </div>
+    <p class="revela"><span data-lang="es">Lo que más nombran las reseñas:</span><span data-lang="en">What reviews mention most:</span></p>
+    <ul class="nombran revela"><li><span data-lang="es">playa</span><span data-lang="en">beach</span><b>35</b></li><li>cold brew<b>10</b></li><li>matcha<b>10</b></li><li>barista<b>16</b></li><li>flat white<b>8</b></li></ul>
+    <p class="fuente"><span data-lang="es">Google Maps, 30 de diciembre de 2026.</span><span data-lang="en">Google Maps, December 30, 2026.</span></p>
+  </div>
+</section>
+
+<!-- ropa -->
+<section class="ropa aire" id="ropa">
+  <div class="dentro">
+    <div class="postales revela">
+      <img src="fotos/camiseta.jpg" width="1290" height="1720" loading="lazy" alt="" data-alt-es="Camiseta Cocles de Iriria Apparel" data-alt-en="Iriria Apparel Cocles T-shirt">
+      <img src="fotos/gorra.jpg" width="1500" height="2000" loading="lazy" alt="" data-alt-es="Gorra Iri de Iriria Apparel" data-alt-en="Iriria Apparel Iri hat">
+    </div>
+    <div class="texto">
+      <span class="etiqueta revela">Iriria Apparel</span>
+      <h2 class="revela"><span data-lang="es">Llévate a Iri contigo</span><span data-lang="en">Take Iri with you</span></h2>
+      <p class="revela"><span data-lang="es">Nuestra primera colección: la camiseta Cocles por donde empezó todo, y el hoodie de Loli, la patrona.</span><span data-lang="en">Our first collection: the Cocles tee for where it all began, and the hoodie of Loli, the boss.</span></p>
+      <ul class="lista revela">
+        <li><b><span data-lang="es">Camiseta Cocles · ₡23.000</span><span data-lang="en">Cocles T-shirt · ₡23,000</span></b><small><span data-lang="es">Precio publicado el 11 de diciembre de 2026.</span><span data-lang="en">Price posted December 11, 2026.</span></small></li>
+        <li><b><span data-lang="es">Crop tops, hoodies, bolsos y gorras</span><span data-lang="en">Crop tops, hoodies, tote bags and hats</span></b><small><span data-lang="es">Escríbenos y te pasamos tallas y precios.</span><span data-lang="en">Message us for sizes and prices.</span></small></li>
+        <li><b><span data-lang="es">Envíos a todo el país</span><span data-lang="en">Shipping across Costa Rica</span></b><small><span data-lang="es">Por Correos de Costa Rica, o pasa por la Coffee House.</span><span data-lang="en">By Correos de Costa Rica, or drop by the Coffee House.</span></small></li>
+      </ul>
+      <a class="boton revela" href="#" data-wa="ropa"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3.5 29l6.600-1.700c1.8 1 3.8 1.5 5.900 1.5 7.2 0 13-5.700 13-12.8S23.2 3 16 3zm0 23.400c-1.900 0-3.700-.5-5.300-1.5l-.4-.2-3.900 1 1-3.8-.2-.4a10.300 10.300 0 0 1-1.700-5.700C5.5 10 10.2 5.400 16 5.400S26.5 10 26.5 15.8 21.8 26.400 16 26.400zm5.8-7.8c-.3-.2-1.900-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.600 8.600 0 0 1-2.5-1.600 9.5 9.5 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.300-.5s.1-.4 0-.6-.7-1.700-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.400s-1.1 1.1-1.1 2.700 1.2 3.1 1.300 3.300c.2.2 2.300 3.5 5.600 4.900.8.300 1.400.5 1.900.7.8.2 1.5.2 2 .1.600-.1 1.900-.8 2.2-1.5.3-.7.300-1.400.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg><span data-lang="es">Pedir por WhatsApp</span><span data-lang="en">Order on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- eventos -->
+<section class="mitad oscura" id="eventos">
+  <div class="foto revela"><img src="fotos/neon.jpg" width="1440" height="1018" loading="lazy" alt="" data-alt-es="El cartel luminoso de Iriria Specialty Coffee Shop" data-alt-en="The Iriria Specialty Coffee Shop neon sign"></div>
+  <div class="texto">
+    <span class="etiqueta revela"><span data-lang="es">Eventos · Talleres · Experiencias</span><span data-lang="en">Events · Workshops · Experiences</span></span>
+    <h2 class="revela"><span data-lang="es">Una barra de café al estilo Iriria</span><span data-lang="en">A coffee bar, Iriria style</span></h2>
+    <p class="revela"><span data-lang="es">Llevamos la barra a tu evento, y en casa armamos talleres y encuentros. Cuéntanos qué tienes en mente y lo organizamos.</span><span data-lang="en">We bring the bar to your event, and host workshops and gatherings at home. Tell us what you have in mind and we'll set it up.</span></p>
+    <form id="form-evento" class="revela">
+      <label><span data-lang="es">Qué buscas</span><span data-lang="en">What you're after</span>
+        <select id="ev-tipo">
+          <option value="barra" data-es="Barra de café para un evento" data-en="Coffee bar for an event">Barra de café para un evento</option>
+          <option value="taller" data-es="Un taller de café" data-en="A coffee workshop">Un taller de café</option>
+          <option value="grupo" data-es="Venir con un grupo" data-en="Coming with a group">Venir con un grupo</option>
+        </select></label>
+      <label><span data-lang="es">Fecha</span><span data-lang="en">Date</span><input type="date" id="ev-fecha"></label>
+      <label><span data-lang="es">Personas</span><span data-lang="en">People</span><input type="number" id="ev-personas" min="1" inputmode="numeric" placeholder="20"></label>
+      <button class="boton" type="submit"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3.5 29l6.600-1.700c1.8 1 3.8 1.5 5.900 1.5 7.2 0 13-5.700 13-12.8S23.2 3 16 3zm0 23.400c-1.900 0-3.700-.5-5.300-1.5l-.4-.2-3.900 1 1-3.8-.2-.4a10.300 10.300 0 0 1-1.700-5.700C5.5 10 10.2 5.400 16 5.400S26.5 10 26.5 15.8 21.8 26.400 16 26.400zm5.8-7.8c-.3-.2-1.900-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.600 8.600 0 0 1-2.5-1.600 9.5 9.5 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.300-.5s.1-.4 0-.6-.7-1.700-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.400s-1.1 1.1-1.1 2.700 1.2 3.1 1.300 3.300c.2.2 2.300 3.5 5.600 4.900.8.300 1.400.5 1.900.7.8.2 1.5.2 2 .1.600-.1 1.900-.8 2.2-1.5.3-.7.300-1.400.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg><span data-lang="es">Enviar por WhatsApp</span><span data-lang="en">Send on WhatsApp</span></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="sello" href="#inicio"><svg class="bicho" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="32" cy="35" rx="8.5" ry="12"/><path d="M32 24c-3 5-3 17 0 23"/><path d="M27 23c0-4 10-4 10 0"/><path d="M24 30l-6-3M24 36h-7M25 42l-6 4M40 30l6-3M40 36h7M39 42l6 4"/><path d="M32 6v7M20 9l3 6M44 9l-3 6M10 17l6 4M54 17l-6 4M5 29l7 1M59 29l-7 1"/></g></svg><b>Iriria</b></a>
+  <p>Specialty Coffee House &amp; Truck · Puerto Viejo + Cocles, Limón, Costa Rica</p>
+  <p><a href="https://www.instagram.com/iriria_cafeteria/" target="_blank" rel="noopener">@iriria_cafeteria</a> · WhatsApp +506 8308 9181</p>
+  <p><span data-lang="es">Propuesta de diseño de Rama Lab. No es el sitio oficial de Iriria.</span><span data-lang="en">Design proposal by Rama Lab. Not Iriria's official site.</span></p>
+  <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3.5 29l6.600-1.700c1.8 1 3.8 1.5 5.900 1.5 7.2 0 13-5.700 13-12.8S23.2 3 16 3zm0 23.400c-1.900 0-3.700-.5-5.300-1.5l-.4-.2-3.900 1 1-3.8-.2-.4a10.300 10.300 0 0 1-1.700-5.700C5.5 10 10.2 5.400 16 5.400S26.5 10 26.5 15.8 21.8 26.400 16 26.400zm5.8-7.8c-.3-.2-1.900-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.600 8.600 0 0 1-2.5-1.600 9.5 9.5 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.300-.5s.1-.4 0-.6-.7-1.700-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.400s-1.1 1.1-1.1 2.700 1.2 3.1 1.300 3.300c.2.2 2.300 3.5 5.600 4.900.8.300 1.400.5 1.900.7.8.2 1.5.2 2 .1.600-.1 1.900-.8 2.2-1.5.3-.7.300-1.400.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  /* TEL: el WhatsApp impreso al pie de su carta y en sus dos fichas de Google */
+  var TEL='50683089181', CLAVE='iriria-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var MSG={
+    general:{es:'¡Hola Iriria! Vi su página y quiero hacerles una consulta.',en:'Hi Iriria! I saw your page and I have a question.'},
+    carta:{es:'¡Hola Iriria! Vi la carta en su página y tengo una pregunta: ',en:'Hi Iriria! I saw the menu on your page and I have a question: '},
+    ropa:{es:'¡Hola Iriria! Vi la ropa en su página. Me interesa: (prenda y talla). ¿Me pasan precio y envío?',en:'Hi Iriria! I saw the apparel on your page. I\'m interested in: (item and size). Could you send me price and shipping?'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+
+  function textos(l){document.querySelectorAll('img[data-alt-es]').forEach(function(i){i.alt=i.getAttribute('data-alt-'+l)});document.querySelectorAll('option[data-es]').forEach(function(o){o.textContent=o.getAttribute('data-'+l)})}
+  function poner(l){d.lang=l;textos(l);document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  textos('es');
+
+  /* hoy, con la hora de Costa Rica (UTC-6) */
+  var cr=new Date(Date.now()-6*36e5), dia=cr.getUTCDay(), finde=(dia===0||dia===6);
+  document.querySelectorAll('#horario-truck li').forEach(function(li){if(li.getAttribute('data-dias').split(',').indexOf(String(dia))>=0)li.classList.add('es-hoy')});
+  document.getElementById('hoy-es').innerHTML='<b>Hoy</b> · Coffee House: 8 a.&nbsp;m. a 7 p.&nbsp;m. · Truck en Cocles: 9:30 a.&nbsp;m. a '+(finde?'6:30':'6')+' p.&nbsp;m.';
+  document.getElementById('hoy-en').innerHTML='<b>Today</b> · Coffee House: 8 am to 7 pm · Cocles truck: 9:30 am to '+(finde?'6:30':'6')+' pm';
+
+  document.getElementById('form-evento').addEventListener('submit',function(e){e.preventDefault();
+    var o=document.getElementById('ev-tipo').selectedOptions[0],f=document.getElementById('ev-fecha').value,p=document.getElementById('ev-personas').value,es=lang()==='es';
+    var m=es?'¡Hola Iriria! Vi su página y me interesa: '+o.getAttribute('data-es')+'.':'Hi Iriria! I saw your page and I\'m interested in: '+o.getAttribute('data-en')+'.';
+    if(f)m+=es?' Fecha: '+f+'.':' Date: '+f+'.';
+    if(p)m+=es?' Personas: '+p+'.':' People: '+p+'.';
+    abrir(m,'evento')});
+
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  document.querySelectorAll('video[data-hero]').forEach(function(v){if(rm||getComputedStyle(v).display==='none'){v.removeAttribute('autoplay');v.pause()}});
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(!rm&&IO){var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(getComputedStyle(v).display==='none')return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.04});rev.forEach(function(e){or.observe(e)})}
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#c9a23a;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>

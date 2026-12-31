@@ -1,0 +1,544 @@
+{
+ "context": {
+  "username": "iriria_cafeteria",
+  "full_name": "Iriria Specialty Coffee Shop & Truck",
+  "verified": false,
+  "is_verified": false,
+  "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+  "followers_count": 11078,
+  "posts_count": 571,
+  "has_public_story": true,
+  "pronouns": [],
+  "graphql_media": [
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4060700379674081337",
+     "shortcode": "DhagXsVxHg5",
+     "is_video": true,
+     "dimensions": {
+      "height": 1280,
+      "width": 720
+     },
+     "display_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/976543131_18051315557838479_5456435084306543998_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcwMDM3OTY3NDA4MTMzNzE4MDUxMzE1NTU0ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=rn0GP1XHTX0Q7kNvwF5tLGZ&_nc_oc=Adoi5emaNnmCxZeVedbf36KmQRqghfeHVAQ2_vJp27Vt0dm6R0GH_kV6G9JmSOUsBHE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYu4PMmcPK8Aezpspl7k8vabJyKUlVlYHpu7HM5pKq8tg&oe=6B3B8CAB",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/976543131_18051315557838479_5456435084306543998_n.jpg?stp=dst-jpg_e15_p640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcwMDM3OTY3NDA4MTMzNzE4MDUxMzE1NTU0ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=rn0GP1XHTX0Q7kNvwF5tLGZ&_nc_oc=Adoi5emaNnmCxZeVedbf36KmQRqghfeHVAQ2_vJp27Vt0dm6R0GH_kV6G9JmSOUsBHE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYvIQn6YHfaJS2oT9N4OWsKSLf7cdhAFRUJgd9A04JMJg&oe=6B3B8CAB"
+      },
+      {
+       "config_width": 750,
+       "config_height": 1333,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/976543131_18051315557838479_5456435084306543998_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcwMDM3OTY3NDA4MTMzNzE4MDUxMzE1NTU0ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=rn0GP1XHTX0Q7kNvwF5tLGZ&_nc_oc=Adoi5emaNnmCxZeVedbf36KmQRqghfeHVAQ2_vJp27Vt0dm6R0GH_kV6G9JmSOUsBHE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYu4PMmcPK8Aezpspl7k8vabJyKUlVlYHpu7HM5pKq8tg&oe=6B3B8CAB"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1920,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/976543131_18051315557838479_5456435084306543998_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDcwMDM3OTY3NDA4MTMzNzE4MDUxMzE1NTU0ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=rn0GP1XHTX0Q7kNvwF5tLGZ&_nc_oc=Adoi5emaNnmCxZeVedbf36KmQRqghfeHVAQ2_vJp27Vt0dm6R0GH_kV6G9JmSOUsBHE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYu4PMmcPK8Aezpspl7k8vabJyKUlVlYHpu7HM5pKq8tg&oe=6B3B8CAB"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "Y sino… que estás esperando? ❤️‍🔥\nTshirts, croptops, hoodies, bolsos, gorras… para todos los gustos! \n\nEn venta en nuestra cafetería de Puerto Viejo Centro y envíos por Correos de Costa Rica también disponibles. \n\n#puertoviejo #cafedeespecialidad #costarica #cafedeespecialidad #merch"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 0
+     },
+     "edge_liked_by": {
+      "count": 53
+     },
+     "commenter_count": 0,
+     "taken_at_timestamp": 1798293322,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [],
+     "media_preview": "\u0000\u0018*?5?\u00002??$\u0005cR?䏛??֥?1\u0014{?21ɪ?g\u001c???03?(?\b????R?˃?+?e\u0014S\u0002?~?\u0001?P??\b??\u0000\u001a?x?b?r\u0007}??5hE??x\u001fZ`??H=z?E?\u00041??\u000fB??O\u0007??#>??c$d?\u0000???`$??F\u000f\u001f?-1\u000e??O\u0007?E\u0000??",
+     "location": {
+      "id": "234688237",
+      "name": "Puerto Viejo, Caribbean Sea, Costa Rica",
+      "slug": "puerto-viejo-caribbean-sea-costa-rica"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   },
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4057803786989992098",
+     "shortcode": "DhQNwuLxfii",
+     "is_video": true,
+     "dimensions": {
+      "height": 1280,
+      "width": 720
+     },
+     "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/977925687_18050841590838479_2417009560386061195_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgwMzc4Njk4OTk5MjA5ODE4MDUwODQxNTg3ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=mH_o1uiCB9IQ7kNvwEsCAWR&_nc_oc=Adq_rL8WYmCfmdqCcONe_UnKgs5FB0ZODAyvlCQUsM79cZ1PmEZOMIbnLkVdRmN5pGI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZbaUEm8CAmudcAGChPydoBShkBsa-rTMsUD2oWazh37g&oe=6B3B912A",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/977925687_18050841590838479_2417009560386061195_n.jpg?stp=dst-jpg_e15_p640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgwMzc4Njk4OTk5MjA5ODE4MDUwODQxNTg3ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=mH_o1uiCB9IQ7kNvwEsCAWR&_nc_oc=Adq_rL8WYmCfmdqCcONe_UnKgs5FB0ZODAyvlCQUsM79cZ1PmEZOMIbnLkVdRmN5pGI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZumqdC0QKFIIbJjzMyEUvucZyz7GvK9PdLqzUDxDED-Q&oe=6B3B912A"
+      },
+      {
+       "config_width": 750,
+       "config_height": 1333,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/977925687_18050841590838479_2417009560386061195_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgwMzc4Njk4OTk5MjA5ODE4MDUwODQxNTg3ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=mH_o1uiCB9IQ7kNvwEsCAWR&_nc_oc=Adq_rL8WYmCfmdqCcONe_UnKgs5FB0ZODAyvlCQUsM79cZ1PmEZOMIbnLkVdRmN5pGI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZbaUEm8CAmudcAGChPydoBShkBsa-rTMsUD2oWazh37g&oe=6B3B912A"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1920,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/977925687_18050841590838479_2417009560386061195_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgwMzc4Njk4OTk5MjA5ODE4MDUwODQxNTg3ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=mH_o1uiCB9IQ7kNvwEsCAWR&_nc_oc=Adq_rL8WYmCfmdqCcONe_UnKgs5FB0ZODAyvlCQUsM79cZ1PmEZOMIbnLkVdRmN5pGI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZbaUEm8CAmudcAGChPydoBShkBsa-rTMsUD2oWazh37g&oe=6B3B912A"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "Te proponemos este plan, que piensas? 👀❤️\n\nVisítanos en nuestra cafetería de Puerto Viejo Centro, de 8am a 7pm todos los días. \n\n#specialtycoffee #puertoviejo #costarica #cafedeespecialidad #caribesur"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 3
+     },
+     "edge_liked_by": {
+      "count": 65
+     },
+     "commenter_count": 4,
+     "taken_at_timestamp": 1797947995,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [],
+     "media_preview": "\u0000\u0018*?\u00183a?g?\u0000?W|?#oU??\u0000<V*?\u001c?y?5??\b}??}O???ݶ%??\r?!0y\u001d?~??~??\u0014?8?Y?\f/#?^??\u0014\flj?bN\u0014\u000eG?zlY\u001f)^????3ןΝ????\u001c?ҧ?@????\u0018ȩC\u001b\u0018A??`?x???\u001e:v????\u0011?c?7f?\u0017>????1?n????)?\u0011v??ҊW?h?a??",
+     "location": {
+      "id": "234688237",
+      "name": "Puerto Viejo, Caribbean Sea, Costa Rica",
+      "slug": "puerto-viejo-caribbean-sea-costa-rica"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   },
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4054538409816302381",
+     "shortcode": "DhEnTOtRyMt",
+     "is_video": true,
+     "dimensions": {
+      "height": 1088,
+      "width": 612
+     },
+     "display_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958290302_1040148495111697_584203439563083605_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDUzODQwOTgxNjMwMjM4MTEwNDAxNDg0OTE3NzgzNjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMi5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=HbfdELOZjcUQ7kNvwGPUcNr&_nc_oc=Adp6TlyusZiGZ8YjR1Tq6k9lSwL8gI9i8n7yMrA-mv6t1fm79Nt1ssqnsBASNN20I4U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQahWrCPPjNYCof_hbFRVI5Uln_e0GC6QAH2HZ9-LC6sfQ&oe=6B3B9004",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958290302_1040148495111697_584203439563083605_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDUzODQwOTgxNjMwMjM4MTEwNDAxNDg0OTE3NzgzNjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMi5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=HbfdELOZjcUQ7kNvwGPUcNr&_nc_oc=Adp6TlyusZiGZ8YjR1Tq6k9lSwL8gI9i8n7yMrA-mv6t1fm79Nt1ssqnsBASNN20I4U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQahWrCPPjNYCof_hbFRVI5Uln_e0GC6QAH2HZ9-LC6sfQ&oe=6B3B9004"
+      },
+      {
+       "config_width": 750,
+       "config_height": 1333,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958290302_1040148495111697_584203439563083605_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDUzODQwOTgxNjMwMjM4MTEwNDAxNDg0OTE3NzgzNjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMi5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=HbfdELOZjcUQ7kNvwGPUcNr&_nc_oc=Adp6TlyusZiGZ8YjR1Tq6k9lSwL8gI9i8n7yMrA-mv6t1fm79Nt1ssqnsBASNN20I4U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQahWrCPPjNYCof_hbFRVI5Uln_e0GC6QAH2HZ9-LC6sfQ&oe=6B3B9004"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1920,
+       "src": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958290302_1040148495111697_584203439563083605_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDUzODQwOTgxNjMwMjM4MTEwNDAxNDg0OTE3NzgzNjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMi5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=HbfdELOZjcUQ7kNvwGPUcNr&_nc_oc=Adp6TlyusZiGZ8YjR1Tq6k9lSwL8gI9i8n7yMrA-mv6t1fm79Nt1ssqnsBASNN20I4U&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQahWrCPPjNYCof_hbFRVI5Uln_e0GC6QAH2HZ9-LC6sfQ&oe=6B3B9004"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "Si hay algo que tenemos los mexicanos es que siempre le encontramos solución a todo y a falta de agua de coco, me encontré con este Coffee Track en la playa cocles de puerto viejo costa rica. 🤭☕\n@iriria_cafeteria\n#coffee #playa #costarica🇨🇷 #puertoviejocostarica #mexico🇲🇽"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 2
+     },
+     "edge_liked_by": {
+      "count": 50
+     },
+     "commenter_count": 3,
+     "taken_at_timestamp": 1797558830,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [
+      {
+       "id": "55006014478",
+       "username": "iriria_cafeteria",
+       "is_verified": false,
+       "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D"
+      }
+     ],
+     "media_preview": "\u0000\u0018*&??C??(}\u000f?\u0000????7\u0004\u0015???s?\u0007ס?\u001c~\u0015z?\b??#\u001f0????e?h??\u0014?\u0000\u0003󲎹?\b??kR)???J\f?\u0007?\u0000?ڊ??\u0011?#?\u0006\b#?$\u001fJ*vإ\u001b?GXH\u0015?uo?nm? ??????*??f?\u00008Q?z??<??c?q?~???oVsb?\f\u0007-?c??Em?w\f?j?{dc?J)?Q?J1]?6?y?Q?g?Z&?3????????oƢ?\u0004?)?\u000e(??Ԇ\u0000??q?#?x?????(???J??",
+     "location": {
+      "id": "1120608222611401",
+      "name": "Iriria Specialty Coffee Truck",
+      "slug": "iriria-specialty-coffee-truck"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   },
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4053527808407007314",
+     "shortcode": "DhBBhCzRHBS",
+     "is_video": true,
+     "dimensions": {
+      "height": 1280,
+      "width": 720
+     },
+     "display_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958683519_18050138873838479_6897898785942536452_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUyNzgwODQwNzAwNzMxNDE4MDUwMTM4ODcwODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=c9K8qXuGJjoQ7kNvwEEbHmW&_nc_oc=AdrTPHI5i--XX3PIn_zOf2KT48fXfHwdu7QrsJU8PxzZ2NgEdfQJE5KjK_4J_HZwTP8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaFxp3GbNN697lkxCZIYpkbvfJ3iRHNqMDJxz0j0r2kEQ&oe=6B3B9218",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958683519_18050138873838479_6897898785942536452_n.jpg?stp=dst-jpg_e15_p640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUyNzgwODQwNzAwNzMxNDE4MDUwMTM4ODcwODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=c9K8qXuGJjoQ7kNvwEEbHmW&_nc_oc=AdrTPHI5i--XX3PIn_zOf2KT48fXfHwdu7QrsJU8PxzZ2NgEdfQJE5KjK_4J_HZwTP8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZbZzm9DV2nZ6pER9RUxU_HG1zWrBLGKfDQNbApOc_f9A&oe=6B3B9218"
+      },
+      {
+       "config_width": 750,
+       "config_height": 1333,
+       "src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958683519_18050138873838479_6897898785942536452_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUyNzgwODQwNzAwNzMxNDE4MDUwMTM4ODcwODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=c9K8qXuGJjoQ7kNvwEEbHmW&_nc_oc=AdrTPHI5i--XX3PIn_zOf2KT48fXfHwdu7QrsJU8PxzZ2NgEdfQJE5KjK_4J_HZwTP8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaFxp3GbNN697lkxCZIYpkbvfJ3iRHNqMDJxz0j0r2kEQ&oe=6B3B9218"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1920,
+       "src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958683519_18050138873838479_6897898785942536452_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUyNzgwODQwNzAwNzMxNDE4MDUwMTM4ODcwODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=c9K8qXuGJjoQ7kNvwEEbHmW&_nc_oc=AdrTPHI5i--XX3PIn_zOf2KT48fXfHwdu7QrsJU8PxzZ2NgEdfQJE5KjK_4J_HZwTP8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaFxp3GbNN697lkxCZIYpkbvfJ3iRHNqMDJxz0j0r2kEQ&oe=6B3B9218"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "La verdad esque si, Puerto Viejo tiene ese encanto que te hace querer bajar revoluciones y vivir más en paz y tranquilos. \nTony lo sabe perfectamente ✨❤️ una de las mejores decisiones es también tenerlo en nuestro equipo. \n\n#puertoviejo #cafeteríadeespecialidad #costarica #specialtycoffee"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 1
+     },
+     "edge_liked_by": {
+      "count": 75
+     },
+     "commenter_count": 1,
+     "taken_at_timestamp": 1797438331,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [
+      {
+       "id": "1813390092",
+       "username": "anthoarguedas",
+       "is_verified": false,
+       "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/621602457_18555264181014093_4158625533699786838_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GJnmDCVNDjka6utBAFaIC7rjZ7Y5bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=qCfJ7RtQsrcQ7kNvwHWW7nM&_nc_oc=AdoFnCtlN8Sj4yCtIxqdPxKuvnJO3I97udtJVYvLL_NkKk7Vt10jXebAy7_XtG6L4xw&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaxr5lPcs20sm9ZlK5qtxHQECaXU8BCTxByT2-3YwbpVg&oe=6B3B676D"
+      }
+     ],
+     "media_preview": "\u0000\u0018*??N6?\u0000\u000e*\u0018?\u001c??}?y?dQ ?#ֳ\u001aG\u000b??r8?8??9j??h%??\u001c????Un?x?M?1\u0003'?\u0003??@??>\u0013 \u0003?:??銭,?T\u000e?\u0000\\?n??\u0000?}qT?6G\u0004?\u0014Z???6?,ʥ?e?Ǧx\u001c?(?Vr?\u0006\u0018?y {?{?LE??|?0q??\u0007??\u0015ҿOư?\u001eq??\u0000JI?ߙ5??3?v?\u0000>?Ί?\u0015\u0015\u000fS[%???",
+     "location": {
+      "id": "234688237",
+      "name": "Puerto Viejo, Caribbean Sea, Costa Rica",
+      "slug": "puerto-viejo-caribbean-sea-costa-rica"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   },
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4049896413726126875",
+     "shortcode": "Dg0H1S9RjMb",
+     "is_video": true,
+     "dimensions": {
+      "height": 1280,
+      "width": 720
+     },
+     "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954150328_18049494392838479_8374487917573432244_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTg5NjQxMzcyNjEyNjg3NTE4MDQ5NDk0Mzg5ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=4AnQwvaZ8uQQ7kNvwGJSvhD&_nc_oc=Adr9azpEhXEpmx8zjiPY52VYn4p-pMV-xTxTbXW5Zzaep-4MI8yaBuO8d9CrgtHeEaA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZHTDBMkpMQXvtyqaIvgFl0El7Pa_yQ7ijIXeXEmhVDdA&oe=6B3B9068",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954150328_18049494392838479_8374487917573432244_n.jpg?stp=dst-jpg_e15_p640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTg5NjQxMzcyNjEyNjg3NTE4MDQ5NDk0Mzg5ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=4AnQwvaZ8uQQ7kNvwGJSvhD&_nc_oc=Adr9azpEhXEpmx8zjiPY52VYn4p-pMV-xTxTbXW5Zzaep-4MI8yaBuO8d9CrgtHeEaA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaPKia5nsavlH8FH3udK5TPdbqpkicOttFdxmitQToSHQ&oe=6B3B9068"
+      },
+      {
+       "config_width": 750,
+       "config_height": 1333,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954150328_18049494392838479_8374487917573432244_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTg5NjQxMzcyNjEyNjg3NTE4MDQ5NDk0Mzg5ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=4AnQwvaZ8uQQ7kNvwGJSvhD&_nc_oc=Adr9azpEhXEpmx8zjiPY52VYn4p-pMV-xTxTbXW5Zzaep-4MI8yaBuO8d9CrgtHeEaA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZHTDBMkpMQXvtyqaIvgFl0El7Pa_yQ7ijIXeXEmhVDdA&oe=6B3B9068"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1920,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/954150328_18049494392838479_8374487917573432244_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTg5NjQxMzcyNjEyNjg3NTE4MDQ5NDk0Mzg5ODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=4AnQwvaZ8uQQ7kNvwGJSvhD&_nc_oc=Adr9azpEhXEpmx8zjiPY52VYn4p-pMV-xTxTbXW5Zzaep-4MI8yaBuO8d9CrgtHeEaA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZHTDBMkpMQXvtyqaIvgFl0El7Pa_yQ7ijIXeXEmhVDdA&oe=6B3B9068"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "Iriria Cocles Tshirt ₡23000 ✨ disponible en nuestra cafetería de Puerto Viejo o envíos por correos de Costa Rica 🇨🇷 \n\n#playacocles #costarica #cafedeespecialidad #specialtycoffee #puertoviejo"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 1
+     },
+     "edge_liked_by": {
+      "count": 47
+     },
+     "commenter_count": 1,
+     "taken_at_timestamp": 1797005352,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [],
+     "media_preview": "\u0000\u0018*??\b?????B??r?\u0006\u00139>??T?\u0000?z??GL\u0011?R\u00020?J??3??\u001e?U????6H?\u000f\u0007ۯ\u001fOZ)?r???9\nI\u0018=3??Z?????Þ=\u0006??5?ѫpT\u0011?\u00176!?8\u0007<䞘?R?4+? \u0018\u0004s?lg#?Ӟ=諐[\u0014@$\u0000?\u001dE\u0014\\V,??)'#o?/??\u0015V\u0002H?\u0005\u001b??)?\u0015#???",
+     "location": {
+      "id": "136412030298946",
+      "name": "Playa Cocles, Caribe Sur, Costa Rica",
+      "slug": "playa-cocles-caribe-sur-costa-rica"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   },
+   {
+    "shortcode_media": {
+     "__typename": "GraphVideo",
+     "id": "4046923094973562149",
+     "shortcode": "Dgpjx0FOT0l",
+     "is_video": true,
+     "dimensions": {
+      "height": 1921,
+      "width": 1080
+     },
+     "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941141911_18048598016838479_624213420837919922_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjkyMzA5NDk3MzU2MjE0OTE4MDQ4NTk4MDEzODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOVWF1eSJ9&_nc_ohc=LNkEDbxnXZ0Q7kNvwFLN_EV&_nc_oc=Adoe-723AgVzxNIbm9SBfh_4H0YCLR-VuUCb-QmWDyJaoOy-DY5jOmisAGFAcdAyc24&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQY-Iz7TSQbgdL_AaD3NqJvPGrKUM3aumAFfp5qLyoj0Ag&oe=6B3B94D1",
+     "display_resources": [
+      {
+       "config_width": 640,
+       "config_height": 1138,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941141911_18048598016838479_624213420837919922_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjkyMzA5NDk3MzU2MjE0OTE4MDQ4NTk4MDEzODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOVWF1eSJ9&_nc_ohc=LNkEDbxnXZ0Q7kNvwFLN_EV&_nc_oc=Adoe-723AgVzxNIbm9SBfh_4H0YCLR-VuUCb-QmWDyJaoOy-DY5jOmisAGFAcdAyc24&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQa0Rv49ZKg7QA7XWilZc1zC_EAvmvcGCuxtk7BWMldkew&oe=6B3B94D1"
+      },
+      {
+       "config_width": 750,
+       "config_height": 750,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941141911_18048598016838479_624213420837919922_n.jpg?stp=c0.502.1290.1290a_dst-jpg_e35_s750x750_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjkyMzA5NDk3MzU2MjE0OTE4MDQ4NTk4MDEzODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkIwOHhSX0N1eSJ9&_nc_ohc=LNkEDbxnXZ0Q7kNvwFLN_EV&_nc_oc=Adoe-723AgVzxNIbm9SBfh_4H0YCLR-VuUCb-QmWDyJaoOy-DY5jOmisAGFAcdAyc24&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZjHRkVACQ672e6WcR8Jau2H8Sh4inaooHKWdiaWDKvsw&oe=6B3B94D1"
+      },
+      {
+       "config_width": 1080,
+       "config_height": 1921,
+       "src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/941141911_18048598016838479_624213420837919922_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjkyMzA5NDk3MzU2MjE0OTE4MDQ4NTk4MDEzODM4NDc5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOVWF1eSJ9&_nc_ohc=LNkEDbxnXZ0Q7kNvwFLN_EV&_nc_oc=Adoe-723AgVzxNIbm9SBfh_4H0YCLR-VuUCb-QmWDyJaoOy-DY5jOmisAGFAcdAyc24&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQY-Iz7TSQbgdL_AaD3NqJvPGrKUM3aumAFfp5qLyoj0Ag&oe=6B3B94D1"
+      }
+     ],
+     "edge_media_to_caption": {
+      "edges": [
+       {
+        "node": {
+         "text": "Tomarse un buen café (o un golden milk 🌞) bajo la sombra de los árboles, rodeados de naturaleza y disfrutando de una tarde súper soleada 🌿☕️\n\nAsí se vive un cafecito en nuestra Coffee House.\n📍 Iriria, Puerto Viejo, Costa Rica \n\n#iririacoffee #cafedeespecialidad #puertoviejo #playacocles #costarica"
+        }
+       }
+      ]
+     },
+     "edge_media_to_comment": {
+      "count": 5
+     },
+     "edge_liked_by": {
+      "count": 40
+     },
+     "commenter_count": 5,
+     "taken_at_timestamp": 1796650802,
+     "owner": {
+      "id": "55006014478",
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/561853945_17995440776838479_4540854661311787466_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GPk1fSFPfRQPwu4-AMpxKohBWwQ-bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=TTKQrNy7M6cQ7kNvwEss8iO&_nc_oc=Adodgoj-3-SkKlU3T1UzEL6Aiv8MP6bzyWO3FKY4Bu_Bf27MIZXHQxSRKAk6Kwsrf8A&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=Ldpa5LsJ7E0EFkWuH9qSxQ&_nc_ss=7c70f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbLZ8Z1zvJC9-3Btv6pU6HU9RKR3PHf0KmWUD2QehsuRA&oe=6B3B879D",
+      "username": "iriria_cafeteria",
+      "followed_by_viewer": false,
+      "has_public_story": true,
+      "is_private": false,
+      "is_unpublished": false,
+      "is_verified": false,
+      "edge_followed_by": {
+       "count": 11078
+      },
+      "edge_owner_to_timeline_media": {
+       "count": 571
+      },
+      "edge_owner_to_timeline_video_media": {
+       "count": 0
+      }
+     },
+     "like_and_view_counts_disabled": false,
+     "is_affiliate": false,
+     "is_paid_partnership": false,
+     "coauthor_producers": [],
+     "media_preview": "\u0000\u0018*?m??󧄌t,>?N??w\u001d?3?w\u0015\u0012?v??\u001c??2????tU(\u0010+g?GN???Lv4?c%W{?\u001d?x??\u0007?aI\u001a??eQ?\u001b??9?jd??s???\u00007'vOLP\u0004F8??\u001eѷi=?}sҊ&E`\b??\f?@\u0015L?ڙ????)??T\"?\u0004\u000b?1\u0003?@?抬O\u0014P\u0007??",
+     "location": {
+      "id": "234688237",
+      "name": "Puerto Viejo, Caribbean Sea, Costa Rica",
+      "slug": "puerto-viejo-caribbean-sea-costa-rica"
+     },
+     "edge_media_to_sponsor_user": {
+      "edges": []
+     },
+     "sharing_friction_info": {
+      "should_have_sharing_friction": false,
+      "bloks_app_url": null
+     },
+     "pinned_for_users": [],
+     "media_overlay_info": null
+    }
+   }
+  ],
+  "owner_id": 55006014478,
+  "profile_link": "https://www.instagram.com/iriria_cafeteria/?utm_source=ig_embed&ig_rid=Ab7efGOcgr1mMhpR9iACAI5",
+  "profile_link_ios": "user?username=iriria_cafeteria&utm_source=ig_embed&ig_rid=Ab7efGOcgr1mMhpR9iACAI5",
+  "type": "Profile",
+  "request_id": "Ab7efGOcgr1mMhpR9iACAI5"
+ }
+}
