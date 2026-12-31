@@ -1,11 +1,11 @@
 {
   "slug": "monkey-point-tours",
   "creado": "2026-12-31T00:11:12+00:00",
-  "actualizado": "2026-12-31T00:41:08+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "actualizado": "2026-12-31T00:52:14+00:00",
+  "siguiente": "comunicador",
+  "en_curso": "comunicador",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-31T00:11:12+00:00",
@@ -42,6 +42,27 @@
       "fecha": "2026-12-31T00:41:08+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-31T00:51:06+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: 4 cambios en revision.md",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T00:52:14+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T00:52:14+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
     }
   ]
 }
