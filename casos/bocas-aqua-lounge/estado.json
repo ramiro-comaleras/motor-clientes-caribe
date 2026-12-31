@@ -1,11 +1,11 @@
 {
   "slug": "bocas-aqua-lounge",
   "creado": "2026-12-31T00:17:19+00:00",
-  "actualizado": "2026-12-31T00:29:38+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
+  "actualizado": "2026-12-31T00:39:12+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
   "rondas": 0,
-  "nota": "Radiografía = auditoría de Rama; web caída comprobada dos veces el 31 dic UTC",
+  "nota": "Sin plan de Instagram: Rama tiene reunión con Aqua. Hoja en reunion.md",
   "historial": [
     {
       "fecha": "2026-12-31T00:17:19+00:00",
@@ -42,6 +42,27 @@
       "fecha": "2026-12-31T00:29:38+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-31T00:39:12+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T00:39:12+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-31T00:39:12+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "Sin plan de Instagram: Rama tiene reunión con Aqua. Hoja en reunion.md",
+      "rondas": 0
     }
   ]
 }
