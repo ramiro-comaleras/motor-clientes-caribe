@@ -1,0 +1,22 @@
+RADIOGRAFÍA — Lidia's Place
+Cómo la encuentran: Google Maps (4,5 · 1.920 reseñas · 1.128 fotos), Instagram (@lidiasplace, 12,5 mil seguidores; el reel del 22-dic-2026 lleva 148.603 reproducciones), Tripadvisor (4,4 · 801, dato de Wanderlog), guías (Lonely Planet, The Tico Times, Airbnb) y el boca a boca: las reseñas hablan de volver «de una generación a otra». No tiene web.
+Reserva: por teléfono, al fijo +506 2750 0598 · toques hasta reservar: no hay camino directo. Desde Google hay que tocar «Llamar». Desde Instagram no hay enlace ni número a la vista en lo que se ve sin sesión.
+OTAs: no corresponde (restaurante). Tripadvisor: 4,4 · 801 (vía Wanderlog, 30-dic-2026; Tripadvisor no se abrió).
+Instagram: link en bio → no tiene (leído por el buscador el 30-dic-2026 desde la Mac; desde la nube el perfil devuelve error) · destacadas: sí, con la carta y el horario (mismo origen); sin sesión no se abren · último posteo: 22-dic-2026 · frecuencia: 6 posteos entre el 23-nov y el 22-dic-2026 (3 propios, 1 de @debocacr y 2 de @senderobeachclub en colaboración) · material aéreo: sí, el reel del 22-dic trae tomas de dron de Puerto Viejo y de la costa (realizador acreditado: @kengel_rose) · videos: sí, todo lo reciente son reels verticales bien filmados · responden comentarios: no se pudo verificar; en Google no se vio ninguna «Respuesta del propietario» en las reseñas leídas
+WhatsApp: no tiene botón, enlace ni número publicado. El único teléfono es un fijo.
+Idiomas: web [no tiene] · Instagram [textos en español; el reel más visto lleva subtítulos en inglés]. Las reseñas de Google mezclan español e inglés.
+Medición: no corresponde (sin web)
+Anuncios: 0 con la búsqueda «Lidia's Place» en Costa Rica, contados el 30-dic-2026 a las 19:46 (Panamá) en la Biblioteca de anuncios de Meta, por palabra clave (radiografia/meta-anuncios.png). No se pudo buscar por página.
+Probada en celu: 30-dic-2026, 19:47 (Panamá) · captura.py a 390 px del embed público (antes-movil.png): se ven los posteos, sin enlace. El perfil completo dio error desde la nube dos veces (IP de centro de datos): no se usa como prueba de nada. La ficha de Google se abrió dos veces el mismo día (tarde, por el buscador, y 19:44): las dos sin sitio web y con «Reclamar esta empresa».
+Fugas (máx. 3, de más a menos plata perdida, cada una con su dato):
+1. [comprobada] Un reel con 148 mil reproducciones y ningún lugar a dónde ir. El video del 22-dic-2026 («Lo peligroso de Puerto Viejo») lleva 148.603 reproducciones, 22.670 me gusta y 513 comentarios. No hay web, la bio no enlaza nada y no hay WhatsApp publicado: quien lo ve y quiere ir no encuentra carta, horario ni cómo reservar.
+2. [comprobada] La ficha de Google no es de ellos. Con 4,5 y 1.920 reseñas, Google sigue ofreciendo «Reclamar esta empresa» y «Añadir sitio web»: nadie controla el horario, las fotos ni contesta las reseñas, y cualquiera puede sugerir cambios.
+3. [a verificar] La carta y el horario viven en historias destacadas. Lo leyó el buscador el 30-dic desde la Mac; desde la nube no se pudo abrir el perfil. Quien llega desde Google nunca las ve, y los precios no aparecen en ningún lugar público (los únicos son de una nota de 2019).
+Mejoras (no son fugas): reseñas que hablan de espera («hay que armarse de paciencia», hace 3 meses): avisar la visita o pedir antes por WhatsApp la acorta · Google traduce «hiel», su bebida, como «bilis» en los temas de las reseñas · el horario cambia según la fuente (2019: desde la 1 pm y cerrado en mayo; Wanderlog: 12:30 a 8:30) · la historia de Lidia (cocina desde 1986) solo está contada en medios de terceros
+Qué le vendemos primero: web con reserva directa (acá: la historia de Lidia, la carta, el horario, cómo llegar y la reserva o el pedido por WhatsApp) — el público ya lo tienen, falta el lugar a dónde mandarlo. Reclamar la ficha de Google va de la mano y es gratis. El dron no: ya tienen tomas aéreas y un realizador.
+Prioridad: B (lugar bueno mal mostrado; no depende de OTAs)
+Para la llamada:
+- Cuando un video explota como el del 22 de diciembre, ¿por dónde les escribe la gente: mensajes de Instagram, llamadas al fijo? ¿Quién contesta?
+- ¿Tienen un WhatsApp del restaurante? ¿Y la carta con precios en foto o PDF, para pasarla a la web en español y en inglés?
+- ¿Alguien de la familia administra la ficha de Google? Hoy figura sin reclamar.
+Frase: «Su video del 22 lleva 148 mil reproducciones y hoy esa gente no tiene dónde ver la carta ni cómo reservar: les armé cómo se vería la web de Lidia's Place con su propio material.»

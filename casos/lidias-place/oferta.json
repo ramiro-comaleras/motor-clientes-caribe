@@ -1,0 +1,47 @@
+{
+  "slug": "lidias-place",
+  "marca": "Lidia's Place",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Que tu video tenga a dónde mandar gente",
+  "bajada": "Una página con Lidia al frente, la carta, el horario, el mapa y un botón que abre WhatsApp con el día, la hora y las personas ya escritos, para poner en tu Instagram y en tu ficha de Google.",
+  "vimos": [
+    {
+      "titulo": "Tu video más visto no enlaza a ningún lugar",
+      "dato": "«Lo peligroso de Puerto Viejo» lleva 148.603 reproducciones y 22.670 me gusta. No encontramos una página propia ni un WhatsApp publicado para quien lo ve y quiere ir.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "Tu ficha de Google figura sin reclamar",
+      "dato": "Tienes 4,5 con 1.920 reseñas en Google Maps. La ficha muestra «Reclamar esta empresa» y no tiene sitio web.",
+      "fuente": "Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre tus platos en video (en la computadora, tres columnas: Lidia, el pargo y Puerto Viejo desde el aire), con un solo botón: Reserva tu mesa.",
+    "La historia de Lidia en tres líneas, con sus fotos.",
+    "La carta a la vista, con lo que más se pide y un botón para pedir la carta completa.",
+    "Un formulario con día, hora y personas que abre WhatsApp con el mensaje listo, más el pedido para llevar, el horario y el mapa.",
+    "Todo en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "resenas",
+    "agente-instagram"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican ningún WhatsApp: los botones de la demo abren el fijo 2750 0598, sin verificar. Pediles el número antes de mandar la propuesta.",
+    "No publican la carta con precios: pedísela y se carga en la demo.",
+    "La tercera fuga (carta y horario en destacadas) no va en la propuesta porque quedó «a verificar»: si la ves vos desde el celu, decime y la sumo.",
+    "Como opcionales puse las reseñas automáticas (su ficha está sin reclamar y nadie contesta) y el asistente en Instagram (el video les trae mensajes ahí). No puse dron ni contenido: ya tienen quién les filma. Si los querés igual, decime.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp.",
+    "Antes de mandarla, fijate que la ficha de Google siga sin sitio web y sin reclamar."
+  ],
+  "demo": "https://lidias-place-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "376fce"
+}
