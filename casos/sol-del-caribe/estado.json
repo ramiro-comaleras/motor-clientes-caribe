@@ -1,11 +1,11 @@
 {
   "slug": "sol-del-caribe",
   "creado": "2026-12-31T00:11:16+00:00",
-  "actualizado": "2026-12-31T00:16:28+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "actualizado": "2026-12-31T00:30:15+00:00",
+  "siguiente": "comunicador",
+  "en_curso": "comunicador",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-31T00:11:16+00:00",
@@ -42,6 +42,27 @@
       "fecha": "2026-12-31T00:16:28+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-31T00:26:21+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: caras de clientes en el hero del celu, nota de Google tapada por WhatsApp, corte duro toma-respiro, fotos de la tira deformadas",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T00:30:15+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T00:30:15+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
     }
   ]
 }
