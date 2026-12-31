@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "url": "https://linktr.ee/Cocomar",
+  "url_final": "https://linktr.ee/Cocomar",
+  "estado_http": 200,
+  "nombre": "Cocomar Comida Caribeña",
+  "titulo": "@Cocomar-Comida Caribeña Official: TikTok, Instagram, Facebook | Linktree",
+  "idioma_html": "en",
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [
+    "https://linktr.ee/?utm_source=linktree&utm_medium=profile&utm_campaign=footer_logo_cta&utm_content=Cocomar",
+    "https://ul.waze.com/ul?ll=9.65700400%2C-82.75475300&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location"
+  ],
+  "botones_principales": [
+    {
+      "texto": "@Cocomar-Comida Caribeña Facebook",
+      "href": "https://www.facebook.com/Cocomarpuertoviejo?mibextid=wwXIfr&mibextid=wwXIfr",
+      "destino": "facebook",
+      "primera_pantalla": true,
+      "y_px": 305
+    },
+    {
+      "texto": "Free booking systems: what you actually need",
+      "href": "https://linktr.ee/blog/free-booking-system",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1525
+    },
+    {
+      "texto": "@psrhconsultor",
+      "href": "https://linktr.ee/psrhconsultor",
+      "destino": "interno",
+      "primera_pantalla": false,
+      "y_px": 1528
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "@Cocomar-Comida Caribeña Facebook"
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {
+    "instagram": "https://instagram.com/cocomarpuertoviejo",
+    "facebook": "https://www.facebook.com/Cocomarpuertoviejo?mibextid=wwXIfr&mibextid=wwXIfr",
+    "tiktok": "https://tiktok.com/@cocomarpuertoviejo"
+  },
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=Cocomar+Comida+Caribe%C3%B1a&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=linktr.ee"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}

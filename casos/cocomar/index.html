@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23171310'/%3E%3Cpath d='M70 34a24 24 0 1 0 0 32' fill='none' stroke='%23f05a23' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M22 80c12-8 20 6 32-2s20 6 26-2' fill='none' stroke='%23f7d51d' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Cocomar · Comida caribeña en el corazón de Puerto Viejo</title>
+<meta name="description" content="Cocomar, comida caribeña en Puerto Viejo de Talamanca: rice and beans, pollo caribeño, rabo de res, camarones, ceviche y sopa de mariscos. La carta completa con precios. De 12 a 9 p. m., jueves cerrado.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#171310">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#171310;      /* el negro del centro de su carta */
+  --carbon:#221c18;
+  --amarillo:#f7d51d;   /* el amarillo de su carta */
+  --naranja:#f05a23;    /* el naranja de su logo y de la ola de la carta */
+  --verde:#1e8f4a;      /* las hojas de su logo y del mural */
+  --azul:#1f6fb5;       /* la ola azul del logo */
+  --rojo:#e3262d;       /* la estrella de «Best Seller» */
+  --crema:#fff9e8;
+  --tinta:#1d1612;
+  --suave:#665a50;
+  --display:"Fugaz One","Arial Black",sans-serif;
+  --texto:"Poppins",system-ui,sans-serif;
+  --margen:clamp(20px,5vw,72px);
+  --ancho:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:120px}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.005em}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+
+.franja{background:#0d0a08;color:#e9dfcf;font-size:.6875rem;letter-spacing:.05em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+.etiqueta{display:block;font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;background:var(--amarillo);color:var(--negro);font:700 .78rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .25s ease,background .25s ease}
+.boton:hover{background:#ffe345}
+.boton.linea{background:none;border:1.5px solid currentColor;color:inherit}
+.boton.linea:hover{background:rgba(0,0,0,.06)}
+.boton.naranja{background:var(--naranja);color:#fff}
+.boton.naranja:hover{background:#ff6c36}
+.boton.chico{min-height:42px;padding:0 20px;font-size:.7rem}
+
+/* encabezado */
+.cabecera{position:fixed;top:28px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px var(--margen);color:#fff;transition:background .3s ease,top .3s ease}
+.cabecera.fija{top:0;background:rgba(23,19,16,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sello{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.sello img{width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.sello b{font:400 1.15rem/1 var(--display);color:var(--amarillo);opacity:0;transition:opacity .3s ease}
+.cabecera.fija .sello b{opacity:1}
+.cabecera .lado{display:flex;align-items:center;gap:8px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:#fff;font:600 .7rem/1 var(--texto);letter-spacing:.12em;min-height:36px;padding:0 12px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--amarillo);color:var(--negro)}
+.cabecera .boton.chico{display:none}
+@media (min-width:900px){html.bajo .cabecera .boton.chico{display:inline-flex}}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;min-height:44px;padding:0 0 0 10px;cursor:pointer;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase}
+.abre-menu i{display:block;width:26px;height:12px;background:
+  radial-gradient(circle at 6.5px -2px,transparent 6px,var(--amarillo) 6.5px 8px,transparent 8.5px) 0 0/13px 6px repeat-x,
+  radial-gradient(circle at 6.5px -2px,transparent 6px,var(--naranja) 6.5px 8px,transparent 8.5px) 0 6px/13px 6px repeat-x}
+
+/* hero */
+.hero{position:relative;height:calc(100svh - 28px);min-height:560px;background:var(--negro);color:#fff;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .lado-foto{display:none}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(23,19,16,.78) 0%,rgba(23,19,16,.6) 16%,rgba(23,19,16,.38) 30%,rgba(23,19,16,.16) 42%,rgba(23,19,16,.05) 52%,rgba(23,19,16,0) 60%),linear-gradient(to bottom,rgba(23,19,16,.42) 0,rgba(23,19,16,0) 18%)}
+.hero .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(34px,7vh,72px);max-width:540px;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.hero .etiqueta{color:var(--amarillo)}
+.hero h1{font-size:clamp(3.6rem,9vw,6.4rem);line-height:.92;margin-bottom:16px;color:#fff;transform:rotate(-2.5deg);transform-origin:left bottom}
+.hero h1 span{color:var(--naranja)}
+.hero p{font-size:1.0625rem;line-height:1.5;font-weight:500;max-width:28em;margin-bottom:24px}
+.hero .nota{position:absolute;z-index:2;right:calc(var(--margen) + 76px);bottom:clamp(34px,7vh,72px);text-align:right;font-size:.8rem;letter-spacing:.06em;display:none}
+.hero .nota b{display:block;font:400 2.6rem/1 var(--display);color:var(--amarillo)}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:62% 38%}
+  .hero .lado-foto{display:block;position:relative;overflow:hidden;background:#6b3d16}
+  .hero .lado-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:12% 50%;transform-origin:50% 100%;animation:lento 22s ease-in-out infinite alternate}
+  .hero .lado-video{position:relative;overflow:hidden;border-left:6px solid var(--amarillo)}
+  .hero .nota{display:block}
+}
+@keyframes lento{from{transform:translateY(-9%) scale(1.02)}to{transform:translateY(-11%) scale(1.1)}}
+
+/* franja de hoy */
+.hoy{background:var(--amarillo);color:var(--negro);text-align:center;padding:13px var(--margen);font-size:.92rem;font-weight:500}
+.hoy b{font-weight:700}
+
+section{position:relative}
+.dentro{max-width:var(--ancho);margin:0 auto;padding:0 var(--margen)}
+.aire{padding:clamp(72px,10vw,140px) 0}
+h2{font-size:clamp(1.9rem,3.2vw,2.75rem);line-height:1.08;margin-bottom:18px}
+.texto p{color:var(--suave);max-width:34em}
+.lista{list-style:none;margin:26px 0 30px;padding:0;border-top:1px solid rgba(29,22,18,.16)}
+.lista li{padding:14px 0;border-bottom:1px solid rgba(29,22,18,.16);display:flex;flex-direction:column;gap:2px}
+.lista b{font-weight:600}
+.lista small{font-size:.92rem;color:var(--suave)}
+
+/* el lugar */
+.lugar .dentro{display:grid;gap:44px;align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.duo img{width:100%;border-radius:14px;object-fit:cover}
+.duo img:first-child{aspect-ratio:3/4}
+.duo img:last-child{aspect-ratio:3/4.4;margin-top:48px}
+@media (min-width:900px){.lugar .dentro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(48px,6vw,96px)}.duo{gap:20px;max-width:600px}.duo img:last-child{margin-top:84px}}
+.lugar .etiqueta{color:var(--naranja)}
+
+/* portada de la carta: foto de su carta a pantalla completa */
+.portada{height:86svh;min-height:520px;background:var(--negro);color:#fff;overflow:hidden}
+.portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.portada::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:64px;background:linear-gradient(to bottom,var(--crema),rgba(255,249,232,0))}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(23,19,16,1) 0%,rgba(23,19,16,.74) 12%,rgba(23,19,16,.5) 24%,rgba(23,19,16,.26) 36%,rgba(23,19,16,.08) 46%,rgba(23,19,16,0) 54%)}
+.portada .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(40px,7vh,72px);max-width:520px;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.portada .etiqueta{color:var(--amarillo)}
+.portada p{font-weight:500}
+
+/* la carta */
+.carta{background:var(--negro);color:var(--crema);padding-bottom:clamp(64px,9vw,120px)}
+.chips{position:sticky;top:64px;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:14px var(--margen);margin:0 0 34px;background:rgba(23,19,16,.94);scrollbar-width:none;border-bottom:1px solid rgba(255,249,232,.12)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(247,213,29,.55);color:var(--amarillo);font:600 .78rem/1 var(--texto);text-decoration:none;white-space:nowrap}
+.chips a:hover{background:var(--amarillo);color:var(--negro)}
+@media (min-width:1100px){.chips{justify-content:center}}
+.columnas{display:grid;gap:44px clamp(40px,6vw,90px)}
+@media (min-width:900px){.columnas{grid-template-columns:1fr 1fr;align-items:start}}
+.columna{display:grid;gap:44px;min-width:0}
+.grupo{scroll-margin-top:140px;min-width:0}
+.grupo h3{font-size:1.7rem;color:var(--amarillo);margin-bottom:6px}
+.grupo .gnota{font-size:.86rem;color:#cfc3b2;margin-bottom:8px;max-width:36em}
+.grupo ul{list-style:none;margin:10px 0 0;padding:0}
+.grupo li{padding:11px 0;border-bottom:1px solid rgba(255,249,232,.13)}
+.fila{display:flex;align-items:baseline;gap:10px}
+.plato{font-weight:600;font-size:1.02rem;min-width:0}
+.puntos{flex:1;min-width:18px;border-bottom:2px dotted rgba(255,249,232,.3);transform:translateY(-4px)}
+.precio{flex:none;font-weight:700;color:var(--amarillo);font-variant-numeric:tabular-nums}
+.precio.sin{font-weight:600;font-size:.86rem;color:#cfc3b2}
+.grupo li small{display:block;font-size:.86rem;color:#cfc3b2;margin-top:2px;max-width:34em}
+.estrella{font-style:normal;color:var(--rojo);margin-right:7px}
+.sopa-foto{width:min(58%,230px);margin:0 0 -6px auto}
+.carta .pie{margin-top:44px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.carta .pie p{color:#cfc3b2;font-size:.88rem;max-width:36em}
+.tira{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--margen) 18px;margin:60px 0 0;scrollbar-width:thin;scrollbar-color:rgba(247,213,29,.6) transparent}
+.tira img{flex:0 0 min(70vw,290px);width:min(70vw,290px);aspect-ratio:9/14;object-fit:cover;border-radius:14px;scroll-snap-align:center}
+@media (min-width:1500px){.tira{justify-content:center}}
+
+/* separador con toma de Rama */
+.toma{height:88svh;min-height:520px;background:#0e2a2b;color:#fff;overflow:hidden}
+.toma video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.toma .t-movil{display:block}.toma .t-pc{display:none}
+@media (min-width:760px){.toma .t-movil{display:none}.toma .t-pc{display:block}}
+.toma::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:72px;background:linear-gradient(to bottom,var(--negro),rgba(23,19,16,0))}
+.toma::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,30,28,.74) 0%,rgba(14,30,28,.52) 14%,rgba(14,30,28,.3) 26%,rgba(14,30,28,.1) 38%,rgba(14,30,28,0) 48%)}
+.toma .funde{position:absolute;z-index:1;left:0;right:0;bottom:0;height:64px;background:linear-gradient(to top,var(--naranja),rgba(240,90,35,0))}
+.toma .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(84px,12vh,120px);text-align:center;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.toma h2{margin-bottom:10px}
+.toma p{font-weight:500}
+.toma small{display:block;margin-top:14px;font-size:.74rem;letter-spacing:.06em;opacity:.9}
+
+/* respiro */
+.respiro{background:var(--naranja);color:#fff;text-align:center;overflow:hidden}
+.respiro .ola{display:block;width:120px;height:26px;margin:0 auto 28px;color:var(--amarillo)}
+.respiro blockquote{margin:0 auto;max-width:18em;font:400 clamp(1.7rem,3.8vw,2.8rem)/1.2 var(--display);text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .74rem/1.4 var(--texto);letter-spacing:.18em;text-transform:uppercase;font-style:normal}
+
+/* rice and beans: mitad y mitad al borde */
+.mitad{display:grid;background:var(--crema)}
+.mitad .foto{position:relative;min-height:62svh}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:linear-gradient(to top,var(--crema),rgba(255,249,232,0))}
+.mitad .texto{padding:48px var(--margen) 80px}
+.mitad .etiqueta{color:var(--naranja)}
+@media (min-width:900px){
+  .mitad{grid-template-columns:56% 44%;min-height:78vh;max-width:1900px;margin:0 auto}
+  .mitad .foto{min-height:0}
+  .mitad .foto::after{left:auto;top:0;bottom:0;right:0;width:14%;height:auto;background:linear-gradient(to left,var(--crema),rgba(255,249,232,0))}
+  .mitad .texto{align-self:center;padding:72px clamp(40px,6vw,110px)}
+}
+
+/* datos */
+.datos{background:var(--amarillo);text-align:center}
+.cifras{display:grid;gap:34px;margin-bottom:50px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+.cifras b{display:block;font:400 clamp(3.2rem,6vw,4.8rem)/1 var(--display);color:var(--negro)}
+.cifras span{display:block;margin-top:8px;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#4a3f12}
+.nombran{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;padding:0;margin:18px auto 0;max-width:760px}
+.nombran li{background:var(--negro);color:var(--crema);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:500}
+.nombran li b{color:var(--amarillo);margin-left:6px}
+.datos .fuente{margin-top:22px;font-size:.8rem;color:#4a3f12}
+
+/* para llevar */
+.llevar{background:var(--crema)}
+.llevar .dentro{display:grid;gap:44px;align-items:center}
+.llevar .etiqueta{color:var(--naranja)}
+.postales{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.postales img{width:100%;border-radius:14px;box-shadow:0 14px 34px -22px rgba(0,0,0,.5)}
+.postales img:first-child{transform:rotate(-2deg)}
+.postales img:last-child{transform:rotate(1.6deg);margin-top:36px}
+@media (min-width:900px){.llevar .dentro{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(48px,6vw,96px)}.postales{gap:22px;max-width:600px;margin-left:auto}}
+
+/* pedir y llegar */
+.visita{background:var(--negro);color:var(--crema)}
+.visita .dentro{display:grid;gap:56px}
+@media (min-width:980px){.visita .dentro{grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,96px);align-items:start}}
+.visita .etiqueta{color:var(--amarillo)}
+.visita p{color:#cfc3b2}
+form{display:grid;gap:14px;margin-top:28px}
+label{display:grid;gap:6px;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cfc3b2}
+input,select,textarea{width:100%;min-height:50px;border-radius:12px;border:1px solid rgba(255,249,232,.3);background:rgba(255,249,232,.06);color:#fff;font:500 1rem var(--texto);padding:0 14px;color-scheme:dark}
+textarea{min-height:104px;padding:12px 14px;resize:vertical;line-height:1.45}
+select option{color:#111}
+.otros{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.llegar{min-width:0}.visita .dentro>div{min-width:0}
+.llegar h3{font-size:1.6rem;margin-bottom:10px;color:#fff}
+.mapa{border-radius:16px;overflow:hidden;margin-top:22px;background:#0d0a08}
+.mapa iframe{display:block;width:100%;height:320px;border:0}
+.direccion{background:var(--crema);color:var(--tinta);border-radius:14px;padding:18px 20px;margin-top:14px}
+.direccion b{display:block}
+.direccion span{color:var(--suave);font-size:.95rem}
+.horario{list-style:none;margin:14px 0 0;padding:0;background:var(--crema);color:var(--tinta);border-radius:14px;padding:8px 20px}
+.horario li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(29,22,18,.12);font-size:.95rem}
+.horario li:last-child{border-bottom:0}
+.horario li.es-hoy{font-weight:700}
+.horario li.cerrado span:last-child{color:var(--rojo);font-weight:600}
+
+footer{background:#0d0a08;color:#cfc3b2;padding:44px var(--margen) 110px;font-size:.88rem;text-align:center}
+footer .sello{justify-content:center;margin-bottom:14px}
+footer .sello b{opacity:1;font-size:1.5rem}
+footer a{color:#f3e8d4}
+footer p{margin-top:8px}
+
+/* WhatsApp flotante */
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .25s ease}
+.wa-flota:hover{transform:scale(1.06)}
+.wa-flota svg{width:30px;height:30px}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+
+/* menú de pantalla completa: el amarillo de su carta */
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--amarillo);color:var(--negro);display:flex;flex-direction:column;justify-content:center;padding:88px var(--margen) 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s;overflow:hidden}
+.menu-pleno::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-2px;height:26vh;background:var(--naranja);border-radius:60% 40% 0 0/38% 62% 0 0;z-index:0}
+.menu-pleno>*{position:relative;z-index:1}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;padding:0 4px;background:none;border:0;border-bottom:2px solid var(--negro);color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;gap:4px;margin-bottom:30px}
+.menu-pleno nav a{display:block;padding:6px 0;font:400 clamp(2rem,8vw,3.2rem)/1.12 var(--display);text-decoration:none;text-transform:uppercase;opacity:0;transform:translateX(-18px);transition:opacity .45s ease,transform .45s ease,color .2s ease}
+.menu-pleno nav a:hover{color:var(--naranja)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+html.menu-abierto .menu-pleno nav a:nth-child(2){transition-delay:.05s}html.menu-abierto .menu-pleno nav a:nth-child(3){transition-delay:.1s}html.menu-abierto .menu-pleno nav a:nth-child(4){transition-delay:.15s}html.menu-abierto .menu-pleno nav a:nth-child(5){transition-delay:.2s}
+.menu-pleno .boton{align-self:flex-start;background:var(--negro);color:var(--amarillo)}
+.menu-pleno .dato{margin-top:20px;font-size:.95rem;font-weight:500}
+
+.js .revela{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .revela{opacity:1;transform:none;transition:none}
+  .menu-pleno,.menu-pleno nav a{transition:none}
+  .hero .lado-foto img{animation:none}
+  .toma video{display:none!important}
+  .toma{background:#0e2a2b url(playa-palmeras-botes-revelado-horizontal.jpg) center/cover}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ola" viewBox="0 0 120 26"><path d="M2 14c10-12 20-12 30 0s20 12 30 0 20-12 30 0 16 8 26 2" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.500 1.700 6.400L3 29l6.800-1.700c1.900 1 4 1.600 6.200 1.600 7.200 0 13-5.800 13-13S23.200 3 16 3zm0 23.600c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4c-1.100-1.700-1.700-3.700-1.700-5.700C5.100 10 10 5.200 16 5.200S26.900 10 26.900 16 22 26.600 16 26.600zm6-7.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.2-.2.300-.8 1.100-1 1.300-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7.100-.1.300-.4.5-.6.200-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.800-1-2.400-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.500c.2.200 2.400 3.700 5.800 5.200.8.400 1.500.6 2 .700.800.300 1.600.200 2.200.100.700-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.1-.3-.2-.600-.4z"/></symbol>
+</defs></svg>
+
+<div class="franja"><span data-lang="es">Propuesta para Cocomar · Rama Lab</span><span data-lang="en">Proposal for Cocomar · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <a class="sello" href="#inicio" aria-label="Cocomar"><img src="logo-cocomar.jpg" width="439" height="439" alt="" data-alt-es="Logo de Cocomar Comida Caribeña"><b>Cocomar</b></a>
+  <div class="lado">
+    <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+    <a class="boton chico" href="#carta"><span data-lang="es">La carta</span><span data-lang="en">The menu</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><span data-lang="es">Menú</span><span data-lang="en">Menu</span><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="lado-foto"><img src="fotos/pollo-coco-curry.jpg" width="2400" height="1446" alt="" data-alt-es="Filete de pollo en salsa coco curry con rice and beans, patacones y ensalada"></div>
+  <div class="lado-video"><video autoplay muted loop playsinline preload="metadata" poster="hero-vertical.jpg" data-hero><source src="hero-vertical.mp4" type="video/mp4"></video></div>
+  <div class="caja">
+    <span class="etiqueta" data-lang="es">Comida caribeña · Puerto Viejo</span><span class="etiqueta" data-lang="en">Caribbean food · Puerto Viejo</span>
+    <h1>Coco<span>mar</span></h1>
+    <p data-lang="es">Rice and beans, salsa caribeña y mariscos, en el corazón de Puerto&nbsp;Viejo.</p>
+    <p data-lang="en">Rice and beans, Caribbean sauce and seafood, in the heart of Puerto&nbsp;Viejo.</p>
+    <a class="boton" href="#carta"><span data-lang="es">Ver la carta</span><span data-lang="en">See the menu</span></a>
+  </div>
+  <div class="nota" aria-hidden="true"><b>4,7</b><span data-lang="es">en Google · 1.080 reseñas</span><span data-lang="en">on Google · 1,080 reviews</span></div>
+</section>
+
+<div class="hoy">
+  <span data-lang="es"><b id="hoy-es">Abrimos de 12 a 9 p.&nbsp;m.</b> · jueves cerrado · para comer aquí o para&nbsp;llevar</span>
+  <span data-lang="en"><b id="hoy-en">Open 12 to 9 pm</b> · closed on Thursdays · eat in or take&nbsp;away</span>
+</div>
+
+<section class="lugar aire" id="lugar">
+  <div class="dentro">
+    <div class="duo revela">
+      <img src="fotos/mural.jpg" width="720" height="1060" alt="" data-alt-es="El mural de Cocomar: una mujer caribeña con una canasta de frutas" loading="lazy">
+      <img src="fotos/fachada.jpg" width="720" height="860" alt="" data-alt-es="El rótulo de Cocomar Comida Caribeña sobre la calle" loading="lazy">
+    </div>
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">El lugar</span><span class="etiqueta" data-lang="en">The place</span>
+      <h2 data-lang="es">En el corazón de Puerto&nbsp;Viejo</h2>
+      <h2 data-lang="en">In the heart of Puerto&nbsp;Viejo</h2>
+      <p data-lang="es">Comida auténtica caribeña, con el mural de la casa mirando al salón. Sabores que te recuerdan lo rico que se come en el&nbsp;Caribe.</p>
+      <p data-lang="en">Authentic Caribbean food, with the house mural watching over the dining room. Flavors that remind you how well people eat in the&nbsp;Caribbean.</p>
+      <ul class="lista">
+        <li><b data-lang="es">De 12 a 9 p. m.</b><b data-lang="en">12 to 9 pm</b><small data-lang="es">Todos los días menos el jueves</small><small data-lang="en">Every day except Thursday</small></li>
+        <li><b data-lang="es">Centro de Puerto Viejo</b><b data-lang="en">Downtown Puerto Viejo</b><small data-lang="es">Sobre la ruta 256, Puerto Viejo de Talamanca, Limón</small><small data-lang="en">On route 256, Puerto Viejo de Talamanca, Limón</small></li>
+        <li><b data-lang="es">Para comer aquí o para llevar</b><b data-lang="en">Eat in or take away</b><small data-lang="es">Pide antes y pasa a recogerlo</small><small data-lang="en">Order ahead and pick it up</small></li>
+      </ul>
+      <a class="boton linea" href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="portada" id="carta">
+  <img src="fotos/pollo-caribeno.jpg" width="2400" height="1474" alt="" data-alt-es="Pollo caribeño con rice and beans, plátano maduro y ensalada" loading="lazy">
+  <div class="caja">
+    <span class="etiqueta" data-lang="es">La carta 2026</span><span class="etiqueta" data-lang="en">The 2026 menu</span>
+    <h2 data-lang="es">Todo lo que sale de la&nbsp;cocina</h2>
+    <h2 data-lang="en">Everything from our&nbsp;kitchen</h2>
+    <p data-lang="es">Con sus precios, en español y en&nbsp;inglés.</p>
+    <p data-lang="en">With prices, in English and&nbsp;Spanish.</p>
+  </div>
+</section>
+
+<section class="carta">
+  <nav class="chips" aria-label="Secciones de la carta"><a href="#c-entradas"><span data-lang="es">Entradas</span><span data-lang="en">Starters</span></a><a href="#c-fuertes"><span data-lang="es">Platos fuertes</span><span data-lang="en">Main dishes</span></a><a href="#c-arroces"><span data-lang="es">Arroces</span><span data-lang="en">Rice dishes</span></a><a href="#c-sopa"><span data-lang="es">Sopa de mariscos</span><span data-lang="en">Seafood soup</span></a><a href="#c-vegetarianos"><span data-lang="es">Vegetarianos</span><span data-lang="en">Vegetarian</span></a><a href="#c-bebidas"><span data-lang="es">Bebidas</span><span data-lang="en">Drinks</span></a><a href="#c-adicionales"><span data-lang="es">Órdenes adicionales</span><span data-lang="en">Extra sides</span></a></nav>
+  <div class="dentro">
+    <div class="columnas">
+      <div class="columna">
+<article class="grupo revela" id="c-entradas">
+<h3 data-lang="es">Entradas</h3><h3 data-lang="en">Starters</h3>
+<ul>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Ceviche Cocomar</span><span data-lang="en">Cocomar ceviche</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.700</b></div><small data-lang="es">Pescado, camarón y salsa de maracuyá, con chips de plátano</small><small data-lang="en">Fish, shrimp and passion fruit sauce, with plantain chips</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Ceviche de pescado</span><span data-lang="en">Fish ceviche</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡4.700</b></div><small data-lang="es">Con chips de plátano</small><small data-lang="en">With plantain chips</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Patacones con frijoles</span><span data-lang="en">Patacones with beans</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡3.500</b></div></li>
+</ul></article>
+<article class="grupo revela" id="c-fuertes">
+<h3 data-lang="es">Platos fuertes</h3><h3 data-lang="en">Main dishes</h3>
+<p class="gnota" data-lang="es">Eliges el acompañamiento: rice and beans · arroz blanco y vegetales · patacones y ensalada · papas fritas y ensalada</p><p class="gnota" data-lang="en">Choose your side: rice and beans · white rice and vegetables · patacones and salad · fries and salad</p>
+<ul>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Pollo caribeño</span><span data-lang="en">Chicken in Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Costilla de res caribeña</span><span data-lang="en">Beef ribs in Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.000</b></div></li>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Rabo de res caribeño</span><span data-lang="en">Oxtail in Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.900</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Carne caribeña</span><span data-lang="en">Meat in Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Macarela en salsa caribeña</span><span data-lang="en">Mackerel in Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.000</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Filete de pollo</span><span data-lang="en">Chicken fillet</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.300</b></div><small data-lang="es">A la plancha, en salsa blanca con hongos o en salsa coco curry</small><small data-lang="en">Grilled, in white mushroom sauce or in coconut curry sauce</small></li>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Camarones</span><span data-lang="en">Shrimp</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.500</b></div><small data-lang="es">Al ajillo, en salsa caribeña, en salsa de coco o al curry coco</small><small data-lang="en">Garlic, Caribbean sauce, coconut sauce or coconut curry</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Filete de pescado</span><span data-lang="en">Fish fillet</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.300</b></div><small data-lang="es">Al ajillo, en salsa caribeña, en salsa de coco o al curry coco</small><small data-lang="en">Garlic, Caribbean sauce, coconut sauce or coconut curry</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Filete de pescado con camarones</span><span data-lang="en">Fish fillet with shrimp</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.900</b></div><small data-lang="es">Al ajillo, en salsa caribeña, en salsa de coco o al curry coco</small><small data-lang="en">Garlic, Caribbean sauce, coconut sauce or coconut curry</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Mariscada</span><span data-lang="en">Seafood dish</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.900</b></div><small data-lang="es">Al ajillo, en salsa caribeña, en salsa de coco o al curry coco</small><small data-lang="en">Garlic, Caribbean sauce, coconut sauce or coconut curry</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Pargo entero</span><span data-lang="en">Whole red snapper</span></span><span class="puntos" aria-hidden="true"></span><b class="precio sin"><span data-lang="es">A consultar</span><span data-lang="en">Ask us</span></b></div><small data-lang="es">En salsa caribeña o al ajillo. Tarda 30 minutos; el precio se consulta en el local</small><small data-lang="en">Caribbean sauce or garlic. Takes 30 minutes; ask for the price at the restaurant</small></li>
+</ul></article>
+<article class="grupo revela" id="c-arroces">
+<h3 data-lang="es">Arroces</h3><h3 data-lang="en">Rice dishes</h3>
+<p class="gnota" data-lang="es">Con papas fritas y ensalada verde</p><p class="gnota" data-lang="en">With fries and green salad</p>
+<ul>
+<li><div class="fila"><span class="plato"><span data-lang="es">Arroz con pollo</span><span data-lang="en">Rice with chicken</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Arroz con camarones</span><span data-lang="en">Rice with shrimp</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Arroz con mariscos</span><span data-lang="en">Rice with seafood</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.700</b></div></li>
+</ul></article>
+      </div>
+      <div class="columna">
+<article class="grupo revela" id="c-sopa">
+<h3 data-lang="es">Sopa de mariscos</h3><h3 data-lang="en">Seafood soup</h3>
+<img class="sopa-foto" src="fotos/sopa-mariscos.png" width="882" height="763" alt="" data-alt-es="Sopa de mariscos de Cocomar" loading="lazy">
+<ul>
+<li><div class="fila"><span class="plato"><span data-lang="es">Sopa de mariscos</span><span data-lang="en">Seafood soup</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡6.900</b></div><small data-lang="es">Cremosa, con mariscos frescos y especias. Con arroz blanco, y con o sin chile panameño</small><small data-lang="en">Creamy, with fresh seafood and spices. Served with white rice, with or without Panamanian chili</small></li>
+</ul></article>
+<article class="grupo revela" id="c-vegetarianos">
+<h3 data-lang="es">Vegetarianos</h3><h3 data-lang="en">Vegetarian</h3>
+<ul>
+<li><div class="fila"><span class="plato"><span data-lang="es">Rice and beans vegetariano</span><span data-lang="en">Vegetarian rice and beans</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.500</b></div><small data-lang="es">Con leche de coco y especias caribeñas, vegetales salteados, ensalada verde, plátano maduro y salsa caribeña</small><small data-lang="en">With coconut milk and Caribbean spices, sautéed vegetables, green salad, sweet plantain and Caribbean sauce</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Casado vegetariano</span><span data-lang="en">Vegetarian casado</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡5.500</b></div><small data-lang="es">Arroz blanco, frijoles, ensalada fresca, plátano maduro, vegetales del día y salsa caribeña</small><small data-lang="en">White rice, beans, fresh salad, sweet plantain, vegetables of the day and Caribbean sauce</small></li>
+</ul></article>
+<article class="grupo revela" id="c-bebidas">
+<h3 data-lang="es">Bebidas</h3><h3 data-lang="en">Drinks</h3>
+<ul>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Hiel o agua de sapo</span><span data-lang="en">Hiel, or “agua de sapo”</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡2.300</b></div><small data-lang="es">Limón, jengibre y tapa dulce</small><small data-lang="en">Lime, ginger and raw cane sugar</small></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Flor de Jamaica</span><span data-lang="en">Hibiscus</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡2.300</b></div></li>
+<li><div class="fila"><span class="plato"><i class="estrella" aria-hidden="true">★</i><span data-lang="es">Tamarindo</span><span data-lang="en">Tamarind</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Fruta de temporada</span><span data-lang="en">Seasonal fruit</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Gaseosas</span><span data-lang="en">Sodas</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Agua embotellada</span><span data-lang="en">Bottled water</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.000</b></div></li>
+</ul></article>
+<article class="grupo revela" id="c-adicionales">
+<h3 data-lang="es">Órdenes adicionales</h3><h3 data-lang="en">Extra sides</h3>
+<ul>
+<li><div class="fila"><span class="plato"><span data-lang="es">Rabo</span><span data-lang="en">Oxtail</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡4.850</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Costilla</span><span data-lang="en">Beef ribs</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡4.350</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Pollo caribeño</span><span data-lang="en">Caribbean chicken</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡3.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Carne caribeña</span><span data-lang="en">Caribbean meat</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡3.500</b></div></li>
+<li><div class="fila"><span class="plato">Patacones</span><span class="puntos" aria-hidden="true"></span><b class="precio">₡2.500</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Papas fritas</span><span data-lang="en">Fries</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡2.500</b></div></li>
+<li><div class="fila"><span class="plato">Rice and beans</span><span class="puntos" aria-hidden="true"></span><b class="precio">₡2.000</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Salsa caribeña</span><span data-lang="en">Caribbean sauce</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.000</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Arroz blanco</span><span data-lang="en">White rice</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.000</b></div></li>
+<li><div class="fila"><span class="plato"><span data-lang="es">Plátano maduro</span><span data-lang="en">Sweet plantain</span></span><span class="puntos" aria-hidden="true"></span><b class="precio">₡1.000</b></div></li>
+</ul></article>
+      </div>
+    </div>
+    <div class="pie revela">
+      <a class="boton" href="#pedir"><span data-lang="es">Pedir para llevar</span><span data-lang="en">Order to go</span></a>
+      <p data-lang="es"><i class="estrella" aria-hidden="true">★</i>Los más pedidos. Precios en colones; no incluyen el 10&nbsp;% de servicio. Carta 2026 de&nbsp;Cocomar.</p>
+      <p data-lang="en"><i class="estrella" aria-hidden="true">★</i>Best sellers. Prices in Costa Rican colones; 10% service not included. Cocomar 2026&nbsp;menu.</p>
+    </div>
+  </div>
+  <div class="tira revela" tabindex="0" aria-label="De la cocina de Cocomar">
+    <img src="fotos/cocina-2.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/cocina-3.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/costilla.jpg" width="720" height="1010" alt="" loading="lazy">
+    <img src="fotos/cocina-5.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/cocina-4.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/cocina-6.jpg" width="720" height="1280" alt="" loading="lazy">
+  </div>
+</section>
+
+<section class="toma" id="caribe">
+  <video class="t-movil" muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-vertical.jpg" data-auto><source src="playa-palmeras-botes-revelado-vertical.mp4" type="video/mp4"></video>
+  <video class="t-pc" muted loop playsinline preload="none" poster="playa-palmeras-botes-revelado-horizontal.jpg" data-auto><source src="playa-palmeras-botes-revelado-horizontal.mp4" type="video/mp4"></video>
+  <div class="funde" aria-hidden="true"></div>
+  <div class="caja">
+    <h2 data-lang="es">Sabor del Caribe&nbsp;Sur</h2>
+    <h2 data-lang="en">A taste of the South&nbsp;Caribbean</h2>
+    <p data-lang="es">Del mar y del coco a tu&nbsp;plato.</p>
+    <p data-lang="en">From the sea and the coconut to your&nbsp;plate.</p>
+    <small data-lang="es">Toma de dron de muestra de Rama Lab. La de Puerto Viejo se filma con ustedes.</small>
+    <small data-lang="en">Sample drone shot by Rama Lab. The Puerto Viejo one gets filmed with you.</small>
+  </div>
+</section>
+
+<section class="respiro aire">
+  <div class="dentro revela">
+    <svg class="ola" aria-hidden="true"><use href="#ola"/></svg>
+    <blockquote data-lang="es">«Uno puede irse del Caribe, pero el sabor del Caribe nunca se va de&nbsp;uno.»</blockquote>
+    <blockquote data-lang="en">“You can leave the Caribbean, but the taste of the Caribbean never leaves&nbsp;you.”</blockquote>
+    <cite>Cocomar · Puerto Viejo</cite>
+  </div>
+</section>
+
+<section class="mitad" id="rice">
+  <div class="foto"><img src="fotos/camarones-coco-curry.jpg" width="2400" height="1571" alt="" data-alt-es="Camarones coco curry con rice and beans, patacón y ensalada" loading="lazy"></div>
+  <div class="texto revela">
+    <span class="etiqueta" data-lang="es">El de la casa</span><span class="etiqueta" data-lang="en">The house classic</span>
+    <h2>Rice and beans</h2>
+    <p data-lang="es">Nuestro tradicional rice and beans, preparado con leche de coco y especias caribeñas. Tú eliges con qué va.</p>
+    <p data-lang="en">Our traditional rice and beans, cooked with coconut milk and Caribbean spices. You choose what goes with it.</p>
+    <ul class="lista">
+      <li><b data-lang="es">En salsa caribeña</b><b data-lang="en">In Caribbean sauce</b><small data-lang="es">Pollo, costilla, rabo de res, carne o macarela</small><small data-lang="en">Chicken, beef ribs, oxtail, meat or mackerel</small></li>
+      <li><b data-lang="es">Del mar</b><b data-lang="en">From the sea</b><small data-lang="es">Camarones, filete de pescado o mariscada: al ajillo, en salsa de coco o al curry coco</small><small data-lang="en">Shrimp, fish fillet or seafood: garlic, coconut sauce or coconut curry</small></li>
+      <li><b data-lang="es">Vegetariano</b><b data-lang="en">Vegetarian</b><small data-lang="es">Con vegetales salteados, plátano maduro y salsa caribeña</small><small data-lang="en">With sautéed vegetables, sweet plantain and Caribbean sauce</small></li>
+    </ul>
+    <a class="boton naranja" href="#c-fuertes"><span data-lang="es">Ver platos fuertes</span><span data-lang="en">See main dishes</span></a>
+  </div>
+</section>
+
+<section class="datos aire" id="resenas">
+  <div class="dentro">
+    <div class="cifras revela">
+      <div><b>4,7</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+      <div><b>1.080</b><span data-lang="es">Reseñas en Google</span><span data-lang="en">Google reviews</span></div>
+      <div><b>23,6 mil</b><span data-lang="es">Nos siguen en Instagram</span><span data-lang="en">Follow us on Instagram</span></div>
+    </div>
+    <div class="revela">
+      <span class="etiqueta" data-lang="es">Lo que más nombran las reseñas</span><span class="etiqueta" data-lang="en">What reviews mention most</span>
+      <ul class="nombran">
+        <li>ceviche<b>53</b></li>
+        <li><span data-lang="es">salsa caribeña</span><span data-lang="en">Caribbean sauce</span><b>29</b></li>
+        <li>rice and beans<b>24</b></li>
+        <li><span data-lang="es">sabor</span><span data-lang="en">flavor</span><b>24</b></li>
+        <li><span data-lang="es">camarones</span><span data-lang="en">shrimp</span><b>22</b></li>
+        <li><span data-lang="es">filete de pescado</span><span data-lang="en">fish fillet</span><b>10</b></li>
+        <li><span data-lang="es">sopa de mariscos</span><span data-lang="en">seafood soup</span><b>7</b></li>
+      </ul>
+      <p class="fuente" data-lang="es">Google Maps, 30 de diciembre de 2026.</p>
+      <p class="fuente" data-lang="en">Google Maps, December 30, 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="llevar aire" id="llevar">
+  <div class="dentro">
+    <div class="texto revela">
+      <span class="etiqueta" data-lang="es">Para llevar</span><span class="etiqueta" data-lang="en">To go</span>
+      <h2 data-lang="es">Un antojo que cruzó el&nbsp;océano</h2>
+      <h2 data-lang="en">A craving that crossed the&nbsp;ocean</h2>
+      <p data-lang="es">Un futbolista costarricense nos escribió desde Portugal con un antojo: nuestro rice and beans con pollo. Y desde el Caribe Sur le llevamos un pedacito de&nbsp;casa.</p>
+      <p data-lang="en">A Costa Rican footballer wrote to us from Portugal with a craving: our rice and beans with chicken. So from the South Caribbean we sent him a little piece of&nbsp;home.</p>
+      <ul class="lista">
+        <li><b data-lang="es">El tuyo viaja menos</b><b data-lang="en">Yours travels a bit less</b><small data-lang="es">Pide por WhatsApp, elige la hora y pasa a recogerlo</small><small data-lang="en">Order on WhatsApp, choose a time and pick it up</small></li>
+      </ul>
+      <a class="boton naranja" href="#pedir"><span data-lang="es">Pedir para llevar</span><span data-lang="en">Order to go</span></a>
+    </div>
+    <div class="postales revela">
+      <img src="fotos/portugal-0.jpg" width="1080" height="1440" alt="" data-alt-es="Publicación de Cocomar: «Del Caribe Sur de Costa Rica hasta Portugal. ¡Nuestro rice and beans cruzó el océano!»" loading="lazy">
+      <img src="fotos/portugal-3.jpg" width="1080" height="1440" alt="" data-alt-es="Publicación de Cocomar: el bolso con el pedido que viajó a Europa" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="visita aire" id="pedir">
+  <div class="dentro">
+    <div class="revela">
+      <span class="etiqueta" data-lang="es">Pide para llevar</span><span class="etiqueta" data-lang="en">Order to go</span>
+      <h2 data-lang="es">Listo cuando llegues</h2>
+      <h2 data-lang="en">Ready when you arrive</h2>
+      <p data-lang="es">Escribe tu pedido y la hora. Se abre WhatsApp con el mensaje ya escrito; solo queda&nbsp;enviarlo.</p>
+      <p data-lang="en">Type your order and a time. WhatsApp opens with the message already written; just hit&nbsp;send.</p>
+      <form id="form-pedido">
+        <label><span data-lang="es">Tu pedido</span><span data-lang="en">Your order</span>
+          <textarea id="pedido" required placeholder="2 pollo caribeño con rice and beans, 1 ceviche Cocomar…"></textarea></label>
+        <label><span data-lang="es">Hora para recogerlo</span><span data-lang="en">Pick-up time</span>
+          <select id="hora"><option>12:30 pm</option><option>1:00 pm</option><option>1:30 pm</option><option>2:00 pm</option><option>3:00 pm</option><option>4:00 pm</option><option>5:00 pm</option><option>6:00 pm</option><option selected>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option></select></label>
+        <button class="boton" type="submit"><span data-lang="es">Enviar pedido por WhatsApp</span><span data-lang="en">Send order on WhatsApp</span></button>
+      </form>
+      <div class="otros">
+        <a class="boton linea chico" href="#" data-wa="mesa"><span data-lang="es">Preguntar si hay mesa</span><span data-lang="en">Ask if there’s a table</span></a>
+        <a class="boton linea chico" href="tel:+50627503227"><span data-lang="es">Llamar al 2750 3227</span><span data-lang="en">Call 2750 3227</span></a>
+      </div>
+    </div>
+    <div class="llegar revela" id="llegar">
+      <span class="etiqueta" data-lang="es">Cómo llegar</span><span class="etiqueta" data-lang="en">Find us</span>
+      <h3 data-lang="es">Centro de Puerto Viejo</h3>
+      <h3 data-lang="en">Downtown Puerto Viejo</h3>
+      <div class="mapa"><iframe title="Mapa de Cocomar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Cocomar+Comida+Caribe%C3%B1a+Puerto+Viejo+de+Talamanca&output=embed"></iframe></div>
+      <div class="direccion">
+        <b>Ruta 256, Puerto Viejo de Talamanca, Limón</b>
+        <span data-lang="es">En el centro del pueblo · Tel. 2750 3227</span>
+        <span data-lang="en">In the town center · Tel. +506 2750 3227</span>
+      </div>
+      <ul class="horario" id="horario">
+        <li data-dia="1"><span data-lang="es">Lunes</span><span data-lang="en">Monday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+        <li data-dia="2"><span data-lang="es">Martes</span><span data-lang="en">Tuesday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+        <li data-dia="3"><span data-lang="es">Miércoles</span><span data-lang="en">Wednesday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+        <li data-dia="4" class="cerrado"><span data-lang="es">Jueves</span><span data-lang="en">Thursday</span><span data-lang="es">Cerrado</span><span data-lang="en">Closed</span></li>
+        <li data-dia="5"><span data-lang="es">Viernes</span><span data-lang="en">Friday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+        <li data-dia="6"><span data-lang="es">Sábado</span><span data-lang="en">Saturday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+        <li data-dia="0"><span data-lang="es">Domingo</span><span data-lang="en">Sunday</span><span data-lang="es">12 a 9 p. m.</span><span data-lang="en">12 to 9 pm</span></li>
+      </ul>
+      <div class="otros">
+        <a class="boton linea chico" href="https://ul.waze.com/ul?ll=9.65700400%2C-82.75475300&navigate=yes" target="_blank" rel="noopener"><span data-lang="es">Abrir en Waze</span><span data-lang="en">Open in Waze</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="sello" href="#inicio"><img src="logo-cocomar.jpg" width="439" height="439" alt="" loading="lazy"><b>Cocomar</b></a>
+  <p data-lang="es">Comida auténtica caribeña en el corazón de Puerto Viejo · Limón, Costa Rica</p>
+  <p data-lang="en">Authentic Caribbean food in the heart of Puerto Viejo · Limón, Costa Rica</p>
+  <p><a href="https://www.instagram.com/cocomarpuertoviejo/" target="_blank" rel="noopener">Instagram @cocomarpuertoviejo</a></p>
+  <p data-lang="es">Esta página es una propuesta de Rama Lab, no la web oficial.</p>
+  <p data-lang="en">This page is a proposal by Rama Lab, not the official website.</p>
+  <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav>
+    <a href="#carta"><span data-lang="es">La carta</span><span data-lang="en">The menu</span></a>
+    <a href="#rice">Rice and beans</a>
+    <a href="#lugar"><span data-lang="es">El lugar</span><span data-lang="en">The place</span></a>
+    <a href="#pedir"><span data-lang="es">Para llevar</span><span data-lang="en">To go</span></a>
+    <a href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <a class="boton" href="#pedir"><span data-lang="es">Pedir para llevar</span><span data-lang="en">Order to go</span></a>
+  <p class="dato" data-lang="es">De 12 a 9 p. m. · jueves cerrado · Tel. 2750 3227</p>
+  <p class="dato" data-lang="en">12 to 9 pm · closed on Thursdays · Tel. +506 2750 3227</p>
+</div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  /* TEL: Cocomar no publica WhatsApp. Vacío = WhatsApp abre con el mensaje escrito y la persona elige el contacto. Al entregar va su número. */
+  var TEL='', CLAVE='cocomar-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var MSG={
+    general:{es:'¡Hola Cocomar! Vi su página y quiero hacerles una consulta.',en:'Hi Cocomar! I saw your page and I have a question.'},
+    mesa:{es:'¡Hola Cocomar! Vi su página. ¿Hay mesa ahora o cuánto es la espera? Somos ',en:'Hi Cocomar! I saw your page. Is there a table now, or how long is the wait? We are '}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+
+  function alts(){document.querySelectorAll('img[data-alt-es]').forEach(function(i){i.alt=i.getAttribute('data-alt-es')})}
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  alts();
+
+  /* hoy, con la hora de Costa Rica (UTC-6) */
+  var cr=new Date(Date.now()-6*36e5), dia=cr.getUTCDay();
+  var li=document.querySelector('#horario li[data-dia="'+dia+'"]'); if(li)li.classList.add('es-hoy');
+  if(dia===4){document.getElementById('hoy-es').textContent='Hoy jueves descansamos';document.getElementById('hoy-en').textContent='Closed today (Thursday)'}
+  else{document.getElementById('hoy-es').innerHTML='Hoy abrimos de 12 a 9 p.&nbsp;m.';document.getElementById('hoy-en').textContent='Open today 12 to 9 pm'}
+
+  document.getElementById('form-pedido').addEventListener('submit',function(e){e.preventDefault();
+    var p=document.getElementById('pedido').value.trim(),h=document.getElementById('hora').value;
+    abrir(lang()==='es'?'¡Hola Cocomar! Vi su página y quiero pedir para llevar: '+p+'. Paso a recogerlo a las '+h+'.':'Hi Cocomar! I saw your page and I\'d like to order to go: '+p+'. I\'ll pick it up at '+h+'.','pedido')});
+
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  if(rm){document.querySelectorAll('video[data-hero]').forEach(function(v){v.removeAttribute('autoplay');v.pause()})}
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(!rm&&IO){var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(getComputedStyle(v).display==='none')return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.04});rev.forEach(function(e){or.observe(e)})}
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#f7d51d;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>

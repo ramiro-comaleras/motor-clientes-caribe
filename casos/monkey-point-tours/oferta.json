@@ -1,0 +1,51 @@
+{
+  "slug": "monkey-point-tours",
+  "marca": "Monkey Point Tours",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "titular": "Tus ocho salidas juntas, con reserva por WhatsApp",
+  "bajada": "Una web para Monkey Point Tours: tu video del bote sobre el arrecife arriba, cada salida contada una vez y bien, y un pedido de reserva que te llega por WhatsApp ya escrito.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no tiene sitio web",
+      "dato": "Con 4,9 y 153 reseñas, en el celular la ficha solo ofrece «Cómo llegar» y «Llamar». El mismo paseo de delfines y Punta Mona de otros operadores aparece con precio y botón en Expedia, Trip.com y Rezdy.",
+      "fuente": "tu ficha de Google y una búsqueda web, 30 de diciembre de 2026"
+    },
+    {
+      "titulo": "Tus tours no están juntos en ningún lado",
+      "dato": "Haces por lo menos ocho actividades y hoy hay que armarlas leyendo reseñas y posteos sueltos. No hay una lista con duración, qué incluye y precio.",
+      "fuente": "tu Instagram, tu TikTok y tus reseñas de Google"
+    },
+    {
+      "titulo": "Para reservar hay que copiar un teléfono",
+      "dato": "El camino es copiar el +506 6125 8674 de la bio o de un afiche y escribir desde cero.",
+      "fuente": "tu Instagram y tu ficha de Google"
+    }
+  ],
+  "propuesta": [
+    "Tu video de Playa Sonny Boy en la primera pantalla del celular, tu nombre en grande y un botón: Reserva tu tour.",
+    "Delfines y Punta Mona y el snorkel con ficha propia: qué se ve, qué incluye y un botón que pregunta horario y precio.",
+    "Seis salidas más contadas: combo, Laguna de Gandoca, finca de Punta Mona, caminata en Cahuita, caminata nocturna y equipo en la plaza.",
+    "Un pedido de reserva con tour, día y personas que abre WhatsApp con todo escrito.",
+    "Tu nota de Google, el mapa de la plaza de Manzanillo y toda la página en español y en inglés."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "agente-instagram"
+  ],
+  "portada": {
+    "sin_web": true,
+    "propuesta": "propuesta-movil.png"
+  },
+  "notas_para_rama": [
+    "No se incluyó «reservas con seña»: hoy cobran en persona y no publican precios; si quieren cobrar una seña en línea, se suma.",
+    "Opcionales: el dron a USD 250 (precio tuyo del 7-dic-2026) va primero porque su único video aéreo se lo filmó una visitante y vas a estar ahí; confirmá si en Manzanillo se suma el traslado antes de mandar la propuesta. De segundo, el asistente en Instagram y Messenger.",
+    "Propuesta en español de tú, como el plan de contacto.",
+    "Faltan del cliente: lista de tours con precio, duración, horario y qué incluye; fotos o video de delfines y de snorkel; el logo en buena calidad.",
+    "El dominio monkeypointtours.com está libre (30-dic-2026): si dicen que sí, se puede registrar a su nombre."
+  ],
+  "demo": "https://monkey-point-tours-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "731198"
+}

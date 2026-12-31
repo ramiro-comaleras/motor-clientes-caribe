@@ -1,0 +1,48 @@
+{
+  "slug": "cocomar",
+  "marca": "Cocomar",
+  "acento": "#f05a23",
+  "oscuro": "#171310",
+  "fondo": "#fff9e8",
+  "display": "\"Poppins\",system-ui,sans-serif",
+  "texto": "\"Poppins\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fugaz+One&family=Poppins:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Pedidos para llevar",
+    "en": "Orders to go"
+  },
+  "items_titulo": {
+    "es": "Lo más visto de la carta",
+    "en": "Most viewed on the menu"
+  },
+  "items": [
+    {
+      "es": "Platos fuertes",
+      "en": "Main dishes"
+    },
+    {
+      "es": "Rice and beans",
+      "en": "Rice and beans"
+    },
+    {
+      "es": "Entradas y ceviches",
+      "en": "Starters and ceviche"
+    },
+    {
+      "es": "Sopa de mariscos",
+      "en": "Seafood soup"
+    },
+    {
+      "es": "Vegetarianos",
+      "en": "Vegetarian"
+    },
+    {
+      "es": "Bebidas",
+      "en": "Drinks"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "cocomar-idioma"
+}
