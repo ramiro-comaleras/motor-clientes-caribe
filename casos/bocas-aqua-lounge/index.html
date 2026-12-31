@@ -64,6 +64,7 @@ html.bajo .cabecera .boton.chico{opacity:1;pointer-events:auto}
 .hero h1{font-size:clamp(3rem,7.4vw,6rem);font-weight:300;letter-spacing:.14em;line-height:1}
 .hero h1 b{display:block;font-weight:400;color:var(--oro);font-size:.42em;letter-spacing:.62em;margin-top:.35em}
 .bajada{font-size:18px;line-height:1.5;font-weight:500;max-width:30em}
+.hero .etiqueta{color:#ffd98a;text-shadow:0 1px 10px rgba(5,42,51,.7)}
 .hero>img{animation:acerca 22s ease-out both}
 @keyframes acerca{from{transform:scale(1.09)}to{transform:scale(1)}}
 .pc{display:block}.cel{display:none}
@@ -98,6 +99,7 @@ html.bajo .cabecera .boton.chico{opacity:1;pointer-events:auto}
 .lista li::before{content:"";flex:none;width:18px;height:1px;background:var(--oro);transform:translateY(-5px)}
 .galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .galeria.tres{grid-template-columns:repeat(3,1fr)}
+.ancho.galeria{max-width:1360px}
 .galeria figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:var(--mar2)}
 .galeria img{width:100%;height:100%;object-fit:cover}
 
@@ -167,6 +169,7 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
 .wa-flota:hover{transform:scale(1.07)}
 .wa-flota svg{width:30px;height:30px;fill:#fff}
 
+@media (min-width:1900px){body{font-size:20px}.ancho{max-width:1560px}.ancho.galeria{max-width:1760px}.cabeza{max-width:760px}.pleno .bloque{width:min(700px,100%)}.cama h3{font-size:17px}.dia h3{font-size:20px}.dia .hora,.cama .cuantas,.nota{font-size:16px}.atajos .cuatro{max-width:1560px}.pie .cols,.pie .legal{max-width:1560px}.cabecera .marca img{height:56px}.nav .l{font-size:14px}}
 @media (max-width:1100px){.camas{grid-template-columns:repeat(3,1fr)}.semana{grid-template-columns:repeat(4,1fr)}.nav .l{display:none}.abre-menu{display:block}}
 @media (max-width:760px){
   body{font-size:16.5px}
@@ -197,11 +200,13 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
   .dia.hoy .cual::after{content:"";}
   .siempre{grid-template-columns:1fr}
   .cifras{grid-template-columns:1fr;gap:28px}
+  .cita{font-size:clamp(1.3rem,6.2vw,1.7rem);letter-spacing:.03em}
   .llegar{grid-template-columns:1fr}
   .carta .hojas{grid-template-columns:1fr}
   .pie .cols{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero>img{animation:none}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .etiqueta{color:#ffd98a;text-shadow:0 1px 10px rgba(5,42,51,.7)}
+.hero>img{animation:none}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -268,10 +273,9 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
 </section>
 
 <section class="seccion clara" aria-label="Fotos del agua" style="padding-top:0">
-  <div class="ancho galeria">
+  <div class="ancho galeria tres">
     <figure><img src="torre.jpg" alt="La torre de madera sobre el mar, con gente en el deck" data-alt-en="The wooden tower over the sea, with people on the deck" width="975" height="1300" loading="lazy"></figure>
     <figure><img src="pool-party.jpg" alt="Huéspedes en el borde de la piscina de mar durante una fiesta de día" data-alt-en="Guests along the sea pool during a day party" width="1027" height="1353" loading="lazy"></figure>
-    <figure><img src="agua-chica.jpg" alt="Una huésped camina dentro de la piscina natural, junto a la torre" data-alt-en="A guest wades in the natural pool, next to the tower" width="1080" height="1440" loading="lazy"></figure>
     <figure><img src="flotador.jpg" alt="Una huésped en un flotador, vista desde arriba" data-alt-en="A guest on a float, seen from above" width="1080" height="1368" loading="lazy"></figure>
   </div>
 </section>
@@ -316,7 +320,7 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
   </div>
 </section>
 
-<section class="pleno" id="comer" aria-labelledby="t-comer">
+<section class="pleno funde" id="comer" aria-labelledby="t-comer" style="--funde:var(--arena)">
   <img src="bar-gente.jpg" alt="Huéspedes en la barra de Aqua Lounge, con el mar y Bocas Town al fondo" data-alt-en="Guests at the Aqua Lounge bar, with the sea and Bocas Town behind" width="1600" height="901" loading="lazy" style="object-position:40% 50%">
   <div class="bloque">
     <p class="etiqueta"><span data-lang="es">Restaurante y bar</span><span data-lang="en">Restaurant &amp; bar</span></p>
@@ -327,15 +331,14 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
 </section>
 
 <section class="seccion oscura" aria-label="Platos y tragos">
-  <div class="ancho galeria">
+  <div class="ancho galeria tres">
     <figure><img src="desayuno-mesa.jpg" alt="Un grupo desayuna en el deck, con Bocas Town al otro lado del agua" data-alt-en="A group having breakfast on the deck, with Bocas Town across the water" width="1080" height="1434" loading="lazy"></figure>
     <figure><img src="desayuno-plato.jpg" alt="Huevos benedictinos" data-alt-en="Eggs Benedict" width="1080" height="1434" loading="lazy"></figure>
     <figure><img src="mojito.jpg" alt="Mojito en la barra" data-alt-en="A mojito on the bar" width="1200" height="1525" loading="lazy"></figure>
-    <figure><img src="parrilla.jpg" alt="Brochetas en la parrilla" data-alt-en="Skewers on the grill" width="1600" height="1067" loading="lazy"></figure>
   </div>
 </section>
 
-<section class="seccion media-tinta" id="semana">
+<section class="seccion oscura" id="semana" style="padding-top:clamp(24px,4vw,56px)">
   <div class="ancho">
     <div class="cabeza">
       <p class="etiqueta"><span data-lang="es">Tu semana en Aqua</span><span data-lang="en">Your week at Aqua</span></p>
@@ -383,7 +386,7 @@ dialog.carta::backdrop{background:rgba(5,42,51,.78);backdrop-filter:blur(4px)}
 </section>
 
 <section class="seccion media-tinta respiro" aria-label="Lo que dicen los huéspedes">
-  <p class="cita">“There’s activities every&nbsp;night”</p>
+  <p class="cita">“There’s activities every night”</p>
   <p class="cita-de"><span data-lang="es">Huésped en Hostelworld, septiembre de 2026</span><span data-lang="en">Guest on Hostelworld, September 2026</span></p>
   <div class="cifras">
     <div><b>8,3</b><span class="c"><span data-lang="es">en Hostelworld, con 941 reseñas</span><span data-lang="en">on Hostelworld, from 941 reviews</span></span></div>
