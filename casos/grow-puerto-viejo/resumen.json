@@ -1,0 +1,323 @@
+{
+ "marca": "Grow",
+ "tipo": "Restaurante y bar vegetariano y vegano frente al mar",
+ "rubro": "Restaurante",
+ "lugar": "Puerto Viejo de Talamanca (centro, frente a las piscinas naturales), Limón, Costa Rica",
+ "instagram": "growpuertoviejo",
+ "en_una_frase": "Un restaurante vegetariano frente al mar con 4,8 y 557 reseñas en Google, marca cuidada y carta ya bilingüe, que no tiene página propia: Google manda a Instagram y la carta son 16 páginas de Canva. La demo pone todo en una sola página.",
+ "ofrecer_primero": "La página web (ya está la demo): su carta completa en una página, con la comida primero, horario único, happy hour, mapa y WhatsApp, y ponerla en el botón «Sitio web» de Google. Después, el asistente de WhatsApp para grupos, horario y alérgenos. Dron no: ya tienen tomas aéreas propias.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,8 en Google frente al mar y de web, solo una carta en Canva",
+  "por_que": [
+   "En la ficha de Google (4,8 · 557 reseñas · 656 fotos) el botón «Sitio web» abre su Instagram (30 dic 2026).",
+   "Lo único propio es la carta en Canva: 16 páginas dentro del visor de Canva, enlazada desde la bio.",
+   "Marca cuidada y cuenta activa: cuatro reels propios entre el 10 y el 23 de diciembre; el del 23 lleva 41.311 reproducciones.",
+   "Elegida por Rama el 30 dic 2026 de la lista del viaje al Caribe sur de Costa Rica."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "5.310 seguidores · 63 publicaciones · último posteo 23 dic 2026 · enlace de la bio: la carta de Canva"
+   ],
+   [
+    "Web",
+    "No tiene. growpuertoviejo.com, growpv.com, growpuertoviejo.cr y growwellnesskitchen.com no responden; growcostarica.com está en venta, no es de ellos"
+   ],
+   [
+    "Google",
+    "4,8 · 557 reseñas · 656 fotos (30 dic 2026) · «Restaurante vegetariano». El propietario responde las reseñas"
+   ],
+   [
+    "Lo que más nombran las reseñas",
+    "playa (101), cócteles (42), burritos (38), atardecer (34), smoothies (20)"
+   ],
+   [
+    "Quién decide",
+    "Ruth: se presenta en su reel del 10 dic 2026. Apellido y cargo no aparecen; si es la dueña, no se pudo verificar"
+   ],
+   [
+    "Contacto",
+    "Celular +506 8621 7337 (Google). WhatsApp: no se pudo verificar que ese número lo tenga. Correo: no aparece"
+   ],
+   [
+    "Horario",
+    "Bio: lunes a sábado de 12 md a 9 pm. Reel del 10 dic: hasta las 8:30. Google: domingo abierto de 12 a 9 y jueves cerrado"
+   ],
+   [
+    "Qué vende",
+    "Entradas ₡3.900 a ₡13.000, principales ₡6.500 a ₡9.000, smoothies, superfood lattes, mocktails ₡5.200, cocteles ₡5.000 a ₡7.000, cerveza artesanal y vinos orgánicos. Happy hour de 3 a 5"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje"
+   ]
+  ],
+  "capturas": [
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026: el sitio web es instagram.com"
+   ],
+   [
+    "antes-movil.png",
+    "Lo que abre el enlace de su bio en el celu: la tapa de la carta, página 1 de 16"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "La marca y la carta están; falta el lugar propio donde mostrarlas",
+  "fugas": [
+   [
+    "En Google, «Sitio web» abre Instagram",
+    "La ficha tiene 4,8 con 557 reseñas y 656 fotos, y quien toca el botón para ver la carta o el horario cae en un perfil de Instagram."
+   ],
+   [
+    "La carta son 16 páginas de Canva y la comida está en la 12",
+    "Abre en la tapa: once toques para llegar a las entradas, con descripciones de unos 8 px en el celu, la barra «Diseña con Canva» arriba y ni un botón, horario o mapa."
+   ],
+   [
+    "No hay por dónde escribirles y el horario dice tres cosas",
+    "Ni la carta ni la ficha tienen WhatsApp ni reserva. Bio: hasta las 9; reel del 10 dic: hasta las 8:30; Google: domingo abierto y jueves cerrado. El happy hour solo figura en un reel."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No se puede contar: no hay camino. Desde Google, «Llamar» al 8621 7337 o «Sitio web», que abre Instagram"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 con las búsquedas «Grow Puerto Viejo» y «growpuertoviejo» en Costa Rica (30 dic 2026, 20:58 de Panamá). No se pudo buscar por página"
+   ],
+   [
+    "Material aéreo",
+    "Sí, propio: tomas de dron en los reels del 10 y del 23 dic 2026"
+   ],
+   [
+    "Idiomas",
+    "Carta en inglés y español en la misma hoja · Instagram en inglés · respuestas a reseñas en español"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026, 20:50 y 21:02 (Panamá), dos cargas a 390 px: las dos veces abrió en la página 1 de 16. La ficha de Google, dos veces el mismo día"
+   ],
+   [
+    "Prioridad",
+    "B: lugar bueno mal mostrado; no depende de OTAs"
+   ]
+  ],
+  "frase": "Leí su carta entera y la marca es hermosa, pero para llegar a los tacos hay que pasar once páginas de Canva, y desde Google ni siquiera se llega: les armé cómo se vería todo en una sola página, con el mar de fondo.",
+  "capturas": [
+   [
+    "radiografia/carta-canva-movil-starters.png",
+    "La página 12 de 16 en el celu: recién ahí empieza la comida"
+   ],
+   [
+    "radiografia/carta-canva-16-paginas.jpg",
+    "Las 16 páginas de su carta"
+   ],
+   [
+    "radiografia/meta-anuncios.png",
+    "Biblioteca de anuncios de Meta: 0 resultados"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su carta entera en una sola página, con la comida primero",
+  "como_tapa_las_fugas": [
+   "Esta página es el sitio web que le falta a su ficha de Google: carta, horario, mapa y contacto en un solo lugar, lista para ponerla en ese botón.",
+   "La carta completa en una sola página, con la comida primero: nueve pestañas y 78 renglones con sus mismos precios, que se leen sin agrandar y en un idioma por vez.",
+   "WhatsApp flotante con el mensaje ya escrito, «Pregunta por un plato», aviso para grupos y un solo horario con el happy hour al lado."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Primera pantalla en el celu: su logo sobre su propio reel"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "La cocina"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta, con la comida primero"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Donde empieza el mar"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "El bar"
+   ],
+   [
+    "despues-movil-recorrido-11.png",
+    "Grupos y cómo llegar"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la compu"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió emparejar las cuatro fotos de la galería en la PC, que el cartel de happy hour no se parta en el celu y sacar aire entre la carta y la galería."
+   ],
+   [
+    "Versión 2",
+    "APROBADA. Queda anotado: el video sale de un reel de 720 px, en el primer plano del hero quedó un rastro leve del logo sobreimpreso y faltan fotos propias de bebidas."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, nada invisible, pixelado ni estirado. chequeo.py ok, sin avisos."
+ },
+ "pendientes": [
+  "Probá el 8621 7337 en WhatsApp antes de mostrar la demo: los botones verdes abren ese número y no se pudo verificar que tenga WhatsApp.",
+  "Las fechas son provisorias (Tiempo 1 el lun 5 de abril de 2027): cuando digas la fecha del viaje se corre todo a la semana anterior a la visita.",
+  "Preguntales qué horario vale: la demo usa el de la bio (lunes a sábado, 12 md a 9 pm).",
+  "Preguntales si guardan mesas para grupos y qué entra en el happy hour.",
+  "Preguntales si las fotos de la carta (tacos, nuggets, cocteles) son de ellos: la demo las usa.",
+  "Pediles los videos y fotos originales y fotos de smoothies, lattes y mocktails.",
+  "Confirmá si Ruth es la dueña."
+ ],
+ "no_decir": [
+  "Que el 8621 7337 tiene WhatsApp (no se pudo verificar).",
+  "Que Ruth es la dueña (solo se presenta en un reel).",
+  "Que la carta está mal: está bien diseñada y ya es bilingüe.",
+  "Que no pagan anuncios (la búsqueda por nombre dio 0, pero no se pudo buscar por página).",
+  "Que son veganos al 100 %: hay burrata y queso ahumado. Decí «vegetariano y vegano».",
+  "No les ofrezcas dron: ya tienen tomas aéreas propias."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Ellos publican en inglés y responden reseñas en español: si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá \"Grow Puerto Viejo\" en Google desde el celu y fijate que el botón «Sitio web» siga abriendo Instagram, y abrí el enlace de su bio y fijate que siga llevando a la carta de Canva de 16 páginas. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 5 a mié 7 de abril",
+    "pasos": [
+     "Lun 5: seguí @growpuertoviejo y me gusta al posteo 1 (el final de la calle, donde empieza el mar). https://www.instagram.com/p/DhTiFA9SALe/",
+     "Mar 6: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (la Carrot Lox Bruschetta). Mirar sus historias. https://www.instagram.com/p/Dg8AwUiS6Yw/",
+     "Mié 7: me gusta al posteo 4 (Ruth presenta el lugar). Mirar sus historias. https://www.instagram.com/p/Dgx29_jyLQh/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 7 a sáb 10 de abril",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren de lunes a sábado desde el mediodía)."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué colores. ¿Esa es la Carrot Lox Bruschetta? La quiero probar."
+     ],
+     [
+      "Si suben un trago o el bar",
+      "Ese me lo tomo mirando el mar. ¿Sigue el happy hour de 3 a 5?"
+     ],
+     [
+      "Si suben la playa o el atardecer",
+      "Qué lugar para ver caer el sol. Voy seguido a Puerto Viejo desde Bocas."
+     ],
+     [
+      "Si suben las piscinas naturales",
+      "No sabía que tenían las piscinas naturales justo enfrente. Dato anotado."
+     ],
+     [
+      "Si no suben historias hasta el sáb 10: comentario en el posteo 2",
+      "Chapuzón en las piscinas y después tacos de hongos frente al mar. Plan armado."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago páginas web y video para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Leí su carta entera, de los smoothies a las ocho salsas de la casa. Se nota el cuidado en cada cosa."
+     ],
+     [
+      "Mensaje 3",
+      "¿Les escribe mucha gente por acá para preguntar el horario o si hay opciones sin gluten?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Paso a almorzar y los conozco."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 13 de abril si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"Grow Puerto Viejo\" en Google desde el celu y fijate que el botón «Sitio web» siga abriendo Instagram, y abrí el enlace de su bio y fijate que siga llevando a la carta de Canva de 16 páginas. Si ya pusieron una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: su carta es hermosa, pero en el celular hay que pasar once páginas de Canva para llegar a la comida, y desde Google el botón de sitio web abre Instagram. Les armé cómo podría verse todo en una sola página, con sus propios videos: https://grow-puerto-viejo-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: your menu is beautiful, but on a phone you have to swipe through eleven Canva pages to reach the food, and on Google the website button opens Instagram. I put together how it could all look on a single page, with your own videos: https://grow-puerto-viejo-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que tengan más tranquila."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página sola, o también que WhatsApp conteste las consultas). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos la carta en Canva» / «Con Instagram nos alcanza»",
+    "¡Está muy bien diseñada! Quédense con la propuesta como idea. Un dato igual, de regalo: en su ficha de Google el sitio web es el Instagram; pueden poner ahí el enlace de la carta y la ve quien los busca."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: páginas web, reservas por WhatsApp y video con dron para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, preguntando por Ruth",
+    "Soy Rama, les escribí por Instagram. Les armé algo con su carta y sus videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 17 de abril si mandaste el mar 13)",
+    "Les dejo esto de nuevo por si se perdió: https://grow-puerto-viejo-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "No insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "Cuando alguien los encuentra en Google y toca «Sitio web», ¿saben que cae en Instagram? ¿Les escriben para preguntar el horario o si abren los domingos?",
+  "¿El 8621 7337 tiene WhatsApp del restaurante? ¿Guardan mesas para grupos o para el atardecer, o es por orden de llegada?",
+  "¿Quién actualiza la carta en Canva cuando cambia un precio? ¿Les gustaría cambiarla igual de fácil en su propia página?"
+ ],
+ "demo": "https://grow-puerto-viejo-ramalab.vercel.app"
+}
