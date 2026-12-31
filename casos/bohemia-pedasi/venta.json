@@ -1,0 +1,50 @@
+{
+  "slug": "bohemia-pedasi",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Bohemia",
+  "instagram": "bohemiapedasi",
+  "lugar": "Pedasí, Los Santos, Panamá",
+  "plan": {
+    "t1": {
+      "desde": "2027-04-26",
+      "hasta": "2027-04-28",
+      "pasos": [
+        {
+          "fecha": "2027-04-26",
+          "texto": "Lun 26: seguí @bohemiapedasi y me gusta al posteo 2 (los platos nuevos). https://www.instagram.com/p/DgsNFudg5pA/"
+        },
+        {
+          "fecha": "2027-04-27",
+          "texto": "Mar 27: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3. Mirar sus historias. https://www.instagram.com/p/Dga-zE9kk12/"
+        },
+        {
+          "fecha": "2027-04-28",
+          "texto": "Mié 28: me gusta al posteo 5 (el reel de los platos). Mirar sus historias. https://www.instagram.com/p/Db8kXm1v6od/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-04-28",
+      "hasta": "2027-05-01"
+    },
+    "t4": {
+      "tope": "2027-05-04"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-04-26"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-31"
+}

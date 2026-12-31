@@ -1,0 +1,50 @@
+{
+  "slug": "bohemia-pedasi",
+  "marca": "Bohemia",
+  "idioma": "es",
+  "medido": "2026-12-31",
+  "sin_web": true,
+  "titular": "Tu carta y tu mesa, desde Google",
+  "bajada": "Una página con tus platos, las mañanas de Bohemia y un botón que abre WhatsApp con la reserva ya escrita, en español e inglés, para poner en tu ficha de Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no tiene página web",
+      "dato": "Tiene 4,7 con 315 reseñas, pero dice «Reclamar esta empresa» y «Añadir sitio web».",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "La carta y las novedades se publican como afiches",
+      "dato": "Los platos nuevos del 8 de diciembre y Mimosa Mornings son imágenes en Instagram: no se leen desde Google ni se traducen.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "Para reservar hay que llamar a un fijo",
+      "dato": "El único contacto publicado es el +507 995-2950.",
+      "fuente": "Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente, con el video de tus platos y un solo botón: reservar tu mesa.",
+    "Pizzas, pastas, desayunos, Mimosa Mornings y platos nuevos en texto, en español e inglés.",
+    "Reserva con día, hora y personas que abre WhatsApp con el mensaje listo, más el botón para llamar.",
+    "Tus números de Google, mapa y la página enlazada desde tu ficha de Google.",
+    "Un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Falta su número de WhatsApp: sin eso la reserva de la web real no funciona. Pedilo antes de cerrar.",
+    "El dron va como opcional. Pedasí no es Bocas: confirmá si los USD 250 valen igual o se suma el traslado antes de mandar la propuesta.",
+    "La demo no tiene precios de carta: pedí la carta para la web real.",
+    "Reclamar la ficha de Google lo tienen que hacer ellos con su cuenta; vos los guiás en la entrega."
+  ],
+  "demo": "https://bohemia-pedasi-ramalab.vercel.app",
+  "fecha": "2026-12-31",
+  "clave": "fd1973"
+}

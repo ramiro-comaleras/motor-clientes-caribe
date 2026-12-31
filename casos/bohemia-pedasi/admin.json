@@ -1,0 +1,44 @@
+{
+  "slug": "bohemia-pedasi",
+  "marca": "Bohemia",
+  "acento": "#b7cd2e",
+  "oscuro": "#16130f",
+  "fondo": "#fbf4e2",
+  "display": "'Fraunces',Georgia,serif",
+  "texto": "'Figtree',system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas de mesa",
+    "en": "Table bookings"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "Las pizzas",
+      "en": "The pizzas"
+    },
+    {
+      "es": "Pastas y horno",
+      "en": "Pasta & oven"
+    },
+    {
+      "es": "Desayunos y Mimosa Mornings",
+      "en": "Breakfast & Mimosa Mornings"
+    },
+    {
+      "es": "La casa",
+      "en": "The house"
+    },
+    {
+      "es": "Reserva y cómo llegar",
+      "en": "Booking and directions"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "bohemia-idioma"
+}
