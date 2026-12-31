@@ -1,0 +1,207 @@
+{
+ "marca": "Aqua Lounge",
+ "tipo": "Hostel, bar y restaurante sobre el agua",
+ "rubro": "Hotel",
+ "lugar": "Isla Carenero, Bocas del Toro, Panamá",
+ "instagram": "bocasaqualounge",
+ "demo": "https://bocas-aqua-lounge-ramalab.vercel.app",
+ "en_una_frase": "Aqua tiene 14 mil seguidores, un lugar único sobre el agua y un plan distinto cada día, pero su web oficial da error y el link de Instagram solo vende Año Nuevo. Le armamos una sola página con camas, agenda, carta, entradas y WhatsApp.",
+ "ofrecer_primero": "La web que une todo (ya está la demo), como link de Instagram y de Google. Después, video con dron de Aqua y contenido de la torre y la piscina.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "La eligió Rama y trajo la investigación hecha",
+  "por_que": [
+   "Rama tiene una reunión con Aqua y pidió la demo el 30 dic 2026.",
+   "Su auditoría del 23 dic y la comparación con Klika están en investigacion/ y hacen de radiografía.",
+   "Aqua ya cobra en línea (Cloudbeds para camas, BAC Credomatic para entradas): no hace falta sumar una pasarela, hace falta que se llegue."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "14.224 seguidores · último posteo 30 dic 2026 (visto sin sesión el 31 dic UTC)"
+   ],
+   [
+    "Web",
+    "bocasaqualounge.com: portada y Eventos con error crítico; Restaurante y Contacto abren"
+   ],
+   [
+    "Link de Instagram",
+    "aqualoungebocas.shop: solo la fiesta de Año Nuevo"
+   ],
+   [
+    "Reserva directa",
+    "Cloudbeds, enlazado solo desde la página Contacto"
+   ],
+   [
+    "Puntajes (23 dic)",
+    "Google 4,1 (604) · Hostelworld 8,3 (941) · Booking 8,1 (434)"
+   ],
+   [
+    "Quién decide",
+    "No aparece: preguntarle a Rama con quién es la reunión"
+   ],
+   [
+    "Contacto",
+    "+507 6924-9402 (web) · WhatsApp +507 6007-6415 (página de Año Nuevo)"
+   ]
+  ],
+  "descartadas": [],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su web oficial hoy en el celu: error crítico"
+   ],
+   [
+    "antes-escritorio.png",
+    "La misma portada en la PC"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Hay demanda, pero el camino a la compra está cortado",
+  "fugas": [
+   [
+    "La web oficial da error",
+    "La portada y Eventos de bocasaqualounge.com muestran «There has been a critical error on this website» (comprobado dos veces el 31 dic UTC), y Google y Facebook siguen mandando gente ahí."
+   ],
+   [
+    "El link de Instagram no lleva a camas, comida ni agenda",
+    "Con 14 mil seguidores, el link abre solo la venta de Año Nuevo. Al motor de reservas se llega únicamente desde la página Contacto."
+   ],
+   [
+    "La agenda no está en ningún lugar con hora y precio",
+    "Hay un plan distinto cada día, pero la hora y el precio casi nunca aparecen juntos, y los eventos semanales se anuncian el mismo día (auditoría del 23 dic)."
+   ]
+  ],
+  "datos": [
+   [
+    "Publicaciones que invitan a reservar una cama",
+    "0 de las últimas 30 (23 dic)"
+   ],
+   [
+    "Precio directo contra intermediarios",
+    "Igual o hasta 10% más caro que Hostelworld y Booking (12 al 14 ene 2027, visto el 23 dic)"
+   ],
+   [
+    "Teléfonos",
+    "Dos distintos según el canal, más números de relleno de la plantilla en Contacto"
+   ],
+   [
+    "Probada en celu",
+    "Sí: error 500 en celu simulado, dos veces el 31 dic UTC. Cloudbeds no se pudo abrir desde la nube"
+   ]
+  ],
+  "frase": "Tienes 14 mil personas mirando Aqua en Instagram y hoy ese link no las lleva ni a una cama, ni a la carta, ni a la agenda de la semana.",
+  "capturas": []
+ },
+ "demo_web": {
+  "titulo": "Todo Aqua en una sola página",
+  "como_tapa_las_fugas": [
+   "Una web nueva que reemplaza la portada caída, lista para el botón de sitio web de Google y Facebook.",
+   "Cuatro atajos arriba (dormir, eventos, comer, WhatsApp) y «Reservar cama» directo al Cloudbeds que Aqua ya usa, para poner como link de Instagram.",
+   "«Tu semana en Aqua»: los siete días en un solo lugar, con el día de hoy marcado y lugar para la hora y el precio de cada evento."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: Aqua al atardecer y un solo botón"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Los cuatro atajos y la torre"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Las camas con precio"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Tu semana en Aqua"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "La fiesta sobre el agua"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió 5 cambios: galerías de 3 fotos grandes, tamaño en pantallas de 2560 px, la frontera entre Dormir y la barra, la cita cortada en inglés en el celu y la etiqueta del hero."
+   ],
+   [
+    "Versión 2",
+    "APROBADA. Queda anotado que las camas van sin fotos: hay que pedírselas a Aqua."
+   ]
+  ],
+  "medido": "Revisada en 393, 1440 y 2560 px, en español e inglés: sin desborde, sin errores de consola, chequeo.py ok sin avisos en local y en vivo."
+ },
+ "contacto": {
+  "idioma": "español de tú (Panamá); la demo también está en inglés.",
+  "antes": "Este caso no va por Instagram en frío: tenés reunión con ellos. Antes de entrar, abrí desde el celu el motor de reservas de Aqua (tocá «Reservar cama» en la demo) y bocasaqualounge.com: si arreglaron la web, no digas que está caída.",
+  "tiempos": [
+   {
+    "titulo": "En la reunión",
+    "cuando": "Fecha a confirmar",
+    "pasos": [
+     "Mostrá la primera pantalla y los cuatro atajos: es el link que hoy le falta a su Instagram.",
+     "Las camas con precio y el botón al Cloudbeds que ya tienen.",
+     "«Tu semana en Aqua», con el día de hoy marcado.",
+     "La torre, la piscina y la gente de día: lo que su Instagram casi no muestra.",
+     "El panel del dueño, aclarando que los números son de muestra."
+    ],
+    "mensajes": [
+     [
+      "Para pasarles el link",
+      "Aquí está la propuesta que vimos, para que la abras desde el celular: https://bocas-aqua-lounge-ramalab.vercel.app Es una muestra: los precios y la agenda se ajustan con ustedes."
+     ]
+    ]
+   },
+   {
+    "titulo": "Después de la reunión",
+    "cuando": "Si les interesa",
+    "pasos": [
+     "Pediles el material que falta para dejarla lista."
+    ],
+    "mensajes": [
+     [
+      "Para pedir el material",
+      "Para dejarla lista necesito cuatro cosas: fotos de las habitaciones, la carta vigente, la hora y el precio de cada evento de la semana, y cuál es el WhatsApp que quieren publicar."
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [],
+  "si_no_contestan": [
+   [
+    "Si pasan unos días sin respuesta después de la reunión",
+    "Hola, ¿pudieron ver la propuesta de la web? Si no es el momento, me dicen y no insisto. https://bocas-aqua-lounge-ramalab.vercel.app"
+   ]
+  ]
+ },
+ "pendientes": [
+  "Decirnos cuándo es la reunión y con quién.",
+  "Abrir el Cloudbeds de Aqua desde el celu: desde la nube dio error y no se pudieron ver camas ni precios hoy.",
+  "Pedirle a Aqua: fotos de habitaciones, carta vigente (la de su web es de 2023), hora y precio de cada evento, y el WhatsApp correcto.",
+  "Si filmás Aqua con el dron, ese clip va en el hero en lugar de la foto.",
+  "Sin propuesta con números todavía: se arma con la skill ofertador si la reunión va bien."
+ ],
+ "no_decir": [
+  "Que reservar directo les ahorra una comisión de tanto: no vimos comisiones ni ventas.",
+  "Limpieza, ruido o chinches, salvo que lo traigan ellos: está en reseñas, pero no es el tema de la web.",
+  "Precios de Rama Lab por chat: salen de la propuesta."
+ ],
+ "preguntas_llamada": [
+  "¿Qué quieren que crezca primero: camas, restaurante, bar o eventos?",
+  "¿Qué porcentaje de las reservas llega directo y qué comisión pagan por cada intermediario?",
+  "¿Quién tiene los accesos a la web, Google, Cloudbeds y la tienda de entradas?",
+  "¿Cuál es el teléfono correcto y quién contesta?",
+  "¿Cuáles son las noches y los meses más flojos?"
+ ]
+}
