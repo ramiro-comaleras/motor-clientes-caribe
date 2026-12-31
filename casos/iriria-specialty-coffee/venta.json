@@ -1,0 +1,54 @@
+{
+  "slug": "iriria-specialty-coffee",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Iriria Specialty Coffee",
+  "instagram": "iriria_cafeteria",
+  "lugar": "Puerto Viejo centro y Playa Cocles, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-03-29",
+      "hasta": "2027-03-31",
+      "pasos": [
+        {
+          "fecha": "2027-03-29",
+          "texto": "Lun 29: seguí @iriria_cafeteria y me gusta al posteo 2 (el truck de Cocles). https://www.instagram.com/p/Dfe0F1gE7r-/"
+        },
+        {
+          "fecha": "2027-03-30",
+          "texto": "Mar 30: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (los 4 años de Iriria). Mirar sus historias. https://www.instagram.com/p/DdOuaIEE-ZO/"
+        },
+        {
+          "fecha": "2027-03-31",
+          "texto": "Mié 31: me gusta al posteo 3 (el menú de café en chino). Mirar sus historias. https://www.instagram.com/p/De9n5tXkyvv/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-03-31",
+      "hasta": "2027-04-03"
+    },
+    "t4": {
+      "tope": "2027-04-06"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-03-29"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

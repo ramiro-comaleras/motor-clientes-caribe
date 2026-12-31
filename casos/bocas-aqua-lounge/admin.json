@@ -1,0 +1,48 @@
+{
+  "slug": "bocas-aqua-lounge",
+  "marca": "Aqua Lounge",
+  "acento": "#058497",
+  "oscuro": "#052a33",
+  "fondo": "#fbf8f1",
+  "display": "\"Josefin Sans\",system-ui,sans-serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&family=Figtree:wght@400;500;600&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservar cama",
+    "en": "Book a bed"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "Dormir: camas y habitación privada",
+      "en": "Stay: beds and private room"
+    },
+    {
+      "es": "La semana: agenda de eventos",
+      "en": "This week: events schedule"
+    },
+    {
+      "es": "Comer: restaurante y carta",
+      "en": "Eat: restaurant and menu"
+    },
+    {
+      "es": "Fiestas: entradas",
+      "en": "Parties: tickets"
+    },
+    {
+      "es": "El agua: torre y piscinas",
+      "en": "The water: tower and pools"
+    },
+    {
+      "es": "Cómo llegar",
+      "en": "Find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "aqua-idioma"
+}

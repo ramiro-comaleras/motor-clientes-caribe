@@ -1,0 +1,317 @@
+{
+ "marca": "Monkey Point Tours",
+ "tipo": "Tours en lancha, snorkel y caminatas guiadas (agencia familiar de ecoturismo)",
+ "rubro": "Tours",
+ "lugar": "Manzanillo, Talamanca, Limón, Costa Rica",
+ "instagram": "monkey_point_tours",
+ "en_una_frase": "Tiene 4,9 con 153 reseñas en Google y casi 7 mil seguidores, y ningún lugar propio donde se vean sus tours: todo pasa por un teléfono. Le armamos la página con sus ocho actividades y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web de Monkey Point Tours (ya está la demo). De segundo, video con dron de Punta Mona, el arrecife y la lancha, filmado en tu visita. Después, el asistente de WhatsApp para precios y disponibilidad.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,9 con 153 reseñas en Manzanillo y ninguna web",
+  "por_que": [
+   "La ficha de Google ofrece «Añadir sitio web» y el dominio monkeypointtours.com está libre (30 dic 2026).",
+   "Es el tour que mejor luce con dron de toda la lista del viaje: Punta Mona, arrecife y delfines.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "6.954 seguidores · 197 publicaciones · último posteo 24 nov 2026 (en colaboración; el último propio, 8 nov) · bio con Facebook, TikTok y el teléfono"
+   ],
+   [
+    "Web",
+    "No tiene. monkeypointtours.com no está registrado"
+   ],
+   [
+    "Google",
+    "4,9 · 153 reseñas · 343 fotos (30 dic 2026)"
+   ],
+   [
+    "TikTok",
+    "@monkeypointtours · 728 seguidores · «Family Ecotourism Agency»"
+   ],
+   [
+    "Tripadvisor",
+    "Ficha con 1 reseña (dato del buscador web, sin abrir Tripadvisor)"
+   ],
+   [
+    "Reserva hoy",
+    "Por WhatsApp o llamada al +506 6125 8674, o en su puesto de la plaza de Manzanillo"
+   ],
+   [
+    "Quién decide",
+    "No aparece con cargo. Las reseñas nombran a Bett y al capitán Greivin; Google lo marca como «mujer empresaria». Que Bett sea la dueña no se pudo verificar"
+   ],
+   [
+    "Qué vende",
+    "Delfines y Punta Mona, snorkel, combo, Laguna de Gandoca, finca de Punta Mona, caminata en Cahuita, caminata nocturna, equipo de snorkel y kayaks. Sin precios publicados"
+   ],
+   [
+    "Ojo",
+    "El último posteo tiene 36 días: pasa por poco el límite de 30 del buscador"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026: sin sitio web"
+   ],
+   [
+    "antes-movil.png",
+    "La ficha en el celu: solo «Cómo llegar», «Iniciar» y «Llamar»"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien busca el tour en internet le compra a otro",
+  "fugas": [
+   [
+    "No tienen web y otros venden su mismo paseo en línea",
+    "Con 4,9 y 153 reseñas, la ficha de Google ofrece «Añadir sitio web». El tour de delfines y Punta Mona de otros operadores aparece con precio y botón en Expedia, Trip.com y Rezdy; ellos no."
+   ],
+   [
+    "Lo que venden no está junto en ningún lado",
+    "Hacen por lo menos ocho actividades y hay que armarlas leyendo reseñas y posteos sueltos. La caminata en Cahuita solo figura en un afiche con 12 me gusta. Sin duración, qué incluye ni precio."
+   ],
+   [
+    "Cada reserva arranca de cero y a mano",
+    "Hay que copiar el +506 6125 8674 de la bio o de un afiche y escribir. Sin enlace, sin texto armado y sin lista de tours."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: llamar desde Google o copiar el número de la bio"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 con la frase exacta en Costa Rica (30 dic 2026, 19:14 de Panamá). No se pudo buscar por página"
+   ],
+   [
+    "Material aéreo",
+    "Un solo reel (Playa Sonny Boy, 1 oct 2026) y se lo filmó una visitante"
+   ],
+   [
+    "Reseñas",
+    "En español, inglés, francés, alemán y checo. Respondieron 2 de las 50 más nuevas"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026: ficha de Google a 390 px y dos veces en escritorio, sin sesión. El perfil de Instagram no abre desde la nube"
+   ]
+  ],
+  "frase": "Tienen 4,9 con 153 reseñas en Google y la gente los nombra a Bett y a Greivin por el nombre, pero no hay un solo lugar donde se vean todos sus tours: les armé cómo se vería la página de Monkey Point con su propio material.",
+  "capturas": [
+   [
+    "radiografia/meta-anuncios.png",
+    "Biblioteca de anuncios de Meta: sin anuncios con su nombre"
+   ],
+   [
+    "radiografia/tiktok.png",
+    "Su TikTok"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su lancha, sus ocho salidas y la reserva a un toque",
+  "como_tapa_las_fugas": [
+   "La página es la web que no tienen: sus tours, su nota de Google y su propio video, en español e inglés, para poner en la ficha de Google y en la bio.",
+   "Las ocho actividades quedan juntas, cada una con su descripción y lo que incluye; delfines y snorkel con ficha propia.",
+   "Un formulario con tour, día y personas abre WhatsApp con el mensaje ya escrito, y cada salida tiene su enlace con la pregunta armada."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su video del bote desde el aire"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Delfines y Punta Mona, con su lancha"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Snorkel en el arrecife"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Más salidas, numeradas"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Lo que dicen sus reseñas"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: tres ventanas con su material vertical"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió bajar el nombre a 64 px en PC para que no cruce la junta entre ventanas, dar aire entre los bloques de delfines, snorkel y la toma de dron, mostrar entero el afiche de Cahuita y sacar una frase sin comprobar."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 1 de marzo y se corre a la semana anterior a tu visita.",
+  "Pedí la lista de tours con precio, duración, horario y qué incluye: no publican nada de eso.",
+  "Pedí fotos o video de delfines y de snorkel bajo el agua: no hay ninguna imagen propia de delfines y es lo que más venden.",
+  "Llevá el dron: la toma aérea de la demo es tuya y es de Bocas, y la página lo dice. Si filmás Punta Mona en el tour, se cambia el mismo día.",
+  "Confirmá si el equipo de snorkel y los kayaks se alquilan sueltos en el puesto.",
+  "Pedí el logo en buena calidad: el público mide 150 px.",
+  "Confirmá si el dron de USD 250 vale igual en Manzanillo o se suma el traslado."
+ ],
+ "no_decir": [
+  "Que Bett es la dueña (no se pudo verificar).",
+  "Que les están sacando clientes: lo comprobado es que otros operadores aparecen en línea y ellos no.",
+  "Que no pagan anuncios (solo se buscó por frase).",
+  "Lo de Tripadvisor como dato propio (sale del buscador web).",
+  "Nada sobre su Facebook ni sus destacadas (no se pudieron ver)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá \"Monkey Point Tours Manzanillo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin una página propia. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 1 a mié 3 de marzo",
+    "pasos": [
+     "Lun 1: seguí @monkey_point_tours y me gusta al posteo 4 (el bote desde el aire). https://www.instagram.com/p/Dd8-YqqzdsQ/",
+     "Mar 2: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (el agua transparente). Mirar sus historias. https://www.instagram.com/p/DffcpxvvFNu/",
+     "Mié 3: me gusta al posteo 1 (los delfines). Mirar sus historias. https://www.instagram.com/p/DgGybsTP1qp/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 3 a sáb 6 de marzo",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben delfines",
+      "Qué locura verlos tan cerca. ¿Esos son los tucuxi o los nariz de botella?"
+     ],
+     [
+      "Si suben snorkel o el agua clara",
+      "Esa agua parece una piscina. ¿En qué meses está así de clara?"
+     ],
+     [
+      "Si suben la lancha o Punta Mona",
+      "Qué linda la lancha con esos colores. ¿Hasta Punta Mona cuánto tardan?"
+     ],
+     [
+      "Si suben la plaza o el puesto",
+      "Ese puesto bajo las palmeras es una postal. ¿Salen todos los días?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 6: comentario en el posteo 4",
+      "Esa toma del bote sobre el arrecife es de las mejores que vi de Manzanillo."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago video con dron y páginas web para tours y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "4,9 con más de 150 reseñas en Google, y casi todas los nombran a ustedes por el nombre. Eso no se compra."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por WhatsApp, por Instagram o de la gente que pasa por la plaza?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Manzanillo en unos días. Me encantaría hacer el tour de delfines con ustedes."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 9 de marzo si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"Monkey Point Tours Manzanillo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin una página propia. Si ya pusieron una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Manzanillo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: tienen 4,9 con más de 150 opiniones en Google, pero no hay un solo lugar donde se vean todos sus tours, y quien busca el de delfines en internet encuentra primero a otros. Les armé cómo podría verse la página de Monkey Point: https://monkey-point-tours-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have a 4.9 with over 150 Google reviews, but there isn't one place that shows all your tours, and people searching online for the dolphin tour find other operators first. I put together how Monkey Point's own site could look: https://monkey-point-tours-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que tengan más tranquila."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video con dron). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Y si algún día quieren video con dron de Punta Mona y de la lancha, me avisan."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para tours y hoteles del Caribe."
+   ],
+   [
+    "En persona, al volver del tour",
+    "Soy Rama, les escribí por Instagram. Les armé algo con sus propios videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 13 de marzo si mandaste el mar 9)",
+    "Les dejo esto de nuevo por si se perdió: https://monkey-point-tours-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuántas consultas por WhatsApp les llegan en un día de temporada y quién las contesta cuando Greivin está en el agua?",
+  "¿Tienen la lista de tours con precio, duración y qué incluye, aunque sea en una foto, para pasarla a la página en español y en inglés?",
+  "¿Les llegan clientes desde hoteles de Puerto Viejo o Cocles, o casi todos reservan cuando ya están en la plaza de Manzanillo?"
+ ],
+ "demo": "https://monkey-point-tours-ramalab.vercel.app"
+}

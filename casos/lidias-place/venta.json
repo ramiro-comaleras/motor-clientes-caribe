@@ -1,0 +1,54 @@
+{
+  "slug": "lidias-place",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Lidia's Place",
+  "instagram": "lidiasplace",
+  "lugar": "Puerto Viejo de Talamanca (centro), Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-03-08",
+      "hasta": "2027-03-10",
+      "pasos": [
+        {
+          "fecha": "2027-03-08",
+          "texto": "Lun 8: seguí @lidiasplace y me gusta al posteo 1 (lo peligroso de Puerto Viejo). https://www.instagram.com/p/DhQjNdWuUVu/"
+        },
+        {
+          "fecha": "2027-03-09",
+          "texto": "Mar 9: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (Lidia en la playa). Mirar sus historias. https://www.instagram.com/p/DgQX1ujOW8I/"
+        },
+        {
+          "fecha": "2027-03-10",
+          "texto": "Mié 10: me gusta al posteo 2 (Lidia cocinando el pargo). Mirar sus historias. https://www.instagram.com/p/Dg3ZPNsRVUD/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-03-10",
+      "hasta": "2027-03-13"
+    },
+    "t4": {
+      "tope": "2027-03-16"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-03-08"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

@@ -1,0 +1,306 @@
+{
+ "marca": "Lidia's Place",
+ "tipo": "Restaurante de comida caribeña",
+ "rubro": "Restaurante",
+ "lugar": "Puerto Viejo de Talamanca (centro), Limón, Costa Rica",
+ "instagram": "lidiasplace",
+ "en_una_frase": "Una institución de Puerto Viejo (4,5 con 1.920 reseñas, 30 años) con un reel de 148 mil reproducciones y nada propio: ni web, ni enlace en la bio, ni WhatsApp publicado. Le armamos la página con Lidia, la carta y la reserva por WhatsApp, toda con sus propios videos.",
+ "ofrecer_primero": "La página web de Lidia's Place (ya está la demo), con la ficha de Google reclamada como parte de la instalación. De segundo, el asistente de WhatsApp para reservas. El dron, último: ya tienen quién les filma.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "1.920 reseñas, 30 años de tradición y ninguna web",
+  "por_que": [
+   "La ficha de Google ofrece «Añadir sitio web» y «Reclamar esta empresa» (30 dic 2026).",
+   "Su reel del 22 dic 2026 lleva 148.603 reproducciones y 22.670 me gusta.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "12,5 mil seguidores · 123 publicaciones · último posteo 22 dic 2026 · bio sin enlace (leído por el buscador desde la Mac)"
+   ],
+   [
+    "Web",
+    "No tiene. lidiasplace.com y variantes no responden"
+   ],
+   [
+    "Google",
+    "4,5 · 1.920 reseñas · 1.128 fotos (30 dic 2026). Ficha sin reclamar"
+   ],
+   [
+    "Tripadvisor",
+    "4,4 · 801 (dato de Wanderlog; Tripadvisor no se abrió)"
+   ],
+   [
+    "Reserva hoy",
+    "No se ve ningún camino: solo el fijo +506 2750 0598 de la ficha de Google"
+   ],
+   [
+    "Quién decide",
+    "Lidia Palmer, fundadora, dueña y cocinera (The Tico Times, 11 ene 2019; es la cara del logo y de los reels)"
+   ],
+   [
+    "Horario",
+    "Martes a domingo de 12:30 a 8:30 pm, lunes cerrado (Google y Wanderlog; a confirmar)"
+   ],
+   [
+    "WhatsApp",
+    "No aparece ninguno"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026: sin sitio web y sin reclamar"
+   ],
+   [
+    "antes-movil.png",
+    "Lo que se ve de su Instagram sin la aplicación"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Tienen el público y no tienen a dónde mandarlo",
+  "fugas": [
+   [
+    "Un reel con 148 mil reproducciones y ningún lugar a dónde ir",
+    "El video del 22 dic 2026 lleva 148.603 reproducciones, 22.670 me gusta y 513 comentarios. No hay web, la bio no enlaza nada y no hay WhatsApp publicado."
+   ],
+   [
+    "La ficha de Google no es de ellos",
+    "Con 4,5 y 1.920 reseñas, Google sigue ofreciendo «Reclamar esta empresa» y «Añadir sitio web»: nadie controla el horario ni contesta las reseñas."
+   ],
+   [
+    "La carta y el horario viven en historias destacadas",
+    "A verificar: lo leyó el buscador el 30 dic desde la Mac. Quien llega desde Google nunca las ve, y los precios no están en ningún lugar público."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: llamar al fijo desde Google"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 con la búsqueda por nombre en Costa Rica (30 dic 2026, 19:46 de Panamá). No se pudo buscar por página"
+   ],
+   [
+    "Material aéreo",
+    "Sí: el reel del 22 dic trae tomas de dron (realizador @kengel_rose)"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026: el embed público a 390 px; el perfil completo no abre desde la nube. La ficha de Google, dos veces el mismo día"
+   ]
+  ],
+  "frase": "Su video del 22 lleva 148 mil reproducciones y hoy esa gente no tiene dónde ver la carta ni cómo reservar: les armé cómo se vería la web de Lidia's Place con su propio material.",
+  "capturas": [
+   [
+    "radiografia/google-maps-resenas.png",
+    "Lo que más nombran sus reseñas en Google"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Lidia, su comida y su pueblo en la primera pantalla",
+  "como_tapa_las_fugas": [
+   "La página es el destino que le falta al video: carta, historia de Lidia, horario, mapa y reserva en un enlace para la bio, en español e inglés.",
+   "Reclamar la ficha de Google y ponerle la web va como primer paso de la instalación: la demo sola no lo arregla.",
+   "La carta y el horario quedan a la vista de cualquiera, con botón para pedir la carta completa y un formulario que abre WhatsApp con la reserva ya escrita."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: sus platos y Lidia en video"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "Lidia sigue en los fogones"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "La carta"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Su frase del video más visto"
+   ],
+   [
+    "despues-movil-recorrido-07.png",
+    "Puerto Viejo desde arriba y los datos"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: tríptico con Lidia, el pargo y el pueblo"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió sacar el botón de más de la primera pantalla, oscurecer arriba del hero porque el menú blanco caía sobre el cielo claro, arreglar el dato de «30 años» que salía partido, usar solo planos medios de Lidia para que el nombre no le tape la cara y corregir fotos estiradas a lo alto en el celu."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto por encima de su tamaño real. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Conseguí el WhatsApp del restaurante antes de mostrar la demo: no publican ninguno y los botones verdes abren el fijo 2750 0598, sin verificar. Se cambia en un minuto.",
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 8 de marzo y se corre a la semana anterior a tu visita.",
+  "Mirá desde tu celu que la bio siga sin enlace y que la carta esté en destacadas: desde la nube el perfil no abre.",
+  "Pedí la carta con precios y confirmá el horario (la demo pone martes a domingo, 12:30 a 8:30 pm).",
+  "Pedí los videos originales sin subtítulos y el logo en buena calidad.",
+  "La frase de Lidia en la demo está traducida de los subtítulos en inglés de su video: pedile cómo la dice ella.",
+  "La toma aérea a pantalla completa es tuya y es de Bocas; la página lo dice."
+ ],
+ "no_decir": [
+  "Que la carta está en destacadas o que la bio no tiene enlace, sin mirarlo vos antes (lo leyó el buscador el 30 dic).",
+  "Que el 2750 0598 es su WhatsApp (es un fijo, no se pudo verificar).",
+  "Que no pagan anuncios (solo se buscó por nombre).",
+  "El horario como dato firme (sale de Google y Wanderlog).",
+  "Nada sobre Sendero Beach Club: no se pudo verificar qué relación tienen.",
+  "No abras con el dron: ya tienen quién les filma."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá \"Lidia's Place Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin enlace. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 8 a mié 10 de marzo",
+    "pasos": [
+     "Lun 8: seguí @lidiasplace y me gusta al posteo 1 (lo peligroso de Puerto Viejo). https://www.instagram.com/p/DhQjNdWuUVu/",
+     "Mar 9: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (Lidia en la playa). Mirar sus historias. https://www.instagram.com/p/DgQX1ujOW8I/",
+     "Mié 10: me gusta al posteo 2 (Lidia cocinando el pargo). Mirar sus historias. https://www.instagram.com/p/Dg3ZPNsRVUD/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 10 a sáb 13 de marzo",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren de martes a domingo desde las 12:30)."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué buena pinta. ¿Ese es el pargo al estilo de Lidia?"
+     ],
+     [
+      "Si sale Lidia",
+      "Doña Lidia es la mejor publicidad que tienen. ¿Sigue cocinando ella todos los días?"
+     ],
+     [
+      "Si suben la cocina o la olla",
+      "Ese olor a coco tiene que llegar hasta la playa. ¿A qué hora conviene ir para no esperar?"
+     ],
+     [
+      "Si suben el pueblo o la playa",
+      "Qué lindo se ve Puerto Viejo ahí. Voy seguido desde Bocas."
+     ],
+     [
+      "Si no suben historias hasta el sáb 13: comentario en el posteo 1",
+      "El peligro es real: uno va por un rice and beans y ya no se quiere ir."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago páginas web y video para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "El video de lo peligroso de Puerto Viejo está buenísimo. Con razón lo vio tanta gente."
+     ],
+     [
+      "Mensaje 3",
+      "Cuando un video explota así, ¿por dónde les escribe la gente: por acá o los llaman?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Me encantaría pasar a comer y conocer a doña Lidia."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 16 de marzo si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"Lidia's Place Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin enlace. Si ya pusieron una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: su video de lo peligroso de Puerto Viejo lleva casi 150 mil reproducciones, y quien lo ve y quiere ir no encuentra la carta, el horario ni cómo reservar. Les armé cómo podría verse la página de Lidia's Place, con sus propios videos: https://lidias-place-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: your video about the danger of Puerto Viejo has almost 150 thousand views, and people who watch it and want to come can't find the menu, the hours or a way to book. I put together how Lidia's Place's own site could look, with your own videos: https://lidias-place-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que tengan más tranquila."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página sola, o también que WhatsApp conteste las reservas). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Un dato igual, de regalo: su ficha de Google figura sin reclamar; reclamarla es gratis y les deja contestar las reseñas."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: páginas web, reservas por WhatsApp y video con dron para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, si está doña Lidia",
+    "Soy Rama, les escribí por Instagram. Les armé algo con sus propios videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 20 de marzo si mandaste el mar 16)",
+    "Les dejo esto de nuevo por si se perdió: https://lidias-place-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "Cuando un video explota como el del 22 de diciembre, ¿por dónde les escribe la gente: mensajes de Instagram, llamadas al fijo? ¿Quién contesta?",
+  "¿Tienen un WhatsApp del restaurante? ¿Y la carta con precios en foto o PDF, para pasarla a la página en español y en inglés?",
+  "¿Alguien de la familia administra la ficha de Google? Hoy figura sin reclamar."
+ ],
+ "demo": "https://lidias-place-ramalab.vercel.app"
+}
