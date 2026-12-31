@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>SACRA · Yoga, rituales y creación en Palomino</title>
+<meta name="description" content="Propuesta de web para SACRA, espacio de yoga, rituales y talleres en Palomino, La Guajira.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d45f50'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23fbf6ea' font-family='Georgia,serif'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#d45f50;--terra-osc:#a8402f;--crema:#fbf6ea;--tinta:#231a16;--suave:#6a5a52;--menta:#dff3e4;--rosa:#fbdcd6;--manteca:#fbf3cf;--naranja:#e07b39;--azul:#6e88b8;--verde:#5f8a5b;--noche:#2a1c2e;
+  --display:'Caprasimo',Georgia,serif;--texto:'Figtree',system-ui,sans-serif;--margen:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.06rem/1.6 var(--texto);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.01em}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:inherit}
+html:lang(es) [data-lang="en"],html:lang(en) [data-lang="es"]{display:none!important}
+.etiqueta{display:block;font:600 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.franja{background:var(--tinta);color:var(--crema);text-align:center;font:500 .7rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;padding:9px 12px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--crema);color:var(--terra-osc);font:600 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.boton.terra{background:var(--terra);color:#fff}
+.boton.fantasma{background:transparent;border-color:currentColor;color:var(--tinta);min-height:44px;padding:0 20px}
+.boton.chico{min-height:40px;padding:0 16px;font-size:.7rem}
+
+/* encabezado */
+.cabecera{position:absolute;top:34px;left:0;right:0;z-index:40;color:var(--crema);transition:background .3s ease}
+.cabecera.fija{position:fixed;top:0;background:rgba(212,95,80,.94);backdrop-filter:blur(10px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;padding:10px var(--margen)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 1.25rem/1 var(--display);letter-spacing:.06em}
+.marca img{width:40px;height:auto}
+.acciones{display:flex;align-items:center;gap:8px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:inherit;font:600 .7rem/1 var(--texto);letter-spacing:.14em;min-width:40px;min-height:36px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--terra-osc)}
+.cabecera .boton.chico{display:none}
+html.bajo .cabecera .boton.chico{display:inline-flex}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;min-height:44px;padding:0 0 0 8px;cursor:pointer;font:600 .7rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase}
+.abre-menu i{display:block;width:24px;height:9px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+@media (max-width:520px){.abre-menu span{display:none}html.bajo .idioma{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 34px);display:flex;align-items:flex-end;color:var(--crema);background:var(--noche);overflow:hidden}
+.hero .cuadro{position:absolute;inset:0}
+.solo-pc{display:none}@media (min-width:900px){.solo-celu{display:none}.solo-pc{display:block}}
+.hero .cuadro img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:respira 22s ease-in-out infinite alternate}
+@keyframes respira{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero .velo{position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(to top,rgba(42,28,46,.82) 0%,rgba(42,28,46,.6) 30%,rgba(42,28,46,.32) 58%,rgba(42,28,46,.1) 82%,rgba(42,28,46,0) 100%)}
+.hero .bloque{position:relative;padding:0 var(--margen) clamp(38px,8vh,84px);max-width:620px}
+.hero h1{font-size:clamp(4.2rem,21vw,6.4rem);line-height:.9;letter-spacing:.03em}
+.hero h1 small{display:block;font:italic 400 1.15rem/1.3 var(--texto);letter-spacing:.04em;margin-top:14px}
+.hero p{margin:16px 0 24px;font-size:1.08rem;font-weight:500;max-width:30em;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+@media (min-width:900px){
+  .hero{background:var(--terra);align-items:stretch;min-height:min(calc(100svh - 34px),900px)}
+  .hero .cuadro{inset:0 0 0 42%}
+  .hero .cuadro img{object-position:50% 50%}
+  .hero .cuadro::after{content:"";position:absolute;inset:0 auto 0 0;width:14%;background:linear-gradient(to right,var(--terra),rgba(212,95,80,0))}
+  .hero .velo{display:none}
+  .hero .bloque{width:42%;max-width:none;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 48px clamp(48px,9vh,96px) var(--margen)}
+  .hero h1{font-size:clamp(5rem,9.5vw,9rem)}
+  .hero p{text-shadow:none}
+  .hero .bloque .boton{align-self:flex-start}
+}
+
+/* respiro */
+.respiro{padding:clamp(72px,12vw,150px) var(--margen);text-align:center}
+.respiro h2{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;color:var(--terra);max-width:14em;margin:0 auto 26px}
+.respiro p{max-width:38em;margin:0 auto;color:var(--suave)}
+.respiro.terra{background:var(--terra);color:var(--crema)}
+.respiro.terra h2{color:var(--crema)}.respiro.terra p{color:#fde9e2}
+
+/* horario */
+.horario{background:var(--manteca);display:grid;grid-template-columns:minmax(0,1fr)}.horario>*,.mitad>*{min-width:0}
+.horario .foto{min-height:62svh;position:relative}
+.horario .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.horario .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(to top,var(--manteca),rgba(251,243,207,0))}
+.horario .lado{padding:clamp(34px,6vw,84px) var(--margen) clamp(56px,8vw,96px)}
+.horario h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra-osc);margin-bottom:10px}
+.horario .nota{color:var(--suave);font-size:.95rem;max-width:34em}
+.hoy{display:inline-flex;gap:10px;align-items:center;background:var(--crema);border-radius:999px;padding:9px 16px;font-size:.92rem;margin:6px 0 22px}
+.hoy::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--verde);flex:none}
+.dias{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
+.dias button{flex:none;min-width:52px;min-height:44px;border-radius:999px;border:1px solid var(--terra-osc);background:transparent;color:var(--terra-osc);font:600 .74rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.dias button[aria-selected="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
+.dia h3{font-size:1.5rem;color:var(--terra-osc);margin:18px 0 8px}
+.js .dia{display:none}.js .dia.activo{display:block}.js .dia h3{position:absolute;left:-9999px}
+.dia ul{list-style:none;margin:0;padding:0}
+.dia li{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(168,64,47,.22)}
+.dia time{font:400 1.15rem/1 var(--display);color:var(--terra-osc)}
+.dia li b{display:block;font-weight:600;line-height:1.25}
+.dia li small{display:flex;align-items:center;gap:7px;font-size:.8rem;color:var(--suave);flex-wrap:wrap}
+.dia li small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--naranja);flex:none}
+.dia li.c-ritual small::before{background:var(--terra)}.dia li.c-taller small::before{background:var(--azul)}.dia li.c-union small::before{background:var(--verde)}.dia li.c-medita small::before{background:var(--tinta)}
+.dia li i{font-style:italic}
+.pide{font:600 .68rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--terra-osc);border:1px solid currentColor;border-radius:999px;min-height:40px;padding:0 14px;display:inline-flex;align-items:center}
+@media (min-width:900px){.horario{grid-template-columns:44% 56%}.horario .foto{min-height:100%}.horario .foto::after{inset:0 0 0 auto;width:14%;height:auto;background:linear-gradient(to left,var(--manteca),rgba(251,243,207,0))}}
+
+/* pantalla completa */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);background:var(--tinta);overflow:hidden}
+.pleno .cuadro{position:absolute;inset:0;max-width:1900px;margin:0 auto}
+.pleno .cuadro img{width:100%;height:100%;object-fit:cover}
+.pleno .velo{position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(35,26,22,.74) 0%,rgba(35,26,22,.52) 28%,rgba(35,26,22,.3) 55%,rgba(35,26,22,.12) 80%,rgba(35,26,22,0) 100%)}
+.pleno .bloque{position:relative;padding:0 var(--margen) clamp(40px,7vh,80px);max-width:560px}
+.pleno h2{font-size:clamp(1.9rem,3.2vw,2.75rem);margin-bottom:10px}
+.pleno p{font-weight:500;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.pleno.centro{justify-content:center;text-align:center}
+
+/* experiencias */
+.experiencias{padding:clamp(48px,7vw,100px) 0 clamp(56px,8vw,110px)}
+.experiencias .intro{padding:0 var(--margen);max-width:46em;margin-bottom:30px}
+.experiencias h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra);margin-bottom:10px}
+.rejilla{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--margen) 18px;scrollbar-width:thin}
+.tarjeta{flex:none;width:min(82vw,360px);scroll-snap-align:center;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.tarjeta figure img{width:100%;height:100%;object-fit:cover}
+.tarjeta .sin-foto{display:grid;place-items:center;font-size:4.2rem;color:var(--terra)}
+.sin-foto.menta{background:var(--menta)}.sin-foto.rosa{background:var(--rosa)}.sin-foto.manteca{background:var(--manteca)}
+.tarjeta .cuerpo{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.tarjeta h3{font-size:1.45rem;line-height:1.1;color:var(--terra-osc)}
+.tarjeta .lema{font-style:italic;color:var(--suave);margin:6px 0 12px}
+.tarjeta p{font-size:.95rem;line-height:1.5}
+.tarjeta .incluye{font-size:.9rem}
+.tarjeta .datos{list-style:none;margin:0 0 16px;padding:0;font-size:.85rem;color:var(--suave)}
+.tarjeta .pie{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid #efe6d6;padding-top:14px}
+.precio strong{display:block;font:400 1.7rem/1 var(--display);color:var(--terra)}
+.precio strong.texto{font-size:1.15rem}
+.precio span{font-size:.8rem;color:var(--suave)}
+.desliza{padding:0 var(--margen);font-size:.8rem;color:var(--suave);letter-spacing:.12em;text-transform:uppercase}
+.al-pie{padding:18px var(--margen) 0;font-size:.85rem;color:var(--suave);max-width:50em}
+@media (min-width:900px){.rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;overflow:visible;max-width:1320px;margin:0 auto}.tarjeta{width:auto}.desliza{display:none}.experiencias .intro,.al-pie{max-width:1320px;margin-left:auto;margin-right:auto}.experiencias .intro p{max-width:44em}}
+
+/* grupos */
+.grupos{background:var(--menta);padding:clamp(48px,7vw,96px) var(--margen)}
+.grupos .caja{max-width:1100px;margin:0 auto;display:grid;gap:30px}
+.grupos h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--verde)}
+.grupos ul{margin:0;padding-left:1.1em}.grupos li{margin-bottom:.55em}
+@media (min-width:900px){.grupos .caja{grid-template-columns:1fr 1.2fr;gap:60px}}
+
+/* mitad y mitad */
+.mitad{display:grid;grid-template-columns:minmax(0,1fr);background:var(--rosa)}
+.mitad .foto{position:relative;min-height:70svh}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .lado{padding:clamp(36px,6vw,90px) var(--margen) clamp(52px,7vw,90px);align-self:center}
+.mitad h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra-osc);margin-bottom:14px}
+.mitad ul{list-style:none;margin:0 0 22px;padding:0}.mitad li{padding:8px 0;border-bottom:1px solid rgba(168,64,47,.2)}
+@media (min-width:900px){.mitad{grid-template-columns:minmax(0,560px) 1fr}.mitad.inv{grid-template-columns:1fr minmax(0,560px)}.mitad.inv .foto{order:2}.mitad .foto{min-height:700px}.mitad .lado{max-width:640px}}
+.mitad.crema{background:var(--crema)}
+
+/* datos */
+.cifras{padding:clamp(56px,8vw,110px) var(--margen);display:grid;gap:34px;text-align:center;max-width:1100px;margin:0 auto}
+.cifras b{display:block;font:400 clamp(3rem,7vw,5rem)/1 var(--display);color:var(--terra)}
+.cifras span{display:block;margin-top:8px;color:var(--suave);font-size:.95rem}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+/* llegar */
+.llegar{background:#fff;padding:clamp(48px,7vw,96px) var(--margen)}
+.llegar .caja{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.llegar h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra);margin-bottom:12px}
+.mapa{border:0;display:block;width:100%;min-width:0;height:380px;border-radius:16px}
+@media (min-width:900px){.llegar .caja{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:56px}}
+
+footer{background:var(--tinta);color:#d9cdc4;padding:44px var(--margen) 110px;font-size:.88rem}
+footer .logo-pie{width:64px;height:auto;margin-bottom:14px}
+footer a{color:var(--crema)}
+footer p{max-width:54em}
+
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28)}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--terra);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:88px var(--margen) 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;background:none;border:0;border-bottom:2px solid var(--crema);color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;margin-bottom:30px}
+.menu-pleno nav a{font:400 clamp(2.1rem,8.4vw,3.6rem)/1.25 var(--display);text-decoration:none;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;transition-delay:calc(var(--n)*60ms + 80ms)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+.menu-pleno .boton{align-self:flex-start}
+.revela{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .cuadro img{animation:none}.menu-pleno,.menu-pleno nav a{transition:none}}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para SACRA · Rama Lab</span><span data-lang="en">Proposal for SACRA · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="fila">
+    <a class="marca" href="#inicio" aria-label="SACRA"><img src="fotos/logo-sacra.png" alt="" width="311" height="261"></a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#horario"><span data-lang="es">Horario</span><span data-lang="en">Schedule</span></a>
+      <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><span data-lang="es">Menú</span><span data-lang="en">Menu</span><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- hero: en el celu, la portada de su catálogo (la Sierra); en PC, su shala, al 58 % -->
+  <section class="hero">
+    <div class="cuadro"><img class="solo-celu" src="fotos/sierra.jpg" alt="" width="1607" height="2142"><img class="solo-pc" src="fotos/shala.jpg" alt="" width="1440" height="1080"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Palomino · La Guajira · Colombia</span><span class="etiqueta" data-lang="en">Palomino · La Guajira · Colombia</span>
+      <h1>SACRA<small><span data-lang="es">Yoga · Rituales · Creación</span><span data-lang="en">Yoga · Rituals · Creation</span></small></h1>
+      <p data-lang="es">Un espacio de encuentro entre el mar y la Sierra Nevada de Santa&nbsp;Marta. Yoga todos los días y rituales todas las&nbsp;noches.</p>
+      <p data-lang="en">A gathering space between the sea and the Sierra Nevada de Santa&nbsp;Marta. Yoga every day and rituals every&nbsp;night.</p>
+      <a class="boton" href="#horario"><span data-lang="es">Ver el horario de hoy</span><span data-lang="en">See today's schedule</span></a>
+    </div>
+  </section>
+
+  <section class="respiro" id="somos">
+    <h2 data-lang="es">La vida te trajo</h2><h2 data-lang="en">Life brought you here</h2>
+    <p data-lang="es">Estás en un territorio sagrado: el corazón del mundo, dicen sus ancestros. Somos una comunidad y una invitación a salir de la rutina, abrir los sentidos y dejarnos sorprender por lo que sucede cuando nos&nbsp;encontramos.</p>
+    <p data-lang="en">You are on sacred land: the heart of the world, as its ancestors say. We are a community and an invitation to leave routine behind, open the senses and be surprised by what happens when we&nbsp;meet.</p>
+  </section>
+
+  <section class="horario" id="horario">
+    <div class="foto"><img src="fotos/sound-healing.jpg" alt="" loading="lazy" width="1440" height="1080"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Semana del 28 de diciembre al 3 de enero</span><span class="etiqueta" data-lang="en">Week of December 28 to January 3</span>
+      <h2 data-lang="es">Esta semana en SACRA</h2><h2 data-lang="en">This week at SACRA</h2>
+      <p class="hoy" id="hoy"><span data-lang="es">Yoga todos los días, rituales todas las noches</span><span data-lang="en">Yoga every day, rituals every night</span></p>
+      {{HORARIO}}
+      <p class="nota" style="margin-top:20px" data-lang="es">Meditación de entrada libre: quédate después a la clase de yoga con 25&nbsp;% de descuento. El horario cambia cada semana; toca «Reservar» y te confirmamos tu lugar por&nbsp;WhatsApp.</p>
+      <p class="nota" style="margin-top:20px" data-lang="en">Meditation is free entry: stay for the yoga class afterwards with 25% off. The schedule changes every week; tap “Book” and we confirm your spot on&nbsp;WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="respiro terra">
+    <h2 data-lang="es">Cada día es un&nbsp;ritual</h2><h2 data-lang="en">Every day is a&nbsp;ritual</h2>
+    <p data-lang="es">Nos une la curiosidad por las diversas formas del bienestar, el respeto por los ciclos de la naturaleza y el arte como herramienta de&nbsp;autoconocimiento.</p>
+    <p data-lang="en">We share a curiosity for the many forms of well-being, respect for the cycles of nature and art as a tool for knowing&nbsp;ourselves.</p>
+  </section>
+
+  <section class="pleno" id="experiencias">
+    <div class="cuadro"><img src="fotos/spa-playero.jpg" alt="" loading="lazy" width="1800" height="1200"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Para ti, tu grupo o tu hotel</span><span class="etiqueta" data-lang="en">For you, your group or your hotel</span>
+      <h2 data-lang="es">Experiencias expansivas</h2><h2 data-lang="en">Expansive experiences</h2>
+      <p data-lang="es">{{N_EXP}} formas de conocer la Sierra con el cuerpo, las manos y el&nbsp;corazón.</p>
+      <p data-lang="en">{{N_EXP}} ways to meet the Sierra with your body, your hands and your&nbsp;heart.</p>
+    </div>
+  </section>
+
+  <section class="experiencias">
+    <div class="intro">
+      <h2 data-lang="es">Elige la tuya</h2><h2 data-lang="en">Choose yours</h2>
+      <p data-lang="es">Todas se pueden adaptar a lo que necesites. Se reservan con al menos 48 horas de anticipación.</p>
+      <p data-lang="en">All of them can be adapted to what you need. Book at least 48 hours ahead.</p>
+    </div>
+    <p class="desliza"><span data-lang="es">Desliza →</span><span data-lang="en">Swipe →</span></p>
+    <div class="rejilla">
+{{EXPERIENCIAS}}
+    </div>
+    <p class="al-pie" data-lang="es">Precios como figuran en el catálogo «Experiencias expansivas» de SACRA, en miles de pesos colombianos.</p>
+    <p class="al-pie" data-lang="en">Prices as listed in SACRA's “Experiencias expansivas” catalog, in thousands of Colombian pesos.</p>
+  </section>
+
+  <section class="pleno centro">
+    <div class="cuadro"><img src="fotos/encuentros.jpg" alt="" loading="lazy" width="1805" height="1200"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <h2 data-lang="es">Fluimos como el agua</h2><h2 data-lang="en">We flow like water</h2>
+      <p data-lang="es">Tomamos la forma que mejor se ajuste a tu viaje, tu espacio o tu&nbsp;proyecto.</p>
+      <p data-lang="en">We take the shape that best fits your trip, your space or your&nbsp;project.</p>
+    </div>
+  </section>
+
+  <section class="grupos" id="grupos">
+    <div class="caja">
+      <div>
+        <span class="etiqueta" data-lang="es">Hoteles, retiros y grupos</span><span class="etiqueta" data-lang="en">Hotels, retreats and groups</span>
+        <h2 data-lang="es">Para grupos de 30 a 40&nbsp;personas</h2><h2 data-lang="en">For groups of 30 to 40&nbsp;people</h2>
+        <p style="margin-top:14px" data-lang="es">Casi todas las experiencias tienen precio especial por persona para grupos grandes. Cuéntanos qué tienes en mente y la armamos&nbsp;contigo.</p>
+        <p style="margin-top:14px" data-lang="en">Almost every experience has a special per-person price for large groups. Tell us what you have in mind and we build it with&nbsp;you.</p>
+        <a class="boton terra" href="#" data-wa="grupo"><span data-lang="es">Cotizar para mi grupo</span><span data-lang="en">Get a group quote</span></a>
+      </div>
+      <div>
+        <h3 style="font-size:1.4rem;color:var(--verde);margin-bottom:12px" data-lang="es">Reservas y programación</h3><h3 style="font-size:1.4rem;color:var(--verde);margin-bottom:12px" data-lang="en">Booking and scheduling</h3>
+        <ul data-lang="es">
+          <li>Tu evento se confirma con el pago del 50&nbsp;%; el otro 50&nbsp;% se paga el día anterior.</li>
+          <li>Reserva con al menos 48 horas de anticipación, sujeto a disponibilidad.</li>
+          <li>Para cancelar, avísanos con 24 horas o más. El abono de la reserva no se devuelve; con menos de 24 horas se paga el total.</li>
+          <li>Cambios de fecha u horario, con al menos 48 horas de anticipación.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Your event is confirmed with a 50% payment; the other 50% is due the day before.</li>
+          <li>Book at least 48 hours ahead, subject to availability.</li>
+          <li>To cancel, let us know 24 hours or more in advance. The booking deposit is not refunded; with less than 24 hours the full amount is due.</li>
+          <li>Date or time changes, at least 48 hours ahead.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mitad" id="retiro">
+    <div class="foto"><img src="fotos/buena-vida.jpg" alt="" loading="lazy" width="1080" height="1350"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Retiro · 28 de enero al 1 de febrero de 2027</span><span class="etiqueta" data-lang="en">Retreat · January 28 to February 1, 2027</span>
+      <h2 data-lang="es">Date una Buena&nbsp;Vida</h2><h2 data-lang="en">Give yourself a Buena&nbsp;Vida</h2>
+      <p data-lang="es">Cinco días y cuatro noches en la Sierra Nevada de Santa Marta para volver a lo esencial: comer rico y colorido, mover el cuerpo a su ritmo y aprender a hacer con tus manos y las plantas lo que de verdad&nbsp;necesitas.</p>
+      <p data-lang="en">Five days and four nights in the Sierra Nevada de Santa Marta to get back to what is essential: delicious, colorful food, moving at your own pace and learning to make, with your hands and with plants, what you truly&nbsp;need.</p>
+      <ul data-lang="es"><li>Con Selflove Journey y Lina Creciente</li><li>En YAY Sustainable Retreat Center</li><li>Entre ríos, mar y sierra</li></ul>
+      <ul data-lang="en"><li>With Selflove Journey and Lina Creciente</li><li>At YAY Sustainable Retreat Center</li><li>Between rivers, sea and mountains</li></ul>
+      <a class="boton terra" href="#" data-wa="retiro"><span data-lang="es">Quiero ir al retiro</span><span data-lang="en">I want to join</span></a>
+    </div>
+  </section>
+
+  <section class="cifras" aria-label="SACRA">
+    <div><b>5,0</b><span data-lang="es">en Google, con 27 reseñas (31 dic 2026)</span><span data-lang="en">on Google, from 27 reviews (Dec 31, 2026)</span></div>
+    <div><b>{{N_SEM}}</b><span data-lang="es">clases, rituales y talleres esta semana</span><span data-lang="en">classes, rituals and workshops this week</span></div>
+    <div><b>{{N_EXP}}</b><span data-lang="es">experiencias para ti o tu grupo</span><span data-lang="en">experiences for you or your group</span></div>
+  </section>
+
+  <section class="llegar" id="llegar">
+    <div class="caja">
+      <div>
+        <span class="etiqueta" data-lang="es">Cómo llegar</span><span class="etiqueta" data-lang="en">Find us</span>
+        <h2 data-lang="es">En Plaza Numen, Palomino</h2><h2 data-lang="en">At Plaza Numen, Palomino</h2>
+        <p data-lang="es">Palomino, municipio de Dibulla, La Guajira, Colombia. Abrimos desde las 7&nbsp;a.&nbsp;m. con la meditación.</p>
+        <p data-lang="en">Palomino, Dibulla, La Guajira, Colombia. We open at 7&nbsp;am with meditation.</p>
+        <p><a href="https://www.google.com/maps/place/?q=place_id:ChIJo4iUMAC39I4RnFbIeRPsofQ" target="_blank" rel="noopener"><span data-lang="es">Abrir en Google Maps</span><span data-lang="en">Open in Google Maps</span></a> · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">@sacrapalomino</a></p>
+        <a class="boton terra" href="#" data-wa="general"><span data-lang="es">Escríbenos por WhatsApp</span><span data-lang="en">Message us on WhatsApp</span></a>
+      </div>
+      <iframe class="mapa" loading="lazy" title="Mapa" src="https://www.google.com/maps?q=SACRA+Yoga+creaci%C3%B3n+y+rituales+Palomino&output=embed"></iframe>
+    </div>
+  </section>
+
+  <section class="mitad inv crema" id="cierre">
+    <div class="foto"><img src="fotos/mati-y-sofi.jpg" alt="" loading="lazy" width="1080" height="1440"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Te esperamos</span><span class="etiqueta" data-lang="en">See you here</span>
+      <h2 data-lang="es">Estamos listas para acompañarte</h2><h2 data-lang="en">We are ready to walk with you</h2>
+      <p data-lang="es">Conecta con tu intuición y deja que tu sabiduría te muestre el camino. Te escucharemos cuando estés lista o listo para seguir&nbsp;descubriendo.</p>
+      <p data-lang="en">Connect with your intuition and let your own wisdom show the way. We will be listening whenever you are ready to keep&nbsp;discovering.</p>
+      <p style="font-style:italic;color:var(--suave)">Mati &amp; Sofi</p>
+      <a class="boton terra" href="#horario"><span data-lang="es">Ver el horario</span><span data-lang="en">See the schedule</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img class="logo-pie" src="fotos/logo-sacra-terracota.png" alt="SACRA" width="311" height="261">
+  <p data-lang="es">SACRA · Yoga, rituales y creación · Plaza Numen, Palomino, La Guajira · WhatsApp +57 300 695 0782 · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">Instagram</a></p>
+  <p data-lang="en">SACRA · Yoga, rituals and creation · Plaza Numen, Palomino, La Guajira · WhatsApp +57 300 695 0782 · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">Instagram</a></p>
+  <p data-lang="es">Esta página es una propuesta de diseño de Rama Lab para SACRA. No es su sitio oficial. Fotos, textos, precios y horarios son los que SACRA publica en su catálogo y en su Instagram.</p>
+  <p data-lang="en">This page is a design proposal by Rama Lab for SACRA. It is not their official site. Photos, texts, prices and schedule are the ones SACRA publishes in its catalog and on Instagram.</p>
+  <!-- admin:inicio --><!-- admin:fin -->
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav aria-label="Menú">
+    <a href="#horario" style="--n:0"><span data-lang="es">Esta semana</span><span data-lang="en">This week</span></a>
+    <a href="#experiencias" style="--n:1"><span data-lang="es">Experiencias</span><span data-lang="en">Experiences</span></a>
+    <a href="#grupos" style="--n:2"><span data-lang="es">Grupos</span><span data-lang="en">Groups</span></a>
+    <a href="#retiro" style="--n:3"><span data-lang="es">Retiro</span><span data-lang="en">Retreat</span></a>
+    <a href="#llegar" style="--n:4"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <a class="boton" href="#" data-wa="general"><span data-lang="es">Escríbenos</span><span data-lang="en">Message us</span></a>
+</div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='573006950782', CLAVE='sacra-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  function limpio(s){var x=document.createElement('textarea');x.innerHTML=s;return x.value}
+  var MSG={
+    general:{es:'¡Hola SACRA! Vi su página y quiero hacerles una consulta.',en:'Hi SACRA! I saw your page and I have a question.'},
+    grupo:{es:'¡Hola SACRA! Vi su página y quiero cotizar una experiencia para un grupo.',en:'Hi SACRA! I saw your page and I would like a quote for a group experience.'},
+    retiro:{es:'¡Hola SACRA! Vi su página y quiero información del retiro Buena Vida (28 de enero al 1 de febrero).',en:'Hi SACRA! I saw your page and I would like information about the Buena Vida retreat (January 28 to February 1).'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+  document.querySelectorAll('.pide').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=lang(),c=limpio(a.getAttribute('data-clase-'+l)),di=a.getAttribute('data-dia-'+l),h=a.getAttribute('data-hora');
+    abrir(l==='es'?'¡Hola SACRA! Vi su página y quiero reservar '+c+' del '+di+' a las '+h+'.':'Hi SACRA! I saw your page and I would like to book '+c+' on '+di+' at '+h+'.','clase')})});
+  document.querySelectorAll('.exp').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=lang(),x=limpio(a.getAttribute('data-exp-'+l));
+    abrir(l==='es'?'¡Hola SACRA! Vi su página y quiero reservar la experiencia «'+x+'». ¿Qué fechas tienen?':'Hi SACRA! I saw your page and I would like to book the “'+x+'” experience. Which dates do you have?','experiencia')})});
+
+  // hoy en Palomino (UTC-5): abre el día de la semana que corresponde
+  var ahora=new Date(Date.now()-5*36e5), dow=ahora.getUTCDay();
+  var dias=[].slice.call(document.querySelectorAll('.dia')), tabs=[].slice.call(document.querySelectorAll('.dias button'));
+  function ver(k){dias.forEach(function(x){x.classList.toggle('activo',x.dataset.dia===k)});tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.dia===k?'true':'false')})}
+  tabs.forEach(function(t){t.addEventListener('click',function(){ver(t.dataset.dia)})});
+  var hoyDia=dias.filter(function(x){return +x.dataset.n===dow})[0]; ver(hoyDia?hoyDia.dataset.dia:'lun');
+  function pintarHoy(){var n=hoyDia?hoyDia.querySelectorAll('li').length:0,p=document.getElementById('hoy');
+    p.innerHTML=lang()==='es'?'Hoy hay <b>&nbsp;'+n+'&nbsp;</b> encuentros en la shala':'<b>'+n+'&nbsp;</b> sessions at the shala today'}
+
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}pintarHoy()}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}else{pintarHoy()}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+})();
+</script>
+</body>
+</html>

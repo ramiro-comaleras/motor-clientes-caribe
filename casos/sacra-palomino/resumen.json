@@ -1,0 +1,305 @@
+{
+ "marca": "SACRA",
+ "tipo": "Espacio de yoga, rituales y talleres, con experiencias a medida",
+ "rubro": "Wellness",
+ "lugar": "Palomino, La Guajira, Colombia",
+ "instagram": "sacrapalomino",
+ "en_una_frase": "Llena la semana de clases y vende 15 experiencias con precio, pero todo vive en un PDF de 21 MB en Drive y en afiches de Instagram. Le armamos la página con el horario, las experiencias y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web con horario, experiencias y reserva por WhatsApp (ya está la demo). De segundo, el video con dron del río y la Sierra. Después, el asistente de WhatsApp para contestar horarios y precios.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "Un espacio de yoga con 5,0 en Google y sin web",
+  "por_que": [
+   "Lo que Google muestra como sitio web es una página de 4 botones (campsite.to/sacrapalomino).",
+   "Publica todos los días: 6 posteos entre el 28 y el 30 dic 2026.",
+   "Tiene un catálogo de 15 experiencias con precio para viajeros, hoteles y grupos: hay qué vender."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "2.360 seguidores · 72 publicaciones · último posteo 30 dic 2026"
+   ],
+   [
+    "Web",
+    "No tiene (página de enlaces en campsite.to)"
+   ],
+   [
+    "Google",
+    "5,0 · 27 reseñas (31 dic 2026) · en Plaza Numen"
+   ],
+   [
+    "Reserva hoy",
+    "WhatsApp +57 300 695 0782, sin texto precargado"
+   ],
+   [
+    "Quién decide",
+    "«Mati & Sofi» firman el posteo del 29 dic. Apellidos: no aparecen"
+   ],
+   [
+    "Link de la bio",
+    "No se pudo verificar"
+   ]
+  ],
+  "descartadas": [
+   [
+    "Aum Yoga Lab",
+    "Tiene web propia que anda"
+   ],
+   [
+    "Niuvaluna Holistic",
+    "Tiene web; 985 seguidores"
+   ],
+   [
+    "Wellness Center Therapy & Massage, Corazón Espiritual",
+    "Sin web y sin Instagram en la ficha: no se les buscó cuenta"
+   ],
+   [
+    "T'Zamana, CORA Studio, Origen Fitness Retreat",
+    "Tienen web"
+   ],
+   [
+    "Inmobiliarias de Pedasí (búsqueda del caso 2)",
+    "Seca: todas con web que anda"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Lo que abre el botón «Sitio web» de Google: 4 enlaces"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Para saber qué hay y cuánto cuesta, hay que abrir un PDF",
+  "fugas": [
+   [
+    "El catálogo es un PDF de 21 MB en Drive",
+    "Las 15 experiencias con precio están en un archivo de 22 páginas en Google Drive, sin botón para reservar."
+   ],
+   [
+    "El horario solo está en afiches de Instagram",
+    "El botón de su página dice «Conoce nuestro horario: síguenos en Instagram»; la semana del 28 dic trae 38 clases, rituales y talleres en un carrusel."
+   ],
+   [
+    "WhatsApp vacío y todo en español",
+    "El botón de reservas abre WhatsApp sin texto y la página y el catálogo están solo en español, en un pueblo de viajeros."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "2 desde Google, sin ver precio ni horario"
+   ],
+   [
+    "Medición",
+    "Sin píxel de Meta ni GA4"
+   ],
+   [
+    "Anuncios en Meta",
+    "No se pudo verificar"
+   ],
+   [
+    "Material aéreo",
+    "Ninguno en lo visto"
+   ],
+   [
+    "Probada en celu",
+    "31 dic 2026, dos cargas de captura.py a 390 px"
+   ]
+  ],
+  "frase": "Vi que tienen 15 experiencias con precio y una semana llena de clases, pero para verlo hay que abrir un PDF de 22 páginas en Drive o buscar el afiche en Instagram. Les armé una página donde está todo junto y se reserva con un toque.",
+  "capturas": [
+   [
+    "radiografia/catalogo-drive-movil.png",
+    "El catálogo abierto desde el celu: visor de Drive, 22 páginas"
+   ],
+   [
+    "radiografia/google-maps.png",
+    "La ficha de Google: 5,0 · 27 reseñas"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "El horario y las experiencias, a un toque de reservar",
+  "como_tapa_las_fugas": [
+   "Las 15 experiencias del catálogo pasan a tarjetas con descripción, duración, precio y un botón que abre WhatsApp con la experiencia ya escrita.",
+   "«Esta semana en SACRA» muestra el horario por día, abre en el día de hoy y cada clase tiene su botón de reserva.",
+   "Todos los botones de WhatsApp llevan el mensaje escrito y la página está en español e inglés."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: la portada de su catálogo"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "El horario de la semana, por día"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Experiencias expansivas"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Cada experiencia con precio y reserva"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Grupos y condiciones de reserva"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "El retiro Buena Vida"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió arreglar el logo del pie (estirado), el mapa angosto en el celu y dos fotos que quedaban pegadas en la PC."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo, sin avisos."
+ },
+ "pendientes": [
+  "El Tiempo 1 es recién el 19 de abril: una semana antes hay que elegir posteos nuevos y actualizar el horario y el retiro de la demo.",
+  "Confirmá en la llamada que los precios «COP$80» son miles de pesos (la demo lo aclara al pie).",
+  "Pedí fotos de yoga en la shala, sound healing, spa playero y encuentros ancestrales: esas tarjetas van sin foto.",
+  "La demo no tiene video ni toma aérea: no hay tomas tuyas de Palomino. Es el pie para ofrecer el dron.",
+  "Definí si el dron de USD 250 vale igual en Colombia o se suma el traslado.",
+  "Abrí su perfil desde tu celu y mirá a dónde lleva el link de la bio."
+ ],
+ "no_decir": [
+  "Que Mati y Sofi son las dueñas (solo firman un posteo).",
+  "Que pagan o no pagan anuncios en Meta (no se pudo verificar).",
+  "A dónde lleva el link de la bio (no se pudo ver).",
+  "Que los precios son en miles de pesos como dato seguro: preguntalo."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Colombia). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: abrí campsite.to/sacrapalomino desde el celu y fijate que el botón «Experiencias expansivas» siga abriendo el PDF de Google Drive y que no hayan sumado una web. Si cambió, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 19 a mié 21 de abril",
+    "pasos": [
+     "Lun 19: seguí @sacrapalomino y me gusta al posteo 3 (el cierre de año de Mati & Sofi). https://www.instagram.com/p/DhhNPJjDnC-/",
+     "Mar 20: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2. Mirar sus historias. https://www.instagram.com/p/Dhjueq4m4a_/",
+     "Mié 21: me gusta al posteo 6 (el cronograma). Mirar sus historias. https://www.instagram.com/p/Dhedub0oDlE/"
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 21 a sáb 24 de abril",
+    "pasos": [
+     "Una sola respuesta, según lo que suban:"
+    ],
+    "mensajes": [
+     [
+      "Si suben una clase en la shala",
+      "Qué lindo espacio. ¿Esa clase es para cualquier nivel?"
+     ],
+     [
+      "Si suben el yoga en el río",
+      "Yoga adentro del río, eso no lo vi en ningún otro lado. ¿Qué río es?"
+     ],
+     [
+      "Si suben el cronograma de la semana",
+      "Qué semana llena. ¿Lo arman ustedes cada semana?"
+     ],
+     [
+      "Si suben un ritual o una ceremonia de cacao",
+      "Qué buena energía se ve. ¿Lo hacen todas las semanas?"
+     ],
+     [
+      "Si no suben historias hasta el sábado 24: comentario en el posteo más nuevo del cronograma",
+      "Yoga todos los días y ritual todas las noches. Qué lujo para Palomino."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, en el Caribe de Panamá. Hago video con dron y páginas web para espacios de bienestar, hoteles y tours del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Me gustó mucho el catálogo de experiencias, sobre todo el yoga en el río y los encuentros ancestrales."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por WhatsApp o por mensajes acá en Instagram?"
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 27 de abril si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: abrí campsite.to/sacrapalomino desde el celu y fijate que el botón «Experiencias expansivas» siga abriendo el PDF de Google Drive y que no hayan sumado una web. Si cambió, avisá y se reescribe el DM."
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: tienen 15 experiencias con precio y una semana llena de clases, pero para verlo hay que abrir un PDF de 22 páginas en Drive o buscar el afiche en Instagram. Les armé cómo podría verse todo junto en una página: https://sacra-palomino-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have 15 experiences with prices and a full week of classes, but to see them you need to open a 22-page PDF on Drive or find the poster on Instagram. I put together how it could all look on one page: https://sacra-palomino-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que no tengan clase."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Y si algún día quieren video con dron del río y la Sierra, me avisan."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para espacios de bienestar, hoteles y tours del Caribe."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después sin respuesta (sáb 1 de mayo si mandaste el mar 27)",
+    "Les dejo esto de nuevo por si se perdió: https://sacra-palomino-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena semana!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuántos mensajes por semana les llegan preguntando solo el horario o el precio de una clase?",
+  "¿Quién arma el cronograma cada semana y cuánto tiempo le lleva?",
+  "¿Las experiencias del catálogo las piden más los viajeros sueltos o los hoteles y grupos?"
+ ],
+ "demo": "https://sacra-palomino-ramalab.vercel.app"
+}

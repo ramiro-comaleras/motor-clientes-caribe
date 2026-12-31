@@ -1,0 +1,48 @@
+{
+  "slug": "sacra-palomino",
+  "marca": "SACRA",
+  "acento": "#d45f50",
+  "oscuro": "#2a1c2e",
+  "fondo": "#fbf6ea",
+  "display": "'Caprasimo',Georgia,serif",
+  "texto": "'Figtree',system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas por WhatsApp",
+    "en": "WhatsApp bookings"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "Horario de la semana",
+      "en": "Weekly schedule"
+    },
+    {
+      "es": "Yoga en el río",
+      "en": "Yoga in the river"
+    },
+    {
+      "es": "Ceremonia de cacao",
+      "en": "Cacao ceremony"
+    },
+    {
+      "es": "Sound healing",
+      "en": "Sound healing"
+    },
+    {
+      "es": "Retiro Buena Vida",
+      "en": "Buena Vida retreat"
+    },
+    {
+      "es": "Experiencias para grupos",
+      "en": "Group experiences"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "sacra-idioma"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sacra-palomino",
+  "marca": "SACRA",
+  "idioma": "es",
+  "medido": "2026-12-31",
+  "sin_web": true,
+  "titular": "Tu horario y tus experiencias, en una página",
+  "bajada": "Una página con el horario de la semana, las 15 experiencias con su precio y un botón que abre WhatsApp con la reserva ya escrita, en español e inglés, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "El catálogo está en un PDF de Google Drive",
+      "dato": "Las 15 experiencias con precio están en un archivo de 22 páginas y 21 MB. Desde ahí no hay botón para reservar.",
+      "fuente": "campsite.to/sacrapalomino y Google Drive"
+    },
+    {
+      "titulo": "El horario se publica como afiche cada semana",
+      "dato": "El botón de tu página dice «Conoce nuestro horario: síguenos en Instagram». La semana del 28 de diciembre tiene 38 clases, rituales y talleres en un carrusel.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "El botón de WhatsApp abre sin mensaje",
+      "dato": "El enlace de reservas abre el chat vacío, y la página y el catálogo están solo en español.",
+      "fuente": "campsite.to/sacrapalomino"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente, con un solo botón: ver el horario de hoy.",
+    "El horario de la semana por día: abre en el día de hoy y cada clase tiene su botón de reserva.",
+    "Las 15 experiencias con descripción, duración, precio y reserva por WhatsApp con el mensaje listo.",
+    "Precios para grupos, condiciones de reserva y el retiro Buena Vida, cada uno con su botón.",
+    "Mapa, español e inglés, y un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "El dron va como opcional. Palomino queda en Colombia: confirmá si los USD 250 valen igual o se suma el traslado antes de mandar la propuesta.",
+    "No puse «reservas» (seña en línea): hoy cobran el 50 % por su cuenta y alcanza con WhatsApp. Si querés ofrecer la seña en línea, decime.",
+    "Los precios de la demo están como en su catálogo («COP$80»); la demo aclara que son miles de pesos: confirmalo.",
+    "El horario de la demo es el de la semana del 28 dic: en la web real lo cargan ellas cada semana."
+  ],
+  "demo": "https://sacra-palomino-ramalab.vercel.app",
+  "fecha": "2026-12-31",
+  "clave": "16b459"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sacra-palomino",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "SACRA",
+  "instagram": "sacrapalomino",
+  "lugar": "Palomino, La Guajira, Colombia",
+  "plan": {
+    "t1": {
+      "desde": "2027-04-19",
+      "hasta": "2027-04-21",
+      "pasos": [
+        {
+          "fecha": "2027-04-19",
+          "texto": "Lun 19: seguí @sacrapalomino y me gusta al posteo 3 (el cierre de año de Mati & Sofi). https://www.instagram.com/p/DhhNPJjDnC-/"
+        },
+        {
+          "fecha": "2027-04-20",
+          "texto": "Mar 20: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2. Mirar sus historias. https://www.instagram.com/p/Dhjueq4m4a_/"
+        },
+        {
+          "fecha": "2027-04-21",
+          "texto": "Mié 21: me gusta al posteo 6 (el cronograma). Mirar sus historias. https://www.instagram.com/p/Dhedub0oDlE/"
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-04-21",
+      "hasta": "2027-04-24"
+    },
+    "t4": {
+      "tope": "2027-04-27"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-04-19"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-31"
+}

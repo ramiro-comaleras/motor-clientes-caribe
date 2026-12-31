@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>SACRA · Yoga, rituales y creación en Palomino</title>
+<meta name="description" content="Propuesta de web para SACRA, espacio de yoga, rituales y talleres en Palomino, La Guajira.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23d45f50'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23fbf6ea' font-family='Georgia,serif'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#d45f50;--terra-osc:#a8402f;--crema:#fbf6ea;--tinta:#231a16;--suave:#6a5a52;--menta:#dff3e4;--rosa:#fbdcd6;--manteca:#fbf3cf;--naranja:#e07b39;--azul:#6e88b8;--verde:#5f8a5b;--noche:#2a1c2e;
+  --display:'Caprasimo',Georgia,serif;--texto:'Figtree',system-ui,sans-serif;--margen:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.06rem/1.6 var(--texto);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:.01em}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:inherit}
+html:lang(es) [data-lang="en"],html:lang(en) [data-lang="es"]{display:none!important}
+.etiqueta{display:block;font:600 .72rem/1.4 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.franja{background:var(--tinta);color:var(--crema);text-align:center;font:500 .7rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;padding:9px 12px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--crema);color:var(--terra-osc);font:600 .78rem/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.boton.terra{background:var(--terra);color:#fff}
+.boton.fantasma{background:transparent;border-color:currentColor;color:var(--tinta);min-height:44px;padding:0 20px}
+.boton.chico{min-height:40px;padding:0 16px;font-size:.7rem}
+
+/* encabezado */
+.cabecera{position:absolute;top:34px;left:0;right:0;z-index:40;color:var(--crema);transition:background .3s ease}
+.cabecera.fija{position:fixed;top:0;background:rgba(212,95,80,.94);backdrop-filter:blur(10px)}
+.cabecera .fila{display:flex;align-items:center;justify-content:space-between;padding:10px var(--margen)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 1.25rem/1 var(--display);letter-spacing:.06em}
+.marca img{width:40px;height:auto}
+.acciones{display:flex;align-items:center;gap:8px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.55);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:inherit;font:600 .7rem/1 var(--texto);letter-spacing:.14em;min-width:40px;min-height:36px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--terra-osc)}
+.cabecera .boton.chico{display:none}
+html.bajo .cabecera .boton.chico{display:inline-flex}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;min-height:44px;padding:0 0 0 8px;cursor:pointer;font:600 .7rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase}
+.abre-menu i{display:block;width:24px;height:9px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+@media (max-width:520px){.abre-menu span{display:none}html.bajo .idioma{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 34px);display:flex;align-items:flex-end;color:var(--crema);background:var(--noche);overflow:hidden}
+.hero .cuadro{position:absolute;inset:0}
+.solo-pc{display:none}@media (min-width:900px){.solo-celu{display:none}.solo-pc{display:block}}
+.hero .cuadro img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:respira 22s ease-in-out infinite alternate}
+@keyframes respira{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero .velo{position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(to top,rgba(42,28,46,.82) 0%,rgba(42,28,46,.6) 30%,rgba(42,28,46,.32) 58%,rgba(42,28,46,.1) 82%,rgba(42,28,46,0) 100%)}
+.hero .bloque{position:relative;padding:0 var(--margen) clamp(38px,8vh,84px);max-width:620px}
+.hero h1{font-size:clamp(4.2rem,21vw,6.4rem);line-height:.9;letter-spacing:.03em}
+.hero h1 small{display:block;font:italic 400 1.15rem/1.3 var(--texto);letter-spacing:.04em;margin-top:14px}
+.hero p{margin:16px 0 24px;font-size:1.08rem;font-weight:500;max-width:30em;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+@media (min-width:900px){
+  .hero{background:var(--terra);align-items:stretch;min-height:min(calc(100svh - 34px),900px)}
+  .hero .cuadro{inset:0 0 0 42%}
+  .hero .cuadro img{object-position:50% 50%}
+  .hero .cuadro::after{content:"";position:absolute;inset:0 auto 0 0;width:14%;background:linear-gradient(to right,var(--terra),rgba(212,95,80,0))}
+  .hero .velo{display:none}
+  .hero .bloque{width:42%;max-width:none;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 48px clamp(48px,9vh,96px) var(--margen)}
+  .hero h1{font-size:clamp(5rem,9.5vw,9rem)}
+  .hero p{text-shadow:none}
+  .hero .bloque .boton{align-self:flex-start}
+}
+
+/* respiro */
+.respiro{padding:clamp(72px,12vw,150px) var(--margen);text-align:center}
+.respiro h2{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;color:var(--terra);max-width:14em;margin:0 auto 26px}
+.respiro p{max-width:38em;margin:0 auto;color:var(--suave)}
+.respiro.terra{background:var(--terra);color:var(--crema)}
+.respiro.terra h2{color:var(--crema)}.respiro.terra p{color:#fde9e2}
+
+/* horario */
+.horario{background:var(--manteca);display:grid;grid-template-columns:minmax(0,1fr)}.horario>*,.mitad>*{min-width:0}
+.horario .foto{min-height:62svh;position:relative}
+.horario .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.horario .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(to top,var(--manteca),rgba(251,243,207,0))}
+.horario .lado{padding:clamp(34px,6vw,84px) var(--margen) clamp(56px,8vw,96px)}
+.horario h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra-osc);margin-bottom:10px}
+.horario .nota{color:var(--suave);font-size:.95rem;max-width:34em}
+.hoy{display:inline-flex;gap:10px;align-items:center;background:var(--crema);border-radius:999px;padding:9px 16px;font-size:.92rem;margin:6px 0 22px}
+.hoy::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--verde);flex:none}
+.dias{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
+.dias button{flex:none;min-width:52px;min-height:44px;border-radius:999px;border:1px solid var(--terra-osc);background:transparent;color:var(--terra-osc);font:600 .74rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.dias button[aria-selected="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
+.dia h3{font-size:1.5rem;color:var(--terra-osc);margin:18px 0 8px}
+.js .dia{display:none}.js .dia.activo{display:block}.js .dia h3{position:absolute;left:-9999px}
+.dia ul{list-style:none;margin:0;padding:0}
+.dia li{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(168,64,47,.22)}
+.dia time{font:400 1.15rem/1 var(--display);color:var(--terra-osc)}
+.dia li b{display:block;font-weight:600;line-height:1.25}
+.dia li small{display:flex;align-items:center;gap:7px;font-size:.8rem;color:var(--suave);flex-wrap:wrap}
+.dia li small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--naranja);flex:none}
+.dia li.c-ritual small::before{background:var(--terra)}.dia li.c-taller small::before{background:var(--azul)}.dia li.c-union small::before{background:var(--verde)}.dia li.c-medita small::before{background:var(--tinta)}
+.dia li i{font-style:italic}
+.pide{font:600 .68rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--terra-osc);border:1px solid currentColor;border-radius:999px;min-height:40px;padding:0 14px;display:inline-flex;align-items:center}
+@media (min-width:900px){.horario{grid-template-columns:44% 56%}.horario .foto{min-height:100%}.horario .foto::after{inset:0 0 0 auto;width:14%;height:auto;background:linear-gradient(to left,var(--manteca),rgba(251,243,207,0))}}
+
+/* pantalla completa */
+.pleno{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--crema);background:var(--tinta);overflow:hidden}
+.pleno .cuadro{position:absolute;inset:0;max-width:1900px;margin:0 auto}
+.pleno .cuadro img{width:100%;height:100%;object-fit:cover}
+.pleno .velo{position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to top,rgba(35,26,22,.74) 0%,rgba(35,26,22,.52) 28%,rgba(35,26,22,.3) 55%,rgba(35,26,22,.12) 80%,rgba(35,26,22,0) 100%)}
+.pleno .bloque{position:relative;padding:0 var(--margen) clamp(40px,7vh,80px);max-width:560px}
+.pleno h2{font-size:clamp(1.9rem,3.2vw,2.75rem);margin-bottom:10px}
+.pleno p{font-weight:500;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.pleno.centro{justify-content:center;text-align:center}
+
+/* experiencias */
+.experiencias{padding:clamp(48px,7vw,100px) 0 clamp(56px,8vw,110px)}
+.experiencias .intro{padding:0 var(--margen);max-width:46em;margin-bottom:30px}
+.experiencias h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra);margin-bottom:10px}
+.rejilla{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--margen) 18px;scrollbar-width:thin}
+.tarjeta{flex:none;width:min(82vw,360px);scroll-snap-align:center;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.tarjeta figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.tarjeta figure img{width:100%;height:100%;object-fit:cover}
+.tarjeta .sin-foto{display:grid;place-items:center;font-size:4.2rem;color:var(--terra)}
+.sin-foto.menta{background:var(--menta)}.sin-foto.rosa{background:var(--rosa)}.sin-foto.manteca{background:var(--manteca)}
+.tarjeta .cuerpo{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.tarjeta h3{font-size:1.45rem;line-height:1.1;color:var(--terra-osc)}
+.tarjeta .lema{font-style:italic;color:var(--suave);margin:6px 0 12px}
+.tarjeta p{font-size:.95rem;line-height:1.5}
+.tarjeta .incluye{font-size:.9rem}
+.tarjeta .datos{list-style:none;margin:0 0 16px;padding:0;font-size:.85rem;color:var(--suave)}
+.tarjeta .pie{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid #efe6d6;padding-top:14px}
+.precio strong{display:block;font:400 1.7rem/1 var(--display);color:var(--terra)}
+.precio strong.texto{font-size:1.15rem}
+.precio span{font-size:.8rem;color:var(--suave)}
+.desliza{padding:0 var(--margen);font-size:.8rem;color:var(--suave);letter-spacing:.12em;text-transform:uppercase}
+.al-pie{padding:18px var(--margen) 0;font-size:.85rem;color:var(--suave);max-width:50em}
+@media (min-width:900px){.rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;overflow:visible;max-width:1320px;margin:0 auto}.tarjeta{width:auto}.desliza{display:none}.experiencias .intro,.al-pie{max-width:1320px;margin-left:auto;margin-right:auto}.experiencias .intro p{max-width:44em}}
+
+/* grupos */
+.grupos{background:var(--menta);padding:clamp(48px,7vw,96px) var(--margen)}
+.grupos .caja{max-width:1100px;margin:0 auto;display:grid;gap:30px}
+.grupos h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--verde)}
+.grupos ul{margin:0;padding-left:1.1em}.grupos li{margin-bottom:.55em}
+@media (min-width:900px){.grupos .caja{grid-template-columns:1fr 1.2fr;gap:60px}}
+
+/* mitad y mitad */
+.mitad{display:grid;grid-template-columns:minmax(0,1fr);background:var(--rosa)}
+.mitad .foto{position:relative;min-height:70svh}
+.mitad .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .lado{padding:clamp(36px,6vw,90px) var(--margen) clamp(52px,7vw,90px);align-self:center}
+.mitad h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra-osc);margin-bottom:14px}
+.mitad ul{list-style:none;margin:0 0 22px;padding:0}.mitad li{padding:8px 0;border-bottom:1px solid rgba(168,64,47,.2)}
+@media (min-width:900px){.mitad{grid-template-columns:minmax(0,560px) 1fr}.mitad.inv{grid-template-columns:1fr minmax(0,560px)}.mitad.inv .foto{order:2}.mitad .foto{min-height:700px}.mitad .lado{max-width:640px}}
+.mitad.crema{background:var(--crema)}
+
+/* datos */
+.cifras{padding:clamp(56px,8vw,110px) var(--margen);display:grid;gap:34px;text-align:center;max-width:1100px;margin:0 auto}
+.cifras b{display:block;font:400 clamp(3rem,7vw,5rem)/1 var(--display);color:var(--terra)}
+.cifras span{display:block;margin-top:8px;color:var(--suave);font-size:.95rem}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+/* llegar */
+.llegar{background:#fff;padding:clamp(48px,7vw,96px) var(--margen)}
+.llegar .caja{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.llegar h2{font-size:clamp(1.9rem,3.2vw,2.75rem);color:var(--terra);margin-bottom:12px}
+.mapa{border:0;display:block;width:100%;min-width:0;height:380px;border-radius:16px}
+@media (min-width:900px){.llegar .caja{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:56px}}
+
+footer{background:var(--tinta);color:#d9cdc4;padding:44px var(--margen) 110px;font-size:.88rem}
+footer .logo-pie{width:64px;height:auto;margin-bottom:14px}
+footer a{color:var(--crema)}
+footer p{max-width:54em}
+
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28)}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--terra);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:88px var(--margen) 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;background:none;border:0;border-bottom:2px solid var(--crema);color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;margin-bottom:30px}
+.menu-pleno nav a{font:400 clamp(2.1rem,8.4vw,3.6rem)/1.25 var(--display);text-decoration:none;opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease;transition-delay:calc(var(--n)*60ms + 80ms)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+.menu-pleno .boton{align-self:flex-start}
+.revela{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .cuadro img{animation:none}.menu-pleno,.menu-pleno nav a{transition:none}}
+</style>
+</head>
+<body>
+<div class="franja"><span data-lang="es">Propuesta para SACRA · Rama Lab</span><span data-lang="en">Proposal for SACRA · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <div class="fila">
+    <a class="marca" href="#inicio" aria-label="SACRA"><img src="fotos/logo-sacra.png" alt="" width="311" height="261"></a>
+    <div class="acciones">
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="boton chico" href="#horario"><span data-lang="es">Horario</span><span data-lang="en">Schedule</span></a>
+      <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><span data-lang="es">Menú</span><span data-lang="en">Menu</span><i aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- hero: en el celu, la portada de su catálogo (la Sierra); en PC, su shala, al 58 % -->
+  <section class="hero">
+    <div class="cuadro"><img class="solo-celu" src="fotos/sierra.jpg" alt="" width="1607" height="2142"><img class="solo-pc" src="fotos/shala.jpg" alt="" width="1440" height="1080"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Palomino · La Guajira · Colombia</span><span class="etiqueta" data-lang="en">Palomino · La Guajira · Colombia</span>
+      <h1>SACRA<small><span data-lang="es">Yoga · Rituales · Creación</span><span data-lang="en">Yoga · Rituals · Creation</span></small></h1>
+      <p data-lang="es">Un espacio de encuentro entre el mar y la Sierra Nevada de Santa&nbsp;Marta. Yoga todos los días y rituales todas las&nbsp;noches.</p>
+      <p data-lang="en">A gathering space between the sea and the Sierra Nevada de Santa&nbsp;Marta. Yoga every day and rituals every&nbsp;night.</p>
+      <a class="boton" href="#horario"><span data-lang="es">Ver el horario de hoy</span><span data-lang="en">See today's schedule</span></a>
+    </div>
+  </section>
+
+  <section class="respiro" id="somos">
+    <h2 data-lang="es">La vida te trajo</h2><h2 data-lang="en">Life brought you here</h2>
+    <p data-lang="es">Estás en un territorio sagrado: el corazón del mundo, dicen sus ancestros. Somos una comunidad y una invitación a salir de la rutina, abrir los sentidos y dejarnos sorprender por lo que sucede cuando nos&nbsp;encontramos.</p>
+    <p data-lang="en">You are on sacred land: the heart of the world, as its ancestors say. We are a community and an invitation to leave routine behind, open the senses and be surprised by what happens when we&nbsp;meet.</p>
+  </section>
+
+  <section class="horario" id="horario">
+    <div class="foto"><img src="fotos/sound-healing.jpg" alt="" loading="lazy" width="1440" height="1080"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Semana del 28 de diciembre al 3 de enero</span><span class="etiqueta" data-lang="en">Week of December 28 to January 3</span>
+      <h2 data-lang="es">Esta semana en SACRA</h2><h2 data-lang="en">This week at SACRA</h2>
+      <p class="hoy" id="hoy"><span data-lang="es">Yoga todos los días, rituales todas las noches</span><span data-lang="en">Yoga every day, rituals every night</span></p>
+      <div class="dias" role="tablist" aria-label="Día">
+<button type="button" role="tab" data-dia="lun" aria-selected="false"><span data-lang="es">Lun</span><span data-lang="en">Mon</span></button>
+<button type="button" role="tab" data-dia="mar" aria-selected="false"><span data-lang="es">Mar</span><span data-lang="en">Tue</span></button>
+<button type="button" role="tab" data-dia="mie" aria-selected="false"><span data-lang="es">Mié</span><span data-lang="en">Wed</span></button>
+<button type="button" role="tab" data-dia="jue" aria-selected="false"><span data-lang="es">Jue</span><span data-lang="en">Thu</span></button>
+<button type="button" role="tab" data-dia="vie" aria-selected="false"><span data-lang="es">Vie</span><span data-lang="en">Fri</span></button>
+<button type="button" role="tab" data-dia="sab" aria-selected="false"><span data-lang="es">Sáb</span><span data-lang="en">Sat</span></button>
+<button type="button" role="tab" data-dia="dom" aria-selected="false"><span data-lang="es">Dom</span><span data-lang="en">Sun</span></button>
+</div>
+<div class="dia" data-dia="lun" data-n="1"><h3><span data-lang="es">Lunes</span><span data-lang="en">Monday</span></h3><ul>
+<li class="c-medita"><time>7 am</time><div><b><span data-lang="es">Meditación</span><span data-lang="en">Meditation</span></b><small><span data-lang="es">Meditación · entrada libre</span><span data-lang="en">Meditation · free entry</span></small></div><a href="#" class="pide" data-clase-es="Meditación" data-clase-en="Meditation" data-dia-es="lunes" data-dia-en="Monday" data-hora="7 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Hatha yoga</span><span data-lang="en">Hatha yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha yoga" data-clase-en="Hatha yoga" data-dia-es="lunes" data-dia-en="Monday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Yoga para la espalda</span><span data-lang="en">Yoga for the back</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga para la espalda" data-clase-en="Yoga for the back" data-dia-es="lunes" data-dia-en="Monday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Yin yoga</span><span data-lang="en">Yin yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yin yoga" data-clase-en="Yin yoga" data-dia-es="lunes" data-dia-en="Monday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Sound healing</span><span data-lang="en">Sound healing</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Alma</i></small></div><a href="#" class="pide" data-clase-es="Sound healing" data-clase-en="Sound healing" data-dia-es="lunes" data-dia-en="Monday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="mar" data-n="2"><h3><span data-lang="es">Martes</span><span data-lang="en">Tuesday</span></h3><ul>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Hatha flow</span><span data-lang="en">Hatha flow</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha flow" data-clase-en="Hatha flow" data-dia-es="martes" data-dia-en="Tuesday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-taller"><time>10 am</time><div><b><span data-lang="es">Yoga &amp; breathwork</span><span data-lang="en">Yoga &amp; breathwork</span></b><small><span data-lang="es">Taller</span><span data-lang="en">Workshop</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Eva</i></small></div><a href="#" class="pide" data-clase-es="Yoga &amp; breathwork" data-clase-en="Yoga &amp; breathwork" data-dia-es="martes" data-dia-en="Tuesday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-taller"><time>1 pm</time><div><b><span data-lang="es">Breathwork &amp; DMT activation</span><span data-lang="en">Breathwork &amp; DMT activation</span></b><small><span data-lang="es">Taller</span><span data-lang="en">Workshop</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Alejandro</i></small></div><a href="#" class="pide" data-clase-es="Breathwork &amp; DMT activation" data-clase-en="Breathwork &amp; DMT activation" data-dia-es="martes" data-dia-en="Tuesday" data-hora="1 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Yoga restaurativo</span><span data-lang="en">Restorative yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga restaurativo" data-clase-en="Restorative yoga" data-dia-es="martes" data-dia-en="Tuesday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Ritual de cacao</span><span data-lang="en">Cacao ritual</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Vane</i></small></div><a href="#" class="pide" data-clase-es="Ritual de cacao" data-clase-en="Cacao ritual" data-dia-es="martes" data-dia-en="Tuesday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="mie" data-n="3"><h3><span data-lang="es">Miércoles</span><span data-lang="en">Wednesday</span></h3><ul>
+<li class="c-medita"><time>7 am</time><div><b><span data-lang="es">Meditación</span><span data-lang="en">Meditation</span></b><small><span data-lang="es">Meditación · entrada libre</span><span data-lang="en">Meditation · free entry</span></small></div><a href="#" class="pide" data-clase-es="Meditación" data-clase-en="Meditation" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="7 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Hatha flow</span><span data-lang="en">Hatha flow</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha flow" data-clase-en="Hatha flow" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-union"><time>10 am</time><div><b><span data-lang="es">Círculo de tejido</span><span data-lang="en">Weaving circle</span></b><small><span data-lang="es">Encuentro</span><span data-lang="en">Gathering</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Espiral de Tejido</i></small></div><a href="#" class="pide" data-clase-es="Círculo de tejido" data-clase-en="Weaving circle" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Yoga en el río</span><span data-lang="en">Yoga in the river</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Lina</i></small></div><a href="#" class="pide" data-clase-es="Yoga en el río" data-clase-en="Yoga in the river" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-taller"><time>3 pm</time><div><b><span data-lang="es">Contact dance</span><span data-lang="en">Contact dance</span></b><small><span data-lang="es">Taller</span><span data-lang="en">Workshop</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Valkiria</i></small></div><a href="#" class="pide" data-clase-es="Contact dance" data-clase-en="Contact dance" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Hatha yoga</span><span data-lang="en">Hatha yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha yoga" data-clase-en="Hatha yoga" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Vinyasa yoga</span><span data-lang="en">Vinyasa yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Vinyasa yoga" data-clase-en="Vinyasa yoga" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Noche de kirtan · especial de Año Nuevo</span><span data-lang="en">Kirtan night · New Year special</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Pauli &amp; Sofi</i></small></div><a href="#" class="pide" data-clase-es="Noche de kirtan · especial de Año Nuevo" data-clase-en="Kirtan night · New Year special" data-dia-es="miércoles" data-dia-en="Wednesday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="jue" data-n="4"><h3><span data-lang="es">Jueves</span><span data-lang="en">Thursday</span></h3><ul>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Hatha flow</span><span data-lang="en">Hatha flow</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha flow" data-clase-en="Hatha flow" data-dia-es="jueves" data-dia-en="Thursday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Yoga restaurativo</span><span data-lang="en">Restorative yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga restaurativo" data-clase-en="Restorative yoga" data-dia-es="jueves" data-dia-en="Thursday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>3 pm</time><div><b><span data-lang="es">Acroyoga</span><span data-lang="en">Acroyoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Acroyoga" data-clase-en="Acroyoga" data-dia-es="jueves" data-dia-en="Thursday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-union"><time>3 pm</time><div><b><span data-lang="es">Jam de acroyoga &amp; masaje thai</span><span data-lang="en">Acroyoga &amp; Thai massage jam</span></b><small><span data-lang="es">Encuentro</span><span data-lang="en">Gathering</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> David Adan</i></small></div><a href="#" class="pide" data-clase-es="Jam de acroyoga &amp; masaje thai" data-clase-en="Acroyoga &amp; Thai massage jam" data-dia-es="jueves" data-dia-en="Thursday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Yoga para la cadera</span><span data-lang="en">Yoga for the hips</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga para la cadera" data-clase-en="Yoga for the hips" data-dia-es="jueves" data-dia-en="Thursday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="vie" data-n="5"><h3><span data-lang="es">Viernes</span><span data-lang="en">Friday</span></h3><ul>
+<li class="c-medita"><time>7 am</time><div><b><span data-lang="es">Meditación</span><span data-lang="en">Meditation</span></b><small><span data-lang="es">Meditación · entrada libre</span><span data-lang="en">Meditation · free entry</span></small></div><a href="#" class="pide" data-clase-es="Meditación" data-clase-en="Meditation" data-dia-es="viernes" data-dia-en="Friday" data-hora="7 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Hatha vinyasa</span><span data-lang="en">Hatha vinyasa</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha vinyasa" data-clase-en="Hatha vinyasa" data-dia-es="viernes" data-dia-en="Friday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Vinyasa yoga</span><span data-lang="en">Vinyasa yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Vinyasa yoga" data-clase-en="Vinyasa yoga" data-dia-es="viernes" data-dia-en="Friday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-union"><time>3 pm</time><div><b><span data-lang="es">Spa en el río</span><span data-lang="en">River spa</span></b><small><span data-lang="es">Encuentro</span><span data-lang="en">Gathering</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Lina</i></small></div><a href="#" class="pide" data-clase-es="Spa en el río" data-clase-en="River spa" data-dia-es="viernes" data-dia-en="Friday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Yin yoga</span><span data-lang="en">Yin yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yin yoga" data-clase-en="Yin yoga" data-dia-es="viernes" data-dia-en="Friday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Sound healing</span><span data-lang="en">Sound healing</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Alma</i></small></div><a href="#" class="pide" data-clase-es="Sound healing" data-clase-en="Sound healing" data-dia-es="viernes" data-dia-en="Friday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="sab" data-n="6"><h3><span data-lang="es">Sábado</span><span data-lang="en">Saturday</span></h3><ul>
+<li class="c-yoga"><time>8 am</time><div><b><span data-lang="es">Power yoga</span><span data-lang="en">Power yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Power yoga" data-clase-en="Power yoga" data-dia-es="sábado" data-dia-en="Saturday" data-hora="8 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Yoga dance</span><span data-lang="en">Yoga dance</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga dance" data-clase-en="Yoga dance" data-dia-es="sábado" data-dia-en="Saturday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-taller"><time>3 pm</time><div><b><span data-lang="es">Vision board · el arte de la manifestación</span><span data-lang="en">Vision board · the art of manifesting</span></b><small><span data-lang="es">Taller</span><span data-lang="en">Workshop</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Sophia</i></small></div><a href="#" class="pide" data-clase-es="Vision board · el arte de la manifestación" data-clase-en="Vision board · the art of manifesting" data-dia-es="sábado" data-dia-en="Saturday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>5 pm</time><div><b><span data-lang="es">Yoga facial</span><span data-lang="en">Face yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Yoga facial" data-clase-en="Face yoga" data-dia-es="sábado" data-dia-en="Saturday" data-hora="5 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Oráculo de Año Nuevo</span><span data-lang="en">New Year oracle</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Valkiria</i></small></div><a href="#" class="pide" data-clase-es="Oráculo de Año Nuevo" data-clase-en="New Year oracle" data-dia-es="sábado" data-dia-en="Saturday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+<div class="dia" data-dia="dom" data-n="0"><h3><span data-lang="es">Domingo</span><span data-lang="en">Sunday</span></h3><ul>
+<li class="c-yoga"><time>10 am</time><div><b><span data-lang="es">Yoga en el río</span><span data-lang="en">Yoga in the river</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Lina</i></small></div><a href="#" class="pide" data-clase-es="Yoga en el río" data-clase-en="Yoga in the river" data-dia-es="domingo" data-dia-en="Sunday" data-hora="10 am"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-yoga"><time>3 pm</time><div><b><span data-lang="es">Hatha yoga</span><span data-lang="en">Hatha yoga</span></b><small><span data-lang="es">Yoga</span><span data-lang="en">Yoga</span></small></div><a href="#" class="pide" data-clase-es="Hatha yoga" data-clase-en="Hatha yoga" data-dia-es="domingo" data-dia-en="Sunday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-union"><time>3 pm</time><div><b><span data-lang="es">Técnicas de meditación &amp; canalización</span><span data-lang="en">Meditation &amp; channeling techniques</span></b><small><span data-lang="es">Encuentro</span><span data-lang="en">Gathering</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> David Adan</i></small></div><a href="#" class="pide" data-clase-es="Técnicas de meditación &amp; canalización" data-clase-en="Meditation &amp; channeling techniques" data-dia-es="domingo" data-dia-en="Sunday" data-hora="3 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+<li class="c-ritual"><time>7 pm</time><div><b><span data-lang="es">Astros, tarot &amp; cacao</span><span data-lang="en">Stars, tarot &amp; cacao</span></b><small><span data-lang="es">Ritual</span><span data-lang="en">Ritual</span> <i><span data-lang="es">con</span><span data-lang="en">with</span> Naya</i></small></div><a href="#" class="pide" data-clase-es="Astros, tarot &amp; cacao" data-clase-en="Stars, tarot &amp; cacao" data-dia-es="domingo" data-dia-en="Sunday" data-hora="7 pm"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></li>
+</ul></div>
+      <p class="nota" style="margin-top:20px" data-lang="es">Meditación de entrada libre: quédate después a la clase de yoga con 25&nbsp;% de descuento. El horario cambia cada semana; toca «Reservar» y te confirmamos tu lugar por&nbsp;WhatsApp.</p>
+      <p class="nota" style="margin-top:20px" data-lang="en">Meditation is free entry: stay for the yoga class afterwards with 25% off. The schedule changes every week; tap “Book” and we confirm your spot on&nbsp;WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="respiro terra">
+    <h2 data-lang="es">Cada día es un&nbsp;ritual</h2><h2 data-lang="en">Every day is a&nbsp;ritual</h2>
+    <p data-lang="es">Nos une la curiosidad por las diversas formas del bienestar, el respeto por los ciclos de la naturaleza y el arte como herramienta de&nbsp;autoconocimiento.</p>
+    <p data-lang="en">We share a curiosity for the many forms of well-being, respect for the cycles of nature and art as a tool for knowing&nbsp;ourselves.</p>
+  </section>
+
+  <section class="pleno" id="experiencias">
+    <div class="cuadro"><img src="fotos/spa-playero.jpg" alt="" loading="lazy" width="1800" height="1200"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <span class="etiqueta" data-lang="es">Para ti, tu grupo o tu hotel</span><span class="etiqueta" data-lang="en">For you, your group or your hotel</span>
+      <h2 data-lang="es">Experiencias expansivas</h2><h2 data-lang="en">Expansive experiences</h2>
+      <p data-lang="es">15 formas de conocer la Sierra con el cuerpo, las manos y el&nbsp;corazón.</p>
+      <p data-lang="en">15 ways to meet the Sierra with your body, your hands and your&nbsp;heart.</p>
+    </div>
+  </section>
+
+  <section class="experiencias">
+    <div class="intro">
+      <h2 data-lang="es">Elige la tuya</h2><h2 data-lang="en">Choose yours</h2>
+      <p data-lang="es">Todas se pueden adaptar a lo que necesites. Se reservan con al menos 48 horas de anticipación.</p>
+      <p data-lang="en">All of them can be adapted to what you need. Book at least 48 hours ahead.</p>
+    </div>
+    <p class="desliza"><span data-lang="es">Desliza →</span><span data-lang="en">Swipe →</span></p>
+    <div class="rejilla">
+<article class="tarjeta"><figure><img src="fotos/yoga-rio.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Yoga en el río</span><span data-lang="en">Yoga in the river</span></h3><p class="lema"><span data-lang="es">Una práctica dentro del agua</span><span data-lang="en">A practice inside the water</span></p><p><span data-lang="es">Danza con el río y deja que su fluir disuelva tus tensiones. En el camino te contamos la relación de las comunidades indígenas con este territorio. No necesitas experiencia en yoga ni ser un nadador avanzado.</span><span data-lang="en">Dance with the river and let its flow dissolve your tension. On the way we share how the indigenous communities relate to this land. No yoga experience or strong swimming needed.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">2 a 3 h</span><span data-lang="en">2 to 3 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$25 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$80</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Yoga en el río" data-exp-en="Yoga in the river"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure class="sin-foto rosa"><span aria-hidden="true">✺</span></figure><div class="cuerpo"><h3><span data-lang="es">Yoga en la shala</span><span data-lang="en">Yoga in the shala</span></h3><p class="lema"><span data-lang="es">Una práctica para recordar lo que somos</span><span data-lang="en">A practice to remember what we are</span></p><p><span data-lang="es">Dinos tu estilo favorito y personalizamos tu clase, en SACRA o en otro espacio. Siempre con meditación, pranayamas, sonido relajante y aromaterapia. Para todos los cuerpos y niveles, en español o en inglés.</span><span data-lang="en">Tell us your favorite style and we tailor your class, at SACRA or somewhere else. Always with meditation, pranayama, soothing sound and aromatherapy. For every body and level, in Spanish or English.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$20 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$70</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Yoga en la shala" data-exp-en="Yoga in the shala"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure class="sin-foto manteca"><span aria-hidden="true">❂</span></figure><div class="cuerpo"><h3><span data-lang="es">Sound healing</span><span data-lang="en">Sound healing</span></h3><p class="lema"><span data-lang="es">Amplifica tu vibración y eleva tu frecuencia</span><span data-lang="en">Amplify your vibration, raise your frequency</span></p><p><span data-lang="es">Relajación profunda con instrumentos sonoros y sus frecuencias. Acostados, con los ojos cerrados, para aquietar la mente y descansar el cuerpo. Solo ven con disposición para recibir.</span><span data-lang="en">Deep relaxation through sound instruments and their frequencies. Lying down, eyes closed, to quiet the mind and rest the body. Just come ready to receive.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$40 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$125</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Sound healing" data-exp-en="Sound healing"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure class="sin-foto menta"><span aria-hidden="true">✺</span></figure><div class="cuerpo"><h3><span data-lang="es">Spa playero</span><span data-lang="en">Beach spa</span></h3><p class="lema"><span data-lang="es">Autocuidado natural entre el río y el mar</span><span data-lang="en">Natural self-care between river and sea</span></p><p><span data-lang="es">Nos encontramos en la playa para nutrir la piel por dentro y por fuera, con café orgánico de la Sierra para exfoliar. Te llevas recetas y rituales para repetir en casa.</span><span data-lang="en">We meet on the beach to nourish the skin inside and out, with organic coffee from the Sierra as a scrub. You take home recipes and rituals to repeat.</span></p><p class="incluye"><b><span data-lang="es">Incluye:</span><span data-lang="en">Includes:</span></b> <span data-lang="es">Mascarilla de café, jugo, trufa de cacao y automasaje de drenaje linfático</span><span data-lang="en">Coffee mask, juice, cacao truffle and lymphatic self-massage</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 h 30 a 3 h</span><span data-lang="en">1.5 to 3 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$30 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$100</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Spa playero" data-exp-en="Beach spa"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/cacao.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Ceremonia de cacao</span><span data-lang="en">Cacao ceremony</span></h3><p class="lema"><span data-lang="es">La medicina del corazón</span><span data-lang="en">Medicine for the heart</span></p><p><span data-lang="es">Un encuentro alrededor del cacao ceremonial, bebida ancestral. Con su preparación, la intención y la respiración creamos un espacio para aquietar la mente y escuchar el cuerpo.</span><span data-lang="en">A gathering around ceremonial cacao, an ancestral drink. Through its preparation, intention and breath we open a space to quiet the mind and listen to the body.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 h 30 a 3 h</span><span data-lang="en">1.5 to 3 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$50 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$150</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Ceremonia de cacao" data-exp-en="Cacao ceremony"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/perfume.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">El perfume de tu esencia</span><span data-lang="en">The scent of your essence</span></h3><p class="lema"><span data-lang="es">Crea tu perfume con aceites esenciales</span><span data-lang="en">Create your perfume with essential oils</span></p><p><span data-lang="es">Un acercamiento al mundo de las plantas a través de sus aromas. Intencionas tu perfume como un pequeño ritual: un recordatorio en la piel de lo que quieres cultivar.</span><span data-lang="en">A way into the world of plants through their scents. You set an intention for your perfume as a small ritual: a reminder on your skin of what you want to grow.</span></p><p class="incluye"><b><span data-lang="es">Incluye:</span><span data-lang="en">Includes:</span></b> <span data-lang="es">Materiales, y te llevas tu perfume a casa</span><span data-lang="en">Materials, and you take your perfume home</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$40 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$80</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="El perfume de tu esencia" data-exp-en="The scent of your essence"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/salsa.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Salsa y sol</span><span data-lang="en">Salsa &amp; sun</span></h3><p class="lema"><span data-lang="es">Déjate llevar por el ritmo</span><span data-lang="en">Let the rhythm carry you</span></p><p><span data-lang="es">Una clase para divertirte descubriendo el movimiento de tu cuerpo. Bailamos salsa casino, un estilo grupal tradicional de Cuba. Si no sabes qué es el guaguancó o el chachachá, ven y descúbrelo.</span><span data-lang="en">A class to have fun discovering how your body moves. We dance salsa casino, a traditional Cuban group style. If guaguancó or cha-cha-chá are new to you, come find out.</span></p><p class="incluye"><b><span data-lang="es">Incluye:</span><span data-lang="en">Includes:</span></b> <span data-lang="es">Shot de licor artesanal local</span><span data-lang="en">A shot of local craft liquor</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$300</strong> <span><span data-lang="es">por grupo</span><span data-lang="en">per group</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Salsa y sol" data-exp-en="Salsa &amp; sun"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/picnic.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Picnic en la naturaleza</span><span data-lang="en">Picnic in nature</span></h3><p class="lema"><span data-lang="es">Sabores del territorio</span><span data-lang="en">Flavors of the land</span></p><p><span data-lang="es">Un picnic consciente y saludable para acompañar tus eventos: frutas frescas del territorio, snacks, salsas, café, té y agua, para disfrutar sin afanes.</span><span data-lang="en">A mindful, healthy picnic for your events: fresh local fruit, snacks, dips, coffee, tea and water, to enjoy unhurried.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$20 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$30</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Picnic en la naturaleza" data-exp-en="Picnic in nature"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/tarot.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Lectura de tarot</span><span data-lang="en">Tarot reading</span></h3><p class="lema"><span data-lang="es">Un encuentro con tu intuición</span><span data-lang="en">A meeting with your intuition</span></p><p><span data-lang="es">Un encuentro íntimo a través del tarot, un lenguaje simbólico para explorar preguntas, reconocer emociones y dar claridad a tus inquietudes.</span><span data-lang="en">An intimate session through tarot, a symbolic language to explore questions, recognize emotions and bring clarity.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$100</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Lectura de tarot" data-exp-en="Tarot reading"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/astrologia.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Astrología</span><span data-lang="en">Astrology</span></h3><p class="lema"><span data-lang="es">La energía de las estrellas te acompaña</span><span data-lang="en">The energy of the stars walks with you</span></p><p><span data-lang="es">Lectura de tu carta natal.</span><span data-lang="en">A reading of your birth chart.</span></p><p class="incluye"><b><span data-lang="es">Incluye:</span><span data-lang="en">Includes:</span></b> <span data-lang="es">Un libro astrológico personalizado con todos los detalles de la lectura</span><span data-lang="en">A personalized astrology book with every detail of your reading</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$150</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Astrología" data-exp-en="Astrology"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/sahumerio.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Crea tu sahumerio</span><span data-lang="en">Make your own smudge</span></h3><p class="lema"><span data-lang="es">La magia en el humo de las plantas</span><span data-lang="en">The magic in plant smoke</span></p><p><span data-lang="es">Conoce la medicina del humo, una práctica ancestral para armonizar los espacios. Aprendes a crear sahumerios según tus intenciones y a seguir usándolos en tu vida diaria.</span><span data-lang="en">Meet the medicine of smoke, an ancestral practice to harmonize spaces. You learn to make smudge bundles for your intentions and keep using them every day.</span></p><p class="incluye"><b><span data-lang="es">Incluye:</span><span data-lang="en">Includes:</span></b> <span data-lang="es">Materiales, y te llevas tu creación</span><span data-lang="en">Materials, and you take your creation home</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 2 h</span><span data-lang="en">1 to 2 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$20 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$80</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Crea tu sahumerio" data-exp-en="Make your own smudge"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/ritual-union.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Ritual de unión</span><span data-lang="en">Union ritual</span></h3><p class="lema"><span data-lang="es">Bendición de vínculo: la fortuna de encontrarnos</span><span data-lang="en">A blessing of the bond</span></p><p><span data-lang="es">Una ceremonia íntima y simbólica, creada contigo, para celebrar la unión, renovar las intenciones del vínculo y bendecir el camino que comienza o continúa. Mínimo 2 personas.</span><span data-lang="en">An intimate, symbolic ceremony, created with you, to celebrate a union, renew its intentions and bless the path that begins or continues. Minimum 2 people.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">1 a 3 h</span><span data-lang="en">1 to 3 h</span></li><li><span data-lang="es">Grupos de 30 a 40:</span><span data-lang="en">Groups of 30 to 40:</span> COP$30 <span data-lang="es">por persona</span><span data-lang="en">per person</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$250</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Ritual de unión" data-exp-en="Union ritual"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure class="sin-foto menta"><span aria-hidden="true">❂</span></figure><div class="cuerpo"><h3><span data-lang="es">Encuentros ancestrales</span><span data-lang="en">Ancestral encounters</span></h3><p class="lema"><span data-lang="es">Espacios con nuestros hermanos mayores</span><span data-lang="en">Time with our elder brothers</span></p><p><span data-lang="es">Escucha las historias de origen junto a comunidades indígenas originarias como los Kogui, Arhuacos, Wiwas, Kankuamos y Wayúu, y conoce prácticas como el pagamento, la siembra y el tejido. Opción de pasar la noche y sumar más días.</span><span data-lang="en">Listen to the stories of origin with native communities such as the Kogui, Arhuaco, Wiwa, Kankuamo and Wayúu, and learn practices like the pagamento, planting and weaving. You can stay overnight and add more days.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">más de 8 h</span><span data-lang="en">8+ h</span></li><li><span data-lang="es">Precios para grupos disponibles</span><span data-lang="en">Group prices available</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$250</strong> <span><span data-lang="es">por persona</span><span data-lang="en">per person</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Encuentros ancestrales" data-exp-en="Ancestral encounters"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/lugares-secretos.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Lugares secretos</span><span data-lang="en">Secret places</span></h3><p class="lema"><span data-lang="es">Los paraísos que no aparecen en el mapa</span><span data-lang="en">The paradises that are not on the map</span></p><p><span data-lang="es">Cascadas, pozos, vistas a la nieve, caminatas, espacios artísticos, artesanías, restaurantes y museos. Dinos qué tienes en mente y te llevamos al mejor lugar. Transporte, alimentación y viáticos van por cuenta de quien pide el recorrido.</span><span data-lang="en">Waterfalls, pools, snow-peak views, hikes, art spaces, crafts, restaurants and museums. Tell us what you have in mind and we take you to the best spot. Transport, food and expenses are covered by whoever books the tour.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">más de 3 h</span><span data-lang="en">3+ h</span></li><li><span data-lang="es">Precios para grupos disponibles</span><span data-lang="en">Group prices available</span></li></ul>
+<div class="pie"><div class="precio"><strong>COP$100</strong> <span><span data-lang="es">por persona, por recorrido</span><span data-lang="en">per person, per tour</span></span></div><a href="#" class="boton fantasma exp" data-exp-es="Lugares secretos" data-exp-en="Secret places"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+<article class="tarjeta"><figure><img src="fotos/fotografia.jpg" alt="" loading="lazy"></figure><div class="cuerpo"><h3><span data-lang="es">Acompañamiento fotográfico</span><span data-lang="en">Photo companion</span></h3><p class="lema"><span data-lang="es">Somos los ojos que te ven disfrutando el paisaje</span><span data-lang="en">We are the eyes that see you enjoying the landscape</span></p><p><span data-lang="es">Fotos y videos de tus días en la Sierra, o de la idea o proyecto que quieras desarrollar. Transporte, alimentación y viáticos van por cuenta de quien lo pide.</span><span data-lang="en">Photos and videos of your days in the Sierra, or of the idea or project you want to develop. Transport, food and expenses are covered by whoever books.</span></p>
+<ul class="datos"><li><span data-lang="es">Duración:</span><span data-lang="en">Duration:</span> <span data-lang="es">mínimo 3 h</span><span data-lang="en">3 h minimum</span></li></ul>
+<div class="pie"><div class="precio"><strong class="texto"><span data-lang="es">Precio personalizado</span><span data-lang="en">Custom price</span></strong></div><a href="#" class="boton fantasma exp" data-exp-es="Acompañamiento fotográfico" data-exp-en="Photo companion"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a></div></div></article>
+    </div>
+    <p class="al-pie" data-lang="es">Precios como figuran en el catálogo «Experiencias expansivas» de SACRA, en miles de pesos colombianos.</p>
+    <p class="al-pie" data-lang="en">Prices as listed in SACRA's “Experiencias expansivas” catalog, in thousands of Colombian pesos.</p>
+  </section>
+
+  <section class="pleno centro">
+    <div class="cuadro"><img src="fotos/encuentros.jpg" alt="" loading="lazy" width="1805" height="1200"></div>
+    <div class="velo"></div>
+    <div class="bloque">
+      <h2 data-lang="es">Fluimos como el agua</h2><h2 data-lang="en">We flow like water</h2>
+      <p data-lang="es">Tomamos la forma que mejor se ajuste a tu viaje, tu espacio o tu&nbsp;proyecto.</p>
+      <p data-lang="en">We take the shape that best fits your trip, your space or your&nbsp;project.</p>
+    </div>
+  </section>
+
+  <section class="grupos" id="grupos">
+    <div class="caja">
+      <div>
+        <span class="etiqueta" data-lang="es">Hoteles, retiros y grupos</span><span class="etiqueta" data-lang="en">Hotels, retreats and groups</span>
+        <h2 data-lang="es">Para grupos de 30 a 40&nbsp;personas</h2><h2 data-lang="en">For groups of 30 to 40&nbsp;people</h2>
+        <p style="margin-top:14px" data-lang="es">Casi todas las experiencias tienen precio especial por persona para grupos grandes. Cuéntanos qué tienes en mente y la armamos&nbsp;contigo.</p>
+        <p style="margin-top:14px" data-lang="en">Almost every experience has a special per-person price for large groups. Tell us what you have in mind and we build it with&nbsp;you.</p>
+        <a class="boton terra" href="#" data-wa="grupo"><span data-lang="es">Cotizar para mi grupo</span><span data-lang="en">Get a group quote</span></a>
+      </div>
+      <div>
+        <h3 style="font-size:1.4rem;color:var(--verde);margin-bottom:12px" data-lang="es">Reservas y programación</h3><h3 style="font-size:1.4rem;color:var(--verde);margin-bottom:12px" data-lang="en">Booking and scheduling</h3>
+        <ul data-lang="es">
+          <li>Tu evento se confirma con el pago del 50&nbsp;%; el otro 50&nbsp;% se paga el día anterior.</li>
+          <li>Reserva con al menos 48 horas de anticipación, sujeto a disponibilidad.</li>
+          <li>Para cancelar, avísanos con 24 horas o más. El abono de la reserva no se devuelve; con menos de 24 horas se paga el total.</li>
+          <li>Cambios de fecha u horario, con al menos 48 horas de anticipación.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Your event is confirmed with a 50% payment; the other 50% is due the day before.</li>
+          <li>Book at least 48 hours ahead, subject to availability.</li>
+          <li>To cancel, let us know 24 hours or more in advance. The booking deposit is not refunded; with less than 24 hours the full amount is due.</li>
+          <li>Date or time changes, at least 48 hours ahead.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mitad" id="retiro">
+    <div class="foto"><img src="fotos/buena-vida.jpg" alt="" loading="lazy" width="1080" height="1350"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Retiro · 28 de enero al 1 de febrero de 2027</span><span class="etiqueta" data-lang="en">Retreat · January 28 to February 1, 2027</span>
+      <h2 data-lang="es">Date una Buena&nbsp;Vida</h2><h2 data-lang="en">Give yourself a Buena&nbsp;Vida</h2>
+      <p data-lang="es">Cinco días y cuatro noches en la Sierra Nevada de Santa Marta para volver a lo esencial: comer rico y colorido, mover el cuerpo a su ritmo y aprender a hacer con tus manos y las plantas lo que de verdad&nbsp;necesitas.</p>
+      <p data-lang="en">Five days and four nights in the Sierra Nevada de Santa Marta to get back to what is essential: delicious, colorful food, moving at your own pace and learning to make, with your hands and with plants, what you truly&nbsp;need.</p>
+      <ul data-lang="es"><li>Con Selflove Journey y Lina Creciente</li><li>En YAY Sustainable Retreat Center</li><li>Entre ríos, mar y sierra</li></ul>
+      <ul data-lang="en"><li>With Selflove Journey and Lina Creciente</li><li>At YAY Sustainable Retreat Center</li><li>Between rivers, sea and mountains</li></ul>
+      <a class="boton terra" href="#" data-wa="retiro"><span data-lang="es">Quiero ir al retiro</span><span data-lang="en">I want to join</span></a>
+    </div>
+  </section>
+
+  <section class="cifras" aria-label="SACRA">
+    <div><b>5,0</b><span data-lang="es">en Google, con 27 reseñas (31 dic 2026)</span><span data-lang="en">on Google, from 27 reviews (Dec 31, 2026)</span></div>
+    <div><b>38</b><span data-lang="es">clases, rituales y talleres esta semana</span><span data-lang="en">classes, rituals and workshops this week</span></div>
+    <div><b>15</b><span data-lang="es">experiencias para ti o tu grupo</span><span data-lang="en">experiences for you or your group</span></div>
+  </section>
+
+  <section class="llegar" id="llegar">
+    <div class="caja">
+      <div>
+        <span class="etiqueta" data-lang="es">Cómo llegar</span><span class="etiqueta" data-lang="en">Find us</span>
+        <h2 data-lang="es">En Plaza Numen, Palomino</h2><h2 data-lang="en">At Plaza Numen, Palomino</h2>
+        <p data-lang="es">Palomino, municipio de Dibulla, La Guajira, Colombia. Abrimos desde las 7&nbsp;a.&nbsp;m. con la meditación.</p>
+        <p data-lang="en">Palomino, Dibulla, La Guajira, Colombia. We open at 7&nbsp;am with meditation.</p>
+        <p><a href="https://www.google.com/maps/place/?q=place_id:ChIJo4iUMAC39I4RnFbIeRPsofQ" target="_blank" rel="noopener"><span data-lang="es">Abrir en Google Maps</span><span data-lang="en">Open in Google Maps</span></a> · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">@sacrapalomino</a></p>
+        <a class="boton terra" href="#" data-wa="general"><span data-lang="es">Escríbenos por WhatsApp</span><span data-lang="en">Message us on WhatsApp</span></a>
+      </div>
+      <iframe class="mapa" loading="lazy" title="Mapa" src="https://www.google.com/maps?q=SACRA+Yoga+creaci%C3%B3n+y+rituales+Palomino&output=embed"></iframe>
+    </div>
+  </section>
+
+  <section class="mitad inv crema" id="cierre">
+    <div class="foto"><img src="fotos/mati-y-sofi.jpg" alt="" loading="lazy" width="1080" height="1440"></div>
+    <div class="lado">
+      <span class="etiqueta" data-lang="es">Te esperamos</span><span class="etiqueta" data-lang="en">See you here</span>
+      <h2 data-lang="es">Estamos listas para acompañarte</h2><h2 data-lang="en">We are ready to walk with you</h2>
+      <p data-lang="es">Conecta con tu intuición y deja que tu sabiduría te muestre el camino. Te escucharemos cuando estés lista o listo para seguir&nbsp;descubriendo.</p>
+      <p data-lang="en">Connect with your intuition and let your own wisdom show the way. We will be listening whenever you are ready to keep&nbsp;discovering.</p>
+      <p style="font-style:italic;color:var(--suave)">Mati &amp; Sofi</p>
+      <a class="boton terra" href="#horario"><span data-lang="es">Ver el horario</span><span data-lang="en">See the schedule</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img class="logo-pie" src="fotos/logo-sacra-terracota.png" alt="SACRA" width="311" height="261">
+  <p data-lang="es">SACRA · Yoga, rituales y creación · Plaza Numen, Palomino, La Guajira · WhatsApp +57 300 695 0782 · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">Instagram</a></p>
+  <p data-lang="en">SACRA · Yoga, rituals and creation · Plaza Numen, Palomino, La Guajira · WhatsApp +57 300 695 0782 · <a href="https://www.instagram.com/sacrapalomino/" target="_blank" rel="noopener">Instagram</a></p>
+  <p data-lang="es">Esta página es una propuesta de diseño de Rama Lab para SACRA. No es su sitio oficial. Fotos, textos, precios y horarios son los que SACRA publica en su catálogo y en su Instagram.</p>
+  <p data-lang="en">This page is a design proposal by Rama Lab for SACRA. It is not their official site. Photos, texts, prices and schedule are the ones SACRA publishes in its catalog and on Instagram.</p>
+  <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav aria-label="Menú">
+    <a href="#horario" style="--n:0"><span data-lang="es">Esta semana</span><span data-lang="en">This week</span></a>
+    <a href="#experiencias" style="--n:1"><span data-lang="es">Experiencias</span><span data-lang="en">Experiences</span></a>
+    <a href="#grupos" style="--n:2"><span data-lang="es">Grupos</span><span data-lang="en">Groups</span></a>
+    <a href="#retiro" style="--n:3"><span data-lang="es">Retiro</span><span data-lang="en">Retreat</span></a>
+    <a href="#llegar" style="--n:4"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <a class="boton" href="#" data-wa="general"><span data-lang="es">Escríbenos</span><span data-lang="en">Message us</span></a>
+</div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='573006950782', CLAVE='sacra-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  function limpio(s){var x=document.createElement('textarea');x.innerHTML=s;return x.value}
+  var MSG={
+    general:{es:'¡Hola SACRA! Vi su página y quiero hacerles una consulta.',en:'Hi SACRA! I saw your page and I have a question.'},
+    grupo:{es:'¡Hola SACRA! Vi su página y quiero cotizar una experiencia para un grupo.',en:'Hi SACRA! I saw your page and I would like a quote for a group experience.'},
+    retiro:{es:'¡Hola SACRA! Vi su página y quiero información del retiro Buena Vida (28 de enero al 1 de febrero).',en:'Hi SACRA! I saw your page and I would like information about the Buena Vida retreat (January 28 to February 1).'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+  document.querySelectorAll('.pide').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=lang(),c=limpio(a.getAttribute('data-clase-'+l)),di=a.getAttribute('data-dia-'+l),h=a.getAttribute('data-hora');
+    abrir(l==='es'?'¡Hola SACRA! Vi su página y quiero reservar '+c+' del '+di+' a las '+h+'.':'Hi SACRA! I saw your page and I would like to book '+c+' on '+di+' at '+h+'.','clase')})});
+  document.querySelectorAll('.exp').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=lang(),x=limpio(a.getAttribute('data-exp-'+l));
+    abrir(l==='es'?'¡Hola SACRA! Vi su página y quiero reservar la experiencia «'+x+'». ¿Qué fechas tienen?':'Hi SACRA! I saw your page and I would like to book the “'+x+'” experience. Which dates do you have?','experiencia')})});
+
+  // hoy en Palomino (UTC-5): abre el día de la semana que corresponde
+  var ahora=new Date(Date.now()-5*36e5), dow=ahora.getUTCDay();
+  var dias=[].slice.call(document.querySelectorAll('.dia')), tabs=[].slice.call(document.querySelectorAll('.dias button'));
+  function ver(k){dias.forEach(function(x){x.classList.toggle('activo',x.dataset.dia===k)});tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.dia===k?'true':'false')})}
+  tabs.forEach(function(t){t.addEventListener('click',function(){ver(t.dataset.dia)})});
+  var hoyDia=dias.filter(function(x){return +x.dataset.n===dow})[0]; ver(hoyDia?hoyDia.dataset.dia:'lun');
+  function pintarHoy(){var n=hoyDia?hoyDia.querySelectorAll('li').length:0,p=document.getElementById('hoy');
+    p.innerHTML=lang()==='es'?'Hoy hay <b>&nbsp;'+n+'&nbsp;</b> encuentros en la shala':'<b>'+n+'&nbsp;</b> sessions at the shala today'}
+
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});try{localStorage.setItem(CLAVE,l)}catch(e){}pintarHoy()}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}else{pintarHoy()}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#d45f50;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>
