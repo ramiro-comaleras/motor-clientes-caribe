@@ -1,0 +1,21 @@
+{
+  "slug": "monkey-point-tours",
+  "creado": "2026-12-31T00:11:12+00:00",
+  "actualizado": "2026-12-31T00:11:12+00:00",
+  "siguiente": "buscador",
+  "en_curso": "buscador",
+  "rondas": 0,
+  "nota": "",
+  "historial": [
+    {
+      "fecha": "2026-12-31T00:11:12+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T00:11:12+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    }
+  ]
+}
