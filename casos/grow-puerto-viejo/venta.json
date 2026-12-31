@@ -1,0 +1,54 @@
+{
+  "slug": "grow-puerto-viejo",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Grow",
+  "instagram": "growpuertoviejo",
+  "lugar": "Puerto Viejo de Talamanca (centro, frente a las piscinas naturales), Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-04-05",
+      "hasta": "2027-04-07",
+      "pasos": [
+        {
+          "fecha": "2027-04-05",
+          "texto": "Lun 5: seguí @growpuertoviejo y me gusta al posteo 1 (el final de la calle, donde empieza el mar). https://www.instagram.com/p/DhTiFA9SALe/"
+        },
+        {
+          "fecha": "2027-04-06",
+          "texto": "Mar 6: me gusta a un posteo nuevo si subieron algo; si no, al posteo 3 (la Carrot Lox Bruschetta). Mirar sus historias. https://www.instagram.com/p/Dg8AwUiS6Yw/"
+        },
+        {
+          "fecha": "2027-04-07",
+          "texto": "Mié 7: me gusta al posteo 4 (Ruth presenta el lugar). Mirar sus historias. https://www.instagram.com/p/Dgx29_jyLQh/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-04-07",
+      "hasta": "2027-04-10"
+    },
+    "t4": {
+      "tope": "2027-04-13"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-04-05"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

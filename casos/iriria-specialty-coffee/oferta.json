@@ -1,0 +1,51 @@
+{
+  "slug": "iriria-specialty-coffee",
+  "marca": "Iriria Specialty Coffee",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tu carta explicada, a un toque",
+  "bajada": "Una página con la carta en español e inglés y qué lleva cada bebida, tus dos locales con horario y mapa, la ropa y los eventos, para poner en la bio de Instagram y en Google.",
+  "vimos": [
+    {
+      "titulo": "Los enlaces de la bio van a Google Maps",
+      "dato": "Tu perfil tiene dos enlaces, uno por local, y los dos abren Google Maps. En las dos fichas de Google, el botón de sitio web abre tu Instagram. La carta no aparece en ninguno de esos lugares.",
+      "fuente": "Instagram y Google Maps"
+    },
+    {
+      "titulo": "La carta ya la explicaste en carruseles",
+      "dato": "«Cuando el menú de café está en chino» (26 de octubre de 2026) y «Pedir café parece fácil…» (11 de septiembre) explican cada bebida, y hoy están repartidos en la grilla entre 571 publicaciones.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "La ropa y los eventos se piden por mensaje",
+      "dato": "«Escríbenos y te enviamos todos los detalles» para la ropa y «envíanos un mensaje y lo organizamos» para la barra de café en eventos. No hay un lugar con las prendas, los precios y un botón.",
+      "fuente": "Instagram"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre un video del jardín de la Coffee House y de la barra del truck, con un solo botón: Ver la carta.",
+    "La carta en texto, en español e inglés: cada bebida con qué lleva, y los precios en colones de tu carta impresa.",
+    "Tus dos locales lado a lado, cada uno con su horario, su mapa de Google y cómo llegar.",
+    "Botones que abren WhatsApp con el mensaje ya escrito: para preguntar por la carta, pedir ropa con prenda y talla, y cotizar un evento con fecha y personas.",
+    "Un panel del dueño para ver visitas y mensajes (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Faltan precios en la demo (cappuccino, latte y otros dicen «en barra»): pediles la carta completa antes de mandar la propuesta.",
+    "En las mesas hay un QR que no se pudo leer: preguntá a dónde lleva. Si es una carta digital, hay que cambiar el primer punto de «vimos».",
+    "El dron va como opcional. Puerto Viejo queda fuera de Bocas: confirmá si los USD 250 valen igual o se suma el traslado.",
+    "No puse «reservas» (cobro en línea): una cafetería no lo necesita. Si quieren vender la ropa con pago en línea, eso no está en el catálogo: se cotiza aparte y lo decidís vos.",
+    "La propuesta no habla del horario del truck: no se pudo verificar cuál es el correcto."
+  ],
+  "demo": "https://iriria-specialty-coffee-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "98af58"
+}
