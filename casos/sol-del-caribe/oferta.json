@@ -1,0 +1,51 @@
+{
+  "slug": "sol-del-caribe",
+  "marca": "Sol del Caribe",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tus 1.627 reseñas, con una página propia",
+  "bajada": "Una página con tu rótulo, tus platos, la carta, la música en vivo y un botón que abre WhatsApp con el día, la hora y las personas ya escritos, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "Tu ficha de Google no tiene sitio web",
+      "dato": "Tienes 4,7 con 1.627 reseñas en Google Maps. La ficha no muestra sitio web y tu Instagram, con 22,5 mil seguidores, no tiene enlace en la bio.",
+      "fuente": "Google Maps e Instagram"
+    },
+    {
+      "titulo": "La carta está en una historia destacada",
+      "dato": "«Menu», «bowls», «Fideos» y «Huevos Rancheros» son destacadas de Instagram. Quien te encuentra en Google, o no tiene la aplicación, no llega a verlas.",
+      "fuente": "Instagram"
+    },
+    {
+      "titulo": "La reserva es un teléfono dentro de un posteo",
+      "dato": "El posteo de la cena del 31 de diciembre dice «Reserva al 27502048». No trae enlace: hay que copiar el número y llamar.",
+      "fuente": "Instagram"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre tus platos en video (en la computadora, tu rótulo iluminado de noche), con un solo botón: Reserva tu mesa.",
+    "La carta a la vista, con lo que más se pide, «arma tu plato» y un botón para pedir la carta completa.",
+    "La música en vivo con tus afiches y un botón para preguntar por la próxima fecha.",
+    "Un formulario con día, hora y personas que abre WhatsApp con el mensaje listo, más el pedido a domicilio y el mapa.",
+    "Todo en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No publican la carta con precios: pedísela y se carga en la demo.",
+    "No se pudo verificar que el 6036 9252 tenga WhatsApp: probalo o pediles el número antes de mandar la propuesta.",
+    "El dron va como opcional. Puerto Viejo queda fuera de Bocas: confirmá si los USD 250 valen igual o se suma el traslado.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp. Si lo querés, decime.",
+    "Antes de mandarla, fijate que la ficha de Google siga sin sitio web y la bio sin enlace."
+  ],
+  "demo": "https://sol-del-caribe-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "3fade8"
+}

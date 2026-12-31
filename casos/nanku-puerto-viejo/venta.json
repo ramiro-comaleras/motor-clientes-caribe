@@ -1,0 +1,54 @@
+{
+  "slug": "nanku-puerto-viejo",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Nanku",
+  "instagram": "nanku.puertoviejo",
+  "lugar": "Puerto Viejo de Talamanca (centro), Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-03-22",
+      "hasta": "2027-03-24",
+      "pasos": [
+        {
+          "fecha": "2027-03-22",
+          "texto": "Lun 22: seguí @nanku.puertoviejo y me gusta al posteo 1 (los baldes de Sol en la playa). https://www.instagram.com/p/Df-p6AjTA-A/"
+        },
+        {
+          "fecha": "2027-03-23",
+          "texto": "Mar 23: me gusta a un posteo nuevo propio si subieron algo; si no, al posteo 3 («Abrimos todos los días»). Mirar sus historias. https://www.instagram.com/p/DfFvNTzTrcG/"
+        },
+        {
+          "fecha": "2027-03-24",
+          "texto": "Mié 24: me gusta al posteo 2 (La Descontrolada). Mirar sus historias. https://www.instagram.com/p/Df3AZWHT4uH/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-03-24",
+      "hasta": "2027-03-27"
+    },
+    "t4": {
+      "tope": "2027-03-30"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-03-22"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

@@ -1,0 +1,305 @@
+{
+ "marca": "Sol del Caribe",
+ "tipo": "Restaurante frente al mar, caribeño tradicional y fusión asiática",
+ "rubro": "Restaurante",
+ "lugar": "Playa Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "resta_soldelcaribe",
+ "en_una_frase": "Tiene 4,7 con 1.627 reseñas en Google y 22,5 mil seguidores, y nada propio: ni web ni enlace en la bio. Le armamos la página con el lugar, la carta, la música en vivo y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web de Sol del Caribe (ya está la demo). De segundo, video con dron del frente de Playa Cocles. Después, el asistente de WhatsApp para reservas y pedidos a domicilio.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "1.627 reseñas de 4,7 frente a Playa Cocles y ninguna web",
+  "por_que": [
+   "La ficha de Google ofrece «Añadir sitio web» y la bio de Instagram no enlaza nada (30 dic 2026).",
+   "Es la de más público de la lista del viaje: 22,5 mil seguidores y posteos casi todas las semanas.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "22,5 mil seguidores · 1.080 publicaciones · último posteo 28 dic 2026 · bio sin enlace"
+   ],
+   [
+    "Web",
+    "No tiene. soldelcaribe.com está en venta y elsoldelcaribe.com es una página estacionada: no son de ellos"
+   ],
+   [
+    "Google",
+    "4,7 · 1.627 reseñas · 1.715 fotos (30 dic 2026)"
+   ],
+   [
+    "Tripadvisor",
+    "4,7 · 348 (dato de Wanderlog; Tripadvisor no se abrió)"
+   ],
+   [
+    "Reserva hoy",
+    "Por teléfono, al fijo +506 2750 2048"
+   ],
+   [
+    "Quién decide",
+    "Emma Morera, propietaria (CRHoy, 17 feb 2023; un reel de 2025 cierra con «Con Amor Emma»). No se pudo verificar que siga siendo la dueña"
+   ],
+   [
+    "Horario",
+    "7 am a 9 pm según la bio. Si cierran los jueves: no se pudo verificar"
+   ],
+   [
+    "WhatsApp",
+    "No tienen enlace. El «express» 6036 9252 sale de un reel de 2024: no se pudo verificar"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026: sin sitio web"
+   ],
+   [
+    "antes-movil.png",
+    "Su Instagram en el celu sin la aplicación: lo tapa el cartel para abrir la app"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Quien los encuentra no puede ver la carta ni reservar",
+  "fugas": [
+   [
+    "No tienen web",
+    "Con 4,7 y 1.627 reseñas en Google, la ficha sigue ofreciendo «Añadir sitio web» y la bio de Instagram no enlaza nada."
+   ],
+   [
+    "La carta vive en una historia destacada",
+    "«Menu», «bowls», «Fideos» y «Huevos Rancheros» son destacadas de Instagram: sin la aplicación no se abren, y quien llega desde Google nunca las ve."
+   ],
+   [
+    "Para reservar hay que copiar un teléfono fijo",
+    "El posteo de la cena del 31 de diciembre dice «Reserva al 27502048»: sin enlace, sin WhatsApp y sin texto escrito. El envío a domicilio también es por llamada."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino directo: llamar desde Google o copiar el número de un posteo"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 con la búsqueda por nombre en Costa Rica (30 dic 2026, 19:25 de Panamá). No se pudo buscar por página"
+   ],
+   [
+    "Material aéreo",
+    "Ninguno en los 12 posteos que se ven sin sesión"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026: una carga a 390 px y una de escritorio, sin sesión; la ficha de Google, dos veces el mismo día"
+   ]
+  ],
+  "frase": "Tienen 1.627 reseñas con 4,7 en Google y 22 mil seguidores, y la carta solo se ve en una historia destacada: les armé cómo se vería la web de Sol del Caribe con su propio material.",
+  "capturas": [
+   [
+    "radiografia/google-maps-resenas.png",
+    "Lo que más nombran sus reseñas en Google"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su rótulo, sus platos y la mesa a un toque",
+  "como_tapa_las_fugas": [
+   "La página es la web que no tienen: lugar, carta, música en vivo, horario y mapa en un solo lugar, en español e inglés, para poner en la ficha de Google y en la bio.",
+   "La carta queda a la vista de cualquiera, con lo que más se pide, «arma tu plato» y un botón para pedir la carta completa por WhatsApp.",
+   "Un formulario con día, hora y personas abre WhatsApp con el mensaje ya escrito; también hay botón de pedido a domicilio y el fijo queda como «Llamar»."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: sus platos en video"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: la entrada y el salón"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta en renglones"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Arma tu plato y la tira de platos"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Música en vivo con sus afiches"
+   ],
+   [
+    "despues-movil-recorrido-11.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: su rótulo iluminado de noche"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió sacar la cara de una clienta que abría el video del celu, arreglar las fotos deformadas de la tira, subir la nota de Google que quedaba bajo el botón de WhatsApp, fundir el corte entre la toma de dron y el bloque rojo, y ensanchar el mapa en el celu."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo (único aviso: precios sin publicar)."
+ },
+ "pendientes": [
+  "Probá que el 6036 9252 tenga WhatsApp antes de mostrar la demo: el formulario y todos los botones verdes lo usan. Si no, pediles el número y se cambia en un minuto.",
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 22 de febrero y se corre a la semana anterior a tu visita.",
+  "Pedí la carta con precios: no la publican en ningún lado que se vea sin sesión.",
+  "Confirmá si cierran los jueves: la demo no nombra días.",
+  "Pedí los videos originales sin rótulos y fotos del rice and beans y del pargo entero.",
+  "La toma aérea de la demo es tuya y es de Bocas; la página lo dice. Ofrecé filmar Playa Cocles con el restaurante.",
+  "Confirmá si el dron de USD 250 vale igual en Puerto Viejo o se suma el traslado."
+ ],
+ "no_decir": [
+  "Que Emma Morera sigue siendo la dueña (la fuente es de 2023).",
+  "Que el 6036 9252 es su WhatsApp (no se pudo verificar).",
+  "Que no pagan anuncios (solo se buscó por nombre).",
+  "La nota de Tripadvisor como dato propio (sale de Wanderlog).",
+  "Que cierran los jueves (no se pudo verificar)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá \"Sol del Caribe Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin enlace. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 22 a mié 24 de febrero",
+    "pasos": [
+     "Lun 22: seguí @resta_soldelcaribe y me gusta al posteo 6 (la fachada de noche). https://www.instagram.com/p/DgO2aP0O-N4/",
+     "Mar 23: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el capuchino). Mirar sus historias. https://www.instagram.com/p/Dg76fmIPkV0/",
+     "Mié 24: me gusta al posteo 1 (la música en vivo). Mirar sus historias. https://www.instagram.com/p/Dhep36RPN5t/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 24 a sáb 27 de febrero",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren desde las 7 am)."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué buena pinta. ¿Eso es de la carta de siempre o es de esta semana?"
+     ],
+     [
+      "Si suben música en vivo",
+      "Qué buen plan frente al mar. ¿Tocan todas las semanas?"
+     ],
+     [
+      "Si suben un café o un desayuno",
+      "Ese cafecito frente a Cocles tiene que ser otra cosa. ¿Desde qué hora abren?"
+     ],
+     [
+      "Si suben el lugar o la playa",
+      "Ese rótulo de noche con las luces se ve increíble. ¿Lo decoraron ustedes?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 27: comentario en el posteo 6",
+      "Ese rótulo iluminado bajo el almendro es una postal."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago video con dron y páginas web para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Más de 1.600 reseñas con 4,7 en Google no las tiene casi nadie en el Caribe Sur. Se nota el trabajo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Las reservas les llegan más por llamada o por mensajes acá en Instagram?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Me encantaría pasar a comer y conocerlos."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 2 de marzo si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá \"Sol del Caribe Puerto Viejo\" en Google desde el celu y fijate que la ficha siga sin botón de sitio web, y que la bio de Instagram siga sin enlace. Si ya pusieron una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: tienen más de 1.600 opiniones de 4,7 en Google y 22 mil seguidores, pero la carta solo se ve en una historia destacada y para reservar hay que copiar el teléfono. Les armé cómo podría verse la página de Sol del Caribe: https://sol-del-caribe-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: you have over 1,600 Google reviews at 4.7 and 22 thousand followers, but the menu only lives in a story highlight, and to book people have to copy the phone number. I put together how Sol del Caribe's own site could look: https://sol-del-caribe-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que tengan más tranquila."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página, que WhatsApp conteste solo, o también video con dron). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos a alguien» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Y si algún día quieren video con dron del frente de Playa Cocles, me avisan."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, si está Emma",
+    "Soy Rama, les escribí por Instagram. Les armé algo con sus propios videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 6 de marzo si mandaste el mar 2)",
+    "Les dejo esto de nuevo por si se perdió: https://sol-del-caribe-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cómo les llegan hoy las reservas de una noche como la del 31: llamadas al fijo, Instagram o WhatsApp? ¿Quién las anota?",
+  "¿Tienen la carta con precios en PDF o en foto para pasarla a la página, en español y en inglés?",
+  "¿El envío a domicilio sigue saliendo por llamada? ¿Qué número de WhatsApp usarían para reservas y pedidos?"
+ ],
+ "demo": "https://sol-del-caribe-ramalab.vercel.app"
+}

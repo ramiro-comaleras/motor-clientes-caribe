@@ -1,0 +1,321 @@
+{
+ "marca": "Cocomar",
+ "tipo": "Restaurante de comida caribeña",
+ "rubro": "Restaurante",
+ "lugar": "Centro de Puerto Viejo de Talamanca, Limón, Costa Rica",
+ "instagram": "cocomarpuertoviejo",
+ "en_una_frase": "Tiene 4,7 con 1.080 reseñas en Google, 23,6 mil seguidores y un anuncio pago activo, pero la carta de su Linktree es un PDF de 533 MB que Drive no abre. Le armamos la página con la carta completa y sus precios, en español e inglés.",
+ "ofrecer_primero": "La página web de Cocomar (ya está la demo). De segundo, el asistente de WhatsApp para pedidos para llevar y la fila. Después, video con dron de Puerto Viejo.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "1.080 reseñas de 4,7 y, como web, un Linktree",
+  "por_que": [
+   "En Google su «sitio web» es un Linktree con 6 botones que mandan a terceros (30 dic 2026).",
+   "Es la cuenta más grande de la lista del viaje: 23,6 mil seguidores, con reels de visitas de más de 2.000 me gusta.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "23,6 mil seguidores · 150 publicaciones · último posteo 25 dic 2026 · bio y destacadas: no se pudieron ver desde la nube"
+   ],
+   [
+    "Web",
+    "No tiene. Linktree: carta en Google Drive, Waze, Restaurant Guru, Google Maps, Tripadvisor y una entrevista de Teletica"
+   ],
+   [
+    "Google",
+    "4,7 · 1.080 reseñas (30 dic 2026). El Linktree todavía dice «4.7 (645)»"
+   ],
+   [
+    "Reserva hoy",
+    "No hay. Solo el teléfono fijo +506 2750 3227"
+   ],
+   [
+    "WhatsApp",
+    "No aparece en ningún lado"
+   ],
+   [
+    "Quién decide",
+    "No aparece. En Google contesta «el propietario», sin firma"
+   ],
+   [
+    "Horario",
+    "12 a 9 p. m., jueves cerrado (Google, 30 dic 2026)"
+   ],
+   [
+    "Carta",
+    "Completa y con precios en colones, en su PDF de julio 2026: de ₡3.500 a ₡6.900 los platos"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su Linktree en el celu: es lo que Google muestra como sitio web"
+   ],
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Pagan un anuncio y la carta no abre",
+  "fugas": [
+   [
+    "La carta no abre",
+    "El botón «Menú Cocomar 2026» del Linktree lleva a un PDF de 533 MB en Google Drive: Drive dice «demasiado grande para obtener una vista previa» y solo deja descargar medio giga."
+   ],
+   [
+    "No tienen web ni forma de avisar que vas",
+    "El «sitio web» de Google es el Linktree; no hay WhatsApp ni reserva, solo un fijo. Y las reseñas repiten que el comedor es chico y hay fila."
+   ],
+   [
+    "Pagan un anuncio y no pueden medirlo",
+    "Hay 1 anuncio activo desde el 26 dic 2026 en Facebook e Instagram, y en el Linktree no hay píxel de Meta ni Analytics."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino: solo llamar al fijo"
+   ],
+   [
+    "Anuncios en Meta",
+    "1 activo de «Cocomar-Comida Caribeña», desde el 26 dic 2026 (contado el 30 dic, 20:08 de Panamá, por palabra clave). A dónde manda: no se pudo verificar"
+   ],
+   [
+    "Medición",
+    "Sin píxel de Meta ni GA4 en el Linktree"
+   ],
+   [
+    "Material aéreo",
+    "No, en lo que se ve"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026, dos veces (20:04 escritorio y 20:08 a 390 px, sin sesión): el archivo de la carta no abre. Es una IP de centro de datos: tocalo una vez desde tu celu"
+   ]
+  ],
+  "frase": "Tienen 1.080 reseñas con 4,7 y 23 mil seguidores, pero la carta del Linktree pesa 533 megas y Drive no la abre: se la pasé a una web que abre al toque, con sus propias fotos.",
+  "capturas": [
+   [
+    "radiografia/menu-celu-1-carpeta.png",
+    "Paso 1 en el celu: la carpeta de Drive con los dos archivos"
+   ],
+   [
+    "radiografia/menu-celu-2-archivo.png",
+    "Paso 2: «demasiado grande para obtener una vista previa»"
+   ],
+   [
+    "radiografia/meta-anuncios.png",
+    "El anuncio activo desde el 26 dic 2026"
+   ],
+   [
+    "radiografia/google-maps-resenas.png",
+    "Sus reseñas en Google"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su carta entera, con precios, que abre al toque",
+  "como_tapa_las_fugas": [
+   "La carta completa está en la página, en texto: 7 grupos y 36 renglones con su precio en colones, en español e inglés, con sus fotos y sus «más pedidos».",
+   "Todo en un lugar para poner en Google y en la bio: carta, horario con el día de hoy, mapa y teléfono. Un formulario arma el pedido para llevar por WhatsApp con la hora de retiro, y otro botón pregunta si hay mesa.",
+   "Los botones ya avisan cada toque al píxel de Meta y a Analytics, y el panel del dueño muestra (con datos de muestra) qué verían del anuncio."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: video de su cocina"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: su mural y su rótulo"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta con precios"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Platos fuertes y acompañamientos"
+   ],
+   [
+    "despues-movil-recorrido-11.png",
+    "Rice and beans"
+   ],
+   [
+    "despues-movil-recorrido-14.png",
+    "Pedido para llevar por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: foto de su carta y el video al lado"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió que en la PC el título del hero no tape el plato y emparejar las dos columnas de la carta."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo, sin avisos."
+ },
+ "pendientes": [
+  "Tocá vos el botón de la carta del Linktree desde tu celu antes de decirlo: acá se probó desde la nube, dos veces.",
+  "Pediles el número de WhatsApp: no publican ninguno, así que los botones verdes de la demo abren WhatsApp con el mensaje escrito y sin destinatario.",
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 15 de marzo y se corre a la semana anterior a tu visita.",
+  "Preguntá si toman reservas o es por orden de llegada: la demo no promete reserva.",
+  "Pedí el precio del pargo entero (en su carta dice «consultar») y revisá con ellos los nombres en inglés.",
+  "Pedí fotos del salón sin gente: del lugar solo hay dos cuadros de un reel.",
+  "La toma aérea de la demo es tuya y es de Bocas; la página lo dice. Ofrecé filmar Puerto Viejo."
+ ],
+ "no_decir": [
+  "Quién es el dueño (no aparece).",
+  "A dónde manda su anuncio (no se hizo clic).",
+  "Que la bio de Instagram enlaza el Linktree (sale de Google y del buscador; desde la nube no se vio).",
+  "Que toman o no toman reservas (no se pudo verificar).",
+  "«Su carta está rota»: decí «el archivo es muy pesado para el celu»."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: abrí linktr.ee/Cocomar desde tu celu, tocá «Menú Cocomar 2026» y fijate que el archivo siga sin abrir («demasiado grande para obtener una vista previa»). Si ya lo cambiaron por una carta que abre, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 15 a mié 17 de marzo",
+    "pasos": [
+     "Lun 15: seguí @cocomarpuertoviejo y me gusta al posteo 6 (el reel del rice and beans). https://www.instagram.com/p/DczK28DP2NB/",
+     "Mar 16: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el rice and beans que viajó a Portugal). Mirar sus historias. https://www.instagram.com/p/DfVjk3LGAaP/",
+     "Mié 17: me gusta al posteo 3 (la costilla y el rabo). Mirar sus historias. https://www.instagram.com/p/Dfi0ZOTvJ9J/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 17 a sáb 20 de marzo",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren a las 12 y el jueves cierran)."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué pinta ese plato. ¿Eso es salsa caribeña o coco curry?"
+     ],
+     [
+      "Si suben el rice and beans",
+      "Ese rice and beans se ve serio. ¿Lo hacen con coco rallado ahí mismo?"
+     ],
+     [
+      "Si suben la fila o el salón lleno",
+      "Siempre lleno. ¿A qué hora conviene ir para no hacer fila?"
+     ],
+     [
+      "Si suben una bebida",
+      "¿Esa es la hiel? Me dijeron que hay que probarla sí o sí."
+     ],
+     [
+      "Si no suben historias hasta el sáb 20: comentario en el posteo 4",
+      "Que un rice and beans llegue hasta Portugal lo dice todo."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago video con dron y páginas web para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Más de mil reseñas con 4,7 en Google, y todas hablan del ceviche y de la salsa caribeña. Se nota el trabajo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Les escriben mucho por acá preguntando por la carta o los precios?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Paso a comer y los conozco."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 23 de marzo si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: abrí linktr.ee/Cocomar desde tu celu, tocá «Menú Cocomar 2026» y fijate que el archivo siga sin abrir («demasiado grande para obtener una vista previa»). Si ya lo cambiaron por una carta que abre, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: quise mirar la carta desde el enlace de su Linktree y el archivo pesa más de 500 megas, así que Drive no lo abre en el celu. Con lo rica que se ve, es una pena. Les armé cómo podría verse la página de Cocomar, con la carta completa: https://cocomar-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: I tried to open your menu from the Linktree and the file is over 500 MB, so Drive won't preview it on a phone. With food that looks this good, that's a shame. I put together how Cocomar's own site could look, full menu included: https://cocomar-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el viernes? Son 15 minutos, antes de que abran si les sirve."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página con la carta, que WhatsApp conteste los pedidos, o también video con dron). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos el Linktree» / «Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Igual revisen el archivo de la carta, que desde el celu no abre."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y pedidos por WhatsApp para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, con el dueño o la dueña",
+    "Soy Rama, les escribí por Instagram. Les armé algo con su carta y sus videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 27 de marzo si mandaste el mar 23)",
+    "Les dejo esto de nuevo por si se perdió: https://cocomar-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Probaron abrir la carta del Linktree desde un celular con datos? ¿Les llegan mensajes preguntando por la carta o los precios?",
+  "¿Cómo manejan hoy la fila y los pedidos para llevar: todo en la puerta y por el fijo? ¿Qué número de WhatsApp usarían?",
+  "El anuncio que tienen activo desde el 26 de diciembre, ¿a dónde manda y cómo saben si funciona?"
+ ],
+ "demo": "https://cocomar-ramalab.vercel.app"
+}
