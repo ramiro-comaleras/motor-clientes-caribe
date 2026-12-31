@@ -1,0 +1,54 @@
+{
+  "slug": "el-refugio-grill",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "El Refugio Grill",
+  "instagram": "elrefugiogrill",
+  "lugar": "Frente a la entrada de Playa Grande, entre Punta Uva y Manzanillo, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-04-12",
+      "hasta": "2027-04-14",
+      "pasos": [
+        {
+          "fecha": "2027-04-12",
+          "texto": "Lun 12: seguí @elrefugiogrill y me gusta al posteo 3 (el cartel de los monos). https://www.instagram.com/p/DUGtraNgeIz/"
+        },
+        {
+          "fecha": "2027-04-13",
+          "texto": "Mar 13: me gusta a un posteo nuevo si subieron algo; si no, al posteo 1 (tagliatelle con langosta). Mirar sus historias. https://www.instagram.com/p/DgoNOZ6B1tU/"
+        },
+        {
+          "fecha": "2027-04-14",
+          "texto": "Mié 14: me gusta al posteo 6 (el salón de noche). Mirar sus historias. https://www.instagram.com/p/DCFbBywSr2g/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-04-14",
+      "hasta": "2027-04-17"
+    },
+    "t4": {
+      "tope": "2027-04-20"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-04-12"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

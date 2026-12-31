@@ -1,0 +1,51 @@
+{
+  "slug": "el-refugio-grill",
+  "marca": "El Refugio Grill",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tu pizarra y tus reservas, a un toque",
+  "bajada": "Una página propia con tu lugar, los platos de la casa en español e inglés, tu horario, el mapa y un formulario que abre WhatsApp con la reserva ya escrita, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "En Google, tu sitio web es Facebook",
+      "dato": "Tienes 4,8 con 646 reseñas en Google Maps. El botón de sitio web abre Facebook, y a quien no tiene sesión iniciada le muestra la pantalla de inicio de sesión.",
+      "fuente": "Google Maps, 30 de diciembre de 2026"
+    },
+    {
+      "titulo": "La pizarra no se ve antes de ir",
+      "dato": "La bio de Instagram no tiene enlace y la carta está en la pizarra del restaurante. Al buscar el menú aparecen directorios con el perfil «sin reclamar» y precios en «Market price».",
+      "fuente": "Instagram y buscadores"
+    },
+    {
+      "titulo": "Dos teléfonos y ningún enlace de WhatsApp",
+      "dato": "El cartel y la bio dan el 2759 9007 y Google da el 8748 3251. La langosta a la parrilla se pide con anticipación y hoy solo se puede pedir llamando.",
+      "fuente": "Instagram y Google Maps"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre tu propio video del salón con las luces, con un solo botón: Reservar mesa.",
+    "La pizarra con ocho platos de la casa y su foto, en español e inglés, y un botón para preguntar por la pizarra de hoy.",
+    "Un formulario de reserva que abre WhatsApp con día, hora, personas y nombre, con la casilla para encargar langosta.",
+    "Horario con el día de hoy marcado, mapa de Google, Waze y teléfonos en un solo lugar.",
+    "Un panel del dueño para ver visitas y reservas (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Hay dos teléfonos publicados y no se sabe cuál atiende WhatsApp: preguntalo antes de mandar la propuesta; los botones de la demo abren WhatsApp sin destinatario.",
+    "El dron va como opcional. Playa Grande queda fuera de Bocas: confirmá si los USD 250 valen igual o se suma el traslado.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp.",
+    "Antes de mandarla, tocá «Sitio web» en su ficha de Google desde tu celu, en ventana privada, y fijate que siga yendo a Facebook.",
+    "La demo no muestra precios: pediles una foto de la pizarra y la carta del mediodía."
+  ],
+  "demo": "https://el-refugio-grill-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "fe6a98"
+}
