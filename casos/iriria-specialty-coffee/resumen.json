@@ -1,0 +1,316 @@
+{
+ "marca": "Iriria Specialty Coffee",
+ "tipo": "Cafetería de especialidad con dos locales",
+ "rubro": "Restaurante",
+ "lugar": "Puerto Viejo centro y Playa Cocles, Limón, Costa Rica",
+ "instagram": "iriria_cafeteria",
+ "demo": "https://iriria-specialty-coffee-ramalab.vercel.app",
+ "en_una_frase": "Tiene 11 mil seguidores, dos locales con 4,6 y 4,8 en Google y muy buen contenido, pero la carta no está en ningún lado en línea y todo lo demás se pide por mensaje. Le armamos la página con la carta explicada, los dos locales, la ropa y los eventos.",
+ "ofrecer_primero": "La página web de Iriria (ya está la demo). De segundo, video con dron de Cocles y del pueblo, que filmás en la visita. Después, asistente de WhatsApp para ropa y eventos.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "11 mil seguidores y, como web, dos enlaces a Google Maps",
+  "por_que": [
+   "No tiene web: en sus dos fichas de Google el «sitio web» es su Instagram, y los dos enlaces de la bio van a Google Maps (30 dic 2026).",
+   "Marca fuerte y cuidada: 571 publicaciones, ropa propia, eventos, café directo de productores.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "11.078 seguidores · 571 publicaciones · último posteo 26 dic 2026 · bio: «Primera Cafeteria De Especialidad en el Caribe / Eventos • Talleres • Experiencias / Dos locaciones: Playa Cocles & Puerto Viejo Centro»"
+   ],
+   [
+    "Web",
+    "No tiene. iriria.com está en venta y no es de ellos"
+   ],
+   [
+    "Google",
+    "Coffee House 4,6 · 179 reseñas · Coffee Truck 4,8 · 150 reseñas (30 dic 2026)"
+   ],
+   [
+    "Pedidos hoy",
+    "Ropa, barra para eventos y talleres: todo por mensaje directo. Sin carta en línea, sin tienda, sin botón de WhatsApp"
+   ],
+   [
+    "WhatsApp",
+    "+506 8308 9181 (al pie de su carta impresa y en Google). Hay otro número, 8707 0543, en su aviso de personal"
+   ],
+   [
+    "Quién decide",
+    "No aparece con nombre. Google marca la Coffee House como «mujer empresaria»; las reseñas nombran a Manuel o Manu"
+   ],
+   [
+    "Horario",
+    "Coffee House 8 a 7 todos los días. Truck según Google: 9:30 a 6 (sábado y domingo 6:30); sus posteos dan otros horarios"
+   ],
+   [
+    "Carta",
+    "Impresa, en español e inglés. Se lee en parte en una foto de su posteo del 26 oct 2026: espresso desde ₡1.600, lattes especiales ₡2.800 y ₡3.100"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Su ficha de Google: el sitio web es instagram.com"
+   ],
+   [
+    "radiografia/google-maps-truck.png",
+    "La ficha del Coffee Truck el 30 dic 2026"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "La carta no está en línea y ellos mismos dicen que no se entiende",
+  "fugas": [
+   [
+    "La carta no existe en línea",
+    "El perfil, los dos enlaces de la bio y las dos fichas de Google no llevan a ninguna carta: solo está en una hoja plastificada. Y sus posteos lo dicen: «Cuando el menú de café está en chino para vos» (26 oct 2026)."
+   ],
+   [
+    "Todo lo demás se pide por mensaje",
+    "Ropa con envío («Escríbenos y te enviamos todos los detalles»), barra para eventos («envíanos un mensaje y lo organizamos»), talleres y el Pasaporte del Café: sin catálogo, sin precios juntos, sin botón."
+   ],
+   [
+    "El horario del truck cambia según dónde mires",
+    "Google dice 9:30 a 6; sus posteos dicen «8am a 6:30pm» (28 sep), «8:30am a 6:30pm» (7 sep) y «8am a 7pm en nuestras dos cafeterías» (1 sep). Además circulan dos teléfonos."
+   ]
+  ],
+  "datos": [
+   [
+    "Camino a la carta",
+    "No hay: bio → Google Maps; Google → Instagram"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 activos (contado el 30 dic 2026, 20:35 de Panamá, por palabra clave, Costa Rica)"
+   ],
+   [
+    "Medición",
+    "Nada propio donde medir: ni web, ni píxel, ni GA4"
+   ],
+   [
+    "Material aéreo",
+    "No, en los 48 posteos vistos"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026, dos veces: 20:31 en el navegador de la Mac (perfil → Enlaces → dos direcciones de Maps) y 20:35 con curl desde la nube"
+   ]
+  ],
+  "frase": "Ustedes ya explicaron la carta en carruseles, \"cuando el menú de café está en chino para vos\"; lo junté todo en una página que abre desde la bio, con los dos locales y la ropa.",
+  "capturas": [
+   [
+    "radiografia/google-maps-house.png",
+    "Coffee House en Google: 4,6 · 179"
+   ],
+   [
+    "radiografia/google-maps-house-resenas.png",
+    "Sus reseñas"
+   ],
+   [
+    "radiografia/meta-anuncios-1.png",
+    "Sin anuncios activos en Meta"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "La carta explicada, los dos locales y pedidos por WhatsApp",
+  "como_tapa_las_fugas": [
+   "La carta está en la página, en texto, en español e inglés: 5 grupos y 20 bebidas, cada una con qué lleva, y los precios que se leen en su carta impresa.",
+   "Tres botones arman el WhatsApp con el mensaje escrito: preguntar por la carta, pedir ropa (prenda y talla) y eventos (tipo, fecha y personas).",
+   "Los dos locales lado a lado, cada uno con su horario, su mapa de Google y «Cómo llegar», y una franja que dice el horario de hoy."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: video del jardín y del barista"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "La historia: cuatro años"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La carta con precios"
+   ],
+   [
+    "despues-movil-recorrido-05.png",
+    "Lattes especiales y cafés largos"
+   ],
+   [
+    "despues-movil-recorrido-09.png",
+    "Coffee House: horario y mapa"
+   ],
+   [
+    "despues-movil-recorrido-15.png",
+    "Ropa"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: tres momentos de sus reels"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió que en la PC el cartel luminoso de Eventos no salga recortado y que las cerezas no se estiren."
+   ],
+   [
+    "Versión 2",
+    "A 2560 px las secciones oscuras dejaban bandas claras a los costados: corregido. APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok en vivo, sin avisos."
+ },
+ "pendientes": [
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 29 de marzo y se corre a la semana anterior a tu visita.",
+  "Pediles la carta completa: en la demo cappuccino, latte, café con leche, mocachino, dirty chai, black gold, filtrados, cold brew y matcha dicen «en barra» porque la foto de su carta sale tapada.",
+  "Preguntá a dónde lleva el QR que tienen en las mesas del jardín: si es una carta digital, cambia el ángulo.",
+  "Confirmá el horario real del truck y a qué número de WhatsApp prefieren que les escriban (la demo usa el 8308 9181).",
+  "Pedí la carta de brunch, precios y tallas de la ropa, fechas de talleres y el logo original (el escarabajo de la demo es un dibujo hecho para la propuesta).",
+  "La toma aérea de la demo es tuya y es de Bocas; la página lo dice. Llevá el dron y filmá Cocles.",
+  "El hero de la PC es un tríptico de tres clips verticales de sus reels: no tienen video horizontal limpio."
+ ],
+ "no_decir": [
+  "Quién es el dueño o la dueña (no aparece con nombre).",
+  "Que no tienen carta digital: hay un QR en las mesas que no se pudo leer. Decí «la carta ya la explicaron ustedes, yo la junté en un solo lugar».",
+  "Cuál es el horario correcto del truck (no se pudo verificar).",
+  "Cuántos mensajes reciben por ropa o eventos (no se sabe)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). La cuenta mezcla tú y vos; si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: abrí su perfil desde tu celu y fijate que los enlaces de la bio sigan siendo solo los dos de Google Maps. Si sumaron una carta o una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 29 a mié 31 de marzo",
+    "pasos": [
+     "Lun 29: seguí @iriria_cafeteria y me gusta al posteo 2 (el truck de Cocles). https://www.instagram.com/p/Dfe0F1gE7r-/",
+     "Mar 30: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (los 4 años de Iriria). Mirar sus historias. https://www.instagram.com/p/DdOuaIEE-ZO/",
+     "Mié 31: me gusta al posteo 3 (el menú de café en chino). Mirar sus historias. https://www.instagram.com/p/De9n5tXkyvv/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 31 de marzo a sáb 3 de abril",
+    "pasos": [
+     "Una sola respuesta, según lo que suban."
+    ],
+    "mensajes": [
+     [
+      "Si suben una bebida",
+      "Qué pinta. ¿Ese es el dirty chai con las especias de Talamanca?"
+     ],
+     [
+      "Si suben el truck o la playa",
+      "Café de especialidad a unos pasos del mar. ¿A qué hora abren el truck?"
+     ],
+     [
+      "Si suben la Coffee House o el jardín",
+      "Ese jardín bajo los árboles invita a quedarse toda la tarde."
+     ],
+     [
+      "Si suben la ropa",
+      "La camiseta Cocles está muy buena. ¿La mandan a Panamá?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 3: comentario en el posteo 4",
+      "Cuatro años abriendo camino con café de especialidad en el Caribe. Felicitaciones."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, del otro lado de la frontera. Hago video con dron y páginas web para cafés, restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Me gustó mucho cómo explican el café en los carruseles, el de latte, cappuccino y flat white lo guardé."
+     ],
+     [
+      "Mensaje 3",
+      "¿Les escriben mucho por acá preguntando por la carta, la ropa o los eventos?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Paso por un flat white y los conozco."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 6 de abril si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: abrí su perfil desde tu celu y fijate que los enlaces de la bio sigan siendo solo los dos de Google Maps. Si sumaron una carta o una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que hice: ustedes ya explicaron la carta en los carruseles, el de «cuando el menú de café está en chino» me encantó. Junté todo eso en una página que abre desde la bio, con la carta, los dos locales y la ropa: https://iriria-specialty-coffee-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I put together: you've already explained your menu in those carousels, and I loved the one about the coffee menu reading like another language. I gathered all of it on one page that opens from your bio, with the menu, both locations and the apparel: https://iriria-specialty-coffee-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el viernes? Son 15 minutos, antes de que abran si les sirve."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página con la carta, que WhatsApp conteste los pedidos de ropa y eventos, o también video con dron de Cocles). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Con Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Lo de la carta explicada ya lo tienen escrito, solo está repartido en la grilla."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y pedidos por WhatsApp para cafés, restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, con quien lleva la marca",
+    "Soy Rama, les escribí por Instagram. Les armé algo con su carta y sus videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 10 de abril si mandaste el mar 6)",
+    "Les dejo esto de nuevo por si se perdió: https://iriria-specialty-coffee-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buen café!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "Cuando alguien quiere una camiseta o una barra para un evento, ¿cuántos mensajes van y vienen hasta cerrar? ¿Quién contesta?",
+  "El QR de las mesas, ¿a dónde lleva? ¿La carta está en algún archivo que se pueda compartir?",
+  "¿Cuál es hoy el horario real del truck de Cocles y a qué número prefieren que les escriban?"
+ ]
+}

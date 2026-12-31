@@ -1,11 +1,11 @@
 {
   "slug": "iriria-specialty-coffee",
   "creado": "2026-12-31T01:27:41+00:00",
-  "actualizado": "2026-12-31T01:50:10+00:00",
-  "siguiente": "comunicador",
-  "en_curso": "comunicador",
+  "actualizado": "2026-12-31T01:51:41+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
   "rondas": 1,
-  "nota": "APROBADA; URL en url.txt",
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias hasta saber el viaje)",
   "historial": [
     {
       "fecha": "2026-12-31T01:27:41+00:00",
@@ -63,6 +63,14 @@
       "fecha": "2026-12-31T01:50:10+00:00",
       "accion": "tomar",
       "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-31T01:51:41+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias hasta saber el viaje)",
+      "rondas": 1
     }
   ]
 }
