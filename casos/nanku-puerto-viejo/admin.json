@@ -1,0 +1,52 @@
+{
+  "slug": "nanku-puerto-viejo",
+  "marca": "Nanku",
+  "acento": "#16a394",
+  "oscuro": "#1d1b1c",
+  "fondo": "#fffdf0",
+  "display": "\"Young Serif\",Georgia,serif",
+  "texto": "\"DM Sans\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Mensajes por WhatsApp",
+    "en": "WhatsApp messages"
+  },
+  "items_titulo": {
+    "es": "Qué miran más de la carta",
+    "en": "Most viewed menu sections"
+  },
+  "items": [
+    {
+      "es": "Almuerzos y plato del día",
+      "en": "Lunch and dish of the day"
+    },
+    {
+      "es": "Desayunos",
+      "en": "Breakfast"
+    },
+    {
+      "es": "Especiales",
+      "en": "Specials"
+    },
+    {
+      "es": "Cocteles",
+      "en": "Cocktails"
+    },
+    {
+      "es": "Sushi de los lunes",
+      "en": "Monday sushi"
+    },
+    {
+      "es": "Grupos",
+      "en": "Groups"
+    },
+    {
+      "es": "Cómo llegar",
+      "en": "Find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "nanku-idioma"
+}
