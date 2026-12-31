@@ -1,0 +1,48 @@
+{
+  "slug": "el-refugio-grill",
+  "marca": "El Refugio Grill",
+  "acento": "#405a24",
+  "oscuro": "#16210f",
+  "fondo": "#f6efdd",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas por WhatsApp",
+    "en": "WhatsApp bookings"
+  },
+  "items_titulo": {
+    "es": "Lo más visto de la página",
+    "en": "Most viewed on the page"
+  },
+  "items": [
+    {
+      "es": "La pizarra",
+      "en": "The board"
+    },
+    {
+      "es": "Langosta por encargo",
+      "en": "Lobster by request"
+    },
+    {
+      "es": "Reservar mesa",
+      "en": "Book a table"
+    },
+    {
+      "es": "Cenas bajo las luces",
+      "en": "Dinner under the lights"
+    },
+    {
+      "es": "El lugar",
+      "en": "The place"
+    },
+    {
+      "es": "Cómo llegar",
+      "en": "Find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "refugio-idioma"
+}

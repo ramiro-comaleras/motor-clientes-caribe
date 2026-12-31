@@ -1,0 +1,14 @@
+{
+ "movil": {
+  "url": "https://m.facebook.com/login/?next=https%3A%2F%2Fm.facebook.com%2F151215921620095%2F",
+  "titulo": "Iniciar sesión en Facebook | Facebook",
+  "texto": "Facebook\nDescarga Facebook para iOS y navega más rápido.\nEspañol (España)\nMóvil o correo electrónico\nContraseña\nIniciar sesión\n¿Has olvidado la contraseña?\nCrear cuenta nueva\nInformación\nAyuda\nMás",
+  "links": []
+ },
+ "escritorio": {
+  "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Felrefugiogrill",
+  "titulo": "Iniciar sesión en Facebook",
+  "texto": "¿Has iniciado sesión en tu teléfono?\nEscanea el código QR con la cámara del teléfono e introduce este código para iniciar sesión.\nAMK-LHZ-HCZR\nIniciar sesión en Facebook\nCorreo electrónico o número de móvil\nContraseña\nIniciar sesión\n¿Has olvidado la contraseña?\nCrear una cuenta\nEspañol (España)\nEnglish (US)\nFrançais (France)\n中文(简体)\nالعربية\nPortuguês (Brasil)\nItaliano\nMás idiomas...\nRegistrarte\nIniciar sesión\nMessenger\nFacebook Lite\nVídeo\nMeta Pay\nMeta Store\nMeta Quest\nRay-Ban Meta\nMeta AI\nMuse\nInstagram\nThreads\nPolítica de privacidad\nPrivacidad de los datos sanitarios del consumidor\nCentro de privacidad\nInformación\nCrear anuncio\nCrear página\nDesarrolladores\nEmpleo\nCookies\nOpciones de anuncios\nCondiciones\nAyuda\nSubir contactos y no usuarios",
+  "links": []
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "url": "https://m.facebook.com/151215921620095/",
+  "url_final": "https://m.facebook.com/login/?next=https%3A%2F%2Fm.facebook.com%2F151215921620095%2F",
+  "estado_http": 200,
+  "nombre": "El Refugio Grill",
+  "titulo": "Iniciar sesión en Facebook | Facebook",
+  "idioma_html": null,
+  "medicion": {
+    "pixel_meta": false,
+    "pixel_meta_ids": [],
+    "ga4": false,
+    "ga4_ids": [],
+    "gtm": false,
+    "gtm_ids": [],
+    "universal_analytics_ids": []
+  },
+  "links_con_utm": [],
+  "botones_principales": [
+    {
+      "texto": "Descarga Facebook para iOS y navega más rápido.",
+      "href": null,
+      "destino": "sin_link",
+      "primera_pantalla": true,
+      "y_px": 12
+    }
+  ],
+  "primera_pantalla": {
+    "dispositivo": "movil",
+    "hay_boton_de_accion": true,
+    "botones": [
+      "Descarga Facebook para iOS y navega más rápido."
+    ]
+  },
+  "whatsapp": {
+    "hay": false,
+    "alguno_con_texto": false,
+    "links": []
+  },
+  "redes": {},
+  "enlaces": {
+    "biblioteca_anuncios_meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&q=El+Refugio+Grill&search_type=keyword_unordered",
+    "transparencia_anuncios_google": "https://adstransparency.google.com/?region=anywhere&domain=m.facebook.com"
+  },
+  "nota": "Medición vista desde el navegador sin aceptar cookies: si la web carga los píxeles solo tras el consentimiento, puede dar falso 'no'."
+}
