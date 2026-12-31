@@ -1,0 +1,51 @@
+{
+  "slug": "grow-puerto-viejo",
+  "marca": "Grow",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tu carta entera, con la comida primero",
+  "bajada": "Una página propia con tu carta completa y sus precios, en español y en inglés, con el horario, el happy hour, el mapa y botones de WhatsApp, para poner en tu Instagram y en tu ficha de Google.",
+  "vimos": [
+    {
+      "titulo": "En Google, tu botón «Sitio web» abre Instagram",
+      "dato": "Tienes 4,8 con 557 reseñas y 656 fotos en Google Maps. El sitio web de la ficha es tu perfil de Instagram.",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "Tu carta son 16 páginas y la comida empieza en la 12",
+      "dato": "El enlace de tu Instagram abre el visor de Canva en la tapa y se pasa de a una página: las entradas están en la página 12 y los principales en la 14. En una pantalla de 390 px las descripciones miden unos 8 px.",
+      "fuente": "Tu carta en Canva, abierta en un celular"
+    },
+    {
+      "titulo": "La carta no tiene horario, mapa ni botón para escribir",
+      "dato": "Dentro de la carta no encontramos el horario, la ubicación ni un botón de WhatsApp o de contacto. El happy hour de 3 a 5 lo vimos solo en un reel.",
+      "fuente": "Tu carta en Canva y tu reel del 10 de diciembre"
+    }
+  ],
+  "propuesta": [
+    "Tu logo al frente sobre tu propio video del lugar, con un solo botón: Ver la carta.",
+    "La carta completa en nueve pestañas, con la comida primero y cada precio en colones, que se lee sin agrandar.",
+    "Un botón de WhatsApp siempre a mano y «Pregunta por un plato» dentro de la carta, con el mensaje ya escrito.",
+    "Un formulario para avisar de un grupo, más el horario, el happy hour y el mapa.",
+    "Todo en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "agente-instagram"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No se pudo verificar que el 8621 7337 tenga WhatsApp: los botones de la demo abren ese número. Probalo o pediles el número antes de mandar la propuesta.",
+    "Puse «sin web» y no mostré la tapa de su Canva como «hoy»: es una carta, no una web.",
+    "Como opcional puse solo el asistente en Instagram y Messenger, porque hoy todo su contacto pasa por Instagram. No puse el dron: ya tienen tomas aéreas propias. No puse reseñas automáticas: ya tienen 4,8 con 557 y responden.",
+    "No puse «reservas» (cobro en línea): no se sabe si toman reservas y para un restaurante alcanza con el WhatsApp.",
+    "El horario dice tres cosas (bio, reel y Google): la demo usa el de la bio. Preguntales cuál vale.",
+    "Antes de mandarla, fijate que la ficha de Google siga abriendo Instagram y que la bio siga llevando al Canva."
+  ],
+  "demo": "https://grow-puerto-viejo-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "2388ef"
+}
