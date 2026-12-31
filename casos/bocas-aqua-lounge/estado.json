@@ -1,0 +1,47 @@
+{
+  "slug": "bocas-aqua-lounge",
+  "creado": "2026-12-31T00:17:19+00:00",
+  "actualizado": "2026-12-31T00:29:38+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": "arquitecto",
+  "rondas": 0,
+  "nota": "Radiografía = auditoría de Rama; web caída comprobada dos veces el 31 dic UTC",
+  "historial": [
+    {
+      "fecha": "2026-12-31T00:17:19+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T00:17:19+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T00:29:38+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "Marca elegida por Rama; su auditoría del 23 dic hace de radiografía (investigacion/)",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T00:29:38+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-31T00:29:38+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "Radiografía = auditoría de Rama; web caída comprobada dos veces el 31 dic UTC",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T00:29:38+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    }
+  ]
+}
