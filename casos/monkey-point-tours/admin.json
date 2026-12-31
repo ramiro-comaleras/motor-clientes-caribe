@@ -1,0 +1,52 @@
+{
+  "slug": "monkey-point-tours",
+  "marca": "Monkey Point Tours",
+  "acento": "#1c7a52",
+  "oscuro": "#0d231c",
+  "fondo": "#f7f3e7",
+  "display": "\"Archivo\",system-ui,sans-serif",
+  "texto": "\"Archivo\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas por WhatsApp",
+    "en": "WhatsApp bookings"
+  },
+  "items_titulo": {
+    "es": "Qué tours miran más",
+    "en": "Most viewed tours"
+  },
+  "items": [
+    {
+      "es": "Delfines y Punta Mona",
+      "en": "Dolphins and Punta Mona"
+    },
+    {
+      "es": "Snorkel en el arrecife",
+      "en": "Snorkeling the reef"
+    },
+    {
+      "es": "Combo delfines, playa y snorkel",
+      "en": "Dolphins, beach and snorkel combo"
+    },
+    {
+      "es": "Laguna de Gandoca",
+      "en": "Gandoca Lagoon"
+    },
+    {
+      "es": "Finca de Punta Mona",
+      "en": "Punta Mona farm"
+    },
+    {
+      "es": "Caminata en Cahuita",
+      "en": "Cahuita walk"
+    },
+    {
+      "es": "Caminata nocturna",
+      "en": "Night walk"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 60,
+  "clave_idioma": "monkey-point-tours-idioma"
+}
