@@ -1,0 +1,314 @@
+{
+ "marca": "Nanku",
+ "tipo": "Restaurante, cafetería y bar frente al mar",
+ "rubro": "Restaurante",
+ "lugar": "Puerto Viejo de Talamanca (centro), Limón, Costa Rica",
+ "instagram": "nanku.puertoviejo",
+ "en_una_frase": "Un restaurante frente al mar con 4,3 y 1.626 reseñas en Google cuya única página propia es una carta de Canva de 10 páginas que en el celu no se lee. Le pasamos esa misma carta, con sus precios, a una sola página en español e inglés, con sus propios videos.",
+ "ofrecer_primero": "La página web (ya está la demo): su carta completa en una página, en español e inglés, con el plato del día, horario, mapa y WhatsApp, y ponerla en la ficha de Google como parte de la instalación. Después, el asistente de WhatsApp para grupos y preguntas repetidas. El dron del frente de mar, último.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "1.626 reseñas frente al mar y de web, solo una carta en Canva",
+  "por_que": [
+   "La ficha de Google (4,3 · 1.626 reseñas · 862 fotos) no trae sitio web y ofrece «Añadir sitio web» (30 dic 2026).",
+   "Lo único propio es la carta en Canva: una presentación de 10 páginas, sin fotos, sin botón de contacto y solo en español.",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "12,7 mil seguidores · 168 publicaciones · último posteo propio 20 nov 2026; último en la grilla 18 dic 2026 (colaboración de @afroticanvibes) · enlace de la bio: la carta de Canva"
+   ],
+   [
+    "Web",
+    "No tiene. nanku.cr, nankupuertoviejo.com, nankucr.com, nankurestaurante.com y nanku.co.cr no responden. Ojo: restaurantenanku.net es otro Nanku, el de La Fortuna"
+   ],
+   [
+    "Google",
+    "4,3 · 1.626 reseñas · 862 fotos (30 dic 2026). No aparece «Reclamar esta empresa»"
+   ],
+   [
+    "TikTok",
+    "8.183 seguidores (dato del buscador del 30 dic, sin volver a abrir)"
+   ],
+   [
+    "Reserva hoy",
+    "No se ve ningún camino: solo el celular +506 8835 4041 de la ficha de Google"
+   ],
+   [
+    "Quién decide",
+    "No aparece. Ningún dueño ni gerente con nombre en la carta, los posteos ni las reseñas leídas"
+   ],
+   [
+    "Horario",
+    "Todos los días de 7 am a 11 pm según la bio y Google; un reel del 29 oct decía hasta las 10 pm"
+   ],
+   [
+    "WhatsApp",
+    "No se pudo verificar que el 8835 4041 lo tenga"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026: sin sitio web"
+   ],
+   [
+    "antes-movil.png",
+    "Lo que abre el enlace de su bio en el celu: la tapa de la carta"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "La carta está escrita, pero no se lee en el celu ni aparece en Google",
+  "fugas": [
+   [
+    "La carta es una presentación de 10 páginas",
+    "El enlace de la bio abre un Canva que en el celu arranca en la tapa (solo el logo) y hay que pasar de a una página. La letra de las descripciones queda de unos 6 px. No tiene fotos, horario, mapa ni un solo botón."
+   ],
+   [
+    "Quien los busca en Google no llega a la carta",
+    "La ficha tiene 4,3 con 1.626 reseñas y 862 fotos, y Google sigue ofreciendo «Añadir sitio web». La carta solo existe para quien entra por Instagram."
+   ],
+   [
+    "Todo está solo en español y no hay por dónde escribirles",
+    "La carta no tiene versión en inglés, en un pueblo donde las reseñas llegan en los dos idiomas. Ni la carta ni lo que se ve del perfil tienen WhatsApp: una mesa para diez se resuelve llamando o por mensaje de Instagram."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No se puede contar: no hay camino. Desde Google, «Llamar» al 8835 4041"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 con las búsquedas «Nanku» y «Nanku Puerto Viejo» en Costa Rica (30 dic 2026, 20:20 de Panamá). No se pudo buscar por página"
+   ],
+   [
+    "Material aéreo",
+    "Un plano suelto de arrecife dentro del reel del 8 oct 2026; nada más"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026, 20:17 y 20:21 (Panamá), dos cargas a 390 px: las dos veces la carta abrió en la página 1 de 10. La ficha de Google, dos veces el mismo día"
+   ],
+   [
+    "Prioridad",
+    "B: lugar bueno mal mostrado; no depende de OTAs"
+   ]
+  ],
+  "frase": "Leí su carta entera y está buenísima, pero en el celular hay que pasar diez páginas para llegar al sushi: les armé cómo se vería en una sola página, en español y en inglés, con el mar de fondo.",
+  "capturas": [
+   [
+    "radiografia/carta-canva-movil-almuerzos.png",
+    "La página de almuerzos de su carta en un celu de 390 px"
+   ],
+   [
+    "radiografia/google-maps-resenas.png",
+    "Lo que más nombran sus reseñas en Google"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su carta entera en una sola página, con el mar de fondo",
+  "como_tapa_las_fugas": [
+   "La carta completa en una sola página: nueve pestañas y 73 renglones con sus mismos precios, que se leen sin agrandar, más fotos de platos, horario, mapa y botones.",
+   "La página es el enlace que le falta a la ficha de Google; ponerlo ahí va como parte de la instalación, la demo sola no lo arregla.",
+   "Todo en español y en inglés, con botones de WhatsApp ya escritos para preguntar el plato del día o avisar de un grupo (el número hay que confirmarlo)."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su logo sobre sus propios videos"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El plato del día a ₡3.300"
+   ],
+   [
+    "despues-movil-recorrido-03.png",
+    "La carta, con sus pestañas"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "Los desayunos, con cada precio"
+   ],
+   [
+    "despues-movil-recorrido-08.png",
+    "Lo que dicen sus reseñas"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Aviso para grupos por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: tríptico con el café, la terraza y el plato"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió dejar un solo botón en la primera pantalla, borrar la marca de agua del reel en el hero, achicar el logo en la PC porque pisaba el plato, agrandar las fotos del plato del día y del lugar en la PC y poner el mapa a todo el ancho en el celu."
+   ],
+   [
+    "Versión 2",
+    "APROBADA. Queda anotado: el material es de reels de 720 px, en la columna de la terraza quedó un rastro leve de la marca de agua y faltan fotos de sushi y cocteles."
+   ]
+  ],
+  "medido": "Revisada en 390 y 1440 px, en español e inglés: scroll horizontal 0, errores de consola 0, nada invisible ni pixelado. chequeo.py ok (único aviso: precios sin publicar, por el pargo)."
+ },
+ "pendientes": [
+  "Probá el 8835 4041 en WhatsApp antes de mostrar la demo: los botones verdes abren ese número y no se pudo verificar que tenga WhatsApp. Se cambia en un minuto.",
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 22 de marzo y se corre a la semana anterior a tu visita.",
+  "La demo está de tú y ellos escriben de vos. Si te contestan de vos, decime y la paso a vos antes de mostrarla.",
+  "Pedí el precio del pargo (en su carta no está escrito), si guardan mesas para grupos y quién decide.",
+  "Confirmá el horario: la bio y Google dicen hasta las 11 pm; un reel de octubre decía 10 pm.",
+  "Pedí los videos originales sin marca de agua y fotos de sushi y cocteles.",
+  "La toma aérea a pantalla completa es tuya y es de Bocas; la página lo dice."
+ ],
+ "no_decir": [
+  "Que el 8835 4041 tiene WhatsApp (no se pudo verificar).",
+  "Quién es el dueño ni si toman reservas (no aparece).",
+  "Que no pagan anuncios (solo se buscó por nombre).",
+  "Que cierran a las 11 pm como dato firme.",
+  "Que la espera es larga: es una sola reseña y otra dice lo contrario.",
+  "Nada sobre el resto de la bio: Instagram la corta con «más» y no se pudo leer."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Ellos escriben de vos: si contestan de vos, seguiles el tono. Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: abrí el enlace de su bio desde el celu y fijate que siga llevando a la carta de Canva de 10 páginas, y buscá \"Nanku Puerto Viejo\" en Google y fijate que la ficha siga sin botón de sitio web. Si ya pusieron una web, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 22 a mié 24 de marzo",
+    "pasos": [
+     "Lun 22: seguí @nanku.puertoviejo y me gusta al posteo 1 (los baldes de Sol en la playa). https://www.instagram.com/p/Df-p6AjTA-A/",
+     "Mar 23: me gusta a un posteo nuevo propio si subieron algo; si no, al posteo 3 («Abrimos todos los días»). Mirar sus historias. https://www.instagram.com/p/DfFvNTzTrcG/",
+     "Mié 24: me gusta al posteo 2 (La Descontrolada). Mirar sus historias. https://www.instagram.com/p/Df3AZWHT4uH/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 24 a sáb 27 de marzo",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren todos los días de 7 am a 11 pm)."
+    ],
+    "mensajes": [
+     [
+      "Si suben el plato del día",
+      "Ese casado frente al mar por ₡3.300 no tiene competencia. ¿Qué proteína toca hoy?"
+     ],
+     [
+      "Si suben un plato de la carta",
+      "Qué buena pinta. ¿Eso es el rice and beans con langosta?"
+     ],
+     [
+      "Si suben un coctel o el bar",
+      "Ese me lo tomo mirando el mar. ¿Sigue La Descontrolada en la carta?"
+     ],
+     [
+      "Si suben la terraza o la playa",
+      "Qué lindo se ve Puerto Viejo desde sus mesas. Voy seguido desde Bocas."
+     ],
+     [
+      "Si no suben historias hasta el sáb 27: comentario en el posteo 3",
+      "Un plato por día y todos con vista al mar. Me anoto el del domingo."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago páginas web y video para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "Leí su carta entera, del gallo pinto al sushi de los lunes. Tienen de todo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Les escribe mucha gente por acá para preguntar el plato del día o si hay lugar para un grupo?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Puerto Viejo en unos días. Paso a desayunar y los conozco."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 30 de marzo si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: abrí el enlace de su bio desde el celu y fijate que siga llevando a la carta de Canva de 10 páginas, y buscá \"Nanku Puerto Viejo\" en Google y fijate que la ficha siga sin botón de sitio web. Si ya pusieron una web, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar en Puerto Viejo esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: leí su carta entera y está buenísima, pero en el celular hay que pasar diez páginas para llegar al sushi, y quien los busca en Google no la encuentra. Les armé cómo podría verse en una sola página, en español y en inglés, con sus propios videos: https://nanku-puerto-viejo-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: I read your whole menu and it's great, but on a phone you have to swipe through ten pages to reach the sushi, and people who find you on Google never see it. I put together how it could look on a single page, in Spanish and English, with your own videos: https://nanku-puerto-viejo-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el jueves? Son 15 minutos, a la hora que tengan más tranquila."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página sola, o también que WhatsApp conteste las consultas). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Ya tenemos la carta en Canva» / «Con Instagram nos alcanza»",
+    "¡Está muy bien armada! Quédense con la propuesta como idea. Un dato igual, de regalo: su ficha de Google no tiene sitio web; pueden pegar ahí el enlace de la carta y la ve quien los busca."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: páginas web, reservas por WhatsApp y video con dron para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona, a quien lleve el Instagram o al encargado",
+    "Soy Rama, les escribí por Instagram. Les armé algo con su carta y sus videos, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 3 de abril si mandaste el mar 30)",
+    "Les dejo esto de nuevo por si se perdió: https://nanku-puerto-viejo-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuánta gente les escribe por Instagram para preguntar el plato del día, el horario o si hay lugar para un grupo? ¿Quién contesta y cuándo?",
+  "¿El 8835 4041 tiene WhatsApp del restaurante? ¿Toman reservas o es todo por orden de llegada?",
+  "¿Quién actualiza la carta en Canva cuando cambia un precio? ¿Les gustaría cambiarla ustedes mismos en la página, igual de fácil?"
+ ],
+ "demo": "https://nanku-puerto-viejo-ramalab.vercel.app"
+}
