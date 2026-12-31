@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f4b47'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='64' text-anchor='middle' fill='%23f5821f'%3Eg%3C/text%3E%3C/svg%3E">
+<title>Grow · Wellness Kitchen &amp; Bar frente al mar en Puerto Viejo</title>
+<meta name="description" content="Grow, cocina vegetariana y vegana y coctelería botánica frente al mar, en el centro de Puerto Viejo de Talamanca. Lunes a sábado de 12 md a 9 pm. Happy hour de 3 a 5.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12302e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#1f4b47;    /* el verde petróleo de los títulos de su carta */
+  --noche:#12302e;
+  --crema:#fff6e9;    /* el papel de su carta */
+  --papel:#fbe9d0;
+  --naranja:#f5821f;  /* el naranja de los títulos de su carta */
+  --naranja-o:#a84a05;
+  --naranja-c:#ffb872;
+  --tinta:#1f4b47;
+  --suave:#4d6b67;
+  --linea:rgba(31,75,71,.2);
+  --t:'Caprasimo',Georgia,serif;
+  --x:'Montserrat',system-ui,sans-serif;
+  --m:clamp(20px,5vw,72px);
+  --franja:30px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--x);color:var(--tinta);background:var(--crema);font-size:17px;line-height:1.6;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--t);font-weight:400;text-wrap:balance}
+p{text-wrap:pretty}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+[id]{scroll-margin-top:90px}
+
+.franja{height:var(--franja);display:flex;align-items:center;justify-content:center;background:var(--noche);color:var(--crema);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;position:relative;z-index:30}
+
+.cabecera{position:fixed;top:var(--franja);left:0;right:0;z-index:25;display:flex;align-items:center;gap:14px;padding:14px var(--m);color:var(--crema);transition:background .35s,padding .35s,top .35s}
+.cabecera.fija{top:0;background:rgba(18,48,46,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-top:10px;padding-bottom:10px}
+.sello{font-family:var(--t);font-size:26px;letter-spacing:.02em;text-decoration:none;margin-right:auto;opacity:0;transform:translateY(-6px);transition:opacity .35s,transform .35s;pointer-events:none}
+.fija .sello{opacity:1;transform:none;pointer-events:auto}
+.idioma{display:flex;border:1px solid rgba(255,246,233,.45);border-radius:99px;overflow:hidden}
+.idioma button{font:500 12px/1 var(--x);letter-spacing:.14em;color:var(--crema);background:none;border:0;padding:10px 12px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:var(--crema);color:var(--verde)}
+.abre-menu{display:flex;align-items:center;gap:10px;font:500 12px/1 var(--x);letter-spacing:.2em;text-transform:uppercase;color:var(--crema);background:none;border:0;padding:10px 0 10px 6px;cursor:pointer}
+.abre-menu i{width:22px;height:9px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor}
+.cabecera .cab-carta{display:none}
+@media (min-width:900px){.bajo .cabecera .cab-carta{display:inline-flex}}
+
+.menu-pleno{position:fixed;inset:0;z-index:40;background:var(--verde);color:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:80px var(--m) 40px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.menu-pleno::before{content:"";position:absolute;right:-12vmin;bottom:-12vmin;width:56vmin;height:56vmin;border-radius:50%;background:var(--naranja);opacity:.16;pointer-events:none}
+.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-abierto{overflow:hidden}
+.menu-pleno nav{display:flex;flex-direction:column;gap:clamp(6px,1.6vh,16px)}
+.menu-pleno nav a{font-family:var(--t);font-size:clamp(2rem,7.5vw,4rem);line-height:1.1;text-decoration:none}
+.menu-pleno nav a:hover{color:var(--naranja-c)}
+.menu-pleno small{margin-top:36px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--naranja-c)}
+.cierra{position:absolute;top:36px;right:calc(var(--m) + 6px);font:500 12px/1 var(--x);letter-spacing:.2em;text-transform:uppercase;color:var(--crema);background:none;border:0;padding:12px 0;cursor:pointer}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:99px;font:700 12px/1 var(--x);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.boton.lleno{background:var(--naranja);color:var(--noche)}
+.boton.claro{background:var(--crema);color:var(--verde)}
+.boton.linea{border-color:currentColor;background:none}
+.boton.linea:hover{background:var(--tinta);color:var(--crema);border-color:var(--tinta)}
+.osc .boton.linea:hover{background:var(--crema);color:var(--verde);border-color:var(--crema)}
+.boton svg{width:18px;height:18px}
+.ceja{font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+
+/* HERO · A */
+.hero{position:relative;height:calc(100svh - var(--franja));min-height:560px;background:var(--noche);color:var(--crema);overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v-pc{display:none}
+@media (min-width:800px) and (orientation:landscape){.v-celu{display:none}.v-pc{display:block}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,48,46,.74) 0,rgba(18,48,46,.56) 16%,rgba(18,48,46,.34) 30%,rgba(18,48,46,.14) 42%,rgba(18,48,46,.04) 50%,transparent 56%),linear-gradient(to bottom,rgba(18,48,46,.42) 0,transparent 16%)}
+.hero .bloque{position:absolute;z-index:2;left:var(--m);right:var(--m);bottom:clamp(34px,7vh,72px);max-width:540px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hero h1{margin:14px 0 14px;line-height:0}
+.hero h1 img{width:min(56vw,250px);height:auto;filter:drop-shadow(0 2px 14px rgba(0,0,0,.3))}
+.hero .ceja{color:var(--crema)}
+@media (min-width:800px) and (orientation:landscape){.hero .bloque{max-width:372px}.hero h1 img{width:230px}.hero::after{background:linear-gradient(to top,rgba(18,48,46,.78) 0,rgba(18,48,46,.6) 16%,rgba(18,48,46,.38) 30%,rgba(18,48,46,.16) 42%,rgba(18,48,46,.04) 50%,transparent 56%),linear-gradient(to bottom,rgba(18,48,46,.42) 0,transparent 16%)}}
+.hero .bajada{font-size:clamp(17px,1.5vw,19px);font-weight:500;max-width:30em;margin-bottom:24px}
+
+/* CINTA */
+.cinta{background:var(--verde);color:var(--crema);overflow:hidden;border-top:1px solid rgba(255,246,233,.14)}
+.cinta div{display:flex;gap:0;justify-content:center;flex-wrap:wrap;padding:16px var(--m)}
+.cinta span.c{font-family:var(--t);font-size:clamp(15px,1.6vw,19px);white-space:nowrap;padding:4px 18px}
+.cinta span.c+span.c{border-left:1px solid rgba(255,246,233,.25)}
+.cinta b{font-weight:400;color:var(--naranja-c)}
+@media (max-width:640px){.cinta div{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding-left:calc(var(--m) - 18px)}.cinta div::-webkit-scrollbar{display:none}}
+
+.aire{padding:clamp(72px,11vw,150px) 0}
+.sec-ceja{color:var(--naranja-o);margin-bottom:14px}
+h2{font-size:clamp(1.8rem,3.1vw,2.75rem);line-height:1.12;letter-spacing:-.005em}
+h2 i{font-style:normal;color:var(--naranja-o)}
+.osc h2 i{color:var(--naranja-c)}
+
+/* HOY · C */
+.hoy{display:grid;gap:clamp(32px,5vw,80px);align-items:center;padding:0 var(--m);max-width:1280px;margin:0 auto}
+.hoy figure{width:100%;margin:0;border-radius:14px;overflow:hidden}
+.hoy img{width:100%;height:auto;aspect-ratio:720/520;object-fit:cover}
+.hoy .txt p{margin-top:16px;max-width:34em;color:var(--suave)}
+.hoy .precio{font-family:var(--t);font-size:clamp(3rem,6vw,4.6rem);line-height:1;color:var(--tinta);margin:18px 0 4px}
+.hoy .precio small{font:500 12px/1 var(--x);letter-spacing:.18em;text-transform:uppercase;color:var(--suave);margin-left:10px}
+.hoy ul{list-style:none;padding:0;margin:22px 0 28px;border-top:1px solid var(--linea)}
+.hoy li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--linea);font-size:15.5px}
+.hoy li b{font-weight:500}
+@media (min-width:900px){.hoy{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hoy figure{max-width:720px}}
+
+/* CARTA */
+.carta{background:var(--papel);padding:clamp(72px,10vw,140px) 0}
+.carta .cab{padding:0 var(--m);max-width:1180px;margin:0 auto 28px;display:flex;flex-wrap:wrap;gap:12px 40px;align-items:flex-end;justify-content:space-between}
+.carta .cab p{max-width:30em;color:var(--suave);font-size:15.5px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:6px var(--m) 14px;scrollbar-width:none;max-width:1180px;margin:0 auto}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;scroll-snap-align:start;font:500 14px/1 var(--x);color:var(--tinta);background:none;border:1px solid var(--linea);border-radius:99px;padding:0 18px;min-height:44px;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
+.tabs button[aria-selected="true"]{background:var(--verde);color:var(--crema);border-color:var(--verde)}
+.hoja{background:var(--crema);border-radius:22px;box-shadow:0 18px 50px rgba(31,75,71,.12);margin:10px var(--m) 0;padding:clamp(22px,4vw,54px);max-width:1180px}
+@media (min-width:1260px){.hoja{margin-left:auto;margin-right:auto}}
+.js .panel:not(.activo){display:none}
+.panel+.panel{margin-top:54px}
+.js .panel+.panel{margin-top:0}
+.panel header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--linea)}
+.panel h3{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.05;color:var(--naranja)}
+.p-nota{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--naranja-o);font-weight:500}
+.platos{list-style:none;padding:0;display:grid;gap:0 56px}
+@media (min-width:860px){.platos{grid-template-columns:1fr 1fr}}
+.plato{padding:16px 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.pl-cab{display:flex;align-items:baseline;gap:10px}
+.pl-cab h4{font-size:19px;line-height:1.25;letter-spacing:.02em;text-transform:uppercase}
+.pl-cab i{flex:1;border-bottom:1px dotted rgba(31,75,71,.4);transform:translateY(-4px);min-width:16px}
+.pr{font:700 16px/1.25 var(--x);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pr.ask{font-weight:500;font-size:13px;color:var(--naranja-o);white-space:normal;text-align:right;max-width:11em}
+.plato p{font-size:14.5px;line-height:1.5;color:var(--suave);margin-top:5px;max-width:34em}
+.var{list-style:none;padding:0;margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 8px}
+.var li{display:flex;align-items:baseline;gap:8px;font-size:14.5px;background:var(--papel);border-radius:8px;padding:6px 10px}
+.var .pr{font-size:14.5px}
+.var .pr.ask{max-width:none}
+.pie-carta{max-width:1180px;margin:26px auto 0;padding:0 var(--m);display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.pie-carta p{font-size:13.5px;color:var(--suave);max-width:38em}
+
+/* PLATOS · D */
+.tira{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--m);scrollbar-width:none}
+.tira::-webkit-scrollbar{display:none}
+.tira figure{flex:0 0 78vw;margin:0;scroll-snap-align:center;border-radius:14px;overflow:hidden}
+.tira img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+.platos-sec{padding:clamp(56px,7vw,96px) 0 0}
+.platos-sec .cab{padding:0 var(--m);margin-bottom:28px;max-width:1280px;margin-left:auto;margin-right:auto}
+@media (min-width:900px){.tira{display:grid;grid-template-columns:repeat(4,1fr);align-items:start;overflow:visible;max-width:1280px;margin:0 auto}.tira figure:nth-child(even){margin-top:46px}.tira figure{flex:none}}
+
+/* SEPARADOR · B */
+.sep{position:relative;height:88svh;min-height:520px;margin-top:clamp(72px,10vw,140px);background:var(--noche);color:var(--crema);overflow:hidden}
+.sep video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sep::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--naranja) 0,rgba(18,48,46,.5) 3%,rgba(31,75,71,.6) 9%,rgba(31,75,71,.3) 24%,rgba(31,75,71,.08) 40%,transparent 50%)}
+.sep .bloque{position:absolute;z-index:2;left:var(--m);right:var(--m);bottom:clamp(40px,8vh,84px);text-align:center;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.sep h2{font-size:clamp(2rem,4vw,3.4rem)}
+.sep small{display:block;margin-top:12px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+
+/* RESPIRO · E */
+.respiro{background:var(--naranja);color:var(--noche)!important;color:var(--crema);text-align:center;padding:clamp(64px,10vw,130px) var(--m) clamp(80px,11vw,150px)}
+.respiro blockquote{font-family:var(--t);font-size:clamp(2rem,5.4vw,4.2rem);line-height:1.1;max-width:14em;margin:0 auto}
+.respiro blockquote em{font-style:normal;color:var(--crema)}
+.respiro cite{display:block;margin-top:22px;font:500 11.5px/1.5 var(--x);letter-spacing:.2em;text-transform:uppercase;color:var(--noche);font-style:normal}
+
+/* EL LUGAR · D escalonada */
+.lugar{display:grid;gap:clamp(30px,5vw,70px);padding:0 var(--m);max-width:1280px;margin:0 auto;align-items:center}
+.trio{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.trio figure{margin:0;border-radius:14px;overflow:hidden}
+.trio img{width:100%;height:100%;object-fit:cover}
+.trio figure:nth-child(1){grid-row:span 2}
+.trio figure:nth-child(1) img{aspect-ratio:auto}
+.trio figure:nth-child(2) img,.trio figure:nth-child(3) img{aspect-ratio:1/1}
+.lugar .txt p{margin-top:16px;max-width:32em;color:var(--suave)}
+@media (min-width:900px){.lugar{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+
+/* DATOS · F */
+.datos{background:var(--papel);padding:clamp(64px,9vw,120px) var(--m)}
+.datos .g{display:grid;grid-template-columns:1fr 1fr;gap:34px 20px;max-width:1180px;margin:0 auto}
+.datos b{display:block;font-family:var(--t);font-weight:400;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1}
+.datos span.e{display:block;margin-top:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);max-width:16em}
+.datos .fuente{max-width:1180px;margin:34px auto 0;font-size:12.5px;color:var(--suave)}
+@media (min-width:860px){.datos .g{grid-template-columns:repeat(4,1fr)}}
+
+/* NOCHE · C oscura */
+.noche{background:var(--noche);color:var(--crema)}
+.noche .in{display:grid;gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(72px,10vw,140px) var(--m);max-width:1280px;margin:0 auto}
+.noche figure{width:100%;margin:0;border-radius:14px;overflow:hidden}
+.noche img{width:100%;height:auto;aspect-ratio:720/620;object-fit:cover}
+.noche p{margin-top:16px;max-width:32em;color:rgba(255,246,233,.82)}
+.noche .sec-ceja{color:var(--naranja-c)}
+.noche ul{list-style:none;padding:0;margin:22px 0 28px;border-top:1px solid rgba(255,246,233,.2)}
+.noche li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,246,233,.2);font-size:15.5px}
+.noche li b{font-weight:500;color:var(--naranja-c)}
+@media (min-width:900px){.noche .in{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.noche figure{order:2;max-width:720px;justify-self:end}}
+
+/* RESERVA Y LLEGAR */
+.reserva{padding:clamp(72px,10vw,140px) var(--m);max-width:1280px;margin:0 auto;display:grid;gap:clamp(36px,5vw,80px)}
+.reserva .txt p{margin-top:16px;color:var(--suave);max-width:32em}
+form{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:480px}
+form label{display:grid;gap:6px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+form label:first-child{grid-column:1/-1}
+form input,form select{font:500 16px/1 var(--x);color:var(--tinta);background:#fff;border:1px solid var(--linea);border-radius:10px;height:50px;padding:0 12px;width:100%;min-width:0;-webkit-appearance:none;appearance:none}
+form .boton{grid-column:1/-1;border:0}
+.otros{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:15px}
+.otros a{text-underline-offset:4px}
+.llegar h3{font-size:clamp(1.4rem,2.2vw,1.8rem);margin-bottom:10px}
+.llegar address{font-style:normal;color:var(--tinta);max-width:30em}
+.llegar dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0 22px;font-size:15.5px}
+.llegar dt{color:var(--suave)}
+.llegar dd{margin:0;font-weight:500}
+.mapa{display:block;border:0;width:100%;min-width:100%;height:340px;border-radius:14px;filter:grayscale(.2)}
+@media (min-width:900px){.reserva{grid-template-columns:1fr 1fr}}
+
+footer{background:var(--verde);color:var(--crema);padding:54px var(--m) 110px;font-size:14px}
+footer .f{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-end}
+footer img{width:150px;height:auto;margin-bottom:12px}
+footer a{text-underline-offset:4px}
+footer .nota{max-width:1280px;margin:30px auto 0;padding-top:20px;border-top:1px solid rgba(255,246,233,.18);font-size:12.5px;opacity:.8}
+
+.wa-flota{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;width:58px;height:58px;border-radius:50%;background:#1fa855;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .25s}
+.wa-flota:hover{transform:scale(1.06)}
+.wa-flota svg{width:30px;height:30px}
+
+.js .revela{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .revela{opacity:1;transform:none;transition:none}}
+
+.tag{display:block;font:600 11px/1.3 var(--x);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--naranja-o);margin-top:4px}
+.sello img{height:34px;width:auto}
+h2{color:var(--verde)} .osc h2,.sep h2,.noche h2{color:var(--crema)} h2 i{color:var(--naranja)} .osc h2 i{color:var(--naranja-c)}
+.hoy img{aspect-ratio:4/5}
+.noche img{aspect-ratio:4/5}
+.tabs button[aria-selected="true"]{background:var(--verde);color:var(--crema);border-color:var(--verde)}
+.hh{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:18px;padding:10px 16px;border-radius:12px;background:var(--papel);font-size:15px}
+.hh b{white-space:nowrap;font-family:var(--t);font-weight:400;font-size:20px;color:var(--naranja-o)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.500 1.700 6.400L3 29l6.800-1.700c1.900 1 4 1.600 6.200 1.600 7.200 0 13-5.800 13-13S23.200 3 16 3zm0 23.600c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4c-1.100-1.700-1.700-3.700-1.700-5.700C5.100 10 10 5.200 16 5.200S26.900 10 26.900 16 22 26.600 16 26.600zm6-7.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.2-.2.300-.8 1.100-1 1.300-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7.100-.1.300-.4.5-.6.200-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.800-1-2.400-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.500c.2.200 2.400 3.700 5.800 5.200.8.400 1.500.6 2 .700.800.300 1.600.200 2.200.100.700-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.1-.3-.2-.600-.4z"/></symbol></svg>
+<div class="franja">Propuesta para Grow · Rama Lab</div>
+
+<header class="cabecera" id="cabecera">
+  <a class="sello" href="#inicio" aria-label="Grow"><img src="fotos/logo-linea.png" width="736" height="248" alt="Grow"></a>
+  <a class="boton claro cab-carta" href="#carta"><span data-lang="es">La carta</span><span data-lang="en">Menu</span></a>
+  <div class="idioma" role="group" aria-label="Idioma"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><i></i><span data-lang="es">Menú</span><span data-lang="en">Menu</span></button>
+</header>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav>
+    <a href="#cocina"><span data-lang="es">La cocina</span><span data-lang="en">The kitchen</span></a>
+    <a href="#carta"><span data-lang="es">La carta</span><span data-lang="en">The menu</span></a>
+    <a href="#lugar"><span data-lang="es">Frente al mar</span><span data-lang="en">By the ocean</span></a>
+    <a href="#bar"><span data-lang="es">El bar</span><span data-lang="en">The bar</span></a>
+    <a href="#grupos"><span data-lang="es">Grupos</span><span data-lang="en">Groups</span></a>
+    <a href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <small><span data-lang="es">Lunes a sábado · 12 md a 9 pm · Happy hour de 3 a 5</span><span data-lang="en">Monday to Saturday · 12 to 9 pm · Happy hour 3 to 5</span></small>
+</div>
+
+<main>
+<section class="hero" id="inicio">
+  <video class="v-celu" data-hero autoplay muted loop playsinline poster="hero-vertical.jpg" src="hero-vertical.mp4"></video>
+  <video class="v-pc" data-hero autoplay muted loop playsinline poster="hero-horizontal.jpg" src="hero-horizontal.mp4"></video>
+  <div class="bloque">
+    <p class="ceja">Wellness Kitchen &amp; Bar · Puerto Viejo</p>
+    <h1><img class="logo" src="fotos/logo.png" width="736" height="630" alt="Grow · eat, drink, plant"></h1>
+    <p class="bajada"><span data-lang="es">Cocina vegetariana y vegana, coctelería botánica y el Caribe enfrente.</span><span data-lang="en">Vegetarian and vegan kitchen, herbal mixology and the Caribbean in front of you.</span></p>
+    <a class="boton lleno" href="#carta"><span data-lang="es">Ver la carta</span><span data-lang="en">See the menu</span></a>
+  </div>
+</section>
+
+<div class="cinta"><div>
+  <span class="c"><span data-lang="es">Happy hour <b>de 3 a 5</b></span><span data-lang="en">Happy hour <b>3 to 5</b></span></span>
+  <span class="c"><span data-lang="es">Vegetariano y vegano</span><span data-lang="en">Vegetarian &amp; vegan</span></span>
+  <span class="c"><span data-lang="es">Opciones sin gluten</span><span data-lang="en">Gluten-free options</span></span>
+  <span class="c"><span data-lang="es">Mocktails botánicos</span><span data-lang="en">Botanical mocktails</span></span>
+  <span class="c"><span data-lang="es">Frente a las piscinas naturales</span><span data-lang="en">In front of the natural pools</span></span>
+</div></div>
+
+<section class="aire" id="cocina">
+  <div class="hoy">
+    <figure class="revela"><img src="fotos/carta-tacos.jpg" width="1125" height="2000" loading="lazy" alt="Tacos de hongos ostra crujientes con repollo, cebolla encurtida y crema de aguacate" data-alt-en="Crispy oyster mushroom tacos with slaw, pickled onion and avocado cream"></figure>
+    <div class="txt revela">
+      <p class="ceja sec-ceja"><span data-lang="es">La cocina</span><span data-lang="en">The kitchen</span></p>
+      <h2><span data-lang="es">Comida de verdad, <i>hecha de plantas</i></span><span data-lang="en">Real food, <i>made from plants</i></span></h2>
+      <p data-lang="es">Ingredientes naturales, salsas hechas en casa y platos para compartir. Casi todo tiene su versión vegana y hay opciones sin gluten.</p>
+      <p data-lang="en">Natural ingredients, house-made sauces and plates to share. Almost everything has a vegan version and there are gluten-free options.</p>
+      <ul>
+        <li><span>Carrot Lox Bruschetta</span><b>₡4.900</b></li>
+        <li><span>Oyster Mushroom Tacos</span><b>₡8.500</b></li>
+        <li><span>Patty Party</span><b>₡6.500</b></li>
+      </ul>
+      <a class="boton linea" href="#carta" data-tab="principales"><span data-lang="es">Ver los principales</span><span data-lang="en">See the mains</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="carta" id="carta">
+  <div class="cab">
+    <div>
+      <p class="ceja sec-ceja"><span data-lang="es">La carta completa</span><span data-lang="en">The full menu</span></p>
+      <h2><span data-lang="es">Eat, drink, <i>plant</i></span><span data-lang="en">Eat, drink, <i>plant</i></span></h2>
+    </div>
+    <p data-lang="es">Elige una sección. Precios en colones, con el 13&nbsp;% de IVA incluido; el 10&nbsp;% de servicio se suma aparte.</p>
+    <p data-lang="en">Pick a section. Prices in Costa Rican colones, 13&nbsp;% tax included; the 10&nbsp;% service charge is added separately.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Secciones de la carta"><!--TABS--></div>
+  <div class="hoja"><!--PANELES--></div>
+  <div class="pie-carta">
+    <p data-lang="es">¿Alergias, sin gluten o cien por ciento vegano? Pregúntanos por cualquier plato antes de venir.</p>
+    <p data-lang="en">Allergies, gluten free or fully vegan? Ask us about any dish before you come.</p>
+    <a class="boton linea" href="#" data-wa="carta"><svg aria-hidden="true"><use href="#wa"/></svg><span data-lang="es">Pregunta por un plato</span><span data-lang="en">Ask about a dish</span></a>
+  </div>
+</section>
+
+<section class="platos-sec" id="platos">
+  <div class="cab revela">
+    <p class="ceja sec-ceja"><span data-lang="es">Lo que sale de la cocina</span><span data-lang="en">Out of the kitchen</span></p>
+    <h2><span data-lang="es">Colores que <i>se comen</i></span><span data-lang="en">Colour you <i>can eat</i></span></h2>
+  </div>
+  <div class="tira">
+    <figure class="revela"><img src="fotos/carta-nuggets.jpg" width="1125" height="2000" loading="lazy" alt="Crispy Mushroom Nuggets con su salsa" data-alt-en="Crispy Mushroom Nuggets with their sauce"></figure>
+    <figure class="revela"><img src="fotos/bowl-latino.jpg" width="1080" height="1350" loading="lazy" alt="Bowl Latino con aguacate, frijoles y salsas aparte" data-alt-en="Bowl Latino with avocado, beans and sauces on the side"></figure>
+    <figure class="revela"><img src="fotos/carrot-lox.jpg" width="720" height="1280" loading="lazy" alt="Carrot Lox Bruschetta recién armada en la cocina" data-alt-en="Carrot Lox Bruschetta just plated in the kitchen"></figure>
+    <figure class="revela"><img src="fotos/burrata.jpg" width="720" height="1280" loading="lazy" alt="Burrata Cheese Salad con reducción balsámica" data-alt-en="Burrata Cheese Salad with balsamic glaze"></figure>
+  </div>
+</section>
+
+<section class="sep" id="mar">
+  <video class="v-celu" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-vertical.jpg" src="red-frog-costa-palmeras-seguimiento-vertical.mp4"></video>
+  <video class="v-pc" data-auto muted loop playsinline preload="none" poster="red-frog-costa-palmeras-seguimiento-horizontal.jpg" src="red-frog-costa-palmeras-seguimiento-horizontal.mp4"></video>
+  <div class="bloque">
+    <h2><span data-lang="es">Donde empieza el mar</span><span data-lang="en">Where the ocean begins</span></h2>
+    <small><span data-lang="es">Toma de dron de muestra de Rama Lab, filmada en Bocas del Toro</span><span data-lang="en">Sample drone shot by Rama Lab, filmed in Bocas del Toro</span></small>
+  </div>
+</section>
+
+<section class="respiro">
+  <blockquote><span data-lang="es">«Si vienes a Puerto Viejo, tienes que parar aquí <em>sí o sí.</em>»</span><span data-lang="en">“If you come to Puerto Viejo, you have to stop here, <em>no matter what.</em>”</span></blockquote>
+  <cite><span data-lang="es">De una reseña en Google · 4,8 con 557 reseñas</span><span data-lang="en">From a Google review · 4.8 with 557 reviews</span></cite>
+</section>
+
+<section class="aire" id="lugar">
+  <div class="lugar">
+    <div class="trio">
+      <figure class="revela"><img src="fotos/terraza.jpg" width="720" height="1280" loading="lazy" alt="El salón abierto de Grow, con las mesas mirando al mar" data-alt-en="Grow's open dining room, with the tables facing the sea"></figure>
+      <figure class="revela"><img src="fotos/playa-luces.jpg" width="720" height="720" loading="lazy" alt="La playa frente a Grow, con las luces colgadas entre las palmeras" data-alt-en="The beach in front of Grow, with string lights between the palm trees"></figure>
+      <figure class="revela"><img src="fotos/atardecer.jpg" width="720" height="720" loading="lazy" alt="Atardecer entre palmeras frente a Grow" data-alt-en="Sunset through the palm trees in front of Grow"></figure>
+    </div>
+    <div class="txt revela">
+      <p class="ceja sec-ceja"><span data-lang="es">El lugar</span><span data-lang="en">The place</span></p>
+      <h2><span data-lang="es">Al final de la calle, <i>el Caribe</i></span><span data-lang="en">At the end of the road, <i>the Caribbean</i></span></h2>
+      <p data-lang="es">Un salón abierto sobre la arena, en el centro de Puerto Viejo y justo frente a las piscinas naturales. Para almorzar después del mar, quedarte toda la tarde y ver caer el sol con un trago en la mano.</p>
+      <p data-lang="en">An open dining room on the sand, in the centre of Puerto Viejo and right in front of the natural pools. For lunch after a swim, a long afternoon and watching the sun go down with a drink in your hand.</p>
+      <p class="hh"><b>Happy hour</b><span data-lang="es">todos los días que abrimos, de 3 a 5 pm</span><span data-lang="en">every day we open, 3 to 5 pm</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="datos" id="datos">
+  <div class="g">
+    <div class="revela"><b>4,8</b><span class="e"><span data-lang="es">en Google</span><span data-lang="en">on Google</span></span></div>
+    <div class="revela"><b>557</b><span class="e"><span data-lang="es">reseñas</span><span data-lang="en">reviews</span></span></div>
+    <div class="revela"><b>101</b><span class="e"><span data-lang="es">reseñas que nombran la playa</span><span data-lang="en">reviews that mention the beach</span></span></div>
+    <div class="revela"><b>8</b><span class="e"><span data-lang="es">salsas de la casa, veganas y sin gluten</span><span data-lang="en">house sauces, vegan and gluten free</span></span></div>
+  </div>
+  <p class="fuente"><span data-lang="es">Google Maps, 30 de diciembre de 2026. Lo que más nombran las reseñas: playa, cocteles, burritos, atardecer y smoothies.</span><span data-lang="en">Google Maps, December 30, 2026. What reviews mention most: the beach, cocktails, burritos, sunset and smoothies.</span></p>
+</section>
+
+<section class="noche osc" id="bar">
+  <div class="in">
+    <figure class="revela"><img src="fotos/carta-coctel-claro.jpg" width="1125" height="2000" loading="lazy" alt="Coctel de la casa con espuma, naranja y romero" data-alt-en="House cocktail with foam, orange and rosemary"></figure>
+    <div class="txt revela">
+      <p class="ceja sec-ceja"><span data-lang="es">El bar</span><span data-lang="en">The bar</span></p>
+      <h2><span data-lang="es">Coctelería <i>botánica</i></span><span data-lang="en">Herbal <i>mixology</i></span></h2>
+      <p data-lang="es">Infusiones y jarabes hechos en casa, mocktails con elixires de Anima Mundi, cerveza artesanal de barril y vinos orgánicos. Con alcohol o sin él, frente al mar.</p>
+      <p data-lang="en">House-made infusions and syrups, mocktails with Anima Mundi elixirs, craft beer on tap and organic wines. With or without alcohol, in front of the sea.</p>
+      <ul>
+        <li><span data-lang="es">Mocktails botánicos</span><span data-lang="en">Botanical mocktails</span><b>₡5.200</b></li>
+        <li><span data-lang="es">Cocteles de la casa</span><span data-lang="en">House cocktails</span><b>₡5.500</b></li>
+        <li><span data-lang="es">Cocteles de autor</span><span data-lang="en">Signature cocktails</span><b>₡7.000</b></li>
+      </ul>
+      <a class="boton linea" href="#carta" data-tab="cocteles"><span data-lang="es">Ver los cocteles</span><span data-lang="en">See the cocktails</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="reserva" id="grupos">
+  <div class="txt revela">
+    <p class="ceja sec-ceja"><span data-lang="es">Grupos y atardeceres</span><span data-lang="en">Groups and sunsets</span></p>
+    <h2><span data-lang="es">¿Vienen varios? <i>Avísanos antes</i></span><span data-lang="en">Coming with a group? <i>Tell us first</i></span></h2>
+    <p data-lang="es">Escríbenos el día, la hora y cuántos son, y te contestamos por WhatsApp. El mensaje sale armado.</p>
+    <p data-lang="en">Send us the day, the time and how many you are, and we'll answer on WhatsApp. The message is written for you.</p>
+    <form id="form-reserva">
+      <label><span data-lang="es">Día</span><span data-lang="en">Day</span><input type="date" id="fecha" required></label>
+      <label><span data-lang="es">Hora</span><span data-lang="en">Time</span><select id="hora"><option>12:00 md</option><option>1:00 pm</option><option>2:00 pm</option><option>3:00 pm</option><option>4:00 pm</option><option selected>5:00 pm</option><option>6:00 pm</option><option>7:00 pm</option><option>8:00 pm</option></select></label>
+      <label><span data-lang="es">Personas</span><span data-lang="en">Guests</span><select id="personas"><option>2</option><option>4</option><option selected>6</option><option>8</option><option>10</option><option>12</option><option>15</option><option>20</option></select></label>
+      <button class="boton lleno" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg><span data-lang="es">Avisar por WhatsApp</span><span data-lang="en">Message us on WhatsApp</span></button>
+    </form>
+    <div class="otros">
+      <a href="tel:+50686217337"><span data-lang="es">Llamar al 8621&nbsp;7337</span><span data-lang="en">Call 8621&nbsp;7337</span></a>
+      <a href="https://www.instagram.com/growpuertoviejo/" target="_blank" rel="noopener">@growpuertoviejo</a>
+    </div>
+  </div>
+  <div class="llegar revela" id="llegar">
+    <h3><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></h3>
+    <address><span data-lang="es">Frente al mar, en el centro de Puerto Viejo de Talamanca, justo frente a las piscinas naturales. Limón, Costa Rica.</span><span data-lang="en">Beachfront, in the centre of Puerto Viejo de Talamanca, right in front of the natural pools. Limón, Costa Rica.</span></address>
+    <dl>
+      <dt><span data-lang="es">Horario</span><span data-lang="en">Hours</span></dt><dd><span data-lang="es">Lunes a sábado, de 12 md a 9 pm</span><span data-lang="en">Monday to Saturday, 12 to 9 pm</span></dd>
+      <dt>Happy hour</dt><dd><span data-lang="es">De 3 a 5 pm</span><span data-lang="en">3 to 5 pm</span></dd>
+      <dt><span data-lang="es">Cocina</span><span data-lang="en">Kitchen</span></dt><dd><span data-lang="es">Vegetariana, con opción vegana y sin gluten</span><span data-lang="en">Vegetarian, with vegan and gluten-free options</span></dd>
+    </dl>
+    <iframe class="mapa" loading="lazy" title="Mapa de Grow en Puerto Viejo" src="https://www.google.com/maps?q=Grow+Puerto+Viejo+de+Talamanca&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="f">
+    <div>
+      <img src="fotos/logo-linea.png" width="736" height="248" alt="Grow" loading="lazy">
+      <p>Wellness Kitchen &amp; Bar · Puerto Viejo de Talamanca</p>
+    </div>
+    <p><a href="https://www.instagram.com/growpuertoviejo/" target="_blank" rel="noopener">Instagram</a> · <a href="tel:+50686217337">+506 8621 7337</a></p>
+  </div>
+  <p class="nota"><span data-lang="es">Esta página es una propuesta de diseño de Rama Lab para Grow, armada con su carta y sus videos públicos. No es su web oficial.</span><span data-lang="en">This page is a design proposal by Rama Lab for Grow, built from their public menu and videos. It is not their official website.</span> <!-- admin:inicio --><!-- admin:fin --></p>
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50686217337', CLAVE='grow-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var MSG={
+    general:{es:'¡Hola Grow! Vi su página y quiero hacerles una consulta.',en:'Hi Grow! I saw your page and I have a question.'},
+    carta:{es:'¡Hola Grow! Vi la carta en su página y quiero preguntar por un plato: ',en:'Hi Grow! I saw the menu on your page and I\'d like to ask about a dish: '}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa');abrir(MSG[k][lang()],k)})});
+
+  var imgs=[].slice.call(document.querySelectorAll('img[data-alt-en]'));
+  imgs.forEach(function(i){i.setAttribute('data-alt-es',i.alt)});
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    imgs.forEach(function(i){i.alt=i.getAttribute('data-alt-'+l)});try{localStorage.setItem(CLAVE,l)}catch(e){}}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')), pans=[].slice.call(document.querySelectorAll('.panel'));
+  function tab(id,mover){tabs.forEach(function(t){var s=t.id==='tab-'+id;t.setAttribute('aria-selected',s?'true':'false');if(s&&mover&&t.scrollIntoView){var c=t.parentNode;c.scrollLeft=t.offsetLeft-c.offsetLeft-24}});
+    pans.forEach(function(p){p.classList.toggle('activo',p.id==='p-'+id)});try{if(window.gtag)gtag('event','carta',{seccion:id})}catch(e){}}
+  tabs.forEach(function(t){t.addEventListener('click',function(){tab(t.id.slice(4),true)})});
+  document.querySelectorAll('[data-tab]').forEach(function(a){a.addEventListener('click',function(){tab(a.getAttribute('data-tab'),true)})});
+
+  var ahora=new Date(Date.now()-6*36e5), hoy=ahora.toISOString().slice(0,10), fecha=document.getElementById('fecha');
+  fecha.min=hoy;fecha.value=hoy;
+  document.getElementById('form-reserva').addEventListener('submit',function(e){e.preventDefault();
+    var f=fecha.value||hoy,p=f.split('-'),dia=p[2]+'/'+p[1]+'/'+p[0],h=document.getElementById('hora').value,n=document.getElementById('personas').value;
+    abrir(lang()==='es'?'¡Hola Grow! Vi su página y queremos ir '+n+' personas el '+dia+' a las '+h+'. ¿Tienen lugar?':'Hi Grow! I saw your page and we\'d like to come, '+n+' people, on '+dia+' at '+h+'. Do you have room for us?','grupos')});
+
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>29);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  document.querySelectorAll('video[data-hero]').forEach(function(v){if(getComputedStyle(v).display==='none'){v.removeAttribute('autoplay');v.pause();v.preload='none'}else if(rm){v.removeAttribute('autoplay');v.pause()}});
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(!rm&&IO){var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(getComputedStyle(v).display==='none')return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});rev.forEach(function(e){or.observe(e)})}
+})();
+</script>
+</body>
+</html>

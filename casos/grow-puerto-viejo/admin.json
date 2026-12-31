@@ -1,0 +1,52 @@
+{
+  "slug": "grow-puerto-viejo",
+  "marca": "Grow",
+  "acento": "#f5821f",
+  "oscuro": "#12302e",
+  "fondo": "#fff6e9",
+  "display": "\"Caprasimo\",Georgia,serif",
+  "texto": "\"Montserrat\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Caprasimo&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Mensajes por WhatsApp",
+    "en": "WhatsApp messages"
+  },
+  "items_titulo": {
+    "es": "Qué miran más de la carta",
+    "en": "Most viewed menu sections"
+  },
+  "items": [
+    {
+      "es": "Principales",
+      "en": "Mains"
+    },
+    {
+      "es": "Entradas",
+      "en": "Starters"
+    },
+    {
+      "es": "Cocteles",
+      "en": "Cocktails"
+    },
+    {
+      "es": "Mocktails",
+      "en": "Mocktails"
+    },
+    {
+      "es": "Smoothies y superfood lattes",
+      "en": "Smoothies and superfood lattes"
+    },
+    {
+      "es": "Grupos",
+      "en": "Groups"
+    },
+    {
+      "es": "Cómo llegar",
+      "en": "Find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "grow-idioma"
+}
