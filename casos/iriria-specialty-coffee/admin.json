@@ -1,0 +1,48 @@
+{
+  "slug": "iriria-specialty-coffee",
+  "marca": "Iriria Specialty Coffee",
+  "acento": "#c9a23a",
+  "oscuro": "#16130f",
+  "fondo": "#f5f0e4",
+  "display": "\"Josefin Sans\",\"Century Gothic\",sans-serif",
+  "texto": "\"DM Sans\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&family=DM+Sans:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Escribir por WhatsApp",
+    "en": "Message on WhatsApp"
+  },
+  "items_titulo": {
+    "es": "Lo más visto",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "La carta explicada",
+      "en": "The menu, explained"
+    },
+    {
+      "es": "Coffee House · Puerto Viejo",
+      "en": "Coffee House · Puerto Viejo"
+    },
+    {
+      "es": "Coffee Truck · Playa Cocles",
+      "en": "Coffee Truck · Playa Cocles"
+    },
+    {
+      "es": "Ropa Iriria Apparel",
+      "en": "Iriria Apparel"
+    },
+    {
+      "es": "Eventos y talleres",
+      "en": "Events and workshops"
+    },
+    {
+      "es": "El origen del café",
+      "en": "Where the coffee comes from"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "iriria-idioma"
+}

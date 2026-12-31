@@ -1,11 +1,11 @@
 {
   "slug": "iriria-specialty-coffee",
   "creado": "2026-12-31T01:27:41+00:00",
-  "actualizado": "2026-12-31T01:37:05+00:00",
-  "siguiente": "arquitecto",
-  "en_curso": "arquitecto",
-  "rondas": 0,
-  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "actualizado": "2026-12-31T01:50:10+00:00",
+  "siguiente": "comunicador",
+  "en_curso": "comunicador",
+  "rondas": 1,
+  "nota": "APROBADA; URL en url.txt",
   "historial": [
     {
       "fecha": "2026-12-31T01:27:41+00:00",
@@ -42,6 +42,27 @@
       "fecha": "2026-12-31T01:37:05+00:00",
       "accion": "tomar",
       "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-31T01:45:00+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: en PC el cartel luminoso de Eventos salía recortado y las cerezas estiradas (991 px a 806x720)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T01:50:10+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T01:50:10+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
     }
   ]
 }
