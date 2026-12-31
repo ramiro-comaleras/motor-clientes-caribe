@@ -1,0 +1,54 @@
+{
+  "slug": "sol-del-caribe",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Sol del Caribe",
+  "instagram": "resta_soldelcaribe",
+  "lugar": "Playa Cocles, Puerto Viejo de Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-02-22",
+      "hasta": "2027-02-24",
+      "pasos": [
+        {
+          "fecha": "2027-02-22",
+          "texto": "Lun 22: seguí @resta_soldelcaribe y me gusta al posteo 6 (la fachada de noche). https://www.instagram.com/p/DgO2aP0O-N4/"
+        },
+        {
+          "fecha": "2027-02-23",
+          "texto": "Mar 23: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el capuchino). Mirar sus historias. https://www.instagram.com/p/Dg76fmIPkV0/"
+        },
+        {
+          "fecha": "2027-02-24",
+          "texto": "Mié 24: me gusta al posteo 1 (la música en vivo). Mirar sus historias. https://www.instagram.com/p/Dhep36RPN5t/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-02-24",
+      "hasta": "2027-02-27"
+    },
+    "t4": {
+      "tope": "2027-03-02"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-02-22"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

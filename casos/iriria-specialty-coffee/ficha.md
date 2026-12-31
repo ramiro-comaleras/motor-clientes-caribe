@@ -1,0 +1,27 @@
+FICHA — Iriria Specialty Coffee (en Instagram: «Iriria Specialty Coffee Shop & Truck»; en Google: «Iriria Specialty Coffee House» e «Iriria Specialty Coffee Truck»)
+Tipo: cafetería de especialidad con dos locales (Google: «Cafetería») · Lugar: Puerto Viejo de Talamanca centro (Coffee House) y Playa Cocles (Coffee Truck), Limón · País: Costa Rica
+Web: no tiene. En las dos fichas de Google, «Sitio web» es su Instagram. iriria.com está en venta y no es de ellos (buscador, 30-dic); iriria.cr, iririacoffee.com, iririacafe.com e iririacafeteria.com no existen (probados el 30-dic-2026).
+Instagram: @iriria_cafeteria · seguidores: 11 mil (11.078) · 571 publicaciones · 222 seguidos · último posteo: 26-dic-2026 · bio (leída entera el 30-dic-2026 desde el navegador de la Mac): «Primera Cafeteria De Especialidad en el Caribe 🇨🇷 / Eventos • Talleres • Experiencias / 📍Dos locaciones: Playa Cocles & Puerto Viejo Centro» · link en bio: dos enlaces, los dos a Google Maps («Coffee Truck Playa Cocles» y «Coffee House Puerto Viejo») · destacadas: Cycling Club PV, Girly Club, Cocles, Coffee House, 3ANIVERSARIO, CuandoPerreabas, Chamán Mercadit, 2doAniversario (no se abrieron)
+Reserva hoy: no corresponde mesa (es cafetería al paso). Lo que sí se pide es por mensaje directo: ropa de la marca con envío, barra de café para eventos y talleres. No hay carta en línea, ni tienda, ni formulario, ni botón de WhatsApp.
+Quién decide: no aparece con nombre. Google marca la Coffee House como «Se identifica como mujer empresaria». El posteo del 4.º aniversario (13-sep-2026) muestra a una mujer y un hombre frente al cartel, sin nombres. Reseñas de Google nombran a «Manuel» / «Manu» como quien explica cada café («una persona con demasiado conocimiento sobre café»). El equipo que aparece en los reels: Tony, Joseph, Ives.
+Contacto público: WhatsApp +506 8308 9181 (al pie de su carta impresa y teléfono de las dos fichas de Google) · segundo número +506 8707 0543 (en su aviso de búsqueda de personal del 6-oct-2026 y en el directorio Puerto Viejo Satellite) · correo: no aparece
+Google: Coffee House 4,6 · 179 reseñas (151 de 5 estrellas) · Coffee Truck 4,8 · 150 reseñas (30-dic-2026)
+Qué vende:
+- Café de especialidad. Carta impresa «Iriria Specialty Coffee Shop» (foto en su posteo del 26-oct-2026, en parte tapada por el texto del posteo; precios en colones, «10 % de servicio no incluido»):
+  - Cafés cortos (caliente / frío): espresso sencillo ₡1.600 · espresso doble ₡1.800 / ₡2.100 · cortado 4 oz ₡2.100 / ₡2.500 · macchiato 4 oz ₡2.100 / ₡2.500
+  - Cafés medianos: short black 5 oz ₡2.000 · flat white 6 oz ₡2.600 / ₡2.800
+  - Cafés largos: americano ₡2.200 / ₡2.500 · cappuccino, latte, café con leche, mocachino, dirty chai y black gold (precios tapados en la foto: no se pudieron leer con certeza)
+  - Lattes especiales, «hechos en casa con especias locales orgánicas de la montaña de Talamanca» (caliente 9 oz ₡2.800 / frío 16 oz ₡3.100): cacao oscuro 100 % · golden milk (cúrcuma, canela, jengibre) · chai tea (nuez moscada, canela, jengibre) · sagrado spice (cacao 100 % + chai)
+  - Extra: leche de almendra hecha en casa (precio no se lee)
+- Además, según sus posteos: café filtrado (V60, Chemex, AeroPress), cold brew (solo, con agua de pipa o con tónica), matcha (Matcha Pipa Cloud, matcha lavanda según una reseña), iced latte.
+- Brunch todo el día en la Coffee House (desde el 6-nov-2026; «seguimos trabajando en más opciones»): se ve un croissant relleno con salsa. La carta de brunch no se pudo leer.
+- Café de origen: trabajan directo con productores de La Joya, San Pablo de León Cortés (posteo del 17-sep-2026). Venden bolsas de café (se ven en los reels; precio no aparece).
+- Ropa «Iriria Apparel»: camisetas, crop tops, hoodies, bolsos y gorras. Camiseta Cocles ₡23.000 (posteo del 11-dic-2026). En el local del centro y con envío por Correos de Costa Rica.
+- Barra de café para eventos («si tienes un evento y quisieras llevar una barra de café al estilo IRIRIA, envíanos un mensaje», 3-dic-2026). Cafetería oficial de los talleres del Azúcar Fest 2026.
+- Pasaporte del Café de Especialidad (3.ª edición, ₡8.000), punto de venta en Limón.
+- Comunidad: Cycling Club PV, Girly Club, noches de música (20-nov-2026 en Cocles).
+Horario: Coffee House, todos los días de 8 a. m. a 7 p. m. (Google y posteos). Coffee Truck, según Google: lunes a viernes 9:30 a. m. a 6 p. m., sábado y domingo hasta 6:30 p. m.; según sus posteos: «8am a 6:30pm» (28-sep), «8:30am a 6:30pm» (7-sep) y «8am a 7pm en nuestras dos cafeterías» (1-sep).
+Por qué la frena: 11 mil seguidores, 329 reseñas entre los dos locales y contenido muy bueno, pero todo termina en Google Maps o en un mensaje directo. La carta solo existe en una hoja plastificada, y ellos mismos postean que la gente no la entiende.
+Oportunidad para Rama Lab: web con la carta explicada (español e inglés), los dos locales con su horario y mapa, y pedidos por WhatsApp con el mensaje escrito para ropa, eventos y talleres · video con dron de Cocles y del pueblo (Rama va a estar ahí) · asistente de WhatsApp para pedidos de ropa y eventos
+Descartadas: no corresponde (marca elegida por Rama el 30-dic-2026 de la lista del viaje al Caribe sur de Costa Rica)
+Fuente: busquedas/2026-12-30-viaje-caribe-sur-cr/ · fichas de Google Maps y embed público de Instagram vistos el 30-dic-2026 desde la nube, sin sesión; bio, enlaces y grilla leídos ese día en el navegador de la Mac (radiografia/google-maps.json, perfil-ig-embed.json, fotos-ig/indice.json)

@@ -1,0 +1,52 @@
+{
+  "slug": "nanku-puerto-viejo",
+  "marca": "Nanku",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tu carta entera en una sola página",
+  "bajada": "Una página con tu carta completa y sus precios, en español y en inglés, con el plato del día, el horario, el mapa y botones de WhatsApp, para poner en tu Instagram y en tu ficha de Google.",
+  "vimos": [
+    {
+      "titulo": "Tu carta es una presentación de 10 páginas",
+      "dato": "El enlace de tu Instagram abre una presentación de Canva que en el celular empieza en la tapa y se pasa de a una página. Las descripciones se ven de unos 6 px de alto en una pantalla de 390 px.",
+      "fuente": "Tu carta en Canva, abierta en un celular"
+    },
+    {
+      "titulo": "Tu ficha de Google no enlaza a la carta",
+      "dato": "Tienes 4,3 con 1.626 reseñas y 862 fotos en Google Maps. La ficha no tiene sitio web y muestra «Añadir sitio web».",
+      "fuente": "Google Maps"
+    },
+    {
+      "titulo": "La carta está solo en español y sin botón para escribir",
+      "dato": "No encontramos una versión en inglés de la carta ni un botón de WhatsApp o de contacto dentro de ella.",
+      "fuente": "Tu carta en Canva"
+    }
+  ],
+  "propuesta": [
+    "Tu logo al frente sobre tus propios videos del café, la terraza y el rice and beans, con un solo botón: Ver la carta.",
+    "El plato del día con su precio, arriba de todo.",
+    "La carta completa en nueve pestañas, con cada plato y su precio en colones, que se lee sin agrandar.",
+    "Un formulario para avisar de un grupo que abre WhatsApp con el día, la hora y las personas ya escritos, más el horario y el mapa.",
+    "Todo en español e inglés, con un panel del dueño (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "resenas",
+    "video-dron"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "No se pudo verificar que el 8835 4041 tenga WhatsApp: los botones de la demo abren ese número. Probalo o pediles el número antes de mandar la propuesta.",
+    "Puse «sin web» y no mostré la tapa de su Canva como «hoy»: es una carta, no una web. Si querés el antes y después, decime y lo sumo.",
+    "Como opcionales puse las reseñas automáticas (en las cinco reseñas leídas no hay respuesta del propietario) y el video con dron del frente de mar. El dron es fuera de Bocas: confirmá si se suma el traslado antes de mandarla.",
+    "No puse «reservas» (cobro en línea): no se sabe si toman reservas y para un restaurante alcanza con el WhatsApp.",
+    "El pargo no tiene precio en su carta: en la demo sale «te lo confirmamos por WhatsApp». Pedíselo.",
+    "Antes de mandarla, fijate que la ficha de Google siga sin sitio web y que la bio siga llevando al Canva."
+  ],
+  "demo": "https://nanku-puerto-viejo-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "ef4757"
+}

@@ -1,0 +1,308 @@
+{
+ "marca": "El Refugio Grill",
+ "tipo": "Restaurante y bar de parrilla en la selva",
+ "rubro": "Restaurante",
+ "lugar": "Frente a la entrada de Playa Grande, entre Punta Uva y Manzanillo, Limón, Costa Rica",
+ "instagram": "elrefugiogrill",
+ "en_una_frase": "Tiene 4,8 con 646 reseñas en Google y un lugar que se vende solo, pero el botón de Google manda a Facebook, la pizarra no está en ningún lado y se reserva llamando a un fijo. Le armamos la página con su reel, sus platos y la reserva por WhatsApp.",
+ "ofrecer_primero": "La página web de El Refugio Grill (ya está la demo). De segundo, video con dron de la selva y Playa Grande. Después, el asistente de WhatsApp para reservas.",
+ "portada": {
+  "antes": "antes-movil.png",
+  "despues": "despues-movil-recorrido-01.png"
+ },
+ "buscador": {
+  "titulo": "4,8 con 646 reseñas y, como web, Facebook",
+  "por_que": [
+   "En Google su «sitio web» es la página de Facebook, que sin sesión pide iniciar sesión (30 dic 2026).",
+   "Tripadvisor: 4,7 con 695 opiniones, n.º 7 de 168 restaurantes de Puerto Viejo de Talamanca (según el buscador).",
+   "La elegiste vos el 30 dic 2026 de la lista del Caribe sur de Costa Rica, para visitarla en persona."
+  ],
+  "datos": [
+   [
+    "Instagram",
+    "1.729 seguidores · 38 publicaciones desde 2019 · 3 posteos en 2026 · último 7 dic 2026 · sin enlace en la bio"
+   ],
+   [
+    "Web",
+    "No tiene. Google manda a Facebook; los dominios obvios no responden"
+   ],
+   [
+    "Google",
+    "4,8 · 646 reseñas (570 de 5 estrellas) · 604 fotos (30 dic 2026)"
+   ],
+   [
+    "Reserva hoy",
+    "Por teléfono: el cartel dice «Reservas: 2759-9007»"
+   ],
+   [
+    "Teléfonos",
+    "Fijo 2759 9007 (bio y cartel) y celular 8748 3251 (Google). Cuál tiene WhatsApp: no se pudo verificar"
+   ],
+   [
+    "Quién decide",
+    "No confirmado. Probable Fernando Rubén Barrios (@fernandorubenbarrios firma las fotos de 2020)"
+   ],
+   [
+    "Horario",
+    "12 a 9 p. m., miércoles cerrado (Google y bio)"
+   ],
+   [
+    "Carta",
+    "No está publicada. Los platos de la demo salen de sus posteos; precios: no aparecen"
+   ]
+  ],
+  "descartadas": [
+   [
+    "No corresponde",
+    "Marca elegida por Rama de la lista del viaje (busquedas/2026-12-30-viaje-caribe-sur-cr/)"
+   ]
+  ],
+  "capturas": [
+   [
+    "antes-movil.png",
+    "Lo que abre el botón «Sitio web» de Google en un celu sin sesión"
+   ],
+   [
+    "radiografia/google-maps-ficha.png",
+    "Su ficha de Google el 30 dic 2026"
+   ]
+  ]
+ },
+ "radiologo": {
+  "titulo": "Un lugar de 4,8 que no se puede mirar antes de ir",
+  "fugas": [
+   [
+    "La pizarra no está en ningún lado",
+    "La bio no tiene enlace y la carta vive en una pizarra y en una destacada. Quien busca el menú cae en directorios «sin reclamar» que lo dejan en «Market price»."
+   ],
+   [
+    "Se reserva llamando a un fijo, con dos números",
+    "El cartel y la bio dan el 2759 9007; Google, el 8748 3251; ninguno con enlace de WhatsApp. Y la langosta es solo por encargo."
+   ],
+   [
+    "El botón de Google manda a Facebook",
+    "Sin sesión abre «Iniciar sesión en Facebook» (dos cargas en celu, 30 dic 2026). 646 reseñas y 604 fotos terminan fuera de una página propia."
+   ]
+  ],
+  "datos": [
+   [
+    "Toques hasta reservar",
+    "No hay camino en línea: hay que llamar"
+   ],
+   [
+    "Anuncios en Meta",
+    "0 (por la página y por la frase, 30 dic 2026, 20:05 de Panamá)"
+   ],
+   [
+    "Medición",
+    "Nada propio donde medir"
+   ],
+   [
+    "Material aéreo",
+    "Una sola aérea, de 2020 y de otro fotógrafo"
+   ],
+   [
+    "Probada en celu",
+    "30 dic 2026, 20:01 y 20:06 (Panamá), a 390 px y sin sesión, desde la nube: tocalo una vez desde tu celu en ventana privada"
+   ]
+  ],
+  "frase": "Tienen 4,8 con 646 reseñas y están séptimos de 168 en Tripadvisor, pero el botón de Google lleva a Facebook y la carta no está en ningún lado: les armé una página con la pizarra, la reserva por WhatsApp y sus propias fotos.",
+  "capturas": [
+   [
+    "radiografia/facebook-movil.png",
+    "El «sitio web» de Google en el celu: inicio de sesión de Facebook"
+   ],
+   [
+    "radiografia/google-maps-resenas.png",
+    "Sus reseñas en Google"
+   ],
+   [
+    "radiografia/meta-anuncios-pagina.png",
+    "Sin anuncios en Meta"
+   ]
+  ]
+ },
+ "demo_web": {
+  "titulo": "Su reel, su pizarra y la reserva por WhatsApp",
+  "como_tapa_las_fugas": [
+   "La pizarra está en la página: 8 platos de la casa con su foto, en español e inglés, más el mediodía y el bar, y un botón para preguntar por la pizarra de hoy.",
+   "Un formulario arma la reserva por WhatsApp con día, hora, personas y nombre, frena el miércoles y tiene la casilla de la langosta por encargo. Los dos teléfonos quedan como botones de llamada.",
+   "Una página propia para poner en Google y en la bio: el lugar, la pizarra, horario con el día de hoy, mapa y Waze. Los botones ya avisan al píxel y a Analytics."
+  ],
+  "capturas": [
+   [
+    "despues-movil-recorrido-01.png",
+    "Hero: su reel entrando bajo las guirnaldas"
+   ],
+   [
+    "despues-movil-recorrido-02.png",
+    "El lugar: el sendero"
+   ],
+   [
+    "despues-movil-recorrido-04.png",
+    "La pizarra"
+   ],
+   [
+    "despues-movil-recorrido-06.png",
+    "Langosta por encargo"
+   ],
+   [
+    "despues-movil-recorrido-10.png",
+    "Reserva por WhatsApp"
+   ],
+   [
+    "despues-escritorio.png",
+    "En la PC: la pérgola de noche y el video al lado"
+   ]
+  ],
+  "vueltas": [
+   [
+    "Versión 1",
+    "El director de arte pidió que en la PC el nombre no tape la barra del hero y que el video de la langosta no se estire."
+   ],
+   [
+    "Versión 2",
+    "APROBADA."
+   ]
+  ],
+  "medido": "Revisada en 390, 393, 1440 y 2560 px, en español e inglés: scroll horizontal 0, errores de consola 0, ninguna foto estirada. chequeo.py ok, sin avisos."
+ },
+ "pendientes": [
+  "Tocá vos el botón «Sitio web» de Google desde tu celu, en ventana privada, antes de decirlo: acá se probó desde la nube.",
+  "Averiguá cuál de los dos números atiende WhatsApp: los botones verdes de la demo abren WhatsApp con el mensaje escrito y sin destinatario.",
+  "Decime la fecha del viaje: el Tiempo 1 está puesto provisorio el lun 12 de abril y se corre a la semana anterior a tu visita.",
+  "Pediles una foto de la pizarra con precios y la carta del mediodía: la demo no muestra ningún precio.",
+  "Confirmá quién decide (probable Fernando) y si son argentinos, antes de usarlo.",
+  "La toma aérea de la demo es tuya y es de Bocas; la página lo dice. Ofrecé filmar la selva y Playa Grande."
+ ],
+ "no_decir": [
+  "Quién es el dueño ni que son argentinos (no está confirmado).",
+  "Cuál de los teléfonos tiene WhatsApp (no se pudo verificar).",
+  "El baño (lo nombra una reseña) ni el «12am» de la bio.",
+  "«No tienen web» como reproche: decí «el botón de Google va a Facebook».",
+  "Precios o cantidad de mesas (no están publicados)."
+ ],
+ "contacto": {
+  "idioma": "español de tú (Costa Rica). Si contestan en inglés, el ofrecimiento va también en inglés.",
+  "antes": "Antes de mandarlo: buscá «El Refugio Grill» en Google Maps desde tu celu, en una ventana privada, y tocá «Sitio web»: fijate que siga yendo a Facebook. Si ya tienen web propia o un enlace en la bio, avisá y se reescribe el DM.",
+  "tiempos": [
+   {
+    "titulo": "Calentar",
+    "cuando": "Lun 12 a mié 14 de abril",
+    "pasos": [
+     "Lun 12: seguí @elrefugiogrill y me gusta al posteo 3 (el cartel de los monos). https://www.instagram.com/p/DUGtraNgeIz/",
+     "Mar 13: me gusta a un posteo nuevo si subieron algo; si no, al posteo 1 (tagliatelle con langosta). Mirar sus historias. https://www.instagram.com/p/DgoNOZ6B1tU/",
+     "Mié 14: me gusta al posteo 6 (el salón de noche). Mirar sus historias. https://www.instagram.com/p/DCFbBywSr2g/",
+     "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+    ],
+    "mensajes": []
+   },
+   {
+    "titulo": "Responder una historia",
+    "cuando": "Mié 14 a sáb 17 de abril",
+    "pasos": [
+     "Una sola respuesta, según lo que suban (abren a las 12 y el miércoles cierran). Publican poco: lo más probable es el comentario."
+    ],
+    "mensajes": [
+     [
+      "Si suben un plato",
+      "Qué pinta. ¿Eso está hoy en la pizarra?"
+     ],
+     [
+      "Si suben el lugar o el jardín",
+      "Qué lugar. ¿Los monos pasan todos los días o hay que tener suerte?"
+     ],
+     [
+      "Si suben la parrilla o la langosta",
+      "Esa langosta a la parrilla, ¿con cuánta anticipación hay que pedirla?"
+     ],
+     [
+      "Si no suben historias hasta el sáb 17: comentario en el posteo 3",
+      "«Todavía más monos que gente». El mejor cartel del Caribe sur."
+     ]
+    ]
+   },
+   {
+    "titulo": "Conversar",
+    "cuando": "Si contestan",
+    "pasos": [
+     "2 o 3 mensajes, sin vender. Cuando la charla fluye, pasá al tiempo 4 en el mismo chat."
+    ],
+    "mensajes": [
+     [
+      "Mensaje 1",
+      "¡Gracias por contestar! Soy Rama, vivo en Bocas del Toro, acá cerca del otro lado de la frontera. Hago video con dron y páginas web para restaurantes y hoteles del Caribe."
+     ],
+     [
+      "Mensaje 2",
+      "4,8 en Google con más de 600 reseñas, y casi todas hablan del pulpo. Se nota el trabajo."
+     ],
+     [
+      "Mensaje 3",
+      "¿Les escriben mucho por acá para reservar o para preguntar qué hay en la pizarra?"
+     ],
+     [
+      "Si ya hay fecha de viaje",
+      "Voy a estar por Punta Uva en unos días. Paso a comer y los conozco."
+     ]
+    ]
+   },
+   {
+    "titulo": "El ofrecimiento",
+    "cuando": "Cuando está caliente (o el mar 20 de abril si no contestaron)",
+    "pasos": [
+     "Antes de mandarlo: buscá «El Refugio Grill» en Google Maps desde tu celu, en una ventana privada, y tocá «Sitio web»: fijate que siga yendo a Facebook. Si ya tienen web propia o un enlace en la bio, avisá y se reescribe el DM.",
+     "Si ya hay fecha de viaje, cambiá la última frase por: \"Voy a estar por Punta Uva esos días: ¿paso y se lo muestro en persona?\""
+    ],
+    "mensajes": [
+     [
+      "DM",
+      "Les cuento algo que vi: los busqué en Google y el botón de sitio web me llevó a Facebook, y no encontré la pizarra en ningún lado antes de ir. Con el lugar que tienen, es una pena. Les armé cómo podría verse la página de El Refugio, con sus fotos y la reserva por WhatsApp: https://el-refugio-grill-ramalab.vercel.app ¿Lo vemos en una llamada de 15 minutos?"
+     ],
+     [
+      "El mismo DM en inglés, si la charla fue en inglés",
+      "Something I noticed: I looked you up on Google and the website button took me to Facebook, and I couldn't find the board anywhere before going. With a place like yours, that's a shame. I put together how El Refugio's own site could look, with your photos and WhatsApp booking: https://el-refugio-grill-ramalab.vercel.app Could we look at it on a 15 minute call?"
+     ]
+    ]
+   }
+  ],
+  "si_contestan": [
+   [
+    "«Sí, hablemos»",
+    "¡Buenísimo! ¿Les queda bien mañana o el viernes? Son 15 minutos, antes de que abran si les sirve."
+   ],
+   [
+    "«¿Cuánto cuesta?» (no des precio por chat)",
+    "Depende de lo que necesiten (la página con la pizarra y la reserva, que WhatsApp conteste las reservas, o también video con dron). En 15 minutos lo vemos y les mando una propuesta con números."
+   ],
+   [
+    "«Con Facebook e Instagram nos alcanza»",
+    "¡Qué bueno! Quédense con la propuesta como idea. Igual revisen el botón de Google, que a quien no tiene Facebook le pide iniciar sesión."
+   ],
+   [
+    "«¿Quién eres?»",
+    "Soy Rama, vivo en Bocas del Toro y tengo Rama Lab: video con dron, páginas web y reservas por WhatsApp para restaurantes y hoteles del Caribe."
+   ],
+   [
+    "En persona",
+    "Soy Rama, les escribí por Instagram. Les armé algo con sus fotos y su video, ¿se lo puedo mostrar en el celu? Son dos minutos."
+   ]
+  ],
+  "si_no_contestan": [
+   [
+    "Seguimiento, 4 días después del DM (sáb 24 de abril si mandaste el mar 20)",
+    "Les dejo esto de nuevo por si se perdió: https://el-refugio-grill-ramalab.vercel.app Si no es el momento, me dicen y no insisto. ¡Buena temporada!"
+   ],
+   [
+    "Si tampoco contestan",
+    "no insistas más por Instagram. Queda la visita en persona."
+   ]
+  ]
+ },
+ "preguntas_llamada": [
+  "¿Cuál de los dos números atiende WhatsApp, y cuántas reservas y pedidos de langosta les llegan por llamada, por Instagram y en la puerta?",
+  "La pizarra cambia según el producto: ¿quién la actualizaría en la página, y cada cuánto cambia?",
+  "¿Les pasa que la gente llega sin reserva y no hay mesa, o que llega un miércoles?"
+ ],
+ "demo": "https://el-refugio-grill-ramalab.vercel.app"
+}

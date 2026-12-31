@@ -1,0 +1,48 @@
+{
+  "slug": "sol-del-caribe",
+  "marca": "Sol del Caribe",
+  "acento": "#cf3b26",
+  "oscuro": "#24150e",
+  "fondo": "#fbf3e4",
+  "display": "\"Fraunces\",Georgia,serif",
+  "texto": "\"Figtree\",system-ui,sans-serif",
+  "fuentes_css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap",
+  "idioma_inicial": "",
+  "accion": {
+    "es": "Reservas por WhatsApp",
+    "en": "WhatsApp bookings"
+  },
+  "items_titulo": {
+    "es": "Qué miran más",
+    "en": "Most viewed"
+  },
+  "items": [
+    {
+      "es": "La carta",
+      "en": "The menu"
+    },
+    {
+      "es": "Arma tu plato",
+      "en": "Build your plate"
+    },
+    {
+      "es": "Música en vivo",
+      "en": "Live music"
+    },
+    {
+      "es": "Café y desayunos",
+      "en": "Coffee and breakfast"
+    },
+    {
+      "es": "Pedido a domicilio",
+      "en": "Delivery"
+    },
+    {
+      "es": "Cómo llegar",
+      "en": "Find us"
+    }
+  ],
+  "base_visitas": 60,
+  "pct_ingles": 55,
+  "clave_idioma": "sol-del-caribe-idioma"
+}
