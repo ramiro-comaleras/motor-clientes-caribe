@@ -96,7 +96,7 @@ html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none !
 .campo input,.campo select{font:500 1rem var(--texto);color:var(--tinta);background:#fff;border:0;border-radius:10px;padding:13px 14px;min-height:50px;width:100%;appearance:none;-webkit-appearance:none}
 .campo select{background-image:linear-gradient(45deg,transparent 50%,var(--tinta) 50%),linear-gradient(135deg,var(--tinta) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
 .campos .boton{grid-column:1/-1;width:100%}
-@media (min-width:960px){.reserva-caja{grid-template-columns:1fr 2fr;align-items:end;gap:var(--s6)}.campos{grid-template-columns:repeat(4,1fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap}}
+@media (min-width:960px){.reserva-caja{grid-template-columns:minmax(0,1fr) minmax(0,3fr);align-items:start;gap:var(--s5)}.campos{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.55fr) minmax(0,1.25fr) auto}.campos .boton{grid-column:auto;width:auto;white-space:nowrap;align-self:end}}
 
 /* C: mitad y mitad, foto al borde con el borde interior fundido */
 .mitad{display:grid;background:var(--cal);padding-block:clamp(24px,4vw,64px)}
@@ -162,6 +162,56 @@ footer{background:var(--tinta);color:#cfc9be;font-size:.8125rem;padding:var(--s5
 footer .contenedor{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:space-between}
 @media (min-width:760px){footer{padding-bottom:var(--s5)}}
 
+/* cobro de prueba (31 dic): seña en línea, resto al llegar */
+.aviso-form{grid-column:1/-1;color:#ffd9c9;font-size:.875rem;font-weight:600}
+.enlace-wa{grid-column:1/-1;justify-self:start;background:none;border:0;padding:6px 0;min-height:44px;color:rgba(244,237,224,.85);font:500 .875rem var(--texto);text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.enlace-wa:hover{color:#fff}
+.cobro{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;background:rgba(20,30,25,.62);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s}
+.cobro.abierto{opacity:1;visibility:visible}
+html.cobro-abierto{overflow:hidden}
+.cobro-hoja{background:var(--cal);color:var(--tinta);width:100%;max-width:520px;max-height:92dvh;overflow-y:auto;border-radius:20px 20px 0 0;transform:translateY(24px);transition:transform .3s ease;-webkit-overflow-scrolling:touch}
+.cobro.abierto .cobro-hoja{transform:none}
+@media (min-width:640px){.cobro{align-items:center;padding:24px}.cobro-hoja{border-radius:20px;max-height:88dvh}}
+@media (prefers-reduced-motion:reduce){.cobro,.cobro-hoja{transition:none}}
+.cobro-demo{background:var(--tinta);color:#e9e4da;font-size:.75rem;letter-spacing:.03em;text-align:center;padding:8px 44px;line-height:1.35;position:sticky;top:0;z-index:2}
+.cobro-cierra{position:absolute;right:4px;top:0;width:44px;height:100%;min-height:36px;background:none;border:0;color:#e9e4da;font-size:1.5rem;line-height:1;cursor:pointer}
+.cobro-cuerpo{padding:22px clamp(18px,5vw,28px) calc(24px + env(safe-area-inset-bottom))}
+.cobro-pasos{display:flex;gap:6px;margin-bottom:16px}
+.cobro-pasos i{flex:1;height:3px;border-radius:3px;background:#ddd3c1}
+.cobro-pasos i.on{background:var(--teja)}
+.cobro h2{font-size:2.125rem;color:var(--selva);margin-bottom:4px}
+.cobro .sub{color:var(--gris);font-size:.9375rem;margin-bottom:16px}
+.cobro-lista{list-style:none;border:1px solid #ddd3c1;border-radius:14px;background:#fff;margin-bottom:14px}
+.cobro-lista li{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;font-size:.9375rem}
+.cobro-lista li+li{border-top:1px solid #ece4d3}
+.cobro-lista span:first-child{color:var(--gris)}
+.cobro-lista b{font-weight:600;text-align:right}
+.cobro-lista .hoy{background:#f3ece0}
+.cobro-lista .hoy span:first-child{color:var(--tinta);font-weight:700}
+.cobro-lista .hoy b{font-size:1.25rem;font-weight:700;color:var(--teja)}
+.cobro-lista li:first-child{border-radius:14px 14px 0 0}.cobro-lista li:last-child{border-radius:0 0 14px 14px}
+.cobro .chica{font-size:.8125rem;color:var(--gris);margin-bottom:16px}
+.cobro-campos{display:grid;gap:12px;margin-bottom:16px}
+.cobro-campos label{display:grid;gap:6px;font:600 .6875rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.cobro-campos input{font:500 1rem var(--texto);letter-spacing:0;text-transform:none;color:var(--tinta);background:#fff;border:1px solid #cfc5b2;border-radius:10px;padding:13px 14px;min-height:50px;width:100%}
+.cobro-campos input:focus-visible,.medio:focus-within{outline:2px solid var(--turquesa);outline-offset:2px}
+.medios{display:grid;gap:10px;margin-bottom:14px}
+.medio{display:flex;align-items:center;gap:12px;border:1px solid #cfc5b2;border-radius:14px;background:#fff;padding:14px 16px;cursor:pointer;min-height:56px}
+.medio input{accent-color:var(--teja);width:20px;height:20px;flex:none}
+.medio b{display:block;font-weight:700;font-size:.9375rem}
+.medio small{display:block;color:var(--gris);font-size:.8125rem;line-height:1.35}
+.medio:has(input:checked){border-color:var(--teja);box-shadow:inset 0 0 0 1px var(--teja)}
+.prueba{border:1px dashed #b9ad97;border-radius:14px;padding:14px 16px;margin-bottom:16px;font-size:.875rem;background:#fbf8f1}
+.prueba b{display:block;font:600 1.0625rem/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;margin:4px 0}
+.prueba span{color:var(--gris)}
+.cobro .boton{width:100%}
+.cobro .boton[disabled]{opacity:.7;cursor:progress}
+.cobro .atras{display:block;width:100%;margin-top:6px;background:none;border:0;min-height:44px;color:var(--gris);font:600 .875rem var(--texto);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cobro-ok{width:56px;height:56px;border-radius:50%;background:var(--turquesa);color:#fff;display:grid;place-items:center;margin-bottom:12px}
+.cobro-codigo{font:700 1.0625rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em}
+.cobro-sigue{list-style:none;display:grid;gap:10px;margin:4px 0 18px;font-size:.9375rem}
+.cobro-sigue li{padding-left:26px;position:relative}
+.cobro-sigue li::before{content:"";position:absolute;left:4px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--teja)}
 /* barra fija en el móvil */
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,242,233,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid #ddd3c1}
 .barra a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:99px;font:700 .75rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
@@ -295,8 +345,8 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
   <section class="reserva" id="reservar" aria-labelledby="t-reserva">
     <div class="contenedor reserva-caja">
       <div>
-        <h2 id="t-reserva"><span data-lang="en">Check your&nbsp;dates</span><span data-lang="es">Consulta tus&nbsp;fechas</span></h2>
-        <p class="nota"><span data-lang="en">Your request goes straight to the hotel on WhatsApp. No middlemen, no&nbsp;commission.</span><span data-lang="es">Tu consulta llega directo al hotel por WhatsApp. Sin intermediarios ni&nbsp;comisiones.</span></p>
+        <h2 id="t-reserva"><span data-lang="en">Book your&nbsp;stay</span><span data-lang="es">Reserva tu&nbsp;estadía</span></h2>
+        <p class="nota"><span data-lang="en">Pick your dates, pay a deposit online and settle the rest when you&nbsp;arrive. Straight with the hotel, no&nbsp;middlemen.</span><span data-lang="es">Elige tus fechas, paga una seña en línea y el resto al&nbsp;llegar. Directo con el hotel, sin&nbsp;intermediarios.</span></p>
       </div>
       <form class="campos" id="form-reserva" novalidate>
         <div class="campo"><label for="llegada"><span data-lang="en">Check-in</span><span data-lang="es">Llegada</span></label><input type="date" id="llegada" name="llegada"></div>
@@ -304,8 +354,10 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
         <div class="campo"><label for="huespedes"><span data-lang="en">Guests</span><span data-lang="es">Huéspedes</span></label>
           <select id="huespedes" name="huespedes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
         <div class="campo"><label for="habitacion"><span data-lang="en">Stay</span><span data-lang="es">Alojamiento</span></label>
-          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite</option><option>Suite del último piso</option><option>Casita</option><option>The Garden House</option></select></div>
-        <button class="boton" type="submit"><span data-lang="en">Ask on WhatsApp</span><span data-lang="es">Consultar por WhatsApp</span></button>
+          <select id="habitacion" name="habitacion"><option value="">—</option><option>Suite</option><option data-en="Top-floor suite">Suite del último piso</option><option>Casita</option><option>The Garden House</option></select></div>
+        <button class="boton" type="submit"><span data-lang="en">See price &amp; book</span><span data-lang="es">Ver precio y reservar</span></button>
+        <p class="aviso-form" id="aviso-form" role="alert" hidden></p>
+        <button class="enlace-wa" type="button" id="consulta-wa"><span data-lang="en">Prefer to ask first? Write to us on WhatsApp</span><span data-lang="es">¿Prefieres consultar antes? Escríbenos por WhatsApp</span></button>
       </form>
     </div>
   </section>
@@ -537,6 +589,63 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
   </section>
 </main>
 
+<!-- cobro de prueba: no cobra nada. Con el hotel, este paso lo hace la pasarela y la plata entra directo a su cuenta -->
+<div class="cobro" id="cobro" aria-hidden="true">
+  <div class="cobro-hoja" role="dialog" aria-modal="true" aria-labelledby="t-cobro" tabindex="-1">
+    <div class="cobro-demo"><span data-lang="en">Demo · test payment, nothing is charged</span><span data-lang="es">Demo · cobro de prueba, no se cobra nada</span><button class="cobro-cierra" type="button" aria-label="Cerrar / Close">&times;</button></div>
+    <div class="cobro-cuerpo">
+      <div class="cobro-pasos" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+
+      <div data-paso="1">
+        <h2 id="t-cobro"><span data-lang="en">Your stay</span><span data-lang="es">Tu estadía</span></h2>
+        <p class="sub" id="c-resumen"></p>
+        <ul class="cobro-lista">
+          <li><span id="c-noches"></span><b id="c-total"></b></li>
+          <li class="hoy"><span><span data-lang="en">Deposit today</span><span data-lang="es">Seña hoy</span></span><b id="c-sena"></b></li>
+          <li><span><span data-lang="en">Balance on arrival</span><span data-lang="es">Resto al llegar</span></span><b id="c-resto"></b></li>
+        </ul>
+        <p class="chica"><span data-lang="en">Example figures: the lowest published rate (US$110 a night, 2 adults, January 2027) and a 30% deposit. The hotel sets its own rates per room and season, and its own deposit.</span><span data-lang="es">Cifras de ejemplo: la tarifa más baja publicada (US$110 la noche, 2 adultos, enero de 2027) y una seña del 30%. El hotel carga sus tarifas por habitación y temporada, y elige su seña.</span></p>
+        <div class="cobro-campos">
+          <label><span data-lang="en">Full name</span><span data-lang="es">Nombre y apellido</span><input type="text" id="c-nombre" autocomplete="name"></label>
+          <label><span data-lang="en">Email for your confirmation</span><span data-lang="es">Correo para tu confirmación</span><input type="email" id="c-correo" autocomplete="email" inputmode="email"></label>
+        </div>
+        <button class="boton" type="button" data-ir="2"><span data-lang="en">Continue to payment</span><span data-lang="es">Seguir al pago</span></button>
+      </div>
+
+      <div data-paso="2" hidden>
+        <h2><span data-lang="en">Pay your deposit</span><span data-lang="es">Paga tu seña</span></h2>
+        <p class="sub"><span data-lang="en">Secure payment. The money goes straight to the hotel.</span><span data-lang="es">Pago seguro. El dinero va directo al hotel.</span></p>
+        <div class="medios" role="radiogroup">
+          <label class="medio"><input type="radio" name="medio" value="tarjeta" checked><span><b><span data-lang="en">Credit or debit card</span><span data-lang="es">Tarjeta de crédito o débito</span></b><small>Visa · Mastercard · American Express</small></span></label>
+          <label class="medio"><input type="radio" name="medio" value="yappy"><span><b>Yappy</b><small><span data-lang="en">For guests with a bank account in Panama</span><span data-lang="es">Para huéspedes con cuenta en Panamá</span></small></span></label>
+        </div>
+        <div class="prueba" data-medio="tarjeta"><span><span data-lang="en">Test card, already filled in. This demo never asks for your card.</span><span data-lang="es">Tarjeta de prueba, ya cargada. Esta demo nunca pide tu tarjeta.</span></span><b>4111 1111 1111 1111</b><span>12/29 · CVV 123</span></div>
+        <div class="prueba" data-medio="yappy" hidden><span><span data-lang="en">On the live site you approve the payment in your Yappy app. Here it is simulated.</span><span data-lang="es">En la web real apruebas el pago desde tu app de Yappy. Aquí está simulado.</span></span></div>
+        <button class="boton" type="button" id="c-pagar"></button>
+        <button class="atras" type="button" data-ir="1"><span data-lang="en">Back</span><span data-lang="es">Volver</span></button>
+      </div>
+
+      <div data-paso="3" hidden>
+        <div class="cobro-ok" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 tabindex="-1" id="t-listo"><span data-lang="en">Booking confirmed</span><span data-lang="es">Reserva confirmada</span></h2>
+        <p class="sub" id="c-gracias"></p>
+        <ul class="cobro-lista">
+          <li><span><span data-lang="en">Booking code</span><span data-lang="es">Código de reserva</span></span><b class="cobro-codigo" id="c-codigo"></b></li>
+          <li><span><span data-lang="en">Stay</span><span data-lang="es">Estadía</span></span><b id="c-estadia"></b></li>
+          <li class="hoy"><span><span data-lang="en">Paid today (test)</span><span data-lang="es">Pagado hoy (prueba)</span></span><b id="c-pagado"></b></li>
+          <li><span><span data-lang="en">Balance on arrival</span><span data-lang="es">Resto al llegar</span></span><b id="c-resto2"></b></li>
+        </ul>
+        <ul class="cobro-sigue">
+          <li><span data-lang="en">The guest gets this confirmation by email.</span><span data-lang="es">El huésped recibe esta confirmación por correo.</span></li>
+          <li><span data-lang="en">The hotel gets the booking on WhatsApp and email, with the deposit already in its account.</span><span data-lang="es">El hotel recibe la reserva por WhatsApp y correo, con la seña ya en su cuenta.</span></li>
+          <li><span data-lang="en">Those dates are blocked on the calendar so nobody else can book them.</span><span data-lang="es">Esas fechas quedan bloqueadas en el calendario para que nadie más las reserve.</span></li>
+        </ul>
+        <button class="boton" type="button" data-cerrar><span data-lang="en">Done</span><span data-lang="es">Listo</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <footer>
   <div class="contenedor">
     <span>Hotel Tierra Verde · Isla Carenero, Bocas del Toro, Panamá</span>
@@ -578,14 +687,70 @@ html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
   ll.min=f(hoy); sa.min=f(new Date(hoy.getTime()+864e5));
   ll.addEventListener('change',function(){ if(ll.value){var n=new Date(ll.value);n.setDate(n.getDate()+1);sa.min=f(n); if(!sa.value||sa.value<=ll.value)sa.value=f(n);} });
   document.querySelectorAll('[data-hab]').forEach(function(a){a.addEventListener('click',function(){hab.value=a.dataset.hab})});
-  document.getElementById('form-reserva').addEventListener('submit',function(e){
-    e.preventDefault();
-    var h=document.getElementById('huespedes').value, r=hab.value, es=lang()==='es';
+  // --- reserva con seña (cobro de prueba) ---
+  // TARIFA y SENA son de ejemplo: la tarifa es la más baja publicada (Booking, 8 dic 2026); el hotel carga las suyas.
+  var TARIFA=110, SENA=.30;
+  var form=document.getElementById('form-reserva'), aviso=document.getElementById('aviso-form');
+  var cobro=document.getElementById('cobro'), hoja=cobro.querySelector('.cobro-hoja'), R=null, vuelve=null;
+  function q(id){return document.getElementById(id)}
+  function usd(n){return 'US$'+(Math.round(n*100)/100).toLocaleString(lang()==='es'?'es-PA':'en-US',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})}
+  function dia(v){var p=v.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+  function fecha(v){return dia(v).toLocaleDateString(lang()==='es'?'es-PA':'en-US',{day:'numeric',month:'short'})}
+  function nombreHab(v){var o=hab.options[hab.selectedIndex];return lang()==='es'?v:(o.dataset.en||v)}
+  function decir(en,es){aviso.textContent=lang()==='es'?es:en;aviso.hidden=false}
+  function mensajeWa(){
+    var h=q('huespedes').value, r=hab.value, es=lang()==='es';
     var t=es?'¡Hola! Vengo de '+PAGINA+' y quiero reservar directo con el hotel.':'Hi! I\'m coming from '+PAGINA+' and I\'d like to book direct with the hotel.';
     t+=es?'\nLlegada: '+(ll.value||'a definir')+'\nSalida: '+(sa.value||'a definir')+'\nHuéspedes: '+h:'\nCheck-in: '+(ll.value||'TBD')+'\nCheck-out: '+(sa.value||'TBD')+'\nGuests: '+h;
     if(r)t+=(es?'\nAlojamiento: ':'\nStay: ')+r;
-    abrir(t,'reserva-whatsapp');
+    return t;
+  }
+  q('consulta-wa').addEventListener('click',function(){abrir(mensajeWa(),'reserva-whatsapp')});
+  function pintar(){
+    if(!R)return; var es=lang()==='es', n=R.noches;
+    q('c-resumen').textContent=nombreHab(R.hab)+' · '+fecha(R.llegada)+' – '+fecha(R.salida)+' · '+R.huespedes+' '+(es?(R.huespedes==='1'?'huésped':'huéspedes'):(R.huespedes==='1'?'guest':'guests'));
+    q('c-noches').textContent=n+' '+(es?(n===1?'noche':'noches'):(n===1?'night':'nights'))+' × '+usd(TARIFA);
+    q('c-total').textContent=usd(R.total); q('c-sena').textContent=usd(R.sena); q('c-resto').textContent=usd(R.resto);
+    q('c-pagar').textContent=(es?'Pagar seña de ':'Pay deposit of ')+usd(R.sena);
+    q('c-estadia').textContent=fecha(R.llegada)+' – '+fecha(R.salida);
+    q('c-pagado').textContent=usd(R.sena); q('c-resto2').textContent=usd(R.resto); q('c-codigo').textContent=R.codigo||'';
+    var nom=q('c-nombre').value.trim().split(' ')[0];
+    q('c-gracias').textContent=es?('¡Gracias'+(nom?', '+nom:'')+'! Te esperamos en Isla Carenero.'):('Thank you'+(nom?', '+nom:'')+'! See you on Isla Carenero.');
+  }
+  function paso(k){
+    cobro.querySelectorAll('[data-paso]').forEach(function(x){x.hidden=x.dataset.paso!==String(k)});
+    cobro.querySelectorAll('.cobro-pasos i').forEach(function(x,i){x.classList.toggle('on',i<k)});
+    hoja.scrollTop=0;
+  }
+  function abrirCobro(){vuelve=document.activeElement;paso(1);pintar();cobro.classList.add('abierto');cobro.setAttribute('aria-hidden','false');d.classList.add('cobro-abierto');hoja.focus()}
+  function cerrarCobro(){cobro.classList.remove('abierto');cobro.setAttribute('aria-hidden','true');d.classList.remove('cobro-abierto');if(vuelve&&vuelve.focus)vuelve.focus()}
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); aviso.hidden=true;
+    if(!ll.value||!sa.value){decir('Choose your check-in and check-out dates.','Elige tus fechas de llegada y salida.');(ll.value?sa:ll).focus();return}
+    var n=Math.round((dia(sa.value)-dia(ll.value))/864e5);
+    if(n<1){decir('Check-out has to be after check-in.','La salida tiene que ser después de la llegada.');sa.focus();return}
+    if(!hab.value){decir('Choose where you want to stay.','Elige dónde te quieres quedar.');hab.focus();return}
+    var total=n*TARIFA, sena=Math.round(total*SENA*100)/100;
+    R={llegada:ll.value,salida:sa.value,noches:n,huespedes:q('huespedes').value,hab:hab.value,total:total,sena:sena,resto:total-sena};
+    medir('reserva-ver-precio'); abrirCobro();
   });
+  cobro.addEventListener('click',function(e){
+    if(e.target===cobro||e.target.closest('.cobro-cierra,[data-cerrar]')){cerrarCobro();return}
+    var ir=e.target.closest('[data-ir]'); if(ir){paso(+ir.dataset.ir);medir('reserva-paso-'+ir.dataset.ir)}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cobro.classList.contains('abierto'))cerrarCobro()});
+  cobro.querySelectorAll('input[name="medio"]').forEach(function(r){r.addEventListener('change',function(){
+    cobro.querySelectorAll('[data-medio]').forEach(function(x){x.hidden=x.dataset.medio!==r.value});
+  })});
+  q('c-pagar').addEventListener('click',function(){
+    var b=this; if(b.disabled)return; b.disabled=true; b.textContent=lang()==='es'?'Procesando…':'Processing…';
+    setTimeout(function(){
+      b.disabled=false;
+      R.codigo='TV-'+Math.random().toString(36).slice(2,6).toUpperCase();
+      pintar(); paso(3); medir('reserva-sena-pagada'); q('t-listo').focus();
+    },1300);
+  });
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){b.addEventListener('click',function(){aviso.hidden=true;pintar()})});
 
   document.querySelectorAll('.tarjeta .fotos').forEach(function(p){
     var s=p.nextElementSibling&&p.nextElementSibling.querySelector('span'), n=p.children.length; if(!s)return;

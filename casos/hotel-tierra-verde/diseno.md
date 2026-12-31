@@ -60,3 +60,13 @@ Revisado por director de arte (393, 1440 y 2560 px, en ES): sin scroll horizonta
 - **Cómo llegar:** mapa de Google embebido; «se llega en bote» sale de su propia lista de cercanía (Bocas Town a minutos en taxi acuático).
 - **Instagram:** @hoteltierraverdebocas tiene 227 seguidores, 8 publicaciones y el último posteo es del 15 nov 2023 (embed público, 9 dic 2026). Sus 7 fotos son de 2023 y de paisaje; no suman a lo que ya hay de su web y de Booking.
 - **Movimiento:** `scripts/animar.py`. **Panel del dueño:** `admin.html` con datos de muestra marcados (títulos del panel en Figtree: la manuscrita de la marca no sirve para cifras).
+
+## 31 dic 2026 · cobro de prueba (seña en línea)
+Pedido de Rama (30 dic): los hoteles y hostels de Bocas quieren cobrar desde su web. Detalle de pasarelas en `fabrica/cobro-online.md`.
+- **Qué cambió:** la banda de fechas ahora se llama «Reserva tu estadía» y su botón principal es «Ver precio y reservar». Abre una hoja de 3 pasos: tu estadía (noches × tarifa, seña hoy, resto al llegar, nombre y correo), pago de la seña (tarjeta o Yappy) y reserva confirmada con código. La consulta por WhatsApp sigue como segunda opción debajo del botón.
+- **Es una prueba:** franja «Demo · cobro de prueba, no se cobra nada» siempre a la vista. No hay campos de tarjeta: se muestra una tarjeta de prueba ya cargada, para que nadie escriba una real. Nombre y correo no se envían a ningún lado. La confirmación no abre WhatsApp, para que al hotel no le llegue un «ya pagué» falso.
+- **Cifras de ejemplo, marcadas en la hoja:** US$110 la noche para cualquier alojamiento (es la única tarifa publicada que tenemos: la más baja de Booking, 2 adultos, enero 2027) y seña del 30 % (elegida por nosotros; el hotel define la suya). Son las constantes `TARIFA` y `SENA` del script.
+- **Eventos de medición nuevos:** `reserva-ver-precio`, `reserva-paso-2`, `reserva-sena-pagada`.
+- **De paso:** en escritorio el formulario cortaba las fechas y el nombre del alojamiento; se ensanchó y el botón quedó alineado con los campos.
+- **Revisado** en 393 y 1440 px, en español e inglés: `chequeo.py` da `ok true`, sin desborde ni errores de consola.
+- **Falta para que sea real:** tarifas por alojamiento y temporada, porcentaje de seña y política de cancelación del hotel; cuenta del hotel en la pasarela; y saber dónde llevan hoy el calendario (Booking, Airbnb u otro) para no vender dos veces la misma noche.
