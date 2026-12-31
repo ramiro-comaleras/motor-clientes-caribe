@@ -1,0 +1,51 @@
+{
+  "slug": "cocomar",
+  "marca": "Cocomar",
+  "idioma": "es",
+  "medido": "2026-12-30",
+  "sin_web": true,
+  "titular": "Tu carta completa, a un toque",
+  "bajada": "Una página con tu carta 2026 entera y sus precios, en español e inglés, tu horario, el mapa y un botón que abre WhatsApp con el pedido para llevar ya escrito, para poner en Google y en tu Instagram.",
+  "vimos": [
+    {
+      "titulo": "El archivo de la carta pesa 533 MB",
+      "dato": "El botón «Menú Cocomar 2026» de tu Linktree lleva a un PDF de 533 MB en Google Drive. En el celular, Drive avisa «Este archivo es demasiado grande para obtener una vista previa» y solo ofrece descargarlo.",
+      "fuente": "Linktree y Google Drive"
+    },
+    {
+      "titulo": "En Google, tu sitio web es el Linktree",
+      "dato": "Tienes 4,7 con 1.080 reseñas en Google Maps. El botón de sitio web abre el Linktree, y de ahí todo sale a otras páginas. El único contacto publicado es el teléfono fijo.",
+      "fuente": "Google Maps y Linktree"
+    },
+    {
+      "titulo": "Hay un anuncio activo y el Linktree no mide",
+      "dato": "Tienes un anuncio en circulación en Facebook e Instagram desde el 26 de diciembre de 2026. En el Linktree no hay píxel de Meta ni Google Analytics.",
+      "fuente": "Biblioteca de anuncios de Meta y Linktree"
+    }
+  ],
+  "propuesta": [
+    "Tu nombre al frente sobre un video de tu cocina, con un solo botón: Ver la carta.",
+    "La carta 2026 completa en texto, con cada precio en colones y tus «más pedidos» marcados, en español e inglés.",
+    "Un formulario de pedido para llevar que abre WhatsApp con el mensaje y la hora de retiro listos, y un botón para preguntar si hay mesa.",
+    "Horario con el día de hoy marcado, mapa de Google, Waze y teléfono en un solo lugar.",
+    "Un panel del dueño para ver visitas y pedidos (datos de muestra en la propuesta)."
+  ],
+  "incluidos": [],
+  "opcionales": [
+    "video-dron",
+    "contenido"
+  ],
+  "portada": {
+    "propuesta": "despues-movil-recorrido-01.png"
+  },
+  "notas_para_rama": [
+    "Cocomar no publica WhatsApp: pediles el número antes de mandar la propuesta; los botones de la demo abren WhatsApp sin destinatario.",
+    "El dron va como opcional. Puerto Viejo queda fuera de Bocas: confirmá si los USD 250 valen igual o se suma el traslado.",
+    "No puse «reservas» (cobro en línea): para un restaurante alcanza con el WhatsApp, y no consta que tomen reservas.",
+    "Antes de mandarla, tocá el botón de la carta del Linktree desde tu celu y fijate que siga sin abrir.",
+    "No se sabe a dónde manda su anuncio: la propuesta solo dice que está activo y que el Linktree no mide."
+  ],
+  "demo": "https://cocomar-ramalab.vercel.app",
+  "fecha": "2026-12-30",
+  "clave": "05c3ec"
+}

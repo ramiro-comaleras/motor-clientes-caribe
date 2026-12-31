@@ -1,0 +1,76 @@
+{
+  "slug": "cocomar",
+  "creado": "2026-12-31T01:01:17+00:00",
+  "actualizado": "2026-12-31T01:21:22+00:00",
+  "siguiente": "humano",
+  "en_curso": null,
+  "rondas": 1,
+  "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias hasta saber el viaje)",
+  "historial": [
+    {
+      "fecha": "2026-12-31T01:01:17+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T01:01:17+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T01:08:52+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T01:08:52+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-31T01:09:21+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T01:09:21+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    },
+    {
+      "fecha": "2026-12-31T01:16:34+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "arquitecto",
+      "nota": "Ronda 1 del director de arte: en PC el título del hero tapa el plato (subir y correr la foto), columnas de la carta desparejas en PC (queda un hueco a la izquierda)",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T01:20:18+00:00",
+      "accion": "pasar",
+      "de": "arquitecto",
+      "a": "comunicador",
+      "nota": "APROBADA; URL en url.txt",
+      "rondas": 1
+    },
+    {
+      "fecha": "2026-12-31T01:20:18+00:00",
+      "accion": "tomar",
+      "paso": "comunicador"
+    },
+    {
+      "fecha": "2026-12-31T01:21:22+00:00",
+      "accion": "pasar",
+      "de": "comunicador",
+      "a": "humano",
+      "nota": "contacto.md listo; Rama arranca el tiempo 1 (fechas provisorias hasta saber el viaje)",
+      "rondas": 1
+    }
+  ]
+}

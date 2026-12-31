@@ -1,0 +1,54 @@
+{
+  "slug": "cocomar",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Cocomar",
+  "instagram": "cocomarpuertoviejo",
+  "lugar": "Centro de Puerto Viejo de Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-03-15",
+      "hasta": "2027-03-17",
+      "pasos": [
+        {
+          "fecha": "2027-03-15",
+          "texto": "Lun 15: seguí @cocomarpuertoviejo y me gusta al posteo 6 (el reel del rice and beans). https://www.instagram.com/p/DczK28DP2NB/"
+        },
+        {
+          "fecha": "2027-03-16",
+          "texto": "Mar 16: me gusta a un posteo nuevo si subieron algo; si no, al posteo 4 (el rice and beans que viajó a Portugal). Mirar sus historias. https://www.instagram.com/p/DfVjk3LGAaP/"
+        },
+        {
+          "fecha": "2027-03-17",
+          "texto": "Mié 17: me gusta al posteo 3 (la costilla y el rabo). Mirar sus historias. https://www.instagram.com/p/Dfi0ZOTvJ9J/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-03-17",
+      "hasta": "2027-03-20"
+    },
+    "t4": {
+      "tope": "2027-03-23"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-03-15"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}
