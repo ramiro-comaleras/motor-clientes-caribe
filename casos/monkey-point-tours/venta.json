@@ -1,0 +1,54 @@
+{
+  "slug": "monkey-point-tours",
+  "hechos": [],
+  "trato": null,
+  "borradores": [],
+  "marca": "Monkey Point Tours",
+  "instagram": "monkey_point_tours",
+  "lugar": "Manzanillo, Talamanca, Limón, Costa Rica",
+  "plan": {
+    "t1": {
+      "desde": "2027-03-01",
+      "hasta": "2027-03-03",
+      "pasos": [
+        {
+          "fecha": "2027-03-01",
+          "texto": "Lun 1: seguí @monkey_point_tours y me gusta al posteo 4 (el bote desde el aire). https://www.instagram.com/p/Dd8-YqqzdsQ/"
+        },
+        {
+          "fecha": "2027-03-02",
+          "texto": "Mar 2: me gusta a un posteo nuevo si subieron algo; si no, al posteo 2 (el agua transparente). Mirar sus historias. https://www.instagram.com/p/DffcpxvvFNu/"
+        },
+        {
+          "fecha": "2027-03-03",
+          "texto": "Mié 3: me gusta al posteo 1 (los delfines). Mirar sus historias. https://www.instagram.com/p/DgGybsTP1qp/"
+        },
+        {
+          "fecha": null,
+          "texto": "Fechas provisorias: se corren a la semana anterior a tu visita cuando digas la fecha del viaje."
+        }
+      ]
+    },
+    "t2": {
+      "desde": "2027-03-03",
+      "hasta": "2027-03-06"
+    },
+    "t4": {
+      "tope": "2027-03-09"
+    }
+  },
+  "plan_revisar": [],
+  "etapa": "lista",
+  "proxima": {
+    "accion": "t1",
+    "fecha": "2027-03-01"
+  },
+  "dinero": {
+    "cobrado": 0,
+    "por_cobrar": 0,
+    "falta_al_publicar": 0,
+    "mrr": 0,
+    "mensualidades_cobradas": 0
+  },
+  "actualizado": "2026-12-30"
+}

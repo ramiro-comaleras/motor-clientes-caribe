@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="fotos/logo.jpg">
+<title>Monkey Point Tours · Delfines, snorkel y Punta Mona desde Manzanillo, Costa Rica</title>
+<meta name="description" content="Monkey Point Tours: tours en lancha desde Manzanillo, Caribe sur de Costa Rica. Delfines y Punta Mona, snorkel en el refugio Gandoca-Manzanillo, Laguna de Gandoca y caminatas en Cahuita.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d231c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --selva:#0d231c;      /* el fondo oscuro de su logo y la sombra de la selva de Punta Mona */
+  --selva2:#143429;
+  --hoja:#1c7a52;       /* el verde de «TOURS» y del toldo de la lancha */
+  --agua:#16b596;       /* el agua esmeralda de Playa Sonny Boy */
+  --sol:#f7c531;        /* el amarillo de «POINT» y de la franja del casco */
+  --rojo:#d93a2b;       /* el rojo de «MONKEY» y del casco */
+  --crema:#f7f3e7;
+  --arena:#ece5d0;
+  --tinta:#10241d;
+  --suave:#55665e;
+  --display:"Archivo",system-ui,sans-serif;
+  --texto:"Archivo",system-ui,sans-serif;
+  --margen:clamp(20px,5vw,72px);
+  --ancho:1280px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;font-stretch:118%;margin:0;text-wrap:balance;letter-spacing:-.005em;text-transform:uppercase}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+html[lang="es"] [data-lang="en"],html[lang="en"] [data-lang="es"]{display:none!important}
+
+.franja{background:#07140f;color:#cfdad2;font-size:.6875rem;letter-spacing:.05em;text-align:center;height:28px;line-height:28px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;z-index:60}
+
+/* la franja del casco de la lancha: rojo, amarillo y verde */
+.casco{display:block;height:9px;width:84px;background:linear-gradient(to bottom,var(--rojo) 0 33.3%,var(--sol) 33.3% 66.6%,var(--hoja) 66.6%);border-radius:2px}
+.casco.ancho{width:100%;height:12px;border-radius:0}
+
+.etiqueta{display:block;font:600 .72rem/1.2 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;background:var(--sol);color:var(--selva);font:700 .78rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .25s ease,background .25s ease}
+.boton:hover{background:#ffd65a}
+.boton.linea{background:none;border:1px solid currentColor;color:inherit}
+.boton.linea:hover{background:rgba(127,127,127,.12)}
+.boton.chico{min-height:42px;padding:0 20px;font-size:.7rem}
+
+/* encabezado */
+.cabecera{position:fixed;top:28px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px var(--margen);color:#fff;transition:background .3s ease,top .3s ease}
+.cabecera.fija{top:0;background:rgba(13,35,28,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sello{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.sello img{width:42px;height:42px;border-radius:50%}
+.sello b{font:700 .8rem/1 var(--display);font-stretch:118%;letter-spacing:.06em;text-transform:uppercase;opacity:0;transition:opacity .3s ease}
+.cabecera.fija .sello b{opacity:1}
+.cabecera .lado{display:flex;align-items:center;gap:8px}
+.idioma{display:flex;border:1px solid rgba(255,255,255,.5);border-radius:999px;overflow:hidden}
+.idioma button{background:none;border:0;color:#fff;font:600 .7rem/1 var(--texto);letter-spacing:.12em;min-height:36px;padding:0 12px;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:#fff;color:var(--selva)}
+.cabecera .boton.chico{display:none}
+@media (min-width:900px){html.bajo .cabecera .boton.chico{display:inline-flex}}
+.abre-menu{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;min-height:44px;padding:0 0 0 10px;cursor:pointer;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase}
+.abre-menu i{display:block;width:24px;height:12px;background:linear-gradient(to bottom,var(--rojo) 0 2px,transparent 2px 5px,var(--sol) 5px 7px,transparent 7px 10px,var(--agua) 10px)}
+@media (max-width:420px){.sello b{display:none}}
+
+/* hero: en el celu un video; en la PC, tres ventanas verticales (el material de la marca es vertical) */
+.hero{position:relative;height:calc(100svh - 28px);min-height:560px;background:var(--selva) url(hero-vertical.jpg) center/cover;color:#fff;overflow:hidden}
+.hero .h-movil{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ventanas{display:none}
+@media (min-width:760px){
+  .hero{background-image:none}
+  .hero .h-movil{display:none}
+  .ventanas{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;background:var(--selva)}
+  .ventanas>div{position:relative;overflow:hidden;background:center/cover}
+  .ventanas video,.ventanas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ventanas img{animation:acerca 18s ease-in-out infinite alternate}
+}
+@keyframes acerca{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(13,35,28,.76) 0%,rgba(13,35,28,.58) 15%,rgba(13,35,28,.36) 28%,rgba(13,35,28,.16) 40%,rgba(13,35,28,.05) 50%,rgba(13,35,28,0) 58%),linear-gradient(to bottom,rgba(13,35,28,.42) 0,rgba(13,35,28,0) 17%)}
+.hero .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(34px,7vh,72px);max-width:600px;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hero .etiqueta{color:var(--sol)}
+.hero h1{font-size:clamp(2.5rem,4.6vw,4rem);line-height:.96;margin-bottom:16px;font-weight:800}
+.hero h1 span{color:var(--sol)}
+.hero .caja p{font-size:1.125rem;line-height:1.5;font-weight:500;max-width:27em;margin-bottom:24px}
+.hero .nota{position:absolute;z-index:2;right:var(--margen);bottom:clamp(34px,7vh,72px);text-align:right;font-size:.8rem;letter-spacing:.06em;display:none;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.hero .nota b{display:block;font:800 2.6rem/1 var(--display);font-stretch:118%;color:var(--sol)}
+@media (min-width:900px){.hero .nota{display:block}}
+
+/* cinta bajo el hero */
+.cinta{background:var(--selva);color:var(--crema);text-align:center;padding:15px var(--margen);font-size:.9rem;font-weight:500}
+.cinta b{color:var(--sol);font-weight:700}
+
+section{position:relative}
+.dentro{max-width:var(--ancho);margin:0 auto;padding:0 var(--margen)}
+.aire{padding:clamp(72px,11vw,150px) 0}
+h2{font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.06;margin-bottom:18px}
+.texto p{color:var(--suave);max-width:34em}
+.lista{list-style:none;margin:26px 0 30px;padding:0;border-top:1px solid rgba(16,36,29,.16)}
+.lista li{padding:14px 0;border-bottom:1px solid rgba(16,36,29,.16);display:flex;flex-direction:column;gap:2px}
+.lista b{font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--hoja)}
+.lista span{color:var(--tinta)}
+.aviso{font-size:.9rem;color:var(--suave);margin:-10px 0 26px;max-width:34em}
+
+/* mitad y mitad al borde */
+.mitad{display:grid;background:var(--crema)}
+.mitad .foto{position:relative;min-height:66svh;background:var(--selva2) center/cover}
+.mitad .foto img,.mitad .foto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mitad .foto::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(to top,var(--crema),rgba(247,243,231,0))}
+.mitad .texto{padding:44px var(--margen) 84px}
+@media (min-width:900px){
+  .mitad{grid-template-columns:52% 48%;min-height:78vh;max-width:1560px;margin:0 auto}
+  .mitad.vuelta{grid-template-columns:48% 52%}
+  .mitad.vuelta .foto{order:2}
+  .mitad{margin-bottom:clamp(64px,7vw,110px)}
+  .mitad .foto{min-height:0}
+  .mitad .foto::after{left:auto;top:0;bottom:0;right:0;width:14%;height:auto;background:linear-gradient(to left,var(--crema),rgba(247,243,231,0))}
+  .mitad.vuelta .foto::after{right:auto;left:0;background:linear-gradient(to right,var(--crema),rgba(247,243,231,0))}
+  .mitad .texto{align-self:center;padding:72px clamp(40px,6vw,110px)}
+}
+
+/* separador con toma de Rama */
+.toma{height:88svh;min-height:520px;background:#0b2a2c center/cover;color:#fff;overflow:hidden}
+.toma video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.toma .t-movil{display:block}.toma .t-pc{display:none}
+@media (min-width:760px){.toma .t-movil{display:none}.toma .t-pc{display:block}}
+.toma::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:64px;background:linear-gradient(to bottom,var(--crema),rgba(247,243,231,0))}
+.toma::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(13,35,28,.78) 0%,rgba(13,35,28,.54) 14%,rgba(13,35,28,.3) 26%,rgba(13,35,28,.1) 38%,rgba(13,35,28,0) 48%)}
+.toma .caja{position:absolute;z-index:2;left:var(--margen);right:var(--margen);bottom:clamp(56px,9vh,96px);text-align:center;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.toma h2{margin-bottom:10px}
+.toma p{font-weight:500}
+.toma small{display:block;margin-top:14px;font-size:.74rem;letter-spacing:.06em;opacity:.88}
+
+/* más salidas: bitácora sobre la selva */
+.salidas{background:var(--selva);color:var(--crema)}
+.salidas .dentro{display:grid;gap:48px}
+@media (min-width:1000px){.salidas .dentro{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(48px,6vw,100px);align-items:start}}
+.salidas .etiqueta{color:var(--sol)}
+.salidas .cabeza p{color:#b9c9c0;max-width:32em}
+.bitacora{list-style:none;margin:36px 0 0;padding:0;counter-reset:s}
+.bitacora li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:22px 0;border-top:1px solid rgba(247,243,231,.16)}
+.bitacora li:last-child{border-bottom:1px solid rgba(247,243,231,.16)}
+.bitacora li::before{content:"0" counter(s);font:800 .95rem/1.5 var(--display);font-stretch:118%;color:var(--agua);grid-row:1/4}
+.bitacora h3{font-size:1.18rem;line-height:1.2}
+.bitacora p{color:#b9c9c0;font-size:.98rem}
+.bitacora a{justify-self:start;margin-top:6px;font:700 .72rem/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--sol);text-decoration:none;min-height:40px;display:inline-flex;align-items:center;gap:8px}
+.bitacora a::after{content:"→";transition:transform .25s ease}
+.bitacora a:hover::after{transform:translateX(4px)}
+.salidas .pie{margin-top:26px;font-size:.92rem;color:#b9c9c0}
+.afiche{position:relative}
+@media (min-width:1000px){.afiche{position:sticky;top:96px}}
+.afiche img{width:100%;max-width:440px;border-radius:14px;margin:0 auto}
+.afiche figcaption{margin-top:12px;font-size:.8rem;color:#9fb2a8;text-align:center}
+figure{margin:0}
+
+/* galería */
+.galeria{background:var(--crema);padding:clamp(56px,8vw,110px) 0 clamp(40px,6vw,80px)}
+.tira{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--margen) 18px;scrollbar-width:thin;scrollbar-color:rgba(28,122,82,.6) transparent}
+.tira img{flex:0 0 min(72vw,320px);width:min(72vw,320px);aspect-ratio:9/14;object-fit:cover;border-radius:14px;scroll-snap-align:center}
+@media (min-width:1500px){.tira{justify-content:center}}
+
+/* respiro */
+.respiro{background:var(--hoja);color:#fff;text-align:center}
+.respiro .casco{margin:0 auto 28px}
+.respiro blockquote{margin:0 auto;max-width:16em;font:700 clamp(1.6rem,3.6vw,2.7rem)/1.14 var(--display);font-stretch:118%;text-transform:uppercase;text-wrap:balance}
+.respiro cite{display:block;margin-top:22px;font:600 .74rem/1.4 var(--texto);letter-spacing:.18em;text-transform:uppercase;font-style:normal;opacity:.92}
+
+/* datos */
+.datos{background:var(--arena);text-align:center}
+.cifras{display:grid;gap:34px;margin-bottom:54px}
+@media (min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
+.cifras b{display:block;font:800 clamp(3rem,5.6vw,4.4rem)/1 var(--display);font-stretch:118%;color:var(--hoja)}
+.cifras span{display:block;margin-top:8px;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.nombran{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;padding:0;margin:18px auto 0;max-width:760px}
+.nombran li{border:1px solid rgba(16,36,29,.24);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:500;background:rgba(255,255,255,.35)}
+.nombran li b{color:var(--rojo);margin-left:6px}
+.datos .gente{margin:26px auto 0;max-width:30em;font-weight:500}
+.datos .fuente{margin-top:16px;font-size:.8rem;color:var(--suave)}
+
+/* reserva */
+.reserva{background:var(--selva);color:var(--crema)}
+.reserva .dentro{display:grid;gap:48px}
+.reserva .dentro>div{min-width:0}
+@media (min-width:980px){.reserva .dentro{grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,96px);align-items:start}}
+.reserva .etiqueta{color:var(--sol)}
+.reserva p{color:#b9c9c0}
+form{display:grid;gap:14px;margin-top:28px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#b9c9c0;min-width:0}
+input,select{width:100%;min-width:0;min-height:50px;border-radius:12px;border:1px solid rgba(247,243,231,.3);background:rgba(247,243,231,.06);color:#fff;font:500 1rem var(--texto);padding:0 14px;color-scheme:dark}
+select option{color:#111}
+.otros{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.llegar h3{font-size:1.4rem;margin-bottom:10px}
+.puesto{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;margin-top:20px}
+.puesto img{width:112px;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.mapa{border-radius:16px;overflow:hidden;margin-top:22px;background:#081711}
+.mapa iframe{display:block;width:100%;height:320px;border:0}
+.direccion{background:var(--crema);color:var(--tinta);border-radius:14px;padding:18px 20px;margin-top:14px}
+.direccion b{display:block}
+.direccion span{color:var(--suave);font-size:.95rem}
+
+footer{background:#07140f;color:#a9bbb1;padding:0 0 110px;font-size:.88rem;text-align:center}
+footer .pie-dentro{padding:44px var(--margen) 0}
+footer .sello{justify-content:center;margin-bottom:14px}
+footer .sello b{opacity:1;display:inline;font-size:.95rem}
+footer a{color:#dfe9e2}
+footer p{margin-top:8px}
+
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .25s ease}
+.wa-flota:hover{transform:scale(1.06)}
+.wa-flota svg{width:30px;height:30px}
+@media (min-width:900px){.wa-flota{right:28px;bottom:28px;width:60px;height:60px}}
+
+/* menú de pantalla completa: la selva, con cada salida subrayada por el casco */
+.menu-pleno{position:fixed;inset:0;z-index:80;background:var(--selva);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:88px var(--margen) 40px;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
+html.menu-abierto{overflow:hidden}html.menu-abierto .menu-pleno{opacity:1;visibility:visible}
+.menu-pleno .cierra{position:absolute;top:40px;right:var(--margen);min-height:44px;padding:0 4px;background:none;border:0;border-bottom:2px solid var(--sol);color:inherit;font:600 .72rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.menu-pleno nav{display:flex;flex-direction:column;gap:4px;margin-bottom:34px}
+.menu-pleno nav a{display:flex;align-items:baseline;gap:14px;padding:8px 0;font:800 clamp(1.5rem,6.4vw,2.7rem)/1.12 var(--display);font-stretch:118%;text-transform:uppercase;text-decoration:none;opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease,color .2s ease}
+.menu-pleno nav a::before{content:"";flex:0 0 26px;height:9px;background:linear-gradient(to bottom,var(--rojo) 0 33.3%,var(--sol) 33.3% 66.6%,var(--agua) 66.6%);align-self:center}
+.menu-pleno nav a:hover{color:var(--sol)}
+html.menu-abierto .menu-pleno nav a{opacity:1;transform:none}
+html.menu-abierto .menu-pleno nav a:nth-child(2){transition-delay:.05s}html.menu-abierto .menu-pleno nav a:nth-child(3){transition-delay:.1s}html.menu-abierto .menu-pleno nav a:nth-child(4){transition-delay:.15s}html.menu-abierto .menu-pleno nav a:nth-child(5){transition-delay:.2s}
+.menu-pleno .boton{align-self:flex-start}
+.menu-pleno .dato{margin-top:20px;font-size:.95rem;color:#b9c9c0}
+
+.js .revela{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .revela.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .revela{opacity:1;transform:none;transition:none}
+  .menu-pleno,.menu-pleno nav a{transition:none}
+  .hero video,.toma video,.mitad .foto video{display:none!important}
+  .ventanas img{animation:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.500 1.700 6.400L3 29l6.800-1.700c1.900 1 4 1.600 6.200 1.600 7.200 0 13-5.800 13-13S23.200 3 16 3zm0 23.600c-2 0-3.900-.5-5.600-1.500l-.4-.2-4 1 1.100-3.900-.3-.4c-1.100-1.700-1.700-3.700-1.700-5.700C5.100 10 10 5.200 16 5.200S26.900 10 26.900 16 22 26.600 16 26.600zm6-7.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.2-.2.300-.8 1.100-1 1.300-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7.100-.1.300-.4.5-.6.200-.2.200-.3.300-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.800-1-2.400-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.500c.2.200 2.400 3.700 5.800 5.200.8.400 1.500.6 2 .700.800.300 1.600.200 2.200.100.700-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.1-.3-.2-.600-.4z"/></symbol>
+</defs></svg>
+
+<div class="franja"><span data-lang="es">Propuesta para Monkey Point Tours · Rama Lab</span><span data-lang="en">Proposal for Monkey Point Tours · Rama Lab</span></div>
+
+<header class="cabecera" id="cabecera">
+  <a class="sello" href="#inicio" aria-label="Monkey Point Tours"><img src="fotos/logo.jpg" width="150" height="150" alt=""><b>Monkey Point Tours</b></a>
+  <div class="lado">
+    <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-set="es" aria-pressed="true">ES</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+    <a class="boton chico" href="#reserva"><span data-lang="es">Reservar</span><span data-lang="en">Book</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu-pleno"><span data-lang="es">Tours</span><span data-lang="en">Tours</span><i aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <video class="h-movil" autoplay muted loop playsinline preload="metadata" poster="hero-vertical.jpg" data-hero><source src="hero-vertical.mp4" type="video/mp4"></video>
+  <div class="ventanas" aria-hidden="true">
+    <div style="background-image:url(hero-a.jpg)"><video autoplay muted loop playsinline preload="metadata" poster="hero-a.jpg" data-hero><source src="hero-a.mp4" type="video/mp4"></video></div>
+    <div><img src="fotos/isla.jpg" width="1536" height="2048" alt=""></div>
+    <div style="background-image:url(hero-b.jpg)"><video autoplay muted loop playsinline preload="metadata" poster="hero-b.jpg" data-hero><source src="hero-b.mp4" type="video/mp4"></video></div>
+  </div>
+  <div class="caja">
+    <span class="etiqueta" data-lang="es">Manzanillo · Caribe sur de Costa Rica</span><span class="etiqueta" data-lang="en">Manzanillo · Costa Rica’s South Caribbean</span>
+    <h1>Monkey <span>Point</span> Tours</h1>
+    <p data-lang="es">Delfines, snorkel y playas de Punta Mona, en lancha desde&nbsp;Manzanillo.</p>
+    <p data-lang="en">Dolphins, snorkeling and the beaches of Punta Mona, by boat from&nbsp;Manzanillo.</p>
+    <a class="boton" href="#reserva"><span data-lang="es">Reserva tu tour</span><span data-lang="en">Book your tour</span></a>
+  </div>
+  <div class="nota" aria-hidden="true"><b>4,9</b><span data-lang="es">en Google · 153 reseñas</span><span data-lang="en">on Google · 153 reviews</span></div>
+</section>
+
+<div class="cinta">
+  <span data-lang="es"><b>Agencia familiar de ecoturismo</b> · refugio Gandoca-Manzanillo, Punta Mona y&nbsp;Cahuita</span>
+  <span data-lang="en"><b>Family ecotourism agency</b> · Gandoca-Manzanillo refuge, Punta Mona and&nbsp;Cahuita</span>
+</div>
+
+<section class="mitad" id="delfines">
+  <div class="foto"><img src="fotos/bote.jpg" width="1536" height="2048" alt="" data-alt-es="La lancha de Monkey Point Tours, con techo y los colores rojo, amarillo y verde, sobre agua transparente" loading="lazy"></div>
+  <div class="texto revela">
+    <span class="etiqueta" data-lang="es">El más pedido</span><span class="etiqueta" data-lang="en">Most requested</span>
+    <h2 data-lang="es">Delfines y Punta&nbsp;Mona</h2>
+    <h2 data-lang="en">Dolphins and Punta&nbsp;Mona</h2>
+    <p data-lang="es">Salimos de Manzanillo bordeando el refugio, buscamos a los delfines en mar abierto y paramos en una playa de Punta Mona, a la que no se llega en&nbsp;carro.</p>
+    <p data-lang="en">We leave Manzanillo along the refuge coast, look for dolphins out at sea and stop at a Punta Mona beach that no road&nbsp;reaches.</p>
+    <ul class="lista">
+      <li><b data-lang="es">Qué se ve</b><b data-lang="en">What you may see</b><span data-lang="es">Delfines tucuxi y nariz de botella; con suerte se acercan los pintados</span><span data-lang="en">Tucuxi and bottlenose dolphins; with luck, spotted dolphins come close</span></li>
+      <li><b data-lang="es">Incluye</b><b data-lang="en">Includes</b><span data-lang="es">Lancha con techo, parada en la playa y fruta del lugar</span><span data-lang="en">Shaded boat, a beach stop and local fruit</span></li>
+      <li><b data-lang="es">Duración y precio</b><b data-lang="en">Length and price</b><span data-lang="es">Te lo confirmamos por WhatsApp</span><span data-lang="en">We’ll confirm it on WhatsApp</span></li>
+    </ul>
+    <p class="aviso" data-lang="es">Los delfines viven libres: los buscamos con paciencia y sin molestarlos, y no todos los días se dejan&nbsp;ver.</p>
+    <p class="aviso" data-lang="en">The dolphins are wild: we look for them patiently, without disturbing them, and some days they don’t show&nbsp;up.</p>
+    <a class="boton" href="#" data-wa="delfines"><span data-lang="es">Reservar este tour</span><span data-lang="en">Book this tour</span></a>
+  </div>
+</section>
+
+<section class="mitad vuelta" id="snorkel">
+  <div class="foto" style="background-image:url(agua.jpg)"><video muted loop playsinline preload="none" poster="agua.jpg" data-auto><source src="agua.mp4" type="video/mp4"></video></div>
+  <div class="texto revela">
+    <span class="etiqueta" data-lang="es">Refugio Gandoca-Manzanillo</span><span class="etiqueta" data-lang="en">Gandoca-Manzanillo refuge</span>
+    <h2 data-lang="es">Snorkel en el&nbsp;arrecife</h2>
+    <h2 data-lang="en">Snorkeling the&nbsp;reef</h2>
+    <p data-lang="es">Agua clara y poco fondo dentro del refugio. Vamos en lancha hasta los puntos de snorkel y después hay tiempo de&nbsp;playa.</p>
+    <p data-lang="en">Clear, shallow water inside the refuge. We take the boat to the snorkel spots, with beach time&nbsp;after.</p>
+    <ul class="lista">
+      <li><b data-lang="es">Qué cuentan las reseñas</b><b data-lang="en">What reviews mention</b><span data-lang="es">Peces, corales, mantarrayas, tortugas y estrellas de mar</span><span data-lang="en">Fish, corals, rays, turtles and starfish</span></li>
+      <li><b data-lang="es">Incluye</b><b data-lang="en">Includes</b><span data-lang="es">Lancha y equipo de snorkel</span><span data-lang="en">Boat and snorkel gear</span></li>
+      <li><b data-lang="es">Duración y precio</b><b data-lang="en">Length and price</b><span data-lang="es">Te lo confirmamos por WhatsApp</span><span data-lang="en">We’ll confirm it on WhatsApp</span></li>
+    </ul>
+    <a class="boton" href="#" data-wa="snorkel"><span data-lang="es">Reservar snorkel</span><span data-lang="en">Book snorkeling</span></a>
+  </div>
+</section>
+
+<section class="toma" id="arrecife" style="background-image:url(arrecife-manglar-cenital-horizontal.jpg)">
+  <video class="t-movil" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-vertical.jpg" data-auto><source src="arrecife-manglar-cenital-vertical.mp4" type="video/mp4"></video>
+  <video class="t-pc" muted loop playsinline preload="none" poster="arrecife-manglar-cenital-horizontal.jpg" data-auto><source src="arrecife-manglar-cenital-horizontal.mp4" type="video/mp4"></video>
+  <div class="caja">
+    <h2 data-lang="es">El Caribe desde&nbsp;arriba</h2>
+    <h2 data-lang="en">The Caribbean from&nbsp;above</h2>
+    <p data-lang="es">Arrecife, selva y agua&nbsp;clara.</p>
+    <p data-lang="en">Reef, jungle and clear&nbsp;water.</p>
+    <small data-lang="es">Toma de dron de muestra de Rama Lab, en Bocas del Toro. La de Punta Mona se filma con ustedes.</small>
+    <small data-lang="en">Sample drone shot by Rama Lab, in Bocas del Toro. The Punta Mona one gets filmed with you.</small>
+  </div>
+</section>
+
+<section class="salidas aire" id="salidas">
+  <div class="dentro">
+    <div>
+      <div class="cabeza revela">
+        <span class="etiqueta" data-lang="es">Más salidas</span><span class="etiqueta" data-lang="en">More outings</span>
+        <h2 data-lang="es">Por mar y por&nbsp;selva</h2>
+        <h2 data-lang="en">By sea and by&nbsp;jungle</h2>
+        <p data-lang="es">Todo sale de Manzanillo, con gente que conoce la zona. Elige la tuya y escríbenos.</p>
+        <p data-lang="en">Everything leaves from Manzanillo, with people who know the area. Pick yours and message us.</p>
+      </div>
+      <ol class="bitacora">
+        <li class="revela"><h3 data-lang="es">Combo delfines, playa y snorkel</h3><h3 data-lang="en">Dolphins, beach and snorkel combo</h3>
+          <p data-lang="es">Las dos salidas en una: delfines, parada en la playa y snorkel.</p><p data-lang="en">Both trips in one: dolphins, a beach stop and snorkeling.</p>
+          <a href="#" data-wa="combo"><span data-lang="es">Preguntar por el combo</span><span data-lang="en">Ask about the combo</span></a></li>
+        <li class="revela"><h3 data-lang="es">Laguna de Gandoca</h3><h3 data-lang="en">Gandoca Lagoon</h3>
+          <p data-lang="es">En lancha hasta la laguna, con un guía local de Gandoca.</p><p data-lang="en">By boat to the lagoon, with a local guide from Gandoca.</p>
+          <a href="#" data-wa="gandoca"><span data-lang="es">Preguntar por Gandoca</span><span data-lang="en">Ask about Gandoca</span></a></li>
+        <li class="revela"><h3 data-lang="es">Día en la finca de Punta Mona</h3><h3 data-lang="en">A day at the Punta Mona farm</h3>
+          <p data-lang="es">Frutas del lugar, naturaleza y la historia de la finca.</p><p data-lang="en">Local fruit, nature and the story of the farm.</p>
+          <a href="#" data-wa="finca"><span data-lang="es">Preguntar por la finca</span><span data-lang="en">Ask about the farm</span></a></li>
+        <li class="revela"><h3 data-lang="es">Caminata en Cahuita</h3><h3 data-lang="en">Cahuita walk</h3>
+          <p data-lang="es">Corta: 2,5 horas por el sendero Playa Blanca. Completa: el Parque Nacional de extremo a extremo.</p><p data-lang="en">Short: 2.5 hours along the Playa Blanca trail. Full: the National Park from end to end.</p>
+          <a href="#" data-wa="cahuita"><span data-lang="es">Preguntar por Cahuita</span><span data-lang="en">Ask about Cahuita</span></a></li>
+        <li class="revela"><h3 data-lang="es">Caminata nocturna</h3><h3 data-lang="en">Night walk</h3>
+          <p data-lang="es">Recorrido guiado de noche.</p><p data-lang="en">A guided walk after dark.</p>
+          <a href="#" data-wa="nocturna"><span data-lang="es">Preguntar por la nocturna</span><span data-lang="en">Ask about the night walk</span></a></li>
+        <li class="revela"><h3 data-lang="es">Equipo de snorkel y kayaks</h3><h3 data-lang="en">Snorkel gear and kayaks</h3>
+          <p data-lang="es">En nuestro puesto de la plaza de Manzanillo, frente a la playa.</p><p data-lang="en">At our stand on the Manzanillo square, facing the beach.</p>
+          <a href="#" data-wa="equipo"><span data-lang="es">Preguntar por el equipo</span><span data-lang="en">Ask about gear</span></a></li>
+      </ol>
+      <p class="pie" data-lang="es">Duración, qué incluye y precio de cada salida: te lo confirmamos por WhatsApp.</p>
+      <p class="pie" data-lang="en">Length, what’s included and price for each outing: we’ll confirm it on WhatsApp.</p>
+    </div>
+    <figure class="afiche revela">
+      <img data-lang="es" src="fotos/cahuita-es.jpg" width="1080" height="1262" alt="Afiche de Monkey Point Tours: caminata en Cahuita, corta o larga, en el Parque Nacional" loading="lazy">
+      <img data-lang="en" src="fotos/cahuita-en.jpg" width="1080" height="1262" alt="Monkey Point Tours flyer: Cahuita walk, short or long, in the National Park" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="galeria" id="fotos" aria-label="Fotos">
+  <div class="tira revela" tabindex="0">
+    <img src="fotos/playa-aerea.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/mono.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/fruta.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/playa-arbol.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/orilla.jpg" width="720" height="1280" alt="" loading="lazy">
+    <img src="fotos/bote-colores.jpg" width="1125" height="633" alt="" loading="lazy">
+  </div>
+</section>
+
+<section class="respiro aire">
+  <div class="dentro revela">
+    <i class="casco" aria-hidden="true"></i>
+    <blockquote data-lang="es">Ven a recorrer este rincón del Caribe con&nbsp;nosotros</blockquote>
+    <blockquote data-lang="en">Come explore this corner of the Caribbean with&nbsp;us</blockquote>
+    <cite>Monkey Point Tours · Manzanillo</cite>
+  </div>
+</section>
+
+<section class="datos aire" id="resenas">
+  <div class="dentro">
+    <div class="cifras revela">
+      <div><b>4,9</b><span data-lang="es">Nota en Google</span><span data-lang="en">Google rating</span></div>
+      <div><b>153</b><span data-lang="es">Reseñas en Google</span><span data-lang="en">Google reviews</span></div>
+      <div><b>6.954</b><span data-lang="es">Nos siguen en Instagram</span><span data-lang="en">Follow us on Instagram</span></div>
+    </div>
+    <div class="revela">
+      <span class="etiqueta" data-lang="es">Lo que más nombran las reseñas</span><span class="etiqueta" data-lang="en">What reviews mention most</span>
+      <ul class="nombran">
+        <li><span data-lang="es">delfines</span><span data-lang="en">dolphins</span><b>35</b></li>
+        <li>snorkel<b>33</b></li>
+        <li><span data-lang="es">bote</span><span data-lang="en">boat</span><b>16</b></li>
+        <li><span data-lang="es">precio</span><span data-lang="en">price</span><b>10</b></li>
+        <li>WhatsApp<b>9</b></li>
+        <li><span data-lang="es">coco</span><span data-lang="en">coconut</span><b>8</b></li>
+        <li><span data-lang="es">guía</span><span data-lang="en">guide</span><b>8</b></li>
+      </ul>
+      <p class="gente" data-lang="es">Y casi todas nombran a dos personas: Bett y el capitán&nbsp;Greivin.</p>
+      <p class="gente" data-lang="en">And nearly all of them name two people: Bett and Captain&nbsp;Greivin.</p>
+      <p class="fuente" data-lang="es">Google Maps e Instagram, 30 de diciembre de 2026.</p>
+      <p class="fuente" data-lang="en">Google Maps and Instagram, December 30, 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reserva aire" id="reserva">
+  <div class="dentro">
+    <div class="revela">
+      <span class="etiqueta" data-lang="es">Reserva</span><span class="etiqueta" data-lang="en">Book</span>
+      <h2 data-lang="es">Tu lugar en la&nbsp;lancha</h2>
+      <h2 data-lang="en">Your seat on the&nbsp;boat</h2>
+      <p data-lang="es">Elige el tour, el día y cuántos vienen. Se abre WhatsApp con el mensaje ya escrito; solo queda&nbsp;enviarlo.</p>
+      <p data-lang="en">Pick the tour, the day and your group size. WhatsApp opens with the message already written; just hit&nbsp;send.</p>
+      <form id="form-reserva">
+        <label><span data-lang="es">Tour</span><span data-lang="en">Tour</span>
+          <select id="tour">
+            <option data-es="Delfines y Punta Mona" data-en="Dolphins and Punta Mona">Delfines y Punta Mona</option>
+            <option data-es="Snorkel en el arrecife" data-en="Snorkeling the reef">Snorkel en el arrecife</option>
+            <option data-es="Combo delfines, playa y snorkel" data-en="Dolphins, beach and snorkel combo">Combo delfines, playa y snorkel</option>
+            <option data-es="Laguna de Gandoca" data-en="Gandoca Lagoon">Laguna de Gandoca</option>
+            <option data-es="Día en la finca de Punta Mona" data-en="A day at the Punta Mona farm">Día en la finca de Punta Mona</option>
+            <option data-es="Caminata en Cahuita" data-en="Cahuita walk">Caminata en Cahuita</option>
+            <option data-es="Caminata nocturna" data-en="Night walk">Caminata nocturna</option>
+          </select></label>
+        <div class="campos">
+          <label><span data-lang="es">Día</span><span data-lang="en">Day</span><input type="date" id="fecha" required></label>
+          <label><span data-lang="es">Personas</span><span data-lang="en">People</span>
+            <select id="personas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="9+">9+</option></select></label>
+        </div>
+        <button class="boton" type="submit"><span data-lang="es">Reservar por WhatsApp</span><span data-lang="en">Book on WhatsApp</span></button>
+      </form>
+      <div class="otros">
+        <a class="boton linea chico" href="tel:+50661258674"><span data-lang="es">Llamar al 6125 8674</span><span data-lang="en">Call +506 6125 8674</span></a>
+      </div>
+    </div>
+    <div class="llegar revela" id="llegar">
+      <span class="etiqueta" data-lang="es">Cómo llegar</span><span class="etiqueta" data-lang="en">Find us</span>
+      <h3 data-lang="es">En la plaza de Manzanillo</h3>
+      <h3 data-lang="en">On the Manzanillo square</h3>
+      <div class="puesto">
+        <img src="fotos/puesto.jpg" width="720" height="1280" alt="" data-alt-es="El puesto de Monkey Point Tours bajo las palmeras, con banderines, frente a la playa de Manzanillo" loading="lazy">
+        <p data-lang="es">Busca los banderines rojos, amarillos y verdes bajo las palmeras, frente a la playa. Ahí nos encuentras.</p>
+        <p data-lang="en">Look for the red, yellow and green flags under the palms, facing the beach. That’s where you’ll find us.</p>
+      </div>
+      <div class="mapa"><iframe title="Mapa de Monkey Point Tours" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Monkey+Point+Tours+Manzanillo+Lim%C3%B3n+Costa+Rica&output=embed"></iframe></div>
+      <div class="direccion">
+        <b>Manzanillo, Talamanca, Limón</b>
+        <span data-lang="es">Al final de la ruta 256, a unos 13 km de Puerto Viejo · Tel. y WhatsApp 6125 8674</span>
+        <span data-lang="en">At the end of route 256, about 13 km from Puerto Viejo · Phone and WhatsApp +506 6125 8674</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <i class="casco ancho" aria-hidden="true"></i>
+  <div class="pie-dentro">
+  <a class="sello" href="#inicio"><img src="fotos/logo.jpg" width="150" height="150" alt="" loading="lazy"><b>Monkey Point Tours</b></a>
+  <p data-lang="es">Agencia familiar de ecoturismo · Manzanillo, Caribe sur de Costa Rica</p>
+  <p data-lang="en">Family ecotourism agency · Manzanillo, Costa Rica’s South Caribbean</p>
+  <p><a href="https://www.instagram.com/monkey_point_tours/" target="_blank" rel="noopener">Instagram @monkey_point_tours</a> · <a href="https://www.tiktok.com/@monkeypointtours" target="_blank" rel="noopener">TikTok @monkeypointtours</a></p>
+  <p data-lang="es">Esta página es una propuesta de Rama Lab, no la web oficial.</p>
+  <p data-lang="en">This page is a proposal by Rama Lab, not the official website.</p>
+  <!-- admin:inicio --><a class="enlace-admin" href="admin.html" rel="nofollow" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px"><span data-lang="en">Owner dashboard (sample)</span><span data-lang="es">Panel del dueño (muestra)</span></a><!-- admin:fin -->
+  </div>
+</footer>
+
+<a class="wa-flota" href="#" data-wa="general" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<div class="menu-pleno" id="menu-pleno" aria-hidden="true">
+  <button class="cierra" type="button"><span data-lang="es">Cerrar</span><span data-lang="en">Close</span></button>
+  <nav>
+    <a href="#delfines"><span data-lang="es">Delfines y Punta Mona</span><span data-lang="en">Dolphins and Punta Mona</span></a>
+    <a href="#snorkel"><span data-lang="es">Snorkel</span><span data-lang="en">Snorkeling</span></a>
+    <a href="#salidas"><span data-lang="es">Más salidas</span><span data-lang="en">More outings</span></a>
+    <a href="#resenas"><span data-lang="es">Reseñas</span><span data-lang="en">Reviews</span></a>
+    <a href="#llegar"><span data-lang="es">Cómo llegar</span><span data-lang="en">Find us</span></a>
+  </nav>
+  <a class="boton" href="#reserva"><span data-lang="es">Reserva tu tour</span><span data-lang="en">Book your tour</span></a>
+  <p class="dato" data-lang="es">Plaza de Manzanillo · Tel. y WhatsApp 6125 8674</p>
+  <p class="dato" data-lang="en">Manzanillo square · Phone and WhatsApp +506 6125 8674</p>
+</div>
+
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var TEL='50661258674', CLAVE='monkey-point-tours-idioma';
+  function lang(){return d.lang==='en'?'en':'es'}
+  function medir(t){try{if(window.fbq)fbq('track','Contact',{origen:t});if(window.gtag)gtag('event','whatsapp',{origen:t})}catch(e){}}
+  function abrir(txt,t){medir(t);window.open('https://wa.me/'+TEL+'?text='+encodeURIComponent(txt),'_blank','noopener')}
+  var H={es:'¡Hola Monkey Point Tours! Vi su página. ',en:'Hi Monkey Point Tours! I saw your page. '};
+  var MSG={
+    general:{es:'Quiero hacerles una consulta.',en:'I have a question.'},
+    delfines:{es:'Quiero reservar el tour de delfines y Punta Mona. ¿Me pasan horarios, duración y precio?',en:'I\'d like to book the dolphins and Punta Mona tour. Could you send me times, length and price?'},
+    snorkel:{es:'Quiero reservar el snorkel en el arrecife. ¿Me pasan horarios, duración y precio?',en:'I\'d like to book the reef snorkeling. Could you send me times, length and price?'},
+    combo:{es:'Me interesa el combo de delfines, playa y snorkel. ¿Cuánto dura y cuánto cuesta?',en:'I\'m interested in the dolphins, beach and snorkel combo. How long is it and how much does it cost?'},
+    gandoca:{es:'Me interesa la salida a la Laguna de Gandoca. ¿Cuánto dura y cuánto cuesta?',en:'I\'m interested in the Gandoca Lagoon trip. How long is it and how much does it cost?'},
+    finca:{es:'Me interesa el día en la finca de Punta Mona. ¿Cuánto dura y cuánto cuesta?',en:'I\'m interested in the day at the Punta Mona farm. How long is it and how much does it cost?'},
+    cahuita:{es:'Me interesa la caminata en Cahuita. ¿Cuánto cuestan la corta y la completa?',en:'I\'m interested in the Cahuita walk. How much are the short and the full one?'},
+    nocturna:{es:'Me interesa la caminata nocturna. ¿A qué hora sale y cuánto cuesta?',en:'I\'m interested in the night walk. What time does it start and how much is it?'},
+    equipo:{es:'¿Cuánto cuesta el equipo de snorkel y los kayaks en su puesto de la plaza?',en:'How much are the snorkel gear and the kayaks at your stand on the square?'}
+  };
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var k=a.getAttribute('data-wa'),l=lang();abrir(H[l]+MSG[k][l],k)})});
+
+  function alts(){document.querySelectorAll('img[data-alt-es]').forEach(function(i){i.alt=i.getAttribute('data-alt-es')})}
+  function poner(l){d.lang=l;document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.querySelectorAll('#tour option').forEach(function(o){o.textContent=o.getAttribute('data-'+l)});
+    try{localStorage.setItem(CLAVE,l)}catch(e){}}
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.set)})});
+  alts();
+
+  var ahora=new Date(Date.now()-6*36e5), hoy=ahora.toISOString().slice(0,10), fecha=document.getElementById('fecha');
+  fecha.min=hoy;fecha.value=hoy;
+  document.getElementById('form-reserva').addEventListener('submit',function(e){e.preventDefault();
+    var f=fecha.value||hoy,p=f.split('-'),dia=p[2]+'/'+p[1]+'/'+p[0],o=document.getElementById('tour').selectedOptions[0],n=document.getElementById('personas').value,l=lang();
+    abrir(l==='es'?H.es+'Quiero reservar «'+o.getAttribute('data-es')+'» para '+n+' personas el '+dia+'. ¿Hay lugar y cuánto cuesta?':H.en+'I\'d like to book "'+o.getAttribute('data-en')+'" for '+n+' on '+dia+'. Is there space, and how much is it?','reserva')});
+
+  var g=null;try{g=localStorage.getItem(CLAVE)}catch(e){}
+  if(g){poner(g)}else if((navigator.language||'').toLowerCase().indexOf('es')!==0){poner('en')}
+
+  var cab=document.getElementById('cabecera');
+  function tope(){cab.classList.toggle('fija',window.scrollY>40);d.classList.toggle('bajo',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',tope,{passive:true});window.addEventListener('resize',tope);tope();
+
+  var bm=document.querySelector('.abre-menu'),mp=document.getElementById('menu-pleno');
+  function menu(a){d.classList.toggle('menu-abierto',a);bm.setAttribute('aria-expanded',a);mp.setAttribute('aria-hidden',!a)}
+  bm.addEventListener('click',function(){menu(true)});
+  mp.addEventListener('click',function(e){if(e.target.closest('a,.cierra'))menu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, IO='IntersectionObserver' in window;
+  function oculto(v){return !v.offsetParent}
+  document.querySelectorAll('video[data-hero]').forEach(function(v){if(oculto(v)){v.removeAttribute('autoplay');v.pause();v.preload='none'}});
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  if(!rm&&IO){var ov=new IntersectionObserver(function(en){en.forEach(function(x){var v=x.target;if(oculto(v))return;if(x.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px 0px'});vids.forEach(function(v){ov.observe(v)})}
+  var rev=[].slice.call(document.querySelectorAll('.revela'));
+  if(rm||!IO){rev.forEach(function(e){e.classList.add('visto')})}
+  else{var or=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');or.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});rev.forEach(function(e){or.observe(e)})}
+})();
+</script>
+<!-- movimiento:inicio -->
+<style id="mv-css">
+/* Movimiento Rama Lab (scripts/animar.py). Solo transform y opacity. Sin JS o con
+   "reducir movimiento" todo se ve quieto y completo. */
+.mv-progreso{position:fixed;left:0;top:0;height:3px;width:100%;background:#f7c531;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.mv-on .mv{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s ease var(--mv-d,0s),transform .95s cubic-bezier(.2,.7,.2,1) var(--mv-d,0s);will-change:opacity,transform}
+.mv-on .mv.mv-izq{transform:translate3d(-28px,0,0)}
+.mv-on .mv.mv-der{transform:translate3d(28px,0,0)}
+.mv-on .mv.mv-img{transform:scale(1.045);transition-duration:1.1s,1.4s}
+.mv-on .mv.visto{opacity:1;transform:none}
+.mv-on .mv-hero{animation:mv-sube 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--mv-d,0s)}
+@keyframes mv-sube{from{opacity:0;transform:translate3d(0,30px,0)}to{opacity:1;transform:none}}
+.mv-on .mv-flota{will-change:transform}
+.mv-on .boton,.mv-on a.boton{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease}
+.mv-on .boton:active{transform:scale(.97)}
+@media (hover:hover){
+  .mv-on .boton:hover{transform:translate3d(0,-2px,0);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+  .mv-on .tarjeta,.mv-on .ficha{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+  .mv-on .tarjeta.visto:hover,.mv-on .ficha.visto:hover{transform:translate3d(0,-6px,0);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+  .mv-on .mv-zoom{overflow:hidden}
+  .mv-on .mv-zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .mv-on .mv-zoom:hover img{transform:scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){
+  .mv-progreso{display:none}
+  .mv-on .mv,.mv-on .mv-hero{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .mv-on .mv-flota{transform:none!important}
+}
+</style>
+<script id="mv-js">
+(function(){
+"use strict";
+var d=document,raiz=d.documentElement;
+if(!("IntersectionObserver" in window))return;
+var quieto=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+raiz.classList.add("mv-on");
+function $(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function fijo(e){for(;e&&e!==d.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
+function carrusel(e){for(e=e.parentElement;e&&e!==d.body;e=e.parentElement){var o=getComputedStyle(e).overflowX;if((o==="auto"||o==="scroll")&&e.scrollWidth>e.clientWidth+8)return true}return false}
+var secciones=$("main section, body > section, main > div, body > footer").filter(function(s){return !fijo(s)});
+var hero=secciones[0];
+
+/* 1. Entrada del hero: el bloque de texto sube por partes al cargar */
+if(hero){var hb=$(".bloque > *, .bloque-hero > *",hero);if(!hb.length)hb=$("h1, h1 ~ *",hero);
+  hb.forEach(function(e,i){if(e.classList.contains("revela"))return;e.classList.add("mv-hero");e.style.setProperty("--mv-d",(.25+i*.14)+"s")})}
+
+/* 2. Revelado al entrar: todo lo que no tenía .revela */
+var sel="h2,h3,p,li,article,figure,table,form,blockquote,.tarjeta,.ficha,.marco,.foto-borde,.precios,.chips,.boton,.mapa,iframe";
+var lista=[];
+secciones.forEach(function(s){ if(s===hero)return;
+  $(sel,s).forEach(function(e){
+    if(e.closest(".revela,.mv,.mv-hero,.barra,.cabecera,nav,[hidden]"))return;
+    if(fijo(e)||carrusel(e))return;
+    e.classList.add("mv");
+    /* el zoom de entrada solo en fotos que no llegan al borde: una foto a todo el ancho escalada desborda el celu */
+    if(e.matches(".foto-borde,.marco,figure")&&!e.querySelector("h2,h3,p")&&e.getBoundingClientRect().width<innerWidth*.88){e.classList.add("mv-img")}
+    lista.push(e)})});
+/* escalonado entre hermanos */
+lista.forEach(function(e){var h=e.parentElement?Array.prototype.filter.call(e.parentElement.children,function(x){return x.classList.contains("mv")}):[];
+  var i=h.indexOf(e);if(i>0)e.style.setProperty("--mv-d",Math.min(i,5)*.09+"s")});
+/* fotos con zoom suave al pasar el mouse */
+$(".tarjeta .fotos, .ficha .fotos, .galeria figure, .marco").forEach(function(e){if(!carrusel(e)&&e.querySelector("img")&&getComputedStyle(e).borderRadius!=="")e.classList.add("mv-zoom")});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+function sinCaja(e){return !e.offsetParent&&getComputedStyle(e).position!=="fixed"}
+lista.forEach(function(e){if(quieto||sinCaja(e)){e.classList.add("visto")}else io.observe(e)});
+/* red de seguridad: nada queda invisible */
+function soltar(){
+  /* también los .revela propios de la demo que quedaron atrás por un scroll muy rápido */
+  $(".revela:not(.visto)").forEach(function(e){var r=e.getBoundingClientRect();if((r.width||r.height)&&r.bottom<innerHeight*1.05)e.classList.add("visto")});
+  lista.forEach(function(e){if(!e.classList.contains("visto")){var r=e.getBoundingClientRect();if(r.bottom<innerHeight*1.05||sinCaja(e)||r.left>=innerWidth||r.right<=0)e.classList.add("visto")}})}
+addEventListener("load",function(){setTimeout(soltar,400)});
+var fin;addEventListener("scroll",function(){clearTimeout(fin);fin=setTimeout(soltar,220)},{passive:true});
+d.addEventListener("click",function(){setTimeout(soltar,60)},true);
+
+/* 3. Barra de avance y texto que flota sobre las imágenes a pantalla completa */
+var barra=d.createElement("div");barra.className="mv-progreso";barra.setAttribute("aria-hidden","true");d.body.appendChild(barra);
+var flotan=quieto?[]:$(".pleno .bloque, .sobre-imagen .bloque").filter(function(e){return !hero||!hero.contains(e)});
+flotan.forEach(function(e){e.classList.add("mv-flota")});
+var pend=false;
+function cuadro(){pend=false;var alto=d.documentElement.scrollHeight-innerHeight;
+  barra.style.transform="scaleX("+(alto>0?Math.min(1,scrollY/alto):0)+")";
+  if(scrollY+innerHeight>=d.documentElement.scrollHeight-80)soltar();
+  flotan.forEach(function(e){var r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+    var p=Math.max(0,Math.min(1,(r.top+r.height*.35)/innerHeight));e.style.transform="translate3d(0,"+(p*34).toFixed(1)+"px,0)"})}
+function pedir(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
+addEventListener("scroll",pedir,{passive:true});addEventListener("resize",pedir);cuadro();
+
+/* 4. Cifras que cuentan hasta su valor (el valor final es el que ya estaba escrito) */
+if(!quieto){var cif=$(".datos *, .cifras *, .cuenta, .cifra, .numero").filter(function(e){return !e.children.length&&/^\s*\d{1,4}([.,]\d)?\s*$/.test(e.textContent)});
+  var io2=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;io2.unobserve(x.target);
+    var e=x.target,txt=e.textContent.trim(),sep=txt.indexOf(",")>-1?",":".",dec=/[.,]\d/.test(txt)?1:0,fin=parseFloat(txt.replace(",",".")),t0=performance.now();
+    function paso(t){var k=Math.min(1,(t-t0)/1100);k=1-Math.pow(1-k,3);e.textContent=(fin*k).toFixed(dec).replace(".",sep);if(k<1)requestAnimationFrame(paso);else e.textContent=txt}
+    requestAnimationFrame(paso)})},{threshold:.6});
+  cif.forEach(function(e){io2.observe(e)})}
+})();
+</script>
+<!-- movimiento:fin -->
+</body>
+</html>
