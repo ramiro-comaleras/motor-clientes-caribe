@@ -1,0 +1,47 @@
+{
+  "slug": "iriria-specialty-coffee",
+  "creado": "2026-12-31T01:27:41+00:00",
+  "actualizado": "2026-12-31T01:37:05+00:00",
+  "siguiente": "arquitecto",
+  "en_curso": "arquitecto",
+  "rondas": 0,
+  "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+  "historial": [
+    {
+      "fecha": "2026-12-31T01:27:41+00:00",
+      "accion": "crear",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T01:27:41+00:00",
+      "accion": "tomar",
+      "paso": "buscador"
+    },
+    {
+      "fecha": "2026-12-31T01:37:05+00:00",
+      "accion": "pasar",
+      "de": "buscador",
+      "a": "radiologo",
+      "nota": "FICHA en ficha.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T01:37:05+00:00",
+      "accion": "tomar",
+      "paso": "radiologo"
+    },
+    {
+      "fecha": "2026-12-31T01:37:05+00:00",
+      "accion": "pasar",
+      "de": "radiologo",
+      "a": "arquitecto",
+      "nota": "RADIOGRAFÍA en radiografia/radiografia.md",
+      "rondas": 0
+    },
+    {
+      "fecha": "2026-12-31T01:37:05+00:00",
+      "accion": "tomar",
+      "paso": "arquitecto"
+    }
+  ]
+}
